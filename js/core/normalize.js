@@ -17,24 +17,39 @@ function fold(s) {
 
 // Palabras que sin la tilde son OTRA palabra: ahí la tilde no se tolera nunca (*é* es "es"; *e* es "y").
 const CONTRASTIVE = new Set(['é', 'está', 'estás', 'nós', 'à', 'às', 'dá', 'dás', 'dê', 'têm', 'vêm', 'pôr', 'pôde', 'avó', 'avô',
-  'sé', 'pé', 'pás', 'nó', 'pôs']);
+  'sé', 'pé', 'pás', 'nó', 'pôs',
+  'país', 'chegará', 'análise', 'mantém', 'mantêm', 'contém', 'contêm', 'obtém', 'obtêm', 'más', 'saía', 'saíamos', 'dúvida', 'início', 'prática', 'público']);
 const words = (s) => s.match(/[\p{L}\p{M}]+/gu) ?? [];
+const count = (xs, x) => xs.filter((y) => y === x).length;
+const badCedilla = (answer, target) => /[çÇ][eéiíêî]/.test(answer) && !/[çÇ][eéiíêî]/.test(target);
 const breaksMeaning = (answer, target) => {
   const aw = words(lower(answer));
   const tw = words(lower(target));
-  return tw.some((w) => CONTRASTIVE.has(w) && !aw.includes(w))
-    || aw.some((w) => CONTRASTIVE.has(w) && !tw.includes(w));
+  if (aw.length === tw.length) {
+    return tw.some((w, i) => (CONTRASTIVE.has(w) || CONTRASTIVE.has(aw[i])) && aw[i] !== w);
+  }
+  return tw.some((w) => CONTRASTIVE.has(w) && count(aw, w) !== count(tw, w))
+    || aw.some((w) => CONTRASTIVE.has(w) && count(aw, w) !== count(tw, w));
 };
 
 // Primer rasgo que la respuesta no respetó: ç, luego la tilde que falta o sobra, luego mayúscula.
 function notice(answer, target) {
+  const ac = [...lower(answer)], tc = [...lower(target)];
+  if (tc.length === ac.length) {
+    if (tc.some((c, i) => c === 'ç' && ac[i] !== 'ç')) return 'ojo: ç';
+    const mark = tc.find((c, i) => c !== strip(c) && c !== 'ç' && ac[i] !== c);
+    if (mark) return `ojo: ${mark}`;
+    const extra = ac.find((c, i) => c !== strip(c) && c !== tc[i]);
+    if (extra) return extra === 'ç' ? 'ojo: sin ç' : 'ojo: sin tilde';
+    return 'ojo: mayúscula';
+  }
   const a = lower(answer), t = lower(target);
-  if (t.includes('ç') && !a.includes('ç')) return 'ojo: ç';
-  const mark = [...t].find((c) => c !== strip(c) && c !== 'ç' && !a.includes(c));
+  if (count(tc, 'ç') > count(ac, 'ç')) return 'ojo: ç';
+  const mark = tc.find((c) => c !== strip(c) && c !== 'ç' && count(tc, c) > count(ac, c));
   if (mark) return `ojo: ${mark}`;
-  const extra = [...a].find((c) => c !== strip(c) && !t.includes(c));
+  const extra = ac.find((c) => c !== strip(c) && count(ac, c) > count(tc, c));
   if (extra) return extra === 'ç' ? 'ojo: sin ç' : 'ojo: sin tilde';
-  return 'ojo: mayúscula';
+  return a === t ? null : 'ojo: mayúscula';
 }
 
 const sameButFirstCase = (a, b) => a.slice(1) === b.slice(1) && lower(a[0]) === lower(b[0]);
@@ -47,14 +62,14 @@ export function matchAnswer(answer, accepted, {orthographic}) {
   if (targets.some((t) => t === a || (a && firstCaseOk(t) && sameButFirstCase(a, t)))) return {ok: true, notice: null};
   if (orthographic) return {ok: false, notice: null};
   for (const t of targets) {
-    if (fold(a) === fold(t) && !breaksMeaning(a, t)) return {ok: true, notice: notice(a, t)};
+    if (fold(a) === fold(t) && !badCedilla(a, t) && !breaksMeaning(a, t)) return {ok: true, notice: notice(a, t)};
   }
   return {ok: false, notice: null};
 }
 
 const tokens = (s) => [...s.matchAll(/[\p{L}\p{M}\p{N}]+/gu)].map((m) => ({w: m[0], offset: m.index, length: m[0].length}));
 
-const same = (x, y, orthographic) => (x = x.normalize('NFC'), y = y.normalize('NFC'), lower(x) === lower(y)) || (!orthographic && fold(x) === fold(y) && !breaksMeaning(x, y));
+const same = (x, y, orthographic) => (x = x.normalize('NFC'), y = y.normalize('NFC'), lower(x) === lower(y)) || (!orthographic && fold(x) === fold(y) && !badCedilla(x, y) && !breaksMeaning(x, y));
 
 // Alinea una frase con la respuesta aceptada más parecida (por subsecuencia común más larga).
 function align(answer, accepted, {orthographic}) {
@@ -81,7 +96,7 @@ export const closestAnswer = (answer, accepted, opts) => align(answer, accepted,
 // Solo subraya: nunca dice cuál es la forma correcta (regla 3).
 export function wrongWords(answer, accepted, {orthographic}) {
   const {a, best} = align(answer, accepted, {orthographic});
-  if (a.length < 2) return [];
+  if (a.length < 2 || !best) return [];
   const wrong = [];
   for (let i = 0, j = 0; i < a.length;) {
     if (j < best.t.length && same(a[i].w, best.t[j], orthographic)) { i++; j++; }
@@ -90,6 +105,3 @@ export function wrongWords(answer, accepted, {orthographic}) {
   }
   return wrong;
 }
-
-// Las palabras de `words` (en minúscula) que aparecen en la frase, en orden.
-export const keyWords = (s, words) => tokens(s.normalize('NFC')).map((x) => lower(x.w)).filter((w) => words.has(w));

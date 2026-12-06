@@ -1,0 +1,764 @@
+# B1 · Unidade 4 · Tema 8: Conectores do texto.
+# Escena: artigos de opinião e debates de bairro no Rio sobre transporte público, mobilidade e cultura.
+# dims.type: contraste | concessao | causa | consequencia | adicao | sequencia.
+# Trampas para hispanohablantes:
+# - *todavia* en portugués significa "sin embargo" (NUNCA "todavía" = *ainda*).
+# - *embora* ("aunque") y *mesmo que* exigen SIEMPRE subjuntivo (*Embora esteja chovendo*).
+# - *apesar de* va con sustantivo o infinitivo (*Apesar da chuva*, *Apesar de morar longe*), nunca con verbo conjugado.
+# - *enquanto* significa "mientras" (NO "en cuanto" = *assim que*).
+# - *portanto* ("por lo tanto", una palabra) es consecuencia; *porém* ("pero/sin embargo") es contraste.
+topic: b1.t8
+tags: [b1.conectores]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Para marcar **contraste**, además de *mas*, el portugués usa *porém*, *contudo*, *no entanto* y *todavia*. Trampa clave: *todavia* en portugués significa «sin embargo», nunca «todavía» (que se dice *ainda*)."
+    - "Para expresar **concesión**, *embora* («aunque») y *mesmo que* exigen siempre **subjuntivo** (*Embora esteja chovendo*). En cambio, *apesar de* va con **sustantivo o infinitivo** (*Apesar da chuva*, *Apesar de estar cansado*)."
+    - "Para **causa** usá *porque*, *já que* o *como* (solo al inicio de la oración). Para **consecuencia**, usá *por isso*, *portanto* (en una sola palabra, sin «lo»), *então* o *assim*."
+    - "Para **sumar y ordenar** ideas en un texto, usá *além disso* («además»), *também*, *em primeiro lugar*, *por fim* y *enquanto* («mientras», no «en cuanto»)."
+  table:
+    head: ["Función", "Conectores (PT)", "Trampa del español", "Ejemplo"]
+    rows:
+      - ["Contraste", "mas, porém, contudo, no entanto, todavia", "todavia = sin embargo (no «todavía» = ainda)", "O ônibus atrasou, porém chegamos a tempo."]
+      - ["Concesión (+ subj.)", "embora, mesmo que", "embora = aunque; exige siempre subjuntivo", "Embora esteja chovendo, o debate continua."]
+      - ["Concesión (+ sust./inf.)", "apesar de", "se contrae con artículo: apesar do / da", "Apesar do trânsito, a Ana chegou cedo."]
+      - ["Causa", "porque, já que, como (inicio)", "como causal solo abre la oración", "Como o metrô parou, fomos a pé."]
+      - ["Consecuencia", "por isso, portanto, então, assim", "portanto = por lo tanto (una sola palabra)", "Faltam ciclovias; portanto, o trânsito piora."]
+      - ["Adición / Secuencia", "além disso, em primeiro lugar, por fim, enquanto", "enquanto = mientras (no «en cuanto» = assim que)", "Além disso, o bairro precisa de mais árvores."]
+  more:
+    - "*Porém*, *contudo*, *no entanto* y *todavia* pueden aparecer desplazados entre comas (*O projeto é bom; o custo, porém, é alto*). *Mas* solo va al inicio de la segunda cláusula."
+    - "Falsos amigos frecuentes: *todavia* = «sin embargo» (*ainda* = «todavía»); *enquanto* = «mientras» (*assim que* = «en cuanto»); *embora* como conector = «aunque» (solo en *ir embora* significa «irse»)."
+    - "No confundas *porém* (contraste) con *portanto* (consecuencia): ambos empiezan con *por-*, pero cumplen funciones opuestas en la argumentación."
+    - "Para organizar textos de opinión en B1, abrí con *Em primeiro lugar*, agregá argumentos con *Além disso*, contrastá con *No entanto* o *Embora* y cerrá con *Por fim* o *Portanto*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Artigo de opinião no bairro", context: "Segunda · 19:00 · os vizinhos leem um artigo sobre a mobilidade no Rio", context_es: "Lunes · 19:00 · los vecinos leen un artículo sobre la movilidad en Río"}
+    exercises:
+      - id: b1t8-1-det-contraste
+        type: detective
+        tag: b1.conectores
+        sentences:
+          - {pt: "O metrô do Rio é rápido, mas fica lotado às oito.", highlight: "mas"}
+          - {pt: "O projeto da ciclovia é ótimo, porém custa caro.", highlight: "porém"}
+          - {pt: "A prefeitura prometeu reformas; no entanto, nada mudou.", highlight: "no entanto"}
+          - {pt: "A obra atrasou; todavia, o resultado ficou excelente.", highlight: "todavia"}
+          - {pt: "O debate durou duas horas; contudo, ninguém saiu da sala.", highlight: "contudo"}
+        rules:
+          - {text: "Todos esos conectores marcan contraste entre dos ideas; en portugués, *todavia* significa «sin embargo» y no «todavía».", correct: true}
+          - {text: "Todos esos conectores introducen una consecuencia lógica de la primera oración."}
+          - {text: "*todavia* indica que una situación sigue igual en el tiempo, como en español."}
+        apply:
+          - {text: "O ônibus passou cheio, ___ eu consegui entrar. (contraste simples)", answers: ["mas", "porém"], dims: {type: contraste}}
+          - {text: "O bairro ganhou um centro cultural; ___, o horário de abertura é curto. (contraste formal, duas palavras)", answers: ["no entanto"], dims: {type: contraste}}
+          - {text: "A chuva não parou ___, precisamos esperar na entrada. (advérbio temporal: até agora)", answers: ["ainda"], dims: {type: contraste}}
+        curiosities: ["*todavia* es un falso amigo clásico: equivale a «sin embargo»; para «todavía» se usa siempre *ainda*."]
+        reviewed: true
+
+      - id: b1t8-1-det-concessao
+        type: detective
+        tag: b1.conectores
+        sentences:
+          - {pt: "Embora esteja chovendo, o debate na praça continua.", highlight: "Embora esteja"}
+          - {pt: "Embora o bilhete seja caro, muita gente depende do ônibus.", highlight: "Embora o bilhete seja"}
+          - {pt: "Apesar da chuva, a Ana foi à reunião de bicicleta.", highlight: "Apesar da chuva"}
+          - {pt: "Apesar de morar longe, o Leo sempre chega cedo.", highlight: "Apesar de morar"}
+          - {pt: "Mesmo que o trânsito piore, o Tom prefere não comprar carro.", highlight: "Mesmo que o trânsito piore"}
+        rules:
+          - {text: "*embora* y *mesmo que* exigen siempre verbo en subjuntivo; *apesar de* va seguido de sustantivo o infinitivo.", correct: true}
+          - {text: "*embora* se combina con indicativo y *apesar de* exige subjuntivo."}
+          - {text: "Las tres expresiones llevan siempre el verbo en infinitivo."}
+        apply:
+          - {text: "___ o transporte tenha problemas, o bairro é ótimo. (concessão + subjuntivo, uma palavra)", answers: ["Embora"], dims: {type: concessao}}
+          - {text: "___ do barulho na rua, a Lea conseguiu estudar. (concessão + substantivo, uma palavra)", answers: ["Apesar"], dims: {type: concessao}}
+          - {text: "Embora ___ tarde, o Rafa revisou o artigo inteiro. (ser — subjuntivo)", answers: ["seja"], dims: {type: concessao}}
+        curiosities: ["A diferencia del español «aunque», que admite indicativo o subjuntivo, *embora* en portugués exige subjuntivo el 100% de las veces."]
+        reviewed: true
+
+      - id: b1t8-1-ch-todavia
+        type: choice
+        tag: b1.conectores
+        prompt: "O Martín quer dizer que o ônibus não chegou até agora na parada. Qual frase está certa?"
+        prompt_es: "El Martín quiere decir que el colectivo todavía no llegó a la parada. ¿Qué frase está bien?"
+        options:
+          - {text: "O ônibus ainda não chegou.", correct: true}
+          - {text: "O ônibus todavia não chegou.", rule: "*todavia* en portugués significa «sin embargo», no indica tiempo pendiente."}
+          - {text: "O ônibus porém não chegou.", rule: "*porém* expresa contraste entre dos ideas, no tiempo."}
+          - {text: "O ônibus enquanto não chegou.", rule: "*enquanto* equivale a «mientras» y une dos acciones simultáneas."}
+        dims: {type: contraste}
+        reviewed: true
+
+      - id: b1t8-1-ch-embora
+        type: choice
+        tag: b1.conectores
+        prompt: "A Ana quer expressar uma concessão antes da reunião do bairro. Qual frase está certa?"
+        prompt_es: "La Ana quiere expresar una concesión antes de la reunión del barrio. ¿Qué frase está bien?"
+        options:
+          - {text: "Embora esteja cansada, a Ana vai ao debate.", correct: true}
+          - {text: "Embora está cansada, a Ana vai ao debate.", rule: "La conjunción concesiva *embora* exige siempre el verbo en subjuntivo, nunca en indicativo."}
+          - {text: "Apesar de esteja cansada, a Ana vai ao debate.", rule: "*apesar de* se combina con sustantivo o infinitivo, no con verbo conjugado."}
+          - {text: "Embora cansada estar, a Ana vai ao debate.", rule: "Después de *embora* hace falta un verbo conjugado en subjuntivo."}
+        dims: {type: concessao}
+        reviewed: true
+
+      # Reserva
+      - id: b1t8-1-det-causa-conseq
+        type: detective
+        tag: b1.conectores
+        reserve: true
+        sentences:
+          - {pt: "A rua alagou porque choveu a noite inteira.", highlight: "porque"}
+          - {pt: "Como o metrô parou, o Leo veio a pé.", highlight: "Como"}
+          - {pt: "Já que você está aqui, assine a petição do bairro.", highlight: "Já que"}
+          - {pt: "O parque fechou cedo; por isso, voltamos para casa.", highlight: "por isso"}
+          - {pt: "O orçamento acabou; portanto, a reforma vai esperar.", highlight: "portanto"}
+        rules:
+          - {text: "*porque*, *já que* y *como* (al inicio) introducen la causa; *por isso* y *portanto* introducen la consecuencia.", correct: true}
+          - {text: "*portanto* y *porque* son sinónimos y ambos introducen causas."}
+          - {text: "*como* va siempre al final de la oración para indicar resultado."}
+        apply:
+          - {text: "O trânsito parou; ___, chegamos atrasados à reunião. (consequência formal, uma palavra)", answers: ["portanto"], dims: {type: consequencia}}
+          - {text: "___ a biblioteca abriu aos domingos, mais jovens estão lendo lá. (causa no início da frase)", answers: ["Como", "Já que"], dims: {type: causa}}
+        reviewed: true
+
+      - id: b1t8-1-ch-enquanto
+        type: choice
+        tag: b1.conectores
+        reserve: true
+        prompt: "O Leo quer ligar duas ações simultâneas na assembleia. Qual frase está certa?"
+        prompt_es: "El Leo quiere unir dos acciones simultáneas en la asamblea. ¿Qué frase está bien?"
+        options:
+          - {text: "Enquanto a Ana falava, o Tom anotava as propostas.", correct: true}
+          - {text: "Portanto a Ana falava, o Tom anotava as propostas.", rule: "*portanto* introduce una consecuencia, no simultaneidad."}
+          - {text: "Porém a Ana falava, o Tom anotava as propostas.", rule: "*porém* marca contraste y no expresa acciones simultáneas."}
+        dims: {type: sequencia}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Revisando o jornal do bairro", context: "Terça · 14:00 · você escolhe os termos certos para o boletim comunitário", context_es: "Martes · 14:00 · elegís los conectores correctos para el boletín comunitario"}
+    exercises:
+      - id: b1t8-2-gap-embora-subj
+        type: gap
+        tag: b1.conectores
+        context: "Complete com o verbo *ter* no presente do subjuntivo."
+        context_es: "Completá con el verbo *ter* en presente de subjuntivo."
+        text: "Embora o bairro ___ muitos ônibus, as linhas atrasam."
+        answers: ["tenha"]
+        dims: {type: concessao}
+        errors:
+          - {answer: "tem", rule: "Después de *embora* el verbo va siempre en subjuntivo, nunca en indicativo."}
+        reviewed: true
+
+      - id: b1t8-2-gap-apesar-de
+        type: gap
+        tag: b1.conectores
+        context: "Complete com a locução concessiva usada antes de infinitivo (duas palavras)."
+        context_es: "Completá con la locución concesiva usada antes de infinitivo (dos palabras)."
+        text: "___ morar perto do centro, a Lea prefere trabalhar de casa."
+        answers: ["Apesar de"]
+        dims: {type: concessao}
+        errors:
+          - {answer: "Embora", rule: "Delante de infinitivo se usa la locución concesiva de dos palabras, no *embora*."}
+        reviewed: true
+
+      - id: b1t8-2-gap-portanto
+        type: gap
+        tag: b1.conectores
+        context: "Complete com o conector formal de consequência (uma palavra)."
+        context_es: "Completá con el conector formal de consecuencia (una palabra)."
+        text: "A ciclovia liga três bairros; ___, reduz o número de carros."
+        answers: ["portanto"]
+        dims: {type: consequencia}
+        errors:
+          - {answer: "por lo tanto", rule: "En portugués se escribe en una sola palabra, sin artículo en el medio."}
+          - {answer: "porém", rule: "*porém* indica contraste, no consecuencia."}
+        reviewed: true
+
+      - id: b1t8-2-gap-porem
+        type: gap
+        tag: b1.conectores
+        context: "Complete com um conector adversativo de uma palavra (sem usar a conjunção mais curta)."
+        context_es: "Completá con un conector adversativo de una palabra (no uses *mas*)."
+        text: "O cinema do bairro é antigo, ___ tem uma programação incrível."
+        answers: ["porém", "contudo", "todavia"]
+        dims: {type: contraste}
+        errors:
+          - {answer: "portanto", rule: "Hace falta un conector de contraste, no de consecuencia."}
+        reviewed: true
+
+      - id: b1t8-2-gap-alem-disso
+        type: gap
+        tag: b1.conectores
+        context: "Complete com a locução de adição (duas palavras)."
+        context_es: "Completá con la locución de adición (dos palabras)."
+        text: "A praça ganhou bancos novos. ___, a prefeitura plantou vinte árvores."
+        answers: ["Além disso"]
+        dims: {type: adicao}
+        errors:
+          - {answer: "Además", rule: "En portugués se usa una locución de dos palabras para sumar un argumento."}
+        reviewed: true
+
+      - id: b1t8-2-gap-como-causa
+        type: gap
+        tag: b1.conectores
+        context: "Complete com o conector causal usado no início da frase (uma palavra)."
+        context_es: "Completá con el conector causal usado al principio de la frase (una palabra)."
+        text: "___ o museu estava fechado, o grupo visitou a feira de livros."
+        answers: ["Como"]
+        dims: {type: causa}
+        errors:
+          - {answer: "Porque", rule: "Al comienzo de la oración causal, el portugués prefiere el conector breve en lugar de *porque*."}
+        reviewed: true
+
+      - id: b1t8-2-gap-enquanto
+        type: gap
+        tag: b1.conectores
+        context: "Complete com o conector de simultaneidade (uma palavra)."
+        context_es: "Completá con el conector de simultaneidad (una palabra)."
+        text: "___ uns pedem mais vagas de carro, outros defendem calçadas largas."
+        answers: ["Enquanto"]
+        dims: {type: sequencia}
+        errors:
+          - {answer: "Mientras", rule: "Esa palabra es del español: en portugués existe un falso amigo que empieza con *en-*."}
+        reviewed: true
+
+      - id: b1t8-2-gap-mesmo-que
+        type: gap
+        tag: b1.conectores
+        context: "Complete com o verbo *custar* no presente do subjuntivo."
+        context_es: "Completá con el verbo *custar* en presente de subjuntivo."
+        text: "Mesmo que a obra ___ caro, o transporte público precisa melhorar."
+        answers: ["custe"]
+        dims: {type: concessao}
+        errors:
+          - {answer: "custa", rule: "Después de *mesmo que* el verbo va siempre en presente de subjuntivo."}
+        reviewed: true
+
+      - id: b1t8-2-se-embora-ind
+        type: spot-error
+        tag: b1.conectores
+        prompt: "Frase do Martín no rascunho do artigo. Há um erro."
+        prompt_es: "Frase del Martín en el borrador del artículo. Hay un error."
+        tokens: ["Embora", "o", "ônibus", "é", "barato,", "o", "serviço", "precisa", "melhorar."]
+        wrong: 3
+        corrections: ["seja"]
+        rule: "La conjunción *embora* exige siempre el verbo en subjuntivo, nunca en indicativo."
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-2-ord-embora
+        type: order
+        tag: b1.conectores
+        prompt: "Monte uma frase concessiva sobre o clima e o evento."
+        prompt_es: "Armá una frase concesiva sobre el clima y el evento."
+        chunks: ["o evento", "chova,", "continua", "embora"]
+        answers: [["embora", "chova,", "o evento", "continua"]]
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-2-se-todavia-ainda
+        type: spot-error
+        tag: b1.conectores
+        prompt: "Recado do Leo sobre o horário da reunião. Há um erro."
+        prompt_es: "Nota del Leo sobre el horario de la reunión. Hay un error."
+        tokens: ["A", "Ana", "todavia", "não", "chegou", "à", "associação", "de", "moradores."]
+        wrong: 2
+        corrections: ["ainda"]
+        rule: "En portugués, *todavia* significa «sin embargo»; para el sentido temporal de «todavía» se usa otro adverbio."
+        dims: {type: contraste}
+        reviewed: true
+
+      - id: b1t8-2-ord-apesar
+        type: order
+        tag: b1.conectores
+        prompt: "Monte uma frase concessiva sobre a distância e a pontualidade do Tom."
+        prompt_es: "Armá una frase concesiva sobre la distancia y la puntualidad del Tom."
+        chunks: ["longe,", "o Tom", "apesar de", "chegou cedo", "morar"]
+        answers: [["apesar de", "morar", "longe,", "o Tom", "chegou cedo"]]
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-2-ch-sequencia
+        type: choice
+        tag: b1.conectores
+        prompt: "A Lea quer encerrar a lista de propostas no final do texto. Qual frase está certa?"
+        prompt_es: "La Lea quiere cerrar la lista de propuestas al final del texto. ¿Qué frase está bien?"
+        options:
+          - {text: "Por fim, pedimos mais iluminação na praça.", correct: true}
+          - {text: "Em primeiro lugar, pedimos mais iluminação na praça.", rule: "Esa expresión abre la enumeración, no la cierra."}
+          - {text: "Embora, pedimos mais iluminação na praça.", rule: "*embora* introduce una cláusula con subjuntivo, no cierra una secuencia."}
+        dims: {type: sequencia}
+        reviewed: true
+
+      - id: b1t8-2-ord-por-isso
+        type: order
+        tag: b1.conectores
+        prompt: "Monte uma frase ligando a falta de luz ao cancelamento da sessão."
+        prompt_es: "Armá una frase uniendo el corte de luz con la cancelación de la función."
+        chunks: ["faltou luz,", "cancelamos", "por isso", "a sessão"]
+        answers: [["faltou luz,", "por isso", "cancelamos", "a sessão"]]
+        dims: {type: consequencia}
+        reviewed: true
+
+      # Reserva
+      - id: b1t8-2-se-apesar-subj
+        type: spot-error
+        tag: b1.conectores
+        reserve: true
+        prompt: "Frase do Tom no mural do bairro. Há um erro."
+        prompt_es: "Frase del Tom en el mural del barrio. Hay un error."
+        tokens: ["Embora", "da", "chuva,", "a", "feira", "de", "livros", "abriu", "cedo."]
+        wrong: 0
+        corrections: ["Apesar"]
+        rule: "Delante de preposición + sustantivo (*da chuva*) se usa la locución concesiva con *de*, no *embora*."
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-2-ord-alem-disso
+        type: order
+        tag: b1.conectores
+        reserve: true
+        prompt: "Monte uma frase somando um novo argumento sobre o parque."
+        prompt_es: "Armá una frase sumando un nuevo argumento sobre el parque."
+        chunks: ["tem biblioteca", "além disso,", "o parque", "é gratuito;"]
+        answers: [["o parque", "é gratuito;", "além disso,", "tem biblioteca"]]
+        dims: {type: adicao}
+        reviewed: true
+
+      - id: b1t8-2-se-porem-conseq
+        type: spot-error
+        tag: b1.conectores
+        reserve: true
+        prompt: "Conclusão da Lea no relatório. Há um erro."
+        prompt_es: "Conclusión de la Lea en el informe. Hay un error."
+        tokens: ["Choveu", "muito", "ontem,", "porém", "a", "rua", "ficou", "alagada."]
+        wrong: 3
+        corrections: ["então"]
+        rule: "La segunda cláusula es consecuencia de la primera, no contraste: hace falta un conector consecutivo."
+        dims: {type: consequencia}
+        reviewed: true
+
+      - id: b1t8-2-ord-primeiro-lugar
+        type: order
+        tag: b1.conectores
+        reserve: true
+        prompt: "Monte a primeira proposta da carta aos moradores."
+        prompt_es: "Armá la primera propuesta de la carta a los vecinos."
+        chunks: ["precisamos", "de mais ônibus", "em primeiro lugar,", "à noite"]
+        answers: [["em primeiro lugar,", "precisamos", "de mais ônibus", "à noite"]]
+        dims: {type: sequencia}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Coluna de opinião no Rio", context: "Quarta · 09:00 · o Rafa publica uma crônica sobre o transporte no bairro", context_es: "Miércoles · 09:00 · el Rafa publica una columna sobre el transporte en el barrio"}
+    exercises:
+      - id: b1t8-3-read-transporte
+        type: reading
+        title: "Menos carros, mais cidade"
+        text: |
+          O debate sobre a mobilidade no nosso bairro voltou com força nesta semana. Em primeiro lugar, quem pega ônibus todo dia sabe que as linhas do centro atrasam muito. Além disso, faltam abrigos cobertos nas paradas principais.
+          Muitos motoristas reclamam das novas faixas exclusivas; no entanto, os dados mostram que os ônibus ficaram vinte por cento mais rápidos. Embora a mudança exija paciência no começo, ela beneficia a maioria dos moradores.
+          Apesar das críticas nas redes sociais, a associação do bairro decidiu apoiar o projeto. Como a rua principal tem cada vez mais trânsito, ampliar a ciclovia virou prioridade. Enquanto discutimos essas reformas, outras regiões do Rio já reduziram os acidentes.
+          O investimento não é pequeno; todavia, o ganho em qualidade de vida compensa. Portanto, vale a pena defender um transporte público eficiente. Por fim, convidamos todos os vizinhos para a reunião de sábado na praça.
+        questions:
+          - tag: b1.conectores
+            prompt: "O que mostram os dados sobre as faixas exclusivas, segundo o texto?"
+            options:
+              - {text: "Que os ônibus ficaram vinte por cento mais rápidos.", correct: true}
+              - {text: "Que o trânsito piorou para todos os moradores.", rule: "El texto contrasta las quejas con un dato positivo sobre la velocidad del transporte.", content: true}
+              - {text: "Que o projeto foi cancelado pela associação.", rule: "Al contrario, la asociación decidió apoyar el proyecto.", content: true}
+            dims: {type: contraste}
+          - tag: b1.conectores
+            prompt: "Por que a ampliação da ciclovia virou prioridade?"
+            options:
+              - {text: "Porque a rua principal tem cada vez mais trânsito.", correct: true}
+              - {text: "Porque os motoristas pediram mais vagas.", rule: "La causa mencionada es el aumento del tráfico en la calle principal.", content: true}
+              - {text: "Porque a obra não exige nenhum investimento.", rule: "El último párrafo aclara que la inversión no es pequeña.", content: true}
+            dims: {type: causa}
+          - tag: b1.conectores
+            prompt: "O que significa o conector «todavia» no último parágrafo?"
+            options:
+              - {text: "Introduz um contraste equivalente a «porém» ou «no entanto».", correct: true}
+              - {text: "Indica que o investimento não chegou até agora.", rule: "Es el falso amigo clásico: en portugués nunca equivale a «todavía».", content: true}
+              - {text: "Introduz uma causa do alto custo da obra.", rule: "Conecta dos ideas opuestas: costo alto frente a mejora de calidad de vida.", content: true}
+            dims: {type: contraste}
+          - tag: b1.conectores
+            prompt: "Qual é a diferença estrutural entre «Embora a mudança exija» e «Apesar das críticas» no texto?"
+            options:
+              - {text: "«Embora» pede verbo no subjuntivo; «apesar de» se liga a um substantivo.", correct: true}
+              - {text: "Os dois exigem verbo no indicativo.", rule: "Ninguno de los dos lleva indicativo: uno pide subjuntivo y el otro sustantivo o infinitivo.", content: true}
+              - {text: "«Apesar de» só pode aparecer no final da frase.", rule: "En el texto mismo abre la oración al principio del tercer párrafo.", content: true}
+            dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-3-tr-embora-chuva
+        type: translate
+        tag: b1.conectores
+        from: es
+        source: "Aunque esté lloviendo, vamos al debate."
+        answers: ["Embora esteja chovendo, vamos ao debate.", "Mesmo que esteja chovendo, vamos ao debate."]
+        dims: {type: concessao}
+        errors:
+          - {answer: "Embora está chovendo, vamos ao debate.", rule: "Después de *embora* el verbo va en subjuntivo, nunca en indicativo."}
+        reviewed: true
+
+      - id: b1t8-3-se-mesmo-que-ind
+        type: spot-error
+        tag: b1.conectores
+        prompt: "Comentário do Tom no fórum do bairro. Há um erro."
+        prompt_es: "Comentario del Tom en el foro del barrio. Hay un error."
+        tokens: ["Mesmo", "que", "o", "projeto", "demora", "meses,", "nós", "apoiamos", "a", "reforma."]
+        wrong: 4
+        corrections: ["demore"]
+        rule: "La locución *mesmo que* exige presente de subjuntivo, no indicativo."
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-3-tr-apesar-transito
+        type: translate
+        tag: b1.conectores
+        from: es
+        source: "A pesar del tránsito, Ana llegó temprano."
+        answers: ["Apesar do trânsito, a Ana chegou cedo.", "Apesar do trânsito, Ana chegou cedo."]
+        dims: {type: concessao}
+        errors:
+          - {answer: "Apesar de o trânsito, a Ana chegou cedo.", rule: "En portugués *de + o* se contrae en *do*."}
+        reviewed: true
+
+      - id: b1t8-3-se-enquanto-assim
+        type: spot-error
+        tag: b1.conectores
+        prompt: "Aviso da Ana sobre a abertura do museu. Há um erro."
+        prompt_es: "Aviso de la Ana sobre la apertura del museo. Hay un error."
+        tokens: ["A", "equipe", "trabalha", "no", "palco", "portanto", "o", "público", "entra", "na", "sala."]
+        wrong: 5
+        corrections: ["enquanto"]
+        rule: "Se trata de dos acciones simultáneas, no de una consecuencia: hace falta el conector equivalente a «mientras»."
+        dims: {type: sequencia}
+        reviewed: true
+
+      - id: b1t8-3-tr-portanto
+        type: translate
+        tag: b1.conectores
+        from: es
+        source: "El metro cerró; por lo tanto, fuimos a pie."
+        answers: ["O metrô fechou; portanto, fomos a pé.", "O metrô fechou, portanto, fomos a pé.", "O metrô fechou; por isso, fomos a pé.", "O metrô fechou, por isso fomos a pé."]
+        dims: {type: consequencia}
+        errors:
+          - {answer: "O metrô fechou; por lo tanto, fomos a pé.", rule: "En portugués no se dice *por lo tanto*: existe un conector de una sola palabra."}
+        reviewed: true
+
+      - id: b1t8-3-se-embora-custa
+        type: spot-error
+        tag: b1.conectores
+        prompt: "Frase do Martín na carta aberta. Há um erro."
+        prompt_es: "Frase del Martín en la carta abierta. Hay un error."
+        tokens: ["Embora", "o", "bilhete", "custa", "caro,", "muita", "gente", "usa", "o", "trem."]
+        wrong: 3
+        corrections: ["custe"]
+        rule: "Con *embora*, los verbos en *-ar* toman la terminación *-e* del presente de subjuntivo."
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-3-tr-alem-disso
+        type: translate
+        tag: b1.conectores
+        from: es
+        source: "Además, el centro cultural es gratuito."
+        answers: ["Além disso, o centro cultural é gratuito."]
+        dims: {type: adicao}
+        errors:
+          - {answer: "Además, o centro cultural é gratuito.", rule: "*además* es del español: en portugués se usa una locución de dos palabras."}
+        reviewed: true
+
+      - id: b1t8-3-se-todavia-ainda2
+        type: spot-error
+        tag: b1.conectores
+        prompt: "Mensagem da Lea no grupo dos vizinhos. Há um erro."
+        prompt_es: "Mensaje de la Lea en el grupo de vecinos. Hay un error."
+        tokens: ["A", "prefeitura", "todavia", "não", "respondeu", "ao", "nosso", "pedido", "de", "iluminação."]
+        wrong: 2
+        corrections: ["ainda"]
+        rule: "*todavia* en portugués equivale a «sin embargo»; para decir «todavía» se usa otro adverbio temporal."
+        dims: {type: contraste}
+        reviewed: true
+
+      # Reserva
+      - id: b1t8-3-tr-enquanto
+        type: translate
+        tag: b1.conectores
+        reserve: true
+        from: es
+        source: "Mientras Leo leía el artículo, Ana preparaba el café."
+        answers: ["Enquanto o Leo lia o artigo, a Ana preparava o café.", "Enquanto Leo lia o artigo, Ana preparava o café."]
+        dims: {type: sequencia}
+        errors:
+          - {answer: "Mientras o Leo lia o artigo, a Ana preparava o café.", rule: "*mientras* es del español: en portugués se usa el conector de simultaneidad que empieza con *en-*."}
+        reviewed: true
+
+      - id: b1t8-3-se-apesar-inf
+        type: spot-error
+        tag: b1.conectores
+        reserve: true
+        prompt: "Nota do Rafa sobre a reforma da biblioteca. Há um erro."
+        prompt_es: "Nota del Rafa sobre la reforma de la biblioteca. Hay un error."
+        tokens: ["Embora", "de", "ter", "pouco", "espaço,", "a", "biblioteca", "recebe", "muitos", "estudantes."]
+        wrong: 0
+        corrections: ["Apesar"]
+        rule: "Delante de *de* + infinitivo se usa la locución concesiva con *de*, no *embora*."
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-3-tr-como-causa
+        type: translate
+        tag: b1.conectores
+        reserve: true
+        from: es
+        source: "Como llovió mucho, cancelaron el concierto en la plaza."
+        answers: ["Como choveu muito, cancelaram o show na praça.", "Como choveu muito, cancelaram o concerto na praça."]
+        dims: {type: causa}
+        errors:
+          - {answer: "Porque choveu muito, cancelaram o show na praça.", rule: "Al inicio de la frase causal, el portugués usa el mismo conector breve que el español."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Assembleia na associação de moradores", context: "Quinta · 19:30 · você defende melhorias culturais no bairro durante o encontro", context_es: "Jueves · 19:30 · defendés mejoras culturales en el barrio durante la reunión"}
+    field: sociedade
+    exercises:
+      - id: b1t8-4-sit-ciclovia
+        type: situation
+        scene: {title: "Debate sobre a ciclovia", context: "19:35 · o Tom pergunta sua opinião sobre a nova ciclovia", context_es: "19:35 · el Tom pregunta tu opinión sobre la nueva ciclovía"}
+        bubbles:
+          - {who: them, text: "Você acha que a ciclovia nova está funcionando bem?"}
+          - {who: me, text: "___ (concessão + subjuntivo) o trecho seja curto, muita gente já usa todo dia. ___ (adição, duas palavras), reduziu a velocidade dos carros na avenida."}
+        gaps:
+          - tag: b1.conectores
+            answers: ["Embora", "Mesmo que"]
+            dims: {type: concessao}
+            errors:
+              - {answer: "Apesar de", rule: "Delante de un verbo conjugado en subjuntivo no se usa *apesar de*."}
+          - tag: b1.conectores
+            answers: ["Além disso"]
+            dims: {type: adicao}
+            errors:
+              - {answer: "Además", rule: "En portugués la locución de adición tiene dos palabras."}
+        reviewed: true
+
+      - id: b1t8-4-tf-embora-apesar
+        type: transform
+        tag: b1.conectores
+        source: "Embora chova forte, a feira cultural acontece na praça."
+        instruction: "Reescreva usando «Apesar da chuva forte» no lugar da oração com «Embora»."
+        answers: ["Apesar da chuva forte, a feira cultural acontece na praça."]
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-4-sit-onibus
+        type: situation
+        scene: {title: "Atraso nos ônibus", context: "19:45 · a Ana comenta o problema das linhas noturnas", context_es: "19:45 · la Ana comenta el problema de las líneas nocturnas"}
+        bubbles:
+          - {who: them, text: "Depois das dez da noite quase não passa ônibus aqui."}
+          - {who: me, text: "Pois é! O bairro cresceu muito, ___ (contraste, uma palavra) a frota continuou igual. ___ (consequência, duas palavras), quem trabalha à noite sofre."}
+        gaps:
+          - tag: b1.conectores
+            answers: ["mas", "porém", "contudo", "todavia"]
+            dims: {type: contraste}
+            errors:
+              - {answer: "portanto", rule: "Aquí hay un contraste entre dos hechos, no una consecuencia."}
+          - tag: b1.conectores
+            answers: ["Por isso"]
+            dims: {type: consequencia}
+            errors:
+              - {answer: "Por eso", rule: "En portugués se usa el demostrativo neutro con doble *s*."}
+        reviewed: true
+
+      - id: b1t8-4-gap-no-entanto
+        type: gap
+        tag: b1.conectores
+        context: "Complete com a locução adversativa formal (duas palavras)."
+        context_es: "Completá con la locución adversativa formal (dos palabras)."
+        text: "O transporte melhorou no centro; ___, nos bairros distantes continua lento."
+        answers: ["no entanto"]
+        dims: {type: contraste}
+        errors:
+          - {answer: "sin embargo", rule: "*sin embargo* es del español: en portugués la locución equivalente empieza con *no*."}
+        reviewed: true
+
+      - id: b1t8-4-sit-biblioteca
+        type: situation
+        scene: {title: "Reforma da biblioteca", context: "19:55 · a Lea pergunta se o projeto cultural vai sair do papel", context_es: "19:55 · la Lea pregunta si el proyecto cultural va a concretarse"}
+        bubbles:
+          - {who: them, text: "Com o orçamento apertado, você acha que a biblioteca abre este ano?"}
+          - {who: me, text: "___ (concessão + artigo contraído, duas palavras) falta de verba, os voluntários organizaram o acervo. O prédio ___ (advérbio temporal: até agora) precisa de pintura, mas vamos abrir."}
+        gaps:
+          - tag: b1.conectores
+            answers: ["Apesar da"]
+            dims: {type: concessao}
+            errors:
+              - {answer: "Embora da", rule: "Con sustantivo se usa la locución concesiva que lleva *de* contraído."}
+          - tag: b1.conectores
+            answers: ["ainda"]
+            dims: {type: contraste}
+            errors:
+              - {answer: "todavia", rule: "En portugués *todavia* significa «sin embargo», no indica tiempo pendiente."}
+        reviewed: true
+
+      - id: b1t8-4-tf-mas-embora
+        type: transform
+        tag: b1.conectores
+        source: "O ingresso é barato, mas pouca gente conhece o teatro."
+        instruction: "Reescreva começando com «Embora» (lembre do verbo no subjuntivo)."
+        answers: ["Embora o ingresso seja barato, pouca gente conhece o teatro."]
+        dims: {type: concessao}
+        reviewed: true
+
+      - id: b1t8-4-gap-ja-que
+        type: gap
+        tag: b1.conectores
+        context: "Complete com a locução causal de duas palavras usada no início da frase."
+        context_es: "Completá con la locución causal de dos palabras usada al inicio de la frase."
+        text: "___ todos concordam com a proposta, podemos passar à votação."
+        answers: ["Já que"]
+        dims: {type: causa}
+        errors:
+          - {answer: "Ya que", rule: "En portugués se escribe con *j* y tilde aguda."}
+        reviewed: true
+
+      - id: b1t8-4-sit-encerramento
+        type: situation
+        scene: {title: "Fechando as propostas", context: "20:10 · o Rafa pede um resumo final da sua fala", context_es: "20:10 · el Rafa pide un resumen final de tu intervención"}
+        bubbles:
+          - {who: them, text: "Pode resumir a conclusão para a ata da reunião?"}
+          - {who: me, text: "Claro. O projeto tem apoio da maioria; ___ (consequência formal, uma palavra), devemos enviá-lo à prefeitura amanhã. ___ (sequência final, duas palavras), agradeço a presença de todos."}
+        gaps:
+          - tag: b1.conectores
+            answers: ["portanto"]
+            dims: {type: consequencia}
+            errors:
+              - {answer: "por lo tanto", rule: "En portugués va en una sola palabra, sin artículo."}
+          - tag: b1.conectores
+            answers: ["Por fim"]
+            dims: {type: sequencia}
+            errors:
+              - {answer: "Por fin", rule: "En portugués termina con *-m*, no con *-n*."}
+        reviewed: true
+
+      - id: b1t8-4-gap-embora-faca
+        type: gap
+        tag: b1.conectores
+        context: "Complete com o verbo *fazer* no presente do subjuntivo."
+        context_es: "Completá con el verbo *fazer* en presente de subjuntivo."
+        text: "Embora ___ calor no verão, o parque tem muitas áreas de sombra."
+        answers: ["faça"]
+        dims: {type: concessao}
+        errors:
+          - {answer: "faz", rule: "Después de *embora* el verbo va siempre en subjuntivo."}
+        reviewed: true
+
+      - id: b1t8-4-dict-debate
+        type: dictation
+        tag: b1.conectores
+        text: "Embora o projeto custe caro, ele melhora o transporte; portanto, merece apoio."
+        dims: {type: concessao}
+        reviewed: true
+
+      # Reserva
+      - id: b1t8-4-tf-porque-como
+        type: transform
+        tag: b1.conectores
+        reserve: true
+        source: "Cancelamos o passeio porque a ponte fechou."
+        instruction: "Reescreva começando pela causa com «Como»."
+        answers: ["Como a ponte fechou, cancelamos o passeio."]
+        dims: {type: causa}
+        reviewed: true
+
+      - id: b1t8-4-gap-enquanto-sim
+        type: gap
+        tag: b1.conectores
+        reserve: true
+        context: "Complete com o conector de simultaneidade (uma palavra)."
+        context_es: "Completá con el conector de simultaneidad (una palabra)."
+        text: "___ a prefeitura reforma a praça, o mercado funciona na rua ao lado."
+        answers: ["Enquanto"]
+        dims: {type: sequencia}
+        errors:
+          - {answer: "Mientras", rule: "En portugués el conector de simultaneidad es un falso amigo que empieza con *en-*."}
+        reviewed: true
+
+      - id: b1t8-4-dict-concessao
+        type: dictation
+        tag: b1.conectores
+        reserve: true
+        text: "Apesar do trânsito intenso, a Ana chegou cedo; além disso, trouxe as anotações."
+        dims: {type: concessao}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Artigo para o boletim do bairro", context: "Sexta · 18:00 · você escreve um texto de opinião bem estruturado para os moradores", context_es: "Viernes · 18:00 · escribís un texto de opinión bien estructurado para los vecinos"}
+    exercises:
+      - id: b1t8-5-wg-transporte
+        type: writing-guided
+        topic: b1.t8
+        prompt: "Escreva um breve artigo de opinião para o jornal do bairro sobre o transporte público na sua cidade, conectando argumentos com clareza."
+        prompt_es: "Escribí un breve artículo de opinión para el periódico del barrio sobre el transporte público en tu ciudad, conectando argumentos con claridad."
+        constraints:
+          - "Usá al menos un conector de contraste (*porém*, *no entanto* o *todavia*)."
+          - "Incluí una concesión (*embora* + subjuntivo o *apesar de* + sustantivo/infinitivo)."
+          - "Cerrá una idea con un conector de consecuencia (*portanto* o *por isso*)."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Acordate: *embora* exige siempre subjuntivo (*Embora o bilhete seja caro...*)."
+          - "No confundas *todavia* («sin embargo») con *ainda* («todavía»)."
+        checklist:
+          - "Incluiste contraste, concesión y consecuencia."
+          - "El verbo después de *embora* está en subjuntivo (o usaste *apesar de* + sustantivo/infinitivo)."
+          - "Las comas y los puntos y comas separan bien las ideas."
+        model: "O transporte público do nosso bairro precisa de melhorias urgentes. Embora existam várias linhas de ônibus, os atrasos nos horários de pico são frequentes. Além disso, muitas paradas ainda não têm cobertura para os dias de chuva. A prefeitura anunciou novos veículos; no entanto, o cronograma continua sem data definida. Apesar das dificuldades, os moradores seguem mobilizados na associação. Portanto, é fundamental participar da assembleia de sábado e cobrar soluções concretas."
+        reviewed: true
+
+      - id: b1t8-5-wg-cultura
+        type: writing-guided
+        topic: b1.t8
+        prompt: "Escreva uma carta à associação de moradores propondo criar uma feira cultural ou biblioteca comunitária na praça."
+        prompt_es: "Escribí una carta a la asociación de vecinos proponiendo crear una feria cultural o biblioteca comunitaria en la plaza."
+        constraints:
+          - "Abrí tus argumentos con *Em primeiro lugar* y sumá otro con *Além disso*."
+          - "Incluí *embora* o *mesmo que* seguido de verbo en subjuntivo."
+          - "Cerrá la carta con *Por fim* o *Portanto*."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Usá *Como* o *Já que* al inicio de una oración para justificar tu propuesta."
+          - "Si usás *apesar de*, recordá la contracción con artículo: *apesar do*, *apesar da*."
+        checklist:
+          - "La carta tiene una secuencia clara de apertura, desarrollo y cierre."
+          - "Usaste correctamente el subjuntivo tras *embora* o *mesmo que*."
+          - "Evitaste falsos amigos del español (*por lo tanto*, *además*, *todavia* temporal)."
+        model: "Prezados vizinhos, escrevo para propor a criação de uma feira cultural mensal na nossa praça. Em primeiro lugar, o espaço fica vazio nos fins de semana e poderia reunir artistas e leitores do bairro. Além disso, uma programação gratuita ajuda a movimentar o comércio local. Embora a organização exija trabalho voluntário, já temos um grupo disposto a ajudar desde o primeiro mês. Como o orçamento da associação é limitado, podemos buscar apoio das livrarias da região. Por fim, peço que este tema entre na pauta da próxima reunião."
+        reviewed: true
+
+      - id: b1t8-5-wf-debate
+        type: writing-free
+        topic: b1.t8
+        prompt: "Escolha um tema urbano que gere debate — ciclovias, trabalho remoto, parques ou comércio local — e escreva dois parágrafos defendendo seu ponto de vista com conectores variados."
+        prompt_es: "Elegí un tema urbano que genere debate — ciclovías, trabajo remoto, parques o comercio local — y escribí dos párrafos defendiendo tu punto de vista con conectores variados."
+        tips:
+          - "Combiná conectores de contraste (*porém*, *no entanto*), concesión (*embora*, *apesar de*), causa (*como*, *já que*) y consecuencia (*portanto*, *por isso*)."
+          - "Revisá si usaste *enquanto* para simultaneidad y *ainda* para «todavía»."
+        checklist:
+          - "Los dos párrafos progresan con conectores variados sin repetir siempre *mas* o *e*."
+          - "Todas las oraciones con *embora* y *mesmo que* llevan subjuntivo."
+          - "El texto suena natural en portugués brasileño."
+        model: "Nos últimos anos, o debate sobre a ampliação das ciclovias dividiu opiniões no Rio. Em primeiro lugar, quem pedala diariamente ganha tempo e reduz os gastos com transporte. Além disso, menos carros nas ruas significam menos barulho e ar mais limpo para todos. Muitos comerciantes temem perder vagas de estacionamento; no entanto, experiências em outros bairros mostram que ruas mais calmas atraem mais pedestres. Embora a adaptação leve alguns meses, o benefício coletivo aparece rapidamente.\n\nApesar das críticas iniciais, investir em mobilidade ativa transforma a rotina da cidade. Enquanto algumas avenidas ainda priorizam apenas os automóveis, os bairros que criaram faixas seguras viram o número de acidentes cair. Como o trânsito piora a cada ano, manter o modelo antigo não resolve o problema. Portanto, defender ciclovias bem planejadas é uma forma prática de melhorar a vida urbana. Por fim, cabe aos moradores acompanhar as obras e cobrar manutenção constante."
+        reviewed: true

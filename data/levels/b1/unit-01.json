@@ -1,0 +1,3955 @@
+{
+ "id": "b1.u01",
+ "level": "B1",
+ "title": "Hipóteses e futuro",
+ "topics": [
+  {
+   "topic": "b1.t1",
+   "tags": [
+    "b1.subj.presente"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "El presente del subjuntivo expresa deseos (*espero que*, *quero que*), dudas (*talvez*, *duvido que*, *não acho que*), valoraciones (*é importante que*, *é bom que*) y relaciones con *embora*, *para que* y *antes que*.",
+     "Regla de formación: tomá la forma de *eu* del presente del indicativo, sacá la *-o* y cambiá la vocal: verbos en **-ar → -e / -emos / -em** (*falo → fale*, *chego → chegue*); verbos en **-er / -ir → -a / -amos / -am** (*como → coma*, *faço → faça*, *tenho → tenha*).",
+     "Conservá los cambios de raíz de *eu* y ajustá la ortografía antes de *-e*: *ficar → fique*, *começar → comece*, *poder → possa*, *dormir → durma*, *pedir → peça*, *ouvir → ouça*, *trazer → traga*, *pôr → ponha*.",
+     "Memorizá los irregulares propios: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira* y *haver → haja*."
+    ],
+    "table": {
+     "head": [
+      "Verbo (eu presente)",
+      "eu / você / ele(a)",
+      "nós",
+      "vocês / eles(as)"
+     ],
+     "rows": [
+      [
+       "falar (falo)",
+       "fale",
+       "falemos",
+       "falem"
+      ],
+      [
+       "escrever (escrevo)",
+       "escreva",
+       "escrevamos",
+       "escrevam"
+      ],
+      [
+       "fazer (faço)",
+       "faça",
+       "façamos",
+       "façam"
+      ],
+      [
+       "ter (tenho)",
+       "tenha",
+       "tenhamos",
+       "tenham"
+      ],
+      [
+       "ser (irregular)",
+       "seja",
+       "sejamos",
+       "sejam"
+      ],
+      [
+       "estar (irregular)",
+       "esteja",
+       "estejamos",
+       "estejam"
+      ],
+      [
+       "ir (irregular)",
+       "vá",
+       "vamos",
+       "vão"
+      ],
+      [
+       "dar / saber / querer",
+       "dê / saiba / queira",
+       "demos / saibamos / queiramos",
+       "deem / saibam / queiram"
+      ]
+     ]
+    },
+    "more": [
+     "Trampas frecuentes desde el español: *faça* (nunca *haga*), *possa* (nunca *pueda*), *traga* (nunca *traiga*), *ponha* (nunca *ponga*), *seja* (nunca *sea*), *esteja* (nunca *esté*) y *vá* (nunca *vaya*).",
+     "*Talvez* delante del verbo exige subjuntivo en portugués (*Talvez o Leo venha hoje*), a diferencia del español donde admite indicativo.",
+     "*Embora* ('aunque') va siempre con subjuntivo en portugués, incluso para hechos reales: *Embora esteja cansada, a Ana ajuda na montagem.*",
+     "*Não acho que* y *duvido que* disparan subjuntivo (*Não acho que dê tempo*), mientras que *acho que* afirmativo usa indicativo (*Acho que dá tempo*)."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Preparando a mostra cultural",
+      "context": "Quinta · 18:00 · na galeria de Santa Teresa o grupo organiza a exposição de fotografia",
+      "context_es": "Jueves · 18:00 · en la galería de Santa Teresa el grupo organiza la exposición de fotografía"
+     },
+     "exercises": [
+      {
+       "id": "b1t1-1-det-vogal-trocada",
+       "type": "detective",
+       "tag": "b1.subj.presente",
+       "sentences": [
+        {
+         "pt": "Espero que o Leo fale com o curador hoje.",
+         "highlight": "fale"
+        },
+        {
+         "pt": "Quero que vocês cheguem cedo à galeria.",
+         "highlight": "cheguem"
+        },
+        {
+         "pt": "É importante que a Lea escreva o convite.",
+         "highlight": "escreva"
+        },
+        {
+         "pt": "Prefiro que nós façamos a montagem hoje.",
+         "highlight": "façamos"
+        },
+        {
+         "pt": "Peço que eles tragam as molduras novas.",
+         "highlight": "tragam"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El presente del subjuntivo invierte la vocal a partir de la raíz de *eu*: los verbos en *-ar* toman *-e* y los verbos en *-er / -ir* toman *-a*.",
+         "correct": true
+        },
+        {
+         "text": "Todos los verbos del presente del subjuntivo terminan en *-e* sin importar su conjugación."
+        },
+        {
+         "text": "El subjuntivo se forma siempre desde el infinitivo, sin tomar la raíz de la primera persona."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Espero que o Rafa ___ o texto do catálogo. (revisar)",
+         "answers": [
+          "revise"
+         ],
+         "dims": {
+          "verb": "ar",
+          "trigger": "desejo"
+         }
+        },
+        {
+         "text": "Quero que você ___ um café antes da reunião. (tomar)",
+         "answers": [
+          "tome"
+         ],
+         "dims": {
+          "verb": "ar",
+          "trigger": "desejo"
+         }
+        },
+        {
+         "text": "É bom que a Ana ___ o cartaz ainda hoje. (fazer)",
+         "answers": [
+          "faça"
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "avaliacao"
+         }
+        }
+       ],
+       "curiosities": [
+        "Los verbos terminados en *-gar*, *-car* y *-çar* ajustan la ortografía antes de *-e*: *chegar → chegue*, *ficar → fique*, *começar → comece*."
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "tomar",
+        "fazer",
+        "reunião",
+        "texto"
+       ]
+      },
+      {
+       "id": "b1t1-1-det-irregulares",
+       "type": "detective",
+       "tag": "b1.subj.presente",
+       "sentences": [
+        {
+         "pt": "Espero que a abertura seja um sucesso.",
+         "highlight": "seja"
+        },
+        {
+         "pt": "Tomara que tudo esteja pronto às sete.",
+         "highlight": "esteja"
+        },
+        {
+         "pt": "Talvez o Tom vá de metrô até a Lapa.",
+         "highlight": "vá"
+        },
+        {
+         "pt": "Duvido que o Martín saiba o endereço exato.",
+         "highlight": "saiba"
+        },
+        {
+         "pt": "Não acho que a luz dê problema hoje.",
+         "highlight": "dê"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Verbos muy frecuentes como *ser*, *estar*, *ir*, *dar*, *saber* y *querer* tienen formas irregulares propias en presente del subjuntivo.",
+         "correct": true
+        },
+        {
+         "text": "Esos verbos usan exactamente las mismas formas escritas que en español."
+        },
+        {
+         "text": "Después de *talvez* y *duvido que*, el verbo se mantiene en presente del indicativo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Espero que o evento ___ muito tranquilo. (ser)",
+         "answers": [
+          "seja"
+         ],
+         "dims": {
+          "verb": "irreg",
+          "trigger": "desejo"
+         }
+        },
+        {
+         "text": "Tomara que o tempo ___ firme no sábado. (estar)",
+         "answers": [
+          "esteja"
+         ],
+         "dims": {
+          "verb": "irreg",
+          "trigger": "desejo"
+         }
+        },
+        {
+         "text": "Talvez a Lea ___ ao centro cultural mais tarde. (ir)",
+         "answers": [
+          "vá"
+         ],
+         "dims": {
+          "verb": "irreg",
+          "trigger": "duvida"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "luz",
+        "ser",
+        "estar",
+        "ir",
+        "centro",
+        "metrô",
+        "endereço",
+        "tempo",
+        "tarde",
+        "problema",
+        "evento",
+        "sucesso"
+       ]
+      },
+      {
+       "id": "b1t1-1-ch-talvez",
+       "type": "choice",
+       "tag": "b1.subj.presente",
+       "prompt": "O Rafa não tem certeza sobre a presença do fotógrafo convidado. Qual frase está certa?",
+       "prompt_es": "El Rafa no está seguro sobre la presencia del fotógrafo invitado. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Talvez o fotógrafo venha para a abertura.",
+         "correct": true
+        },
+        {
+         "text": "Talvez o fotógrafo vem para a abertura.",
+         "rule": "Cuando *talvez* va antes del verbo, en portugués exige presente del subjuntivo."
+        },
+        {
+         "text": "Talvez o fotógrafo vêm para a abertura.",
+         "rule": "Además de estar en indicativo, la forma plural no concuerda con el sujeto singular."
+        },
+        {
+         "text": "Talvez o fotógrafo vir para a abertura.",
+         "rule": "Después de *talvez* el verbo debe ir conjugado en subjuntivo, nunca en infinitivo."
+        }
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "duvida"
+       },
+       "reviewed": true,
+       "words": [
+        "vir"
+       ]
+      },
+      {
+       "id": "b1t1-1-ch-embora",
+       "type": "choice",
+       "tag": "b1.subj.presente",
+       "prompt": "Mesmo cansada, a Ana decide ajudar na iluminação. Qual frase usa o modo correto?",
+       "prompt_es": "Aunque está cansada, la Ana decide ayudar con la iluminación. ¿Qué frase usa el modo correcto?",
+       "options": [
+        {
+         "text": "Embora esteja cansada, a Ana ajuda na montagem.",
+         "correct": true
+        },
+        {
+         "text": "Embora está cansada, a Ana ajuda na montagem.",
+         "rule": "En portugués, *embora* exige siempre subjuntivo, incluso para hechos reales."
+        },
+        {
+         "text": "Embora ser cansada, a Ana ajuda na montagem.",
+         "rule": "El verbo debe conjugarse en subjuntivo y expresar un estado temporal."
+        }
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "conjuncao"
+       },
+       "reviewed": true,
+       "words": [
+        "ser"
+       ]
+      },
+      {
+       "id": "b1t1-1-det-raiz-eu",
+       "type": "detective",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Peço que você tenha paciência com o som.",
+         "highlight": "tenha"
+        },
+        {
+         "pt": "É importante que o Tom diga a verdade.",
+         "highlight": "diga"
+        },
+        {
+         "pt": "Espero que eles possam ficar até o fim.",
+         "highlight": "possam"
+        },
+        {
+         "pt": "Prefiro que você ouça a gravação inteira.",
+         "highlight": "ouça"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Cuando un verbo cambia de raíz en la primera persona del presente del indicativo, conserva esa misma raíz en todo el presente del subjuntivo.",
+         "correct": true
+        },
+        {
+         "text": "Solo la primera persona cambia de raíz; las demás vuelven a la raíz del infinitivo."
+        },
+        {
+         "text": "Los verbos en *-er* y *-ir* usan la terminación *-e* cuando tienen raíz irregular."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Espero que você ___ tempo para ver as fotos. (ter)",
+         "answers": [
+          "tenha"
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "desejo"
+         }
+        },
+        {
+         "text": "É importante que o público ___ bem o discurso. (ouvir)",
+         "answers": [
+          "ouça"
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "avaliacao"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ficar",
+        "ter",
+        "ver",
+        "tempo",
+        "foto",
+        "fim",
+        "ouvir",
+        "público"
+       ]
+      },
+      {
+       "id": "b1t1-1-ch-nao-acho",
+       "type": "choice",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "prompt": "O Leo duvida que a sala comporte cem convidados. Como ele expressa essa dúvida?",
+       "prompt_es": "El Leo duda que la sala tenga lugar para cien invitados. ¿Cómo expresa esa duda?",
+       "options": [
+        {
+         "text": "Não acho que a sala tenha espaço para cem pessoas.",
+         "correct": true
+        },
+        {
+         "text": "Não acho que a sala tem espaço para cem pessoas.",
+         "rule": "En forma negativa, *não acho que* expresa duda y exige presente del subjuntivo."
+        },
+        {
+         "text": "Não acho que a sala ter espaço para cem pessoas.",
+         "rule": "Después de *não acho que* el verbo va conjugado en subjuntivo, no en infinitivo."
+        }
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "duvida"
+       },
+       "reviewed": true,
+       "words": [
+        "sala",
+        "ter"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Lista de tarefas da abertura",
+      "context": "Quinta · 20:00 · cada amigo revisa os pedidos para a inauguração",
+      "context_es": "Jueves · 20:00 · cada amigo revisa los pedidos para la inauguración"
+     },
+     "exercises": [
+      {
+       "id": "b1t1-2-gap-chegar",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete o desejo da Ana sobre o horário (chegar).",
+       "context_es": "Completá el deseo de la Ana sobre el horario (chegar).",
+       "text": "Espero que vocês ___ antes das seis horas.",
+       "answers": [
+        "cheguem"
+       ],
+       "dims": {
+        "verb": "ar",
+        "trigger": "desejo"
+       },
+       "errors": [
+        {
+         "answer": "chegem",
+         "rule": "Antes de *-e*, la *g* necesita *u* para mantener el mismo sonido."
+        },
+        {
+         "answer": "chegam",
+         "rule": "Después de *espero que* se usa presente del subjuntivo, no indicativo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "horário",
+        "hora"
+       ]
+      },
+      {
+       "id": "b1t1-2-gap-ficar",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete o pedido sobre a iluminação (ficar).",
+       "context_es": "Completá el pedido sobre la iluminación (ficar).",
+       "text": "Quero que a galeria ___ bem iluminada.",
+       "answers": [
+        "fique"
+       ],
+       "dims": {
+        "verb": "ar",
+        "trigger": "desejo"
+       },
+       "errors": [
+        {
+         "answer": "fice",
+         "rule": "Los verbos en *-car* cambian *c* por *qu* antes de *-e*."
+        },
+        {
+         "answer": "fica",
+         "rule": "Después de *quero que* el verbo va en presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ficar"
+       ]
+      },
+      {
+       "id": "b1t1-2-gap-comecar",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete a recomendação sobre a música (começar).",
+       "context_es": "Completá la recomendación sobre la música (começar).",
+       "text": "É importante que a música ___ na hora certa.",
+       "answers": [
+        "comece"
+       ],
+       "dims": {
+        "verb": "ar",
+        "trigger": "avaliacao"
+       },
+       "errors": [
+        {
+         "answer": "começe",
+         "rule": "En portugués nunca se escribe *ç* antes de *e*."
+        },
+        {
+         "answer": "começa",
+         "rule": "La valoración *é importante que* exige presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "hora",
+        "música"
+       ]
+      },
+      {
+       "id": "b1t1-2-gap-fazer",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete o pedido da Lea para o amigo (fazer).",
+       "context_es": "Completá el pedido de la Lea para el amigo (fazer).",
+       "text": "Peço que você ___ a lista de convidados.",
+       "answers": [
+        "faça"
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "desejo"
+       },
+       "errors": [
+        {
+         "answer": "faz",
+         "rule": "Después de *peço que* el verbo va en subjuntivo, tomando la raíz de *eu*."
+        },
+        {
+         "answer": "faza",
+         "rule": "El verbo conserva la *ç* de la primera persona del presente del indicativo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "lista",
+        "amigo",
+        "fazer"
+       ]
+      },
+      {
+       "id": "b1t1-2-gap-poder",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete a dúvida sobre o horário do Martín (poder).",
+       "context_es": "Completá la duda sobre el horario del Martín (poder).",
+       "text": "Duvido que o Martín ___ sair cedo do trabalho.",
+       "answers": [
+        "possa"
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "duvida"
+       },
+       "errors": [
+        {
+         "answer": "pode",
+         "rule": "Después de *duvido que* el verbo va en presente del subjuntivo."
+        },
+        {
+         "answer": "pueda",
+         "rule": "*pueda* es del español: en portugués toma la raíz de *eu posso*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "poder",
+        "sair",
+        "horário",
+        "trabalho"
+       ]
+      },
+      {
+       "id": "b1t1-2-gap-dormir",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete o conselho da Ana para o Leo (dormir).",
+       "context_es": "Completá el consejo de la Ana para el Leo (dormir).",
+       "text": "A Ana pede que o Leo ___ bem antes do evento.",
+       "answers": [
+        "durma"
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "desejo"
+       },
+       "errors": [
+        {
+         "answer": "dorme",
+         "rule": "Después de *pede que*, el verbo va en presente del subjuntivo."
+        },
+        {
+         "answer": "duerma",
+         "rule": "*duerma* es del español: en portugués conserva la *u* de *eu durmo* sin diptongo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dormir",
+        "conselho",
+        "evento"
+       ]
+      },
+      {
+       "id": "b1t1-2-gap-saber",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete a recomendação sobre o endereço (saber).",
+       "context_es": "Completá la recomendación sobre la dirección (saber).",
+       "text": "É bom que todo mundo ___ onde fica a entrada.",
+       "answers": [
+        "saiba"
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "avaliacao"
+       },
+       "errors": [
+        {
+         "answer": "sabe",
+         "rule": "La valoración *é bom que* exige presente del subjuntivo."
+        },
+        {
+         "answer": "sepa",
+         "rule": "*sepa* es del español: en portugués *saber* tiene forma irregular con diptongo *ai*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "saber",
+        "endereço"
+       ]
+      },
+      {
+       "id": "b1t1-2-gap-querer",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete a frase sobre a agenda do Tom (querer).",
+       "context_es": "Completá la frase sobre la agenda del Tom (querer).",
+       "text": "Embora o Tom ___ ajudar, hoje ele está sem tempo.",
+       "answers": [
+        "queira"
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "conjuncao"
+       },
+       "errors": [
+        {
+         "answer": "quer",
+         "rule": "*embora* exige siempre presente del subjuntivo."
+        },
+        {
+         "answer": "quiera",
+         "rule": "*quiera* es del español: en portugués el diptongo es *ei*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "querer",
+        "tempo",
+        "agenda",
+        "ajudar"
+       ]
+      },
+      {
+       "id": "b1t1-2-se-ir-vai",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "prompt": "Mensagem do Rafa no grupo da exposição. Há um erro.",
+       "prompt_es": "Mensaje del Rafa en el grupo de la exposición. Hay un error.",
+       "tokens": [
+        "Talvez",
+        "a",
+        "Lea",
+        "vai",
+        "ao",
+        "evento",
+        "de",
+        "táxi."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "vá"
+       ],
+       "rule": "Cuando *talvez* va antes del verbo, *ir* se conjuga en presente del subjuntivo.",
+       "dims": {
+        "verb": "irreg",
+        "trigger": "duvida"
+       },
+       "reviewed": true,
+       "words": [
+        "evento"
+       ]
+      },
+      {
+       "id": "b1t1-2-ord-espero-seja",
+       "type": "order",
+       "tag": "b1.subj.presente",
+       "prompt": "Deseje sucesso para a mostra de fotografia.",
+       "prompt_es": "Deseás éxito para la muestra de fotografía.",
+       "chunks": [
+        "a exposição",
+        "seja",
+        "espero que",
+        "um sucesso"
+       ],
+       "answers": [
+        [
+         "espero que",
+         "a exposição",
+         "seja",
+         "um sucesso"
+        ]
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": [
+        "exposição",
+        "sucesso"
+       ]
+      },
+      {
+       "id": "b1t1-2-se-ser-e",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "prompt": "Comentário do Leo sobre a sala. Há um erro.",
+       "prompt_es": "Comentario del Leo sobre la sala. Hay un error.",
+       "tokens": [
+        "É",
+        "pena",
+        "que",
+        "o",
+        "espaço",
+        "é",
+        "tão",
+        "pequeno."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "seja"
+       ],
+       "rule": "La valoración *é pena que* exige el verbo *ser* en presente del subjuntivo.",
+       "dims": {
+        "verb": "irreg",
+        "trigger": "avaliacao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-2-ord-antes-que-chova",
+       "type": "order",
+       "tag": "b1.subj.presente",
+       "prompt": "Avise que é melhor guardar as caixas antes da chuva.",
+       "prompt_es": "Avisás que es mejor guardar las cajas antes de la lluvia.",
+       "chunks": [
+        "antes que",
+        "as caixas",
+        "chova",
+        "vamos guardar"
+       ],
+       "answers": [
+        [
+         "vamos guardar",
+         "as caixas",
+         "antes que",
+         "chova"
+        ]
+       ],
+       "dims": {
+        "verb": "er_ir",
+        "trigger": "conjuncao"
+       },
+       "reviewed": true,
+       "words": [
+        "caixa"
+       ]
+      },
+      {
+       "id": "b1t1-2-ch-dar-tempo",
+       "type": "choice",
+       "tag": "b1.subj.presente",
+       "prompt": "O Rafa olha o relógio e desconfia do prazo. Qual frase está certa?",
+       "prompt_es": "El Rafa mira el reloj y duda del plazo. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Não acho que dê tempo de testar o projetor.",
+         "correct": true
+        },
+        {
+         "text": "Não acho que dá tempo de testar o projetor.",
+         "rule": "En forma negativa, *não acho que* exige presente del subjuntivo."
+        },
+        {
+         "text": "Não acho que de tempo de testar o projetor.",
+         "rule": "La forma singular del subjuntivo de *dar* lleva acento circunflejo."
+        }
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "duvida"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t1-2-ord-para-que-vejam",
+       "type": "order",
+       "tag": "b1.subj.presente",
+       "prompt": "Explique a finalidade das luzes no corredor.",
+       "prompt_es": "Explicás el objetivo de las luces en el pasillo.",
+       "chunks": [
+        "as fotos",
+        "para que",
+        "os visitantes",
+        "vejam"
+       ],
+       "answers": [
+        [
+         "para que",
+         "os visitantes",
+         "vejam",
+         "as fotos"
+        ]
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "conjuncao"
+       },
+       "reviewed": true,
+       "words": [
+        "foto"
+       ]
+      },
+      {
+       "id": "b1t1-2-se-pedir",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "prompt": "Sugestão da Ana para o Martín. Há um erro.",
+       "prompt_es": "Sugerencia de la Ana para el Martín. Hay un error.",
+       "tokens": [
+        "Prefiro",
+        "que",
+        "você",
+        "pede",
+        "ajuda",
+        "ao",
+        "Rafa."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "peça"
+       ],
+       "rule": "Después de *prefiro que*, el verbo *pedir* toma la raíz de *eu peço* y va en subjuntivo.",
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-2-ord-talvez-traga",
+       "type": "order",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "prompt": "Diga que o Tom pode levar o violão para o encerramento.",
+       "prompt_es": "Decís que el Tom tal vez lleve la guitarra para el cierre.",
+       "chunks": [
+        "o violão",
+        "talvez",
+        "traga",
+        "o Tom"
+       ],
+       "answers": [
+        [
+         "talvez",
+         "o Tom",
+         "traga",
+         "o violão"
+        ]
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "duvida"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-2-se-por",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "prompt": "Recado do curador para a equipe. Há um erro.",
+       "prompt_es": "Nota del curador para el equipo. Hay un error.",
+       "tokens": [
+        "Quero",
+        "que",
+        "vocês",
+        "põem",
+        "os",
+        "quadros",
+        "na",
+        "parede."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "ponham"
+       ],
+       "rule": "Después de *quero que*, el verbo *pôr* se conjuga en presente del subjuntivo.",
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-2-ord-embora-haja",
+       "type": "order",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "prompt": "Diga que o grupo vai chegar cedo apesar do trânsito.",
+       "prompt_es": "Decís que el grupo va a llegar temprano a pesar del tránsito.",
+       "chunks": [
+        "o grupo",
+        "muito trânsito,",
+        "embora haja",
+        "vai chegar cedo"
+       ],
+       "answers": [
+        [
+         "embora haja",
+         "muito trânsito,",
+         "o grupo",
+         "vai chegar cedo"
+        ]
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "conjuncao"
+       },
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Recado da curadora",
+      "context": "Sexta · 14:00 · a Ana envia as orientações finais no grupo da exposição",
+      "context_es": "Viernes · 14:00 · la Ana manda las indicaciones finales en el grupo de la exposición"
+     },
+     "exercises": [
+      {
+       "id": "b1t1-3-read-recado",
+       "type": "reading",
+       "title": "Últimos ajustes para a abertura!",
+       "text": "Pessoal, a inauguração é hoje às sete da noite! Quero que todos cheguem à galeria às seis, assim teremos tempo de testar o som e a luz.\nEmbora a previsão indique chuva no fim da tarde, não acho que haja problema com o público. Mesmo assim, peço que o Leo traga mais dois guarda-chuvas grandes para a entrada.\nO Martín avisou que talvez venha um pouco atrasado por causa do trânsito na Lapa, então prefiro que a Lea faça a apresentação inicial dos artistas.\nÉ importante que cada pessoa saiba o roteiro da visita guiada; também quero que ninguém fique sem crachá. Espero que a noite seja inesquecível!\nAna\n",
+       "questions": [
+        {
+         "tag": "b1.subj.presente",
+         "prompt": "Por que a Ana quer que o grupo chegue às seis?",
+         "options": [
+          {
+           "text": "Porque assim terão tempo de testar o som e a luz.",
+           "correct": true
+          },
+          {
+           "text": "Porque a inauguração começa às seis.",
+           "rule": "La inauguración es a las siete de la noche.",
+           "content": true
+          },
+          {
+           "text": "Porque o Martín chega antes de todos.",
+           "rule": "El Martín avisó que tal vez llegue tarde.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "conjuncao"
+         }
+        },
+        {
+         "tag": "b1.subj.presente",
+         "prompt": "O que a Ana pede ao Leo por causa da previsão do tempo?",
+         "options": [
+          {
+           "text": "Que traga mais dois guarda-chuvas grandes.",
+           "correct": true
+          },
+          {
+           "text": "Que cancele a abertura na galeria.",
+           "rule": "Ella no cree que la lluvia impida la llegada del público.",
+           "content": true
+          },
+          {
+           "text": "Que faça a apresentação inicial dos artistas.",
+           "rule": "Esa tarea se la pide a la Lea.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "desejo"
+         }
+        },
+        {
+         "tag": "b1.subj.presente",
+         "prompt": "Por que a Ana prefere que a Lea apresente os artistas?",
+         "options": [
+          {
+           "text": "Porque o Martín talvez venha atrasado.",
+           "correct": true
+          },
+          {
+           "text": "Porque o Martín não conhece os artistas.",
+           "rule": "El motivo es el tránsito en Lapa.",
+           "content": true
+          },
+          {
+           "text": "Porque a Lea vai sair mais cedo.",
+           "rule": "El mensaje no dice eso.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "duvida"
+         }
+        },
+        {
+         "tag": "b1.subj.presente",
+         "prompt": "O que a Ana considera importante antes de receber o público?",
+         "options": [
+          {
+           "text": "Que todos saibam o roteiro e usem crachá.",
+           "correct": true
+          },
+          {
+           "text": "Que ninguém entre com guarda-chuva.",
+           "rule": "De hecho, pide paraguas grandes para la entrada.",
+           "content": true
+          },
+          {
+           "text": "Que o som fique desligado na abertura.",
+           "rule": "Van a probar el sonido antes de abrir.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "irreg",
+          "trigger": "avaliacao"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "luz",
+        "sair",
+        "tempo",
+        "guarda-chuva",
+        "chuva",
+        "tarde",
+        "fim",
+        "problema",
+        "público"
+       ]
+      },
+      {
+       "id": "b1t1-3-tr-espero-venha",
+       "type": "translate",
+       "tag": "b1.subj.presente",
+       "from": "es",
+       "source": "Espero que él venga hoy.",
+       "answers": [
+        "Espero que ele venha hoje."
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "desejo"
+       },
+       "errors": [
+        {
+         "answer": "Espero que ele vem hoje.",
+         "rule": "Después de *espero que*, el verbo *vir* va en presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-3-se-esteja",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "prompt": "Mensagem do Tom sobre o áudio. Há um erro.",
+       "prompt_es": "Mensaje del Tom sobre el audio. Hay un error.",
+       "tokens": [
+        "Tomara",
+        "que",
+        "o",
+        "som",
+        "está",
+        "bem",
+        "regulado",
+        "hoje."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "esteja"
+       ],
+       "rule": "Después de *tomara que*, el verbo *estar* se conjuga en presente del subjuntivo.",
+       "dims": {
+        "verb": "irreg",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-3-tr-importante-facam",
+       "type": "translate",
+       "tag": "b1.subj.presente",
+       "from": "es",
+       "source": "Es importante que ustedes hagan silencio.",
+       "answers": [
+        "É importante que vocês façam silêncio."
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "avaliacao"
+       },
+       "errors": [
+        {
+         "answer": "É importante que vocês fazem silêncio.",
+         "rule": "La valoración *é importante que* exige presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-3-se-haja",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "prompt": "Frase da Lea sobre o público. Há um erro.",
+       "prompt_es": "Frase de la Lea sobre el público. Hay un error.",
+       "tokens": [
+        "Espero",
+        "que",
+        "há",
+        "muitas",
+        "pessoas",
+        "na",
+        "galeria."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "haja"
+       ],
+       "rule": "Después de *espero que*, el verbo impersonal *haver* usa su forma irregular de subjuntivo.",
+       "dims": {
+        "verb": "irreg",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-3-tr-talvez-saiba",
+       "type": "translate",
+       "tag": "b1.subj.presente",
+       "from": "es",
+       "source": "Tal vez ella sepa la respuesta.",
+       "answers": [
+        "Talvez ela saiba a resposta."
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "duvida"
+       },
+       "errors": [
+        {
+         "answer": "Talvez ela sabe a resposta.",
+         "rule": "Con *talvez* antes del verbo, *saber* va en presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-3-se-venham",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "prompt": "Convite do Rafa para a abertura. Há um erro.",
+       "prompt_es": "Invitación del Rafa para la abertura. Hay un error.",
+       "tokens": [
+        "Quero",
+        "que",
+        "os",
+        "amigos",
+        "vêm",
+        "para",
+        "a",
+        "festa."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "venham"
+       ],
+       "rule": "Después de *quero que*, el verbo *vir* se conjuga en presente del subjuntivo.",
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": [
+        "amigo",
+        "festa"
+       ]
+      },
+      {
+       "id": "b1t1-3-tr-embora-chova",
+       "type": "translate",
+       "tag": "b1.subj.presente",
+       "from": "es",
+       "source": "Aunque llueva, vamos a salir.",
+       "answers": [
+        "Embora chova, nós vamos sair.",
+        "Embora chova, vamos sair."
+       ],
+       "dims": {
+        "verb": "er_ir",
+        "trigger": "conjuncao"
+       },
+       "errors": [
+        {
+         "answer": "Embora chove, vamos sair.",
+         "rule": "*embora* exige siempre el verbo en presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sair"
+       ]
+      },
+      {
+       "id": "b1t1-3-se-diga",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "prompt": "Recado do Martín para o Leo. Há um erro.",
+       "prompt_es": "Nota del Martín para el Leo. Hay un error.",
+       "tokens": [
+        "Peço",
+        "que",
+        "você",
+        "diz",
+        "a",
+        "verdade",
+        "agora."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "diga"
+       ],
+       "rule": "Después de *peço que*, el verbo *dizer* va en presente del subjuntivo.",
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-3-tr-duvido-possa",
+       "type": "translate",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "from": "es",
+       "source": "Dudo que él pueda venir.",
+       "answers": [
+        "Duvido que ele possa vir."
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "duvida"
+       },
+       "errors": [
+        {
+         "answer": "Duvido que ele pode vir.",
+         "rule": "Después de *duvido que*, el verbo *poder* va en presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "vir"
+       ]
+      },
+      {
+       "id": "b1t1-3-se-oucam",
+       "type": "spot-error",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "prompt": "Anotação da Ana sobre o discurso. Há um erro.",
+       "prompt_es": "Anotación de la Ana sobre el discurso. Hay un error.",
+       "tokens": [
+        "É",
+        "bom",
+        "que",
+        "todos",
+        "ouvem",
+        "o",
+        "discurso",
+        "inteiro."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "ouçam"
+       ],
+       "rule": "Después de *é bom que*, el verbo *ouvir* toma la raíz de la primera persona y va en subjuntivo.",
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "avaliacao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-3-tr-prefiro-fique",
+       "type": "translate",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "from": "es",
+       "source": "Prefiero que te quedes aquí.",
+       "answers": [
+        "Prefiro que você fique aqui."
+       ],
+       "dims": {
+        "verb": "ar",
+        "trigger": "desejo"
+       },
+       "errors": [
+        {
+         "answer": "Prefiro que você fica aqui.",
+         "rule": "Después de *prefiro que*, el verbo *ficar* va en subjuntivo con cambio ortográfico."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Noite de inauguração no Rio",
+      "context": "Sexta · 18:30 · você coordena os detalhes finais na galeria com os amigos",
+      "context_es": "Viernes · 18:30 · coordinás los detalles finales en la galería con los amigos"
+     },
+     "field": "cultura",
+     "exercises": [
+      {
+       "id": "b1t1-4-sit-recepcao",
+       "type": "situation",
+       "scene": {
+        "title": "Na recepção da galeria",
+        "context": "18:35 · você combina a entrada dos convidados com a Ana",
+        "context_es": "18:35 · coordinás el ingreso de los invitados con la Ana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Os primeiros visitantes já estão na calçada. Alguma recomendação para a equipe?"
+        },
+        {
+         "who": "me",
+         "text": "Sim! Quero que todos ___ (ficar) perto da porta principal e espero que o evento ___ (ser) muito acolhedor."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "fiquem"
+         ],
+         "dims": {
+          "verb": "ar",
+          "trigger": "desejo"
+         },
+         "errors": [
+          {
+           "answer": "ficam",
+           "rule": "Después de *quero que* el verbo va en presente del subjuntivo."
+          },
+          {
+           "answer": "ficem",
+           "rule": "Antes de *-e*, *c* cambia a *qu*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "seja"
+         ],
+         "dims": {
+          "verb": "irreg",
+          "trigger": "desejo"
+         },
+         "errors": [
+          {
+           "answer": "é",
+           "rule": "Después de *espero que*, *ser* usa su forma irregular de subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "porta",
+        "ser",
+        "ficar",
+        "evento"
+       ]
+      },
+      {
+       "id": "b1t1-4-tf-espero-chegar",
+       "type": "transform",
+       "tag": "b1.subj.presente",
+       "source": "O Leo chega cedo à galeria.",
+       "instruction": "Reescreva a frase começando com *Espero que*.",
+       "answers": [
+        "Espero que o Leo chegue cedo à galeria."
+       ],
+       "dims": {
+        "verb": "ar",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-4-sit-iluminacao",
+       "type": "situation",
+       "scene": {
+        "title": "Na sala de fotografia",
+        "context": "18:50 · você ajusta os quadros e as luzes com o Rafa",
+        "context_es": "18:50 · ajustás los cuadros y las luces con el Rafa"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "A parede do fundo ainda está um pouco escura. O que você sugere?"
+        },
+        {
+         "who": "me",
+         "text": "Prefiro que você ___ (pôr) mais um refletor aqui, antes que o público ___ (entrar) na sala."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "ponha"
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "desejo"
+         },
+         "errors": [
+          {
+           "answer": "põe",
+           "rule": "Después de *prefiro que*, el verbo *pôr* va en presente del subjuntivo."
+          },
+          {
+           "answer": "ponga",
+           "rule": "*ponga* es del español: en portugués toma la raíz *ponh-*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "entre"
+         ],
+         "dims": {
+          "verb": "ar",
+          "trigger": "conjuncao"
+         },
+         "errors": [
+          {
+           "answer": "entra",
+           "rule": "Después de *antes que* el verbo va en presente del subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "pôr",
+        "público"
+       ]
+      },
+      {
+       "id": "b1t1-4-gap-embora-estar",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete o comentário do Tom sobre o clima (estar).",
+       "context_es": "Completá el comentario del Tom sobre el clima (estar).",
+       "text": "Embora ___ chovendo lá fora, a galeria está cheia.",
+       "answers": [
+        "esteja"
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "conjuncao"
+       },
+       "errors": [
+        {
+         "answer": "está",
+         "rule": "*embora* exige siempre presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar"
+       ]
+      },
+      {
+       "id": "b1t1-4-sit-discurso",
+       "type": "situation",
+       "scene": {
+        "title": "Antes da fala inicial",
+        "context": "19:15 · a Lea está nervosa com o microfone",
+        "context_es": "19:15 · la Lea está nerviosa con el micrófono"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Estou um pouco nervosa para apresentar os fotógrafos. E se o microfone falhar?"
+        },
+        {
+         "who": "me",
+         "text": "Fique calma: duvido que o som ___ (dar) problema hoje. É importante que você ___ (falar) devagar e aproveite o momento."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "dê"
+         ],
+         "dims": {
+          "verb": "irreg",
+          "trigger": "duvida"
+         },
+         "errors": [
+          {
+           "answer": "dá",
+           "rule": "Después de *duvido que*, el verbo *dar* va en presente del subjuntivo."
+          },
+          {
+           "answer": "de",
+           "rule": "La forma singular del subjuntivo de *dar* lleva acento circunflejo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "fale"
+         ],
+         "dims": {
+          "verb": "ar",
+          "trigger": "avaliacao"
+         },
+         "errors": [
+          {
+           "answer": "fala",
+           "rule": "La valoración *é importante que* exige presente del subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "falar",
+        "dar",
+        "problema"
+       ]
+      },
+      {
+       "id": "b1t1-4-tf-talvez-trazer",
+       "type": "transform",
+       "tag": "b1.subj.presente",
+       "source": "O Martín traz os catálogos impressos.",
+       "instruction": "Reescreva a frase começando com *Talvez*.",
+       "answers": [
+        "Talvez o Martín traga os catálogos impressos."
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "duvida"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-4-gap-para-que-ouvir",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete o pedido da Ana sobre o áudio (ouvir).",
+       "context_es": "Completá el pedido de la Ana sobre el audio (ouvir).",
+       "text": "Vou aumentar o volume para que todos ___ a entrevista.",
+       "answers": [
+        "ouçam"
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "conjuncao"
+       },
+       "errors": [
+        {
+         "answer": "ouvem",
+         "rule": "Después de *para que*, el verbo *ouvir* toma la raíz de *eu ouço* en subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ouvir",
+        "entrevista"
+       ]
+      },
+      {
+       "id": "b1t1-4-sit-pos-evento",
+       "type": "situation",
+       "scene": {
+        "title": "No encerramento da mostra",
+        "context": "21:30 · você conversa com o Leo sobre o jantar de comemoração",
+        "context_es": "21:30 · charlás con el Leo sobre la cena de festejo"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "A exposição foi incrível! A gente vai jantar na Lapa após fechar?"
+        },
+        {
+         "who": "me",
+         "text": "Claro! Só espero que ainda ___ (haver) mesa livre no restaurante; espero também que o Tom ___ (poder) ir com a gente."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "haja"
+         ],
+         "dims": {
+          "verb": "irreg",
+          "trigger": "desejo"
+         },
+         "errors": [
+          {
+           "answer": "há",
+           "rule": "Después de *espero que*, *haver* usa su forma irregular de subjuntivo."
+          },
+          {
+           "answer": "hajam",
+           "rule": "Con sentido de existir, *haver* es impersonal y va siempre en singular."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.presente",
+         "answers": [
+          "possa"
+         ],
+         "dims": {
+          "verb": "eu_stem",
+          "trigger": "desejo"
+         },
+         "errors": [
+          {
+           "answer": "pode",
+           "rule": "Después de *espero que*, *poder* se conjuga en presente del subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "jantar",
+        "ir",
+        "poder",
+        "restaurante",
+        "exposição"
+       ]
+      },
+      {
+       "id": "b1t1-4-gap-nao-acho-ir",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "context": "Complete a dúvida da Lea sobre o transporte (ir).",
+       "context_es": "Completá la duda de la Lea sobre el transporte (ir).",
+       "text": "Não acho que o Rafa ___ de ônibus tão tarde.",
+       "answers": [
+        "vá"
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "duvida"
+       },
+       "errors": [
+        {
+         "answer": "vai",
+         "rule": "En forma negativa, *não acho que* exige presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "ir",
+        "tarde",
+        "transporte"
+       ]
+      },
+      {
+       "id": "b1t1-4-dict-abertura",
+       "type": "dictation",
+       "tag": "b1.subj.presente",
+       "text": "Espero que a exposição seja um sucesso e todos possam vir.",
+       "dims": {
+        "verb": "irreg",
+        "trigger": "desejo"
+       },
+       "reviewed": true,
+       "words": [
+        "vir",
+        "exposição",
+        "sucesso"
+       ]
+      },
+      {
+       "id": "b1t1-4-tf-embora-ter",
+       "type": "transform",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "source": "Eles têm pouco tempo para montar a sala.",
+       "instruction": "Reescreva a frase começando com *Embora*.",
+       "answers": [
+        "Embora eles tenham pouco tempo para montar a sala.",
+        "Embora tenham pouco tempo para montar a sala."
+       ],
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "conjuncao"
+       },
+       "reviewed": true,
+       "words": [
+        "sala",
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t1-4-gap-querer",
+       "type": "gap",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "context": "Complete o comentário da Ana sobre os visitantes (querer).",
+       "context_es": "Completá el comentario de la Ana sobre los visitantes (querer).",
+       "text": "Talvez o público ___ conversar com os artistas no final.",
+       "answers": [
+        "queira"
+       ],
+       "dims": {
+        "verb": "irreg",
+        "trigger": "duvida"
+       },
+       "errors": [
+        {
+         "answer": "quer",
+         "rule": "Cuando *talvez* va antes del verbo, *querer* va en presente del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "querer",
+        "público"
+       ]
+      },
+      {
+       "id": "b1t1-4-dict-conselho",
+       "type": "dictation",
+       "tag": "b1.subj.presente",
+       "reserve": true,
+       "text": "É importante que você durma bem antes da viagem.",
+       "dims": {
+        "verb": "eu_stem",
+        "trigger": "avaliacao"
+       },
+       "reviewed": true,
+       "words": [
+        "viagem"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Conselhos e recados do evento",
+      "context": "Sábado · 11:00 · você escreve recomendações e desejos para os amigos no Rio",
+      "context_es": "Sábado · 11:00 · escribís recomendaciones y deseos para los amigos en Río"
+     },
+     "exercises": [
+      {
+       "id": "b1t1-5-wg-organizacao",
+       "type": "writing-guided",
+       "topic": "b1.t1",
+       "prompt": "Você está ajudando a organizar uma mostra de música e fotografia no centro cultural. Escreva uma mensagem para o grupo com pedidos, desejos e cuidados importantes antes da abertura.",
+       "prompt_es": "Estás ayudando a organizar una muestra de música y fotografía en el centro cultural. Escribí un mensaje al grupo con pedidos, deseos y cuidados importantes antes de la abertura.",
+       "constraints": [
+        "Usá al menos cuatro disparadores distintos de subjuntivo (*espero que*, *quero que*, *é importante que*, *antes que*, *para que* o *embora*).",
+        "Incluí al menos dos verbos irregulares (*seja*, *esteja*, *vá*, *dê*, *saiba*, *queira* o *haja*).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Invertí la vocal a partir de *eu*: *-ar → -e* (*chegue*, *fique*) y *-er / -ir → -a* (*faça*, *traga*, *venha*).",
+        "Usá *para que* o *antes que* para conectar tus recomendaciones con naturalidad."
+       ],
+       "checklist": [
+        "Usaste al menos cuatro disparadores distintos de presente del subjuntivo.",
+        "Conjugaste bien al menos dos verbos irregulares en subjuntivo.",
+        "El mensaje tiene tono natural de coordinación entre amigos."
+       ],
+       "model": "Oi, pessoal! Quero que todos cheguem ao centro cultural às seis, assim teremos calma na montagem. É importante que o som esteja testado antes que o público entre na sala. Embora a previsão indique chuva, espero que haja bastante movimento hoje à noite. Peço que o Leo traga os convites extras; também peço que a Lea revise a lista na porta. Tomara que a mostra seja um grande sucesso!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-5-wg-conselho-amigo",
+       "type": "writing-guided",
+       "topic": "b1.t1",
+       "prompt": "O Martín vai apresentar o primeiro projeto dele em público na semana que vem e pediu seus conselhos. Escreva uma resposta dando recomendações, expressando apoio e comentando possíveis dúvidas.",
+       "prompt_es": "El Martín va a presentar su primer proyecto en público la semana que viene y te pidió consejos. Escribí una respuesta dando recomendaciones, expresando apoyo y comentando posibles dudas.",
+       "constraints": [
+        "Usá al menos una expresión de duda (*talvez*, *duvido que* o *não acho que*).",
+        "Usá al menos dos expresiones de consejo o valoración (*é bom que*, *é importante que*, *prefiro que* o *peço que*).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Con *talvez* antes del verbo usá siempre subjuntivo: *Talvez você fique nervoso no começo*.",
+        "Evitá calcos del español como *pueda* (*possa*), *sepa* (*saiba*) o *duerma* (*durma*)."
+       ],
+       "checklist": [
+        "Incluiste al menos una estructura de duda con subjuntivo.",
+        "Usaste recomendaciones con subjuntivo bien conjugado.",
+        "No aparecieron formas del español ni verbos en indicativo tras disparadores."
+       ],
+       "model": "Oi, Martín! Fico muito feliz com a sua apresentação. É importante que você durma bem na véspera e chegue com tempo para testar os slides. Talvez você fique um pouco nervoso nos primeiros minutos, mas duvido que alguém perceba. É bom que você fale devagar para que todo mundo ouça bem as suas ideias. Não acho que dê nenhum problema técnico, e espero que você aproveite bastante!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t1-5-wf-desejos-mes",
+       "type": "writing-free",
+       "topic": "b1.t1",
+       "prompt": "Escreva um texto curto falando sobre seus desejos, expectativas e dúvidas para os próximos meses: projetos pessoais, viagens, estudos ou encontros com amigos.",
+       "prompt_es": "Escribí un texto corto hablando sobre tus deseos, expectativas y dudas para los próximos meses: proyectos personales, viajes, estudios o encuentros con amigos.",
+       "tips": [
+        "Alterná verbos regulares (*fale*, *escreva*, *viaje*) con verbos de raíz irregular (*faça*, *tenha*, *possa*, *seja*, *vá*).",
+        "Combiná deseos (*espero que*, *tomara que*) con contrastes usando *embora*."
+       ],
+       "checklist": [
+        "Todos los disparadores de deseo, duda, valoración o concesión llevan subjuntivo.",
+        "Combinaste verbos regulares e irregulares con buena ortografía.",
+        "El texto fluye con naturalidad en portugués brasileño."
+       ],
+       "model": "Para os próximos meses, espero que eu tenha mais tempo livre para estudar português e ler livros novos. Embora a rotina no trabalho esteja corrida, quero que meus fins de semana sejam mais tranquilos. Talvez eu vá visitar alguns amigos no Rio e faça um curso de fotografia. Não acho que dê para viajar para longe agora, mas é bom que a gente aproveite os passeios perto de casa. Tomara que tudo saia como planejei!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "b1.t2",
+   "tags": [
+    "b1.subj.futuro"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "El **futuro do subjuntivo** es la gran firma del portugués brasileño. Se usa siempre después de *quando*, *se*, *assim que*, *logo que*, *enquanto* y *sempre que* al hablar de hechos futuros o condicionales.",
+     "Donde el español usa presente de indicativo (*Si vas...*) o presente de subjuntivo (*Cuando llegues...*), el portugués exige futuro do subjuntivo: *Se você **for**...*, *Quando você **chegar**...*.",
+     "Regla de oro para formarlo: tomá la **3ª persona del plural del pretérito perfeito** y sacá *-am*: *falaram → falar*, *foram → for*, *tiveram → tiver*, *fizeram → fizer*, *puderam → puder*, *quiseram → quiser*.",
+     "Las terminaciones son iguales para regulares e irregulares: *eu/você/ele* = raíz base; *nós* = **+-mos** (*falarmos*, *formos*); *eles/vocês* = **+-em** (*falarem*, *forem*)."
+    ],
+    "table": {
+     "head": [
+      "Infinitivo",
+      "3ª pl. pretérito",
+      "Futuro do subjuntivo (eu/ele · nós · eles)",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "chegar / comer / abrir",
+       "chegaram / comeram / abriram",
+       "chegar · chegarmos · chegarem",
+       "Quando você chegar, avise no grupo."
+      ],
+      [
+       "ser / ir",
+       "foram",
+       "for · formos · forem",
+       "Se você for ao centro, compre água."
+      ],
+      [
+       "ter / estar",
+       "tiveram / estiveram",
+       "tiver · tivermos · tiverem / estiver",
+       "Assim que eu tiver tempo, reviso tudo."
+      ],
+      [
+       "fazer / poder",
+       "fizeram / puderam",
+       "fizer · fizermos · fizerem / puder",
+       "Se nós pudermos, fechamos hoje."
+      ],
+      [
+       "querer / saber / dizer",
+       "quiseram / souberam / disseram",
+       "quiser / souber / disser",
+       "Logo que eles souberem, avisam."
+      ],
+      [
+       "vir (venir) / ver (ver)",
+       "vieram / viram",
+       "vier · viermos · vierem / vir · virmos · virem",
+       "Se você vir a Ana, avise quando o Tom vier."
+      ],
+      [
+       "trazer / pôr / dar",
+       "trouxeram / puseram / deram",
+       "trouxer / puser / der",
+       "Se der tempo, passamos na livraria."
+      ]
+     ]
+    },
+    "more": [
+     "Cuidado con el par trampa **vir vs. ver**: como *vir* hace *vieram* en pretérito, su futuro do subjuntivo es *vier* (*Quando o Tom vier ao Rio*); como *ver* hace *viram*, su futuro do subjuntivo es *vir* (*Se você vir a Ana*).",
+     "Los verbos regulares coinciden con el infinitivo en *eu / você / ele / ela / a gente* (*quando eu falar*, *se ela comer*, *assim que ele sair*), pero en *nós* y *eles/vocês* siempre llevan marca personal: *falarmos*, *falarem*.",
+     "En la cláusula principal (el resultado), el portugués brasileño usa presente de indicativo (*aviso*), *ir + infinitivo* (*vou avisar*), futuro (*avisarei*) o imperativo (*avise*): *Quando você chegar, me avise* / *eu aviso*.",
+     "Nunca uses *se* + presente de indicativo para una condición futura puntual: *Se você ~~vai~~ amanhã* → *Se você **for** amanhã*; *Se você ~~tem~~ dúvida* → *Se você **tiver** dúvida*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Planejando a viagem",
+      "context": "Segunda · 10:00 · o grupo organiza a agenda da viagem ao Rio",
+      "context_es": "Lunes · 10:00 · el grupo organiza la agenda del viaje a Río"
+     },
+     "exercises": [
+      {
+       "id": "b1t2-1-det-regulares",
+       "type": "detective",
+       "tag": "b1.subj.futuro",
+       "sentences": [
+        {
+         "pt": "Quando você chegar ao aeroporto, avise no grupo.",
+         "highlight": "chegar"
+        },
+        {
+         "pt": "Se nós falarmos com a Ana hoje, fechamos o roteiro.",
+         "highlight": "falarmos"
+        },
+        {
+         "pt": "Assim que eles terminarem a reunião, saímos juntos.",
+         "highlight": "terminarem"
+        },
+        {
+         "pt": "Logo que eu comer alguma coisa, vou para a estação.",
+         "highlight": "comer"
+        },
+        {
+         "pt": "Se vocês abrirem o mapa agora, veem o endereço.",
+         "highlight": "abrirem"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En verbos regulares, el futuro do subjuntivo coincide con el infinitivo en singular y agrega *-mos* para *nós* y *-em* para *eles/vocês*.",
+         "correct": true
+        },
+        {
+         "text": "Después de *quando* y *se* siempre se usa el presente de subjuntivo, igual que en español."
+        },
+        {
+         "text": "El futuro do subjuntivo nunca cambia según la persona del sujeto."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Quando nós ___ ao aeroporto, avisamos a Ana. (chegar)",
+         "answers": [
+          "chegarmos"
+         ],
+         "dims": {
+          "person": "nos",
+          "reg": "reg"
+         }
+        },
+        {
+         "text": "Se eles ___ o relatório hoje, saímos cedo. (terminar)",
+         "answers": [
+          "terminarem"
+         ],
+         "dims": {
+          "person": "eles",
+          "reg": "reg"
+         }
+        },
+        {
+         "text": "Assim que eles ___ o portão, entramos juntos. (abrir)",
+         "answers": [
+          "abrirem"
+         ],
+         "dims": {
+          "person": "eles",
+          "reg": "reg"
+         }
+        }
+       ],
+       "curiosities": [
+        "Los verbos regulares usan la misma base del pretérito sin *-am* (*chegaram → chegar*), por eso en singular parecen un infinitivo."
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "comer",
+        "abrir",
+        "estação",
+        "endereço",
+        "mapa",
+        "reunião",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b1t2-1-det-irregulares",
+       "type": "detective",
+       "tag": "b1.subj.futuro",
+       "sentences": [
+        {
+         "pt": "Se você for ao centro hoje, compre os bilhetes.",
+         "highlight": "for"
+        },
+        {
+         "pt": "Quando eu tiver os horários, mando no grupo.",
+         "highlight": "tiver"
+        },
+        {
+         "pt": "Se nós fizermos a reserva cedo, pagamos menos.",
+         "highlight": "fizermos"
+        },
+        {
+         "pt": "Assim que eles puderem, confirmam o voo.",
+         "highlight": "puderem"
+        },
+        {
+         "pt": "Se a Lea quiser trocar de quarto, falamos na recepção.",
+         "highlight": "quiser"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los verbos irregulares se forman quitando *-am* a la 3ª persona plural del pretérito perfeito (*foram → for*, *tiveram → tiver*, *fizeram → fizer*).",
+         "correct": true
+        },
+        {
+         "text": "Los verbos irregulares mantienen exactamente la forma del infinitivo después de *se*."
+        },
+        {
+         "text": "Solo el verbo *ir* es irregular en futuro do subjuntivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Se você ___ ao centro hoje, compre os ingressos. (ir)",
+         "answers": [
+          "for"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         }
+        },
+        {
+         "text": "Quando eu ___ tempo livre, reviso o roteiro. (ter)",
+         "answers": [
+          "tiver"
+         ],
+         "dims": {
+          "person": "eu",
+          "reg": "irreg"
+         }
+        },
+        {
+         "text": "Se o Rafa ___ o mapa hoje, mandamos no grupo. (fazer)",
+         "answers": [
+          "fizer"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         }
+        }
+       ],
+       "curiosities": [
+        "*ser* e *ir* comparten el pretérito (*foram*) y también el futuro do subjuntivo: *for*, *formos*, *forem*."
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "recepção",
+        "reserva",
+        "ter",
+        "ir",
+        "fazer",
+        "centro",
+        "ingresso",
+        "horário",
+        "mapa",
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t2-1-ch-quando",
+       "type": "choice",
+       "tag": "b1.subj.futuro",
+       "prompt": "O Leo combina o encontro com a Ana depois do voo. Qual frase está correta em português?",
+       "prompt_es": "El Leo coordina el encuentro con la Ana después del vuelo. ¿Qué frase está bien en portugués?",
+       "options": [
+        {
+         "text": "Quando você chegar ao aeroporto, avise no grupo.",
+         "correct": true
+        },
+        {
+         "text": "Quando você chegue ao aeroporto, avise no grupo.",
+         "rule": "Con *quando* referido al futuro, el portugués usa futuro do subjuntivo y no presente de subjuntivo."
+        },
+        {
+         "text": "Quando você chega ao aeroporto, avise no grupo.",
+         "rule": "Para un evento futuro puntual después de *quando*, hace falta futuro do subjuntivo."
+        },
+        {
+         "text": "Quando você chegará ao aeroporto, avise no grupo.",
+         "rule": "Después de *quando* no se usa el futuro del indicativo."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t2-1-ch-se-ir",
+       "type": "choice",
+       "tag": "b1.subj.futuro",
+       "prompt": "A Lea pergunta ao Tom sobre a reserva do passeio de barco. Qual frase está correta?",
+       "prompt_es": "La Lea le pregunta al Tom por la reserva del paseo en barco. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Se você for ao cais amanhã, confirme o horário.",
+         "correct": true
+        },
+        {
+         "text": "Se você vai ao cais amanhã, confirme o horário.",
+         "rule": "A diferencia del español (*Si vas*), en portugués *se* con valor futuro exige futuro do subjuntivo."
+        },
+        {
+         "text": "Se você vá ao cais amanhã, confirme o horário.",
+         "rule": "Esa es la forma del presente de subjuntivo; después de *se* va el futuro do subjuntivo."
+        },
+        {
+         "text": "Se você irá ao cais amanhã, confirme o horário.",
+         "rule": "Después de *se* condicional no se usa el futuro del indicativo."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "horário"
+       ]
+      },
+      {
+       "id": "b1t2-1-det-ver-vir",
+       "type": "detective",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Quando o Tom vier ao Rio, vamos jantar juntos.",
+         "highlight": "vier"
+        },
+        {
+         "pt": "Se você vir a Ana na entrada, entregue a pasta.",
+         "highlight": "vir"
+        },
+        {
+         "pt": "Enquanto nós estivermos na cidade, visitaremos os museus.",
+         "highlight": "estivermos"
+        },
+        {
+         "pt": "Logo que eles souberem o preço, avisam a equipe.",
+         "highlight": "souberem"
+        },
+        {
+         "pt": "Assim que o guia disser a hora, saímos do hotel.",
+         "highlight": "disser"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La regla del pretérito explica la diferencia entre *vir* (*vieram → vier*) y *ver* (*viram → vir*), igual que *estiver*, *souber* y *disser*.",
+         "correct": true
+        },
+        {
+         "text": "*vir* y *ver* tienen exactamente la misma forma en futuro do subjuntivo."
+        },
+        {
+         "text": "Los verbos *saber* y *dizer* son regulares en futuro do subjuntivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Quando o Tom ___ ao Rio, vamos jantar juntos. (vir)",
+         "answers": [
+          "vier"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         }
+        },
+        {
+         "text": "Se você ___ a Ana na recepção, entregue a chave. (ver)",
+         "answers": [
+          "vir"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chave",
+        "recepção",
+        "preço",
+        "jantar",
+        "vir",
+        "ver",
+        "hora",
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t2-1-ch-ter",
+       "type": "choice",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "prompt": "O Martín quer saber sobre os documentos da viagem. Qual frase está correta?",
+       "prompt_es": "El Martín pregunta por los documentos del viaje. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Se você tiver alguma dúvida, escreva para a Ana.",
+         "correct": true
+        },
+        {
+         "text": "Se você tem alguma dúvida, escreva para a Ana.",
+         "rule": "Con *se* condicional de valor futuro, el portugués usa futuro do subjuntivo y no presente de indicativo."
+        },
+        {
+         "text": "Se você tenha alguma dúvida, escreva para a Ana.",
+         "rule": "Esa forma es del presente de subjuntivo; con *se* hace falta la raíz del pretérito sin *-am*."
+        },
+        {
+         "text": "Se você terá alguma dúvida, escreva para a Ana.",
+         "rule": "No se usa el futuro del indicativo después de *se*."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Planos de contingência",
+      "context": "Terça · 14:00 · a equipe revisa prazos e planos alternativos",
+      "context_es": "Martes · 14:00 · el equipo revisa plazos y planes alternativos"
+     },
+     "exercises": [
+      {
+       "id": "b1t2-2-gap-ir-ele",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (ir).",
+       "context_es": "Completá en futuro do subjuntivo (ir).",
+       "text": "Se o Rafa ___ ao escritório cedo, ele pega os bilhetes.",
+       "answers": [
+        "for"
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "vai",
+         "rule": "En portugués *se* condicional exige futuro do subjuntivo, con raíz irregular del pretérito perfecto."
+        },
+        {
+         "answer": "vá",
+         "rule": "Esa es la forma del presente de subjuntivo; después de *se* va el futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "escritório"
+       ]
+      },
+      {
+       "id": "b1t2-2-gap-ter-nos",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (ter).",
+       "context_es": "Completá en futuro do subjuntivo (ter).",
+       "text": "Quando nós ___ todas as confirmações, fechamos o hotel.",
+       "answers": [
+        "tivermos"
+       ],
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "temos",
+         "rule": "Con *quando* referido al futuro se usa futuro do subjuntivo concordado con la persona en la raíz irregular del pretérito."
+        },
+        {
+         "answer": "tenhamos",
+         "rule": "Esa forma es del presente de subjuntivo; *quando* + futuro pide futuro do subjuntivo."
+        },
+        {
+         "answer": "teremos",
+         "rule": "No se usa futuro del indicativo después de *quando*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b1t2-2-gap-fazer-eu",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (fazer).",
+       "context_es": "Completá en futuro do subjuntivo (fazer).",
+       "text": "Assim que eu ___ o pagamento, envio o comprovante.",
+       "answers": [
+        "fizer"
+       ],
+       "dims": {
+        "person": "eu",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "faça",
+         "rule": "Con *assim que* referido al futuro va el futuro do subjuntivo, no el presente de subjuntivo."
+        },
+        {
+         "answer": "fazer",
+         "rule": "Este verbo es irregular en pretérito, así que su futuro do subjuntivo cambia la raíz."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fazer"
+       ]
+      },
+      {
+       "id": "b1t2-2-gap-estar-eles",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (estar).",
+       "context_es": "Completá en futuro do subjuntivo (estar).",
+       "text": "Logo que eles ___ prontos, o motorista sai.",
+       "answers": [
+        "estiverem"
+       ],
+       "dims": {
+        "person": "eles",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "estejam",
+         "rule": "Después de *logo que* con valor futuro se usa futuro do subjuntivo concordado en plural, con raíz irregular."
+        },
+        {
+         "answer": "estarem",
+         "rule": "Este verbo es irregular: parte de la 3ª persona plural del pretérito."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar"
+       ]
+      },
+      {
+       "id": "b1t2-2-gap-poder-voce",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (poder).",
+       "context_es": "Completá en futuro do subjuntivo (poder).",
+       "text": "Se você ___ ajudar hoje, terminamos antes das seis.",
+       "answers": [
+        "puder"
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "pode",
+         "rule": "Después de *se* con valor futuro va el futuro do subjuntivo, no el presente de indicativo."
+        },
+        {
+         "answer": "possa",
+         "rule": "Esa forma es del presente de subjuntivo, no del futuro do subjuntivo."
+        },
+        {
+         "answer": "poder",
+         "rule": "Este verbo es irregular en pretérito, por eso cambia la vocal de la raíz."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "poder",
+        "ajudar"
+       ]
+      },
+      {
+       "id": "b1t2-2-gap-querer-voces",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (querer).",
+       "context_es": "Completá en futuro do subjuntivo (querer).",
+       "text": "Se vocês ___ mudar o voo, avisem a agência.",
+       "answers": [
+        "quiserem"
+       ],
+       "dims": {
+        "person": "eles",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "querem",
+         "rule": "Con *se* condicional va el futuro do subjuntivo concordado en plural, con raíz irregular del pretérito."
+        },
+        {
+         "answer": "queiram",
+         "rule": "Esa es la forma del presente de subjuntivo."
+        },
+        {
+         "answer": "quererem",
+         "rule": "Este verbo es irregular: su raíz viene de la 3ª persona plural del pretérito."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "querer"
+       ]
+      },
+      {
+       "id": "b1t2-2-gap-vir-ele",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (vir).",
+       "context_es": "Completá en futuro do subjuntivo (vir).",
+       "text": "Quando o Martín ___ ao Rio, faremos uma reunião.",
+       "answers": [
+        "vier"
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "vir",
+         "rule": "Esa forma pertenece al verbo 'ver'; el verbo 'venir' usa su propia raíz irregular del pretérito."
+        },
+        {
+         "answer": "venha",
+         "rule": "Después de *quando* con valor futuro se usa futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "vir",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b1t2-2-gap-saber-nos",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (saber).",
+       "context_es": "Completá en futuro do subjuntivo (saber).",
+       "text": "Assim que nós ___ o valor final, dividimos a conta.",
+       "answers": [
+        "soubermos"
+       ],
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "saibamos",
+         "rule": "Esa forma es del presente de subjuntivo; con *assim que* va el futuro do subjuntivo concordado con *nós*."
+        },
+        {
+         "answer": "sabermos",
+         "rule": "Este verbo es irregular en pretérito, así que cambia la raíz del futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "saber"
+       ]
+      },
+      {
+       "id": "b1t2-2-se-ir-presente",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "prompt": "Lembrete do Leo para a Lea. Há um erro.",
+       "prompt_es": "Recordatorio del Leo para la Lea. Hay un error.",
+       "tokens": [
+        "Se",
+        "você",
+        "vai",
+        "ao",
+        "aeroporto",
+        "amanhã,",
+        "leve",
+        "o",
+        "passaporte."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "for"
+       ],
+       "rule": "A diferencia del español (*Si vas*), en portugués *se* condicional exige futuro do subjuntivo con raíz irregular del pretérito.",
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "passaporte"
+       ]
+      },
+      {
+       "id": "b1t2-2-ord-quando-chegar",
+       "type": "order",
+       "tag": "b1.subj.futuro",
+       "prompt": "Avise no grupo após a aterrissagem.",
+       "prompt_es": "Avisá en el grupo después del aterrizaje.",
+       "chunks": [
+        "eu aviso",
+        "chegar,",
+        "quando",
+        "o voo"
+       ],
+       "answers": [
+        [
+         "quando",
+         "o voo",
+         "chegar,",
+         "eu aviso"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t2-2-se-fazer-subj-pres",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "prompt": "Mensagem do Tom no grupo. Há um erro.",
+       "prompt_es": "Mensaje del Tom en el grupo. Hay un error.",
+       "tokens": [
+        "Quando",
+        "ela",
+        "faça",
+        "a",
+        "reserva,",
+        "manda",
+        "o",
+        "código."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "fizer"
+       ],
+       "rule": "Después de *quando* con valor futuro se usa futuro do subjuntivo con raíz irregular, no presente de subjuntivo.",
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "reserva"
+       ]
+      },
+      {
+       "id": "b1t2-2-ord-se-tiver",
+       "type": "order",
+       "tag": "b1.subj.futuro",
+       "prompt": "Peça um telefonema caso surja um imprevisto.",
+       "prompt_es": "Pedí un llamado en caso de imprevisto.",
+       "chunks": [
+        "você tiver",
+        "algum problema,",
+        "se",
+        "ligue para a Ana"
+       ],
+       "answers": [
+        [
+         "se",
+         "você tiver",
+         "algum problema,",
+         "ligue para a Ana"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "problema"
+       ]
+      },
+      {
+       "id": "b1t2-2-ch-ver-vs-vir",
+       "type": "choice",
+       "tag": "b1.subj.futuro",
+       "prompt": "A Ana pede ao Leo para deixar um recado caso encontre o colega no saguão. Qual frase está correta?",
+       "prompt_es": "La Ana le pide al Leo que deje un recado si encuentra al colega en el lobby. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Se você vir o Rafa na recepção, entregue este envelope.",
+         "correct": true
+        },
+        {
+         "text": "Se você vier o Rafa na recepção, entregue este envelope.",
+         "rule": "Esa forma pertenece al verbo de movimiento ('venir'), no al verbo 'ver'."
+        },
+        {
+         "text": "Se você ver o Rafa na recepção, entregue este envelope.",
+         "rule": "El verbo *ver* es irregular en futuro do subjuntivo porque parte de su pretérito perfecto."
+        },
+        {
+         "text": "Se você veja o Rafa na recepção, entregue este envelope.",
+         "rule": "Después de *se* con valor futuro se usa futuro do subjuntivo, no presente."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "vir",
+        "ver"
+       ]
+      },
+      {
+       "id": "b1t2-2-ord-assim-que-pudermos",
+       "type": "order",
+       "tag": "b1.subj.futuro",
+       "prompt": "Prometa fechar a hospedagem logo que haja disponibilidade.",
+       "prompt_es": "Prometé cerrar el alojamiento apenas haya disponibilidad.",
+       "chunks": [
+        "confirmamos o hotel",
+        "pudermos,",
+        "assim que",
+        "nós"
+       ],
+       "answers": [
+        [
+         "assim que",
+         "nós",
+         "pudermos,",
+         "confirmamos o hotel"
+        ]
+       ],
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t2-2-se-dizer",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "prompt": "Recado da Ana para o passeio. Há um erro.",
+       "prompt_es": "Nota de la Ana para el paseo. Hay un error.",
+       "tokens": [
+        "Assim",
+        "que",
+        "o",
+        "guia",
+        "diga",
+        "o",
+        "horário,",
+        "saímos."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "disser"
+       ],
+       "rule": "Con *assim que* referido al futuro, usá futuro do subjuntivo con la raíz irregular del pretérito perfecto.",
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "horário"
+       ]
+      },
+      {
+       "id": "b1t2-2-ord-se-der",
+       "type": "order",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "prompt": "Proponha um passeio ao mar caso haja folga na agenda.",
+       "prompt_es": "Proponé un paseo al mar si queda un hueco en la agenda.",
+       "chunks": [
+        "vamos à praia",
+        "se",
+        "der tempo,",
+        "nós"
+       ],
+       "answers": [
+        [
+         "se",
+         "der tempo,",
+         "nós",
+         "vamos à praia"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t2-2-se-trazer",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "prompt": "Aviso do Rafa no estacionamento. Há um erro.",
+       "prompt_es": "Aviso del Rafa en el estacionamiento. Hay un error.",
+       "tokens": [
+        "Quando",
+        "eles",
+        "trazerem",
+        "as",
+        "malas,",
+        "chamamos",
+        "o",
+        "carro."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "trouxerem"
+       ],
+       "rule": "El verbo *trazer* es irregular en pretérito perfecto, por eso su futuro do subjuntivo cambia la raíz.",
+       "dims": {
+        "person": "eles",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "mala"
+       ]
+      },
+      {
+       "id": "b1t2-2-ord-enquanto-estiver",
+       "type": "order",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "prompt": "Sugira guardar as compras no frio durante a ausência do colega.",
+       "prompt_es": "Sugerí guardar las compras en frío durante la ausencia del colega.",
+       "chunks": [
+        "fora,",
+        "deixe tudo",
+        "enquanto você estiver",
+        "na geladeira"
+       ],
+       "answers": [
+        [
+         "enquanto você estiver",
+         "fora,",
+         "deixe tudo",
+         "na geladeira"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "geladeira"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "E-mail da coordenação",
+      "context": "Quarta · 09:30 · a Ana manda o roteiro final com planos B por e-mail",
+      "context_es": "Miércoles · 09:30 · la Ana manda el itinerario final con planes B por correo"
+     },
+     "exercises": [
+      {
+       "id": "b1t2-3-read-roteiro",
+       "type": "reading",
+       "title": "Roteiro e planos B no Rio",
+       "text": "Oi, pessoal!\nFalta pouco para a nossa viagem ao Rio, então organizei os prazos e os planos B.\nAssim que vocês chegarem ao hotel na quinta, deixem as malas na recepção e avisem no grupo. Quando o Rafa vier do escritório à tarde, vamos todos caminhar pela orla.\nSe chover na sexta de manhã, trocamos a praia pelo museu do centro. Se alguém quiser visitar o Jardim Botânico no sábado, precisa confirmar até amanhã à noite.\nLogo que tivermos a lista fechada, eu compro todos os ingressos juntos. Se você vir o guia na entrada do prédio antes das nove, peça para ele esperar o Martín.\nEnquanto estivermos no Rio, qualquer mudança entra direto no grupo.\nAbraço, Ana\n",
+       "questions": [
+        {
+         "tag": "b1.subj.futuro",
+         "prompt": "O que o grupo deve fazer assim que chegar ao hotel na quinta?",
+         "options": [
+          {
+           "text": "Deixar as malas na recepção e avisar no grupo.",
+           "correct": true
+          },
+          {
+           "text": "Ir direto ao escritório do Rafa.",
+           "rule": "El Rafa es quien viene del escritório por la tarde.",
+           "content": true
+          },
+          {
+           "text": "Comprar os ingressos do museu na hora.",
+           "rule": "La Ana compra las entradas cuando tengan la lista cerrada.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eles",
+          "reg": "reg"
+         }
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "prompt": "Qual é o plano B caso chova na sexta de manhã?",
+         "options": [
+          {
+           "text": "Trocar a praia pelo museu do centro.",
+           "correct": true
+          },
+          {
+           "text": "Ir ao Jardim Botânico com o guia.",
+           "rule": "El Jardim Botânico es una opción para el sábado.",
+           "content": true
+          },
+          {
+           "text": "Cancelar a viagem e voltar cedo.",
+           "rule": "El correo solo propone cambiar la actividad de la mañana.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "reg"
+         }
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "prompt": "Na frase «Quando o Rafa vier do escritório», qual é o infinitivo do verbo destacado?",
+         "options": [
+          {
+           "text": "É o verbo *vir* (de *vieram* no pretérito).",
+           "correct": true
+          },
+          {
+           "text": "É o verbo *ver* (de *viram* no pretérito).",
+           "rule": "El verbo *ver* parte de *viram*, que da una forma sin la letra *e*.",
+           "content": true
+          },
+          {
+           "text": "É o verbo *ir* (de *foram* no pretérito).",
+           "rule": "El futuro do subjuntivo de *ir* es *for*.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         }
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "prompt": "Quando a Ana vai comprar os ingressos?",
+         "options": [
+          {
+           "text": "Logo que o grupo tiver a lista fechada.",
+           "correct": true
+          },
+          {
+           "text": "Assim que o Martín chegar à entrada.",
+           "rule": "Al guía solo le piden que espere al Martín.",
+           "content": true
+          },
+          {
+           "text": "Somente no sábado à noite.",
+           "rule": "El límite para confirmar el sábado es mañana por la noche.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "nos",
+          "reg": "irreg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "mala",
+        "noite",
+        "viagem",
+        "praia",
+        "jardim",
+        "lista",
+        "chegar",
+        "comprar",
+        "ir",
+        "vir",
+        "visitar",
+        "caminhar",
+        "esperar",
+        "chover",
+        "ver",
+        "centro",
+        "ingresso",
+        "hora",
+        "plano",
+        "manhã",
+        "tarde",
+        "escritório",
+        "prazo",
+        "museu",
+        "avisar",
+        "mudança"
+       ]
+      },
+      {
+       "id": "b1t2-3-tr-quando-chegar",
+       "type": "translate",
+       "tag": "b1.subj.futuro",
+       "from": "es",
+       "source": "Cuando llegues al hotel, avisá en el grupo.",
+       "answers": [
+        "Quando você chegar ao hotel, avise no grupo.",
+        "Quando chegar ao hotel, avise no grupo."
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "reg"
+       },
+       "errors": [
+        {
+         "answer": "Quando você chegue ao hotel, avise no grupo.",
+         "rule": "Con *quando* referido al futuro, el portugués usa futuro do subjuntivo y no presente de subjuntivo."
+        },
+        {
+         "answer": "Quando você chega ao hotel, avise no grupo.",
+         "rule": "Para una acción futura puntual después de *quando*, hace falta futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t2-3-se-poder-presente",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "prompt": "Mensagem da Lea para o Tom. Há um erro.",
+       "prompt_es": "Mensaje de la Lea para el Tom. Hay un error.",
+       "tokens": [
+        "Se",
+        "você",
+        "pode",
+        "amanhã,",
+        "revisamos",
+        "os",
+        "prazos",
+        "cedo."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "puder"
+       ],
+       "rule": "Después de *se* con valor futuro va el futuro do subjuntivo con raíz irregular, no el presente.",
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "prazo"
+       ]
+      },
+      {
+       "id": "b1t2-3-tr-se-ir",
+       "type": "translate",
+       "tag": "b1.subj.futuro",
+       "from": "es",
+       "source": "Si vas al centro hoy, comprá agua.",
+       "answers": [
+        "Se você for ao centro hoje, compre água.",
+        "Se for ao centro hoje, compre água."
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Se você vai ao centro hoje, compre água.",
+         "rule": "En portugués *se* condicional exige futuro do subjuntivo con raíz irregular del pretérito."
+        },
+        {
+         "answer": "Se você vá ao centro hoje, compre água.",
+         "rule": "Esa es la forma del presente de subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "água",
+        "centro"
+       ]
+      },
+      {
+       "id": "b1t2-3-se-querer-presente",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "prompt": "Aviso do Rafa no grupo da equipe. Há um erro.",
+       "prompt_es": "Aviso del Rafa en el grupo del equipo. Hay un error.",
+       "tokens": [
+        "Se",
+        "eles",
+        "querem",
+        "mudar",
+        "o",
+        "horário,",
+        "precisam",
+        "avisar",
+        "hoje."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "quiserem"
+       ],
+       "rule": "Con *se* condicional referido al futuro se usa futuro do subjuntivo concordado en plural, con raíz irregular del pretérito.",
+       "dims": {
+        "person": "eles",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "horário",
+        "avisar"
+       ]
+      },
+      {
+       "id": "b1t2-3-tr-assim-que-tiver",
+       "type": "translate",
+       "tag": "b1.subj.futuro",
+       "from": "es",
+       "source": "Apenas tenga el código, envío la foto.",
+       "answers": [
+        "Assim que eu tiver o código, envio a foto.",
+        "Assim que tiver o código, envio a foto."
+       ],
+       "dims": {
+        "person": "eu",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Assim que eu tenha o código, envio a foto.",
+         "rule": "Después de *assim que* con valor futuro va el futuro do subjuntivo con raíz irregular del pretérito."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "foto"
+       ]
+      },
+      {
+       "id": "b1t2-3-se-por",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "prompt": "Fala do Leo na saída da pousada. Há um erro.",
+       "prompt_es": "Comentario del Leo a la salida de la pousada. Hay un error.",
+       "tokens": [
+        "Quando",
+        "você",
+        "pôr",
+        "as",
+        "malas",
+        "no",
+        "carro,",
+        "partimos."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "puser"
+       ],
+       "rule": "El verbo *pôr* es irregular en pretérito perfecto, por eso su futuro do subjuntivo cambia la raíz.",
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "mala",
+        "pôr"
+       ]
+      },
+      {
+       "id": "b1t2-3-tr-se-fizer",
+       "type": "translate",
+       "tag": "b1.subj.futuro",
+       "from": "es",
+       "source": "Si hacemos la reserva hoy, ahorramos dinero.",
+       "answers": [
+        "Se fizermos a reserva hoje, economizamos dinheiro.",
+        "Se nós fizermos a reserva hoje, economizamos dinheiro."
+       ],
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Se fazemos a reserva hoje, economizamos dinheiro.",
+         "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo concordado con *nós*, con raíz irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "reserva",
+        "dinheiro"
+       ]
+      },
+      {
+       "id": "b1t2-3-se-ver-vir",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "prompt": "Comentário da Ana sobre o Tom. Há um erro.",
+       "prompt_es": "Comentario de la Ana sobre el Tom. Hay un error.",
+       "tokens": [
+        "Quando",
+        "o",
+        "Tom",
+        "ver",
+        "a",
+        "mensagem,",
+        "ele",
+        "responde."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "vir"
+       ],
+       "rule": "El verbo *ver* es irregular en futuro do subjuntivo porque parte de la raíz de su pretérito perfecto.",
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "mensagem",
+        "vir",
+        "ver"
+       ]
+      },
+      {
+       "id": "b1t2-3-tr-logo-que-souber",
+       "type": "translate",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "from": "es",
+       "source": "En cuanto sepamos la hora, llamamos al guía.",
+       "answers": [
+        "Logo que soubermos a hora, ligamos para o guia.",
+        "Logo que nós soubermos a hora, ligamos para o guia.",
+        "Assim que soubermos a hora, ligamos para o guia.",
+        "Assim que nós soubermos a hora, ligamos para o guia."
+       ],
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Logo que saibamos a hora, ligamos para o guia.",
+         "rule": "Con *logo que* y valor futuro va el futuro do subjuntivo concordado con *nós*, con raíz irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "hora"
+       ]
+      },
+      {
+       "id": "b1t2-3-se-estar-subj-pres",
+       "type": "spot-error",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "prompt": "Plano do Martín para o fim de semana. Há um erro.",
+       "prompt_es": "Plan del Martín para el fin de semana. Hay un error.",
+       "tokens": [
+        "Enquanto",
+        "nós",
+        "estejamos",
+        "no",
+        "Rio,",
+        "visitaremos",
+        "o",
+        "museu."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "estivermos"
+       ],
+       "rule": "Después de *enquanto* referido al futuro se usa futuro do subjuntivo concordado con *nós*, con raíz irregular.",
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t2-3-tr-se-der",
+       "type": "translate",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "from": "es",
+       "source": "Si alcanza el tiempo, pasamos por la librería.",
+       "answers": [
+        "Se der tempo, passamos na livraria.",
+        "Se der tempo, passamos pela livraria."
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Se dá tempo, passamos na livraria.",
+         "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo, con raíz irregular del pretérito."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Ajustando prazos no chat",
+      "context": "Quinta · 16:00 · você coordena entregas e imprevistos com a equipe pelo chat",
+      "context_es": "Jueves · 16:00 · coordinás entregas e imprevistos con el equipo por el chat"
+     },
+     "field": "trabalho",
+     "exercises": [
+      {
+       "id": "b1t2-4-sit-prazo",
+       "type": "situation",
+       "scene": {
+        "title": "Orçamento do cliente",
+        "context": "16:05 · o cliente pediu atualização do orçamento",
+        "context_es": "16:05 · el cliente pidió actualización del presupuesto"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O cliente pediu o orçamento atualizado até amanhã. Conseguimos?"
+        },
+        {
+         "who": "me",
+         "text": "Se a Lea ___ (fazer) a revisão hoje à noite, amanhã cedo eu envio. E assim que nós ___ (ter) a resposta dele, fechamos o cronograma."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "fizer"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "faz",
+           "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo con raíz irregular."
+          },
+          {
+           "answer": "faça",
+           "rule": "Esa es la forma del presente de subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "tivermos"
+         ],
+         "dims": {
+          "person": "nos",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "temos",
+           "rule": "Después de *assim que* con valor futuro va el futuro do subjuntivo concordado con *nós*."
+          },
+          {
+           "answer": "tenhamos",
+           "rule": "Esa es la forma del presente de subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ter",
+        "fazer"
+       ]
+      },
+      {
+       "id": "b1t2-4-tf-quando-ter",
+       "type": "transform",
+       "tag": "b1.subj.futuro",
+       "source": "Sempre que eu tenho tempo, reviso o orçamento.",
+       "instruction": "Reescreva a frase no futuro do subjuntivo começando com *Quando eu*.",
+       "answers": [
+        "Quando eu tiver tempo, reviso o orçamento."
+       ],
+       "dims": {
+        "person": "eu",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t2-4-sit-viagem",
+       "type": "situation",
+       "scene": {
+        "title": "Plano B no aeroporto",
+        "context": "16:15 · possível atraso no aeroporto",
+        "context_es": "16:15 · posible demora en el aeropuerto"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O voo do Martín pode atrasar por causa da chuva. Qual é o plano B?"
+        },
+        {
+         "who": "me",
+         "text": "Se o tempo ___ (estar) ruim, o Rafa busca ele mais tarde. Quando ele ___ (vir) para o hotel, deixamos a chave na recepção."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "estiver"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "está",
+           "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo con raíz irregular del pretérito."
+          },
+          {
+           "answer": "esteja",
+           "rule": "Esa es la forma del presente de subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "vier"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "vir",
+           "rule": "Esa forma pertenece al verbo 'ver'; el verbo de movimiento usa su propia raíz irregular del pretérito."
+          },
+          {
+           "answer": "venha",
+           "rule": "Después de *quando* con valor futuro va el futuro do subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chave",
+        "recepção",
+        "estar",
+        "vir",
+        "tempo",
+        "plano",
+        "chuva",
+        "tarde"
+       ]
+      },
+      {
+       "id": "b1t2-4-gap-dizer",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (dizer).",
+       "context_es": "Completá en futuro do subjuntivo (dizer).",
+       "text": "Assim que o diretor ___ a data exata, reservamos a sala.",
+       "answers": [
+        "disser"
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "diga",
+         "rule": "Con *assim que* y valor futuro se usa futuro do subjuntivo, no presente de subjuntivo."
+        },
+        {
+         "answer": "dizer",
+         "rule": "Este verbo es irregular en pretérito, así que cambia su raíz."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "data",
+        "dizer"
+       ]
+      },
+      {
+       "id": "b1t2-4-sit-reuniao",
+       "type": "situation",
+       "scene": {
+        "title": "Revisão de slides",
+        "context": "16:25 · ajustes na apresentação",
+        "context_es": "16:25 · ajustes en la presentación"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "E se o cliente pedir mais alterações na apresentação?"
+        },
+        {
+         "who": "me",
+         "text": "Se ele ___ (querer) mudar os slides, adaptamos no sábado. Mas, se nós ___ (poder) aprovar tudo hoje, ficamos livres."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "quiser"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "quer",
+           "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo con raíz irregular del pretérito."
+          },
+          {
+           "answer": "queira",
+           "rule": "Esa forma es del presente de subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "pudermos"
+         ],
+         "dims": {
+          "person": "nos",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "podemos",
+           "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo concordado con *nós*."
+          },
+          {
+           "answer": "possamos",
+           "rule": "Esa es la forma del presente de subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "poder",
+        "querer",
+        "pedir"
+       ]
+      },
+      {
+       "id": "b1t2-4-tf-assim-que-saber",
+       "type": "transform",
+       "tag": "b1.subj.futuro",
+       "source": "Eles sabem o preço e confirmam a reserva.",
+       "instruction": "Reescreva usando *Assim que eles* + futuro do subjuntivo.",
+       "answers": [
+        "Assim que eles souberem o preço, confirmam a reserva."
+       ],
+       "dims": {
+        "person": "eles",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "reserva",
+        "preço"
+       ]
+      },
+      {
+       "id": "b1t2-4-gap-trazer",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (trazer).",
+       "context_es": "Completá en futuro do subjuntivo (trazer).",
+       "text": "Quando você ___ os documentos impressos, assinamos o contrato.",
+       "answers": [
+        "trouxer"
+       ],
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "traga",
+         "rule": "Después de *quando* con valor futuro va el futuro do subjuntivo, no el presente de subjuntivo."
+        },
+        {
+         "answer": "trazer",
+         "rule": "Este verbo es irregular: parte de la 3ª persona plural del pretérito."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento",
+        "trazer"
+       ]
+      },
+      {
+       "id": "b1t2-4-sit-entrega",
+       "type": "situation",
+       "scene": {
+        "title": "Antes do embarque",
+        "context": "16:40 · encontro rápido antes do embarque",
+        "context_es": "16:40 · encuentro rápido antes del embarque"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você acha que conseguimos encontrar a Ana antes do embarque?"
+        },
+        {
+         "who": "me",
+         "text": "Se a gente ___ (ver) a Ana no saguão, entregamos a pasta lá. E, se ___ (dar) tempo, tomamos um café rápido."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "vir"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "ver",
+           "rule": "Este verbo es irregular en futuro do subjuntivo y toma la raíz de su pretérito perfecto."
+          },
+          {
+           "answer": "vier",
+           "rule": "Esa forma pertenece al verbo de movimiento ('venir'), no al verbo 'ver'."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "der"
+         ],
+         "dims": {
+          "person": "ele",
+          "reg": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "dá",
+           "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo con raíz irregular del pretérito."
+          },
+          {
+           "answer": "dê",
+           "rule": "Esa forma es del presente de subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "vir",
+        "dar",
+        "ver",
+        "tempo",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "b1t2-4-gap-por",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "context": "Complete no futuro do subjuntivo (pôr).",
+       "context_es": "Completá en futuro do subjuntivo (pôr).",
+       "text": "Logo que eles ___ os arquivos na pasta, começamos a revisão.",
+       "answers": [
+        "puserem"
+       ],
+       "dims": {
+        "person": "eles",
+        "reg": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "porem",
+         "rule": "El verbo *pôr* es irregular en pretérito perfecto, así que su raíz cambia."
+        },
+        {
+         "answer": "ponham",
+         "rule": "Esa forma es del presente de subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pôr"
+       ]
+      },
+      {
+       "id": "b1t2-4-dict-plano",
+       "type": "dictation",
+       "tag": "b1.subj.futuro",
+       "text": "Quando você chegar ao Rio e tiver o endereço, mande uma mensagem no grupo.",
+       "dims": {
+        "person": "ele",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "mensagem",
+        "chegar",
+        "endereço"
+       ]
+      },
+      {
+       "id": "b1t2-4-tf-se-ir",
+       "type": "transform",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "source": "Nós vamos ao centro e compramos os ingressos.",
+       "instruction": "Reescreva usando *Se nós* + futuro do subjuntivo.",
+       "answers": [
+        "Se nós formos ao centro, compramos os ingressos."
+       ],
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "centro",
+        "ingresso"
+       ]
+      },
+      {
+       "id": "b1t2-4-gap-chegar-eles",
+       "type": "gap",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "context": "Complete no futuro do subjuntivo (chegar).",
+       "context_es": "Completá en futuro do subjuntivo (chegar).",
+       "text": "Sempre que os clientes ___ cedo, servimos café na sala.",
+       "answers": [
+        "chegarem"
+       ],
+       "dims": {
+        "person": "eles",
+        "reg": "reg"
+       },
+       "errors": [
+        {
+         "answer": "cheguem",
+         "rule": "Con *sempre que* referido al futuro se usa futuro do subjuntivo, no presente de subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "café",
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t2-4-dict-contingencia",
+       "type": "dictation",
+       "tag": "b1.subj.futuro",
+       "reserve": true,
+       "text": "Se chover amanhã e não pudermos ir à praia, faremos o passeio no museu.",
+       "dims": {
+        "person": "nos",
+        "reg": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "ir",
+        "chover",
+        "passeio",
+        "museu"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Plano completo da viagem",
+      "context": "Sexta · 11:00 · você escreve mensagens de coordenação com prazos e planos alternativos",
+      "context_es": "Viernes · 11:00 · escribís mensajes de coordinación con plazos y planes alternativos"
+     },
+     "exercises": [
+      {
+       "id": "b1t2-5-wg-contingencia",
+       "type": "writing-guided",
+       "topic": "b1.t2",
+       "prompt": "Escreva uma mensagem no grupo da viagem explicando os planos para o fim de semana no Rio e os planos B caso o tempo mude ou algum voo atrase.",
+       "prompt_es": "Escribí un mensaje en el grupo del viaje explicando los planes para el fin de semana en Río y los planes B en caso de que cambie el clima o se atrase algún vuelo.",
+       "constraints": [
+        "Usá al menos tres disparadores distintos (*quando*, *se*, *assim que*, *logo que*, *enquanto*).",
+        "Incluí al menos tres verbos irregulares en futuro do subjuntivo (por ejemplo: *for*, *tiver*, *fizer*, *estiver*, *puder*, *quiser*, *vier*).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Recordá la regla del pretérito sin *-am*: *foram → for*, *tiveram → tiver*, *puderam → puder*.",
+        "Cuidado con *vir* (*vier*) vs. *ver* (*vir*)."
+       ],
+       "checklist": [
+        "No usaste presente de indicativo ni presente de subjuntivo después de *se* o *quando* con valor futuro.",
+        "Conjugaste bien *nós* (*-mos*) y *eles/vocês* (*-em*) si los usaste.",
+        "Los planes alternativos quedaron claros y naturales."
+       ],
+       "model": "Oi, pessoal! Assim que vocês chegarem ao Rio, avisem no grupo para eu pedir o transporte. Se o tempo estiver bom amanhã, vamos à praia cedo. Mas, se chover de manhã, trocamos o passeio por um museu no centro. Quando o Rafa vier do escritório, jantamos todos juntos perto da pousada. Se alguém quiser mudar algum horário, fale hoje ainda!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t2-5-wg-prazo",
+       "type": "writing-guided",
+       "topic": "b1.t2",
+       "prompt": "Mande um e-mail curto para a Ana coordenando a entrega de um projeto antes da viagem, definindo prazos e responsabilidades.",
+       "prompt_es": "Mandá un correo corto a la Ana coordinando la entrega de un proyecto antes del viaje, definiendo plazos y responsabilidades.",
+       "constraints": [
+        "Usá al menos una forma con *nós* (*-mos*) y una con *eles* o *vocês* (*-em*).",
+        "Incluí al menos dos verbos entre *fazer*, *saber*, *dizer*, *trazer*, *pôr*, *dar*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Podés combinar *assim que*, *logo que* y *se* para encadenar los pasos de entrega."
+       ],
+       "checklist": [
+        "Incluiste al menos una forma en *-mos* y una en *-em*.",
+        "Todos los irregulares siguen la raíz de la 3ª persona plural del pretérito.",
+        "El tono es claro y profesional."
+       ],
+       "model": "Oi, Ana! Assim que eu fizer a revisão final do orçamento, subo o arquivo na pasta compartilhada. Logo que o cliente disser se aprova a proposta, nós fechamos o cronograma. Se eles trouxerem novas dúvidas na reunião, respondemos ainda hoje. Quando nós terminarmos essa etapa, podemos viajar tranquilos. Se der tempo, eu te ligo no fim da tarde.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t2-5-wf-roteiro",
+       "type": "writing-free",
+       "topic": "b1.t2",
+       "prompt": "Imagine que você está organizando um evento ou uma viagem importante com amigos e colegas. Escreva um recado completo combinando horários, tarefas, imprevistos e planos alternativos.",
+       "prompt_es": "Imaginá que estás organizando un evento o un viaje importante con amigos o colegas. Escribí un mensaje completo coordinando horarios, tareas, imprevistos y planes alternativos.",
+       "tips": [
+        "Variá los conectores: *quando*, *se*, *assim que*, *logo que*, *enquanto*, *sempre que*.",
+        "Mezclá verbos regulares e irregulares en distintas personas (*eu*, *você*, *nós*, *eles*)."
+       ],
+       "checklist": [
+        "Usaste el futuro do subjuntivo en todas las cláusulas futuras con *quando*, *se*, *assim que*, *logo que* o *enquanto*.",
+        "Revisaste las formas irregulares (*for*, *tiver*, *fizer*, *estiver*, *puder*, *quiser*, *vier*, *vir*, *souber*, *disser*, *trouxer*, *puser*, *der*).",
+        "El mensaje fluye en portugués brasileño natural."
+       ],
+       "model": "Oi, equipe! Organizei o plano do nosso encontro no Rio para evitar correria. Quando vocês chegarem ao hotel, deixem as malas na recepção e mandem uma mensagem. Assim que nós tivermos a confirmação da sala, começamos a montagem. Se o Leo puder trazer o adaptador extra, ajuda muito. Se você vir a Lea no café da manhã, avise que a reunião começa às nove. Enquanto estivermos trabalhando no projeto, mantemos tudo atualizado no chat, e, se sobrar tempo no sábado, vamos comemorar na praia!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

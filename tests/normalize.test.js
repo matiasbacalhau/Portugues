@@ -81,3 +81,20 @@ test('wrongWords: con tildes descompuestas no subraya de más y los offsets caen
 
 test('closestAnswer: la respuesta aceptada más parecida', () =>
   assert.equal(closestAnswer('A senhora estão no quarto 3.', ['No quarto 3 está a senhora.', 'A senhora está no quarto 3.'], lax), 'A senhora está no quarto 3.'));
+
+test('contrastivos nuevos y repetidos en oración no pasan sin tilde', () => {
+  assert.equal(matchAnswer('pais', ['país'], lax).ok, false);
+  assert.equal(matchAnswer('chegara', ['chegará'], lax).ok, false);
+  assert.equal(matchAnswer('mantem', ['mantém'], lax).ok, false);
+  assert.equal(matchAnswer('mantém', ['mantêm'], lax).ok, false);
+  assert.equal(matchAnswer('duvida', ['dúvida'], lax).ok, false);
+  assert.equal(matchAnswer('saiamos', ['saíamos'], lax).ok, false);
+  assert.equal(matchAnswer('Ela está aqui e você esta lá', ['Ela está aqui e você está lá'], lax).ok, false);
+});
+
+test('notice detecta segundo acento faltante y matchAnswer rechaza ç antes de e/i', () => {
+  assert.equal(matchAnswer('São Paulo, nao Rio', ['São Paulo, não Rio'], lax).notice, 'ojo: ã');
+  assert.equal(matchAnswer('voçê', ['você'], lax).ok, false);
+  assert.equal(matchAnswer('reçepção', ['recepção'], lax).ok, false);
+  assert.deepEqual(wrongWords('one two', [], lax), []);
+});

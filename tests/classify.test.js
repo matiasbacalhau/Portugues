@@ -39,6 +39,42 @@ test('tipos: ortografía, tilde que cambia la palabra, contenido, gramática del
   assert.equal(type('Nós está na cozinha.', ['Nós estamos na cozinha.'], 'a1.estar.presente'), 'grammar-tag');
   assert.equal(type('Nós estamos no cozinha.', ['Nós estamos na cozinha.'], 'a1.estar.presente'), 'grammar-other');
   assert.equal(type('Eu moro no Rio.', ['Eu sou de Portugal e tenho dois cachorros.'], 'a1.ser.presente'), 'unknown'); // muy distinta
+  // Palabras de pregunta y negación al inicio de oración no son nombres propios: cuentan como error de a1.interrog.
+  assert.equal(type('Quando você mora?', ['Onde você mora?'], 'a1.interrog'), 'grammar-tag');
+  assert.equal(type('Eu tenho tempo.', ['Eu não tenho tempo.'], 'a1.interrog'), 'grammar-tag');
+  // Posesivos y demostrativos (incluidas contracciones) cuentan como error de su tema.
+  assert.equal(type('Minha quarto é grande.', ['Meu quarto é grande.'], 'a1.possessivos'), 'grammar-tag');
+  assert.equal(type('A mala dele está aqui.', ['A mala dela está aqui.'], 'a1.possessivos'), 'grammar-tag');
+  assert.equal(type('Eu gosto dessa bar.', ['Eu gosto desse bar.'], 'a1.demonstrativos'), 'grammar-tag');
+  assert.equal(type('Aquele loja abre cedo.', ['Aquela loja abre cedo.'], 'a1.demonstrativos'), 'grammar-tag');
+  // Ir + infinitivo y estar + gerúndio: conjugación del auxiliar o forma verbal (infinitivo / gerundio) cuenta como error del tema.
+  assert.equal(type('Nós vai estudar amanhã.', ['Nós vamos estudar amanhã.'], 'a1.ir.infinitivo'), 'grammar-tag');
+  assert.equal(type('Eu vou estudo amanhã.', ['Eu vou estudar amanhã.'], 'a1.ir.infinitivo'), 'grammar-tag');
+  assert.equal(type('Nós está comendo agora.', ['Nós estamos comendo agora.'], 'a1.estar.gerundio'), 'grammar-tag');
+  assert.equal(type('Ela está comer agora.', ['Ela está comendo agora.'], 'a1.estar.gerundio'), 'grammar-tag');
+  assert.equal(type('Ela está comendo no cozinha.', ['Ela está comendo na cozinha.'], 'a1.estar.gerundio'), 'grammar-other');
+  // Preposiciones, pretérito perfecto regular y gostar/precisar de.
+  assert.equal(type('A aula começa em oito horas.', ['A aula começa às oito horas.'], 'a1.preposicoes'), 'grammar-tag');
+  assert.equal(type('Ontem eu falou com a Ana.', ['Ontem eu falei com a Ana.'], 'a1.perfeito.regular'), 'grammar-tag');
+  assert.equal(type('Eu gosto em música brasileira.', ['Eu gosto de música brasileira.'], 'a1.gostar.de'), 'grammar-tag');
+  // A2: por/para, pronombres objeto/reflexivos y comparativos.
+  assert.equal(type('Esse presente é por a Ana.', ['Esse presente é para a Ana.'], 'a2.por.para'), 'grammar-tag');
+  assert.equal(type('Eu se levanto às sete.', ['Eu me levanto às sete.'], 'a2.reflexivos'), 'grammar-tag');
+  assert.equal(type('A Ana me ajudou muito.', ['A Ana nos ajudou muito.'], 'a2.pron.objeto'), 'grammar-tag');
+  assert.equal(type('Este café é pior do que o outro.', ['Este café é melhor do que o outro.'], 'a2.comparativos'), 'grammar-tag');
+  // Topónimos brasileños con artículo obligatorio no generan variantes sin artículo.
+  assert.deepEqual(nameArticleVariants(['A Bahia é linda.'], lexicon), []);
+  // B1: conectores del texto.
+  assert.equal(type('O ônibus atrasou; porém, chegamos tarde.', ['O ônibus atrasou; portanto, chegamos tarde.'], 'b1.conectores'), 'grammar-tag');
+  // Formas irregulares reales y múltiples familias ('nos' = obj y det; 'para' = prep y verb).
+  assert.equal(type('Ontem eu faz um bolo.', ['Ontem eu fiz um bolo.'], 'a2.perfeito.irregular'), 'grammar-tag');
+  assert.equal(type('Eu te ajudei ontem.', ['Eu nos ajudei ontem.'], 'a2.pron.objeto'), 'grammar-tag');
+  assert.equal(type('Para mim, isto é bom.', ['Por mim, isto é bom.'], 'a2.por.para'), 'grammar-tag');
+  assert.equal(type('Moro nos bairro.', ['Moro no bairro.'], 'a1.contr.em'), 'grammar-tag');
+  assert.equal(type('fazei tudo.', ['fiz tudo.'], 'a1.contr.de'), 'content');
+  assert.equal(type('Nós fiz tudo errado.', ['Nós fizemos tudo errado.'], 'a2.perfeito.irregular'), 'grammar-tag');
+  assert.equal(type('O relatório foram entregue ontem.', ['O relatório foi entregue ontem.'], 'b1.passiva'), 'grammar-tag');
+  assert.equal(type('Ela não lembra o nome.', ['Ela não se lembra do nome.'], 'a2.reflexivos'), 'grammar-tag');
 });
 
 test('devolución por tipo: nunca la regla del tema si el error no es del tema', () => {

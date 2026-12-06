@@ -161,3 +161,21 @@ test('lemmasIn detecta lemas compuestos y con guion (café da manhã, wi-fi)', (
   assert.ok(lemmasIn('O café da manhã é às oito.', lexicon).includes('café da manhã'));
   assert.ok(lemmasIn('Qual é a senha do wi-fi?', lexicon).includes('wi-fi'));
 });
+
+test('check dictation: tolera ausencia de lemmas, preserva ex.tag y evalúa lemas compuestos', async () => {
+  const hand = {id: 'u4t1-4-dict-passeio', type: 'dictation', tag: 'a1.ir.infinitivo', text: 'Amanhã nós vamos visitar a ilha de barco.'};
+  const [okHand] = await checkExercise(hand, 'Amanhã nós vamos visitar a ilha de barco.', ctx);
+  assert.equal(okHand.ok, true);
+  assert.equal(okHand.tag, 'a1.ir.infinitivo');
+  assert.deepEqual(okHand.lemmaOk, {});
+  const [badHand] = await checkExercise(hand, 'Amanhã nós vamos visitar.', ctx);
+  assert.equal(badHand.ok, false);
+  assert.equal(badHand.tag, 'a1.ir.infinitivo');
+
+  const comp = {id: 'dict:comp', type: 'dictation', text: 'O café da manhã tem wi-fi.', lemmas: ['café da manhã', 'wi-fi'], review: true};
+  const [badComp] = await checkExercise(comp, 'O café da manha têm wi-fi.', ctx);
+  assert.equal(badComp.ok, false);
+  assert.deepEqual(badComp.lemmaOk, {'café da manhã': true, 'wi-fi': true});
+  const [missComp] = await checkExercise(comp, 'O café de manhã tem wi-fi.', ctx);
+  assert.deepEqual(missComp.lemmaOk, {'café da manhã': false, 'wi-fi': true});
+});

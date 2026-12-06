@@ -1,0 +1,769 @@
+# B1 · Unidade 3 · Tema 5: Particípio e voz passiva.
+# Escena: noticias locales, exposiciones de museos y reformas urbanas en Río de Janeiro (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.kind: regular | irregular | passiva_ser | estado_estar | sintetica_se; dims.tense: presente | passado | futuro | partic.
+# Trampas para hispanohablantes:
+# - Participios irregulares falsos amigos: *feito* (no *hecho*), *dito* (no *dicho*), *posto* (no *puesto*), *aberto*, *coberto*, *escrito*, *visto*, *vindo*.
+# - Concordancia obligatoria de género y número en la voz pasiva (*As casas foram reformadas*, *A porta está aberta*).
+# - Contracción del agente de la pasiva: *por + o = pelo*, *por + a = pela*, *por + os = pelos*, *por + as = pelas*.
+# - Pasiva sintética con *se*: concordancia con el sujeto (*Alugam-se apartamentos*, *Vende-se casa*) y sin *se* átono al inicio de oración.
+topic: b1.t5
+tags: [b1.passiva]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Los participios regulares terminan en **-ado** (verbos en *-ar*: *falado, publicado, reformado*) y en **-ido** (verbos en *-er/-ir*: *vendido, construído, decidido*)."
+    - "Ojo con los participios irregulares en contraste con el español: *fazer → **feito***, *dizer → **dito***, *pôr → **posto***, *ver → **visto***, *abrir → **aberto***, *cobrir → **coberto***, *escrever → **escrito*** y *vir → **vindo***."
+    - "La **voz pasiva analítica** se forma con *ser + particípio* (concordando en género y número) y el agente con *por / pelo / pela*: *O livro foi escrito pela autora*, *As casas foram reformadas*, *O museu será inaugurado*."
+    - "Usá *estar + particípio* para un **estado resultante** (*A porta está aberta*, *As janelas estão fechadas*) y la **pasiva sintética** con *se* para avisos y anuncios (*Vende-se casa*, *Alugam-se apartamentos*, *Aqui se fala português*)."
+  table:
+    head: ["Tipo / Infinitivo", "Particípio / Estrutura", "Exemplo no Brasil"]
+    rows:
+      - ["-ar (regular)", "-ado", "O prédio foi reformado."]
+      - ["-er / -ir (regular)", "-ido", "Os ingressos foram vendidos."]
+      - ["fazer / dizer / pôr", "feito / dito / posto", "O projeto foi feito pela equipe."]
+      - ["abrir / cobrir / escrever / ver / vir", "aberto / coberto / escrito / visto / vindo", "O livro foi escrito no Rio."]
+      - ["estar + particípio", "estado resultante", "As janelas estão fechadas."]
+      - ["verbo + se (sintética)", "concorda com o sujeito", "Alugam-se apartamentos no centro."]
+  more:
+    - "Diferencia entre *ser* y *estar*: *A porta foi aberta às dez* describe la acción puntual; *A porta está aberta agora* describe el resultado vigente."
+    - "Cuando mencionás quién hizo la acción, *por* se contrae con el artículo definido: *pelo arquiteto*, *pela autora*, *pelos moradores*, *pelas equipes*."
+    - "En la pasiva sintética, el verbo concuerda en número con el sustantivo (*Vende-se casa* / *Vendem-se casas*). Al empezar la oración el pronombre va detrás con guion; con un adverbio delante pasa a proclisis (*Aqui se fala português*)."
+    - "Recordá que en portugués no existen ~~hecho~~, ~~dicho~~ ni ~~puesto~~: usá siempre *feito*, *dito* y *posto*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Notícias do centro do Rio", context: "Sábado · 10:00 · a Ana e o Leo leem o jornal local antes de visitar um espaço cultural", context_es: "Sábado · 10:00 · la Ana y el Leo leen el diario local antes de visitar un espacio cultural"}
+    exercises:
+      - id: b1t5-1-det-passiva-ser
+        type: detective
+        tag: b1.passiva
+        sentences:
+          - {pt: "O livro foi escrito pela autora carioca.", highlight: "foi escrito"}
+          - {pt: "A praça foi reformada pela prefeitura.", highlight: "foi reformada"}
+          - {pt: "Os quadros foram restaurados no ano passado.", highlight: "foram restaurados"}
+          - {pt: "As casas antigas foram pintadas de azul.", highlight: "foram pintadas"}
+          - {pt: "O novo museu será inaugurado em maio.", highlight: "será inaugurado"}
+        rules:
+          - {text: "En la pasiva analítica con *ser*, el participio concuerda en género y número con el sujeto de la oración.", correct: true}
+          - {text: "En la pasiva analítica, el participio queda siempre en masculino singular."}
+          - {text: "El agente de la pasiva se introduce siempre con la preposición *de*."}
+        apply:
+          - {text: "A ponte ___ no século passado. (ser + construir)", answers: ["foi construída"], dims: {kind: passiva_ser, tense: passado}}
+          - {text: "Os ingressos ___ ontem. (ser + vender)", answers: ["foram vendidos"], dims: {kind: passiva_ser, tense: passado}}
+          - {text: "O parque ___ amanhã. (ser + inaugurar)", answers: ["será inaugurado"], dims: {kind: passiva_ser, tense: futuro}}
+        curiosities: ["Cuando aparece quien realiza la acción, se usa *por* o sus contracciones (*pelo, pela, pelos, pelas*)."]
+        reviewed: true
+
+      - id: b1t5-1-det-irregulares
+        type: detective
+        tag: b1.passiva
+        sentences:
+          - {pt: "O projeto foi feito por arquitetos locais.", highlight: "feito"}
+          - {pt: "O aviso já foi dito na reunião.", highlight: "dito"}
+          - {pt: "O quadro raro foi visto por mil pessoas.", highlight: "visto"}
+          - {pt: "O cartaz foi posto na entrada principal.", highlight: "posto"}
+          - {pt: "A exposição já está aberta ao público.", highlight: "aberta"}
+        rules:
+          - {text: "Varios verbos frecuentes tienen participios irregulares que no terminan en *-ado* ni *-ido*, y concuerdan igual en género y número.", correct: true}
+          - {text: "Todos los verbos en portugués forman el participio agregando *-ado* o *-ido*."}
+          - {text: "Los participios irregulares nunca cambian al femenino ni al plural."}
+        apply:
+          - {text: "O relatório foi ___ pela equipe. (escrever)", answers: ["escrito"], dims: {kind: irregular, tense: partic}}
+          - {text: "O teto do teatro foi ___ de vidro. (cobrir)", answers: ["coberto"], dims: {kind: irregular, tense: partic}}
+          - {text: "A galeria está ___ até as seis. (abrir)", answers: ["aberta"], dims: {kind: estado_estar, tense: presente}}
+        reviewed: true
+
+      - id: b1t5-1-ch-ser-estar
+        type: choice
+        tag: b1.passiva
+        prompt: "O Leo passa na frente do prédio às duas da tarde e vê que o público pode entrar. Qual frase descreve esse resultado atual?"
+        prompt_es: "El Leo pasa frente al edificio a las dos de la tarde y ve que el público puede entrar. ¿Qué frase describe ese resultado actual?"
+        options:
+          - {text: "A porta está aberta.", correct: true}
+          - {text: "A porta foi aberta.", rule: "Con el auxiliar *ser* se expresa la acción puntual, no el resultado vigente ahora."}
+          - {text: "A porta está abrida.", rule: "Ese verbo tiene participio irregular, sin la terminación *-ida*."}
+          - {text: "A porta está aberto.", rule: "El participio tiene que concordar en género femenino con el sujeto."}
+        dims: {kind: estado_estar, tense: presente}
+        reviewed: true
+
+      - id: b1t5-1-ch-sintetica
+        type: choice
+        tag: b1.passiva
+        prompt: "Um prédio no centro tem vários imóveis disponíveis para locação. Qual placa está certa?"
+        prompt_es: "Un edificio en el centro tiene varios inmuebles disponibles para alquiler. ¿Qué cartel está bien?"
+        options:
+          - {text: "Alugam-se apartamentos.", correct: true}
+          - {text: "Aluga-se apartamentos.", rule: "En la pasiva sintética, el verbo concuerda en plural con el sustantivo que lo sigue."}
+          - {text: "Se alugam apartamentos.", rule: "En portugués escrito no se inicia la oración con el pronombre átono delante del verbo."}
+        dims: {kind: sintetica_se, tense: presente}
+        reviewed: true
+
+      # Reserva
+      - id: b1t5-1-det-sintetica
+        type: detective
+        tag: b1.passiva
+        reserve: true
+        sentences:
+          - {pt: "Vende-se casa antiga perto da praia.", highlight: "Vende-se"}
+          - {pt: "Vendem-se livros usados na feira.", highlight: "Vendem-se"}
+          - {pt: "Aluga-se sala comercial no centro.", highlight: "Aluga-se"}
+          - {pt: "Alugam-se apartamentos reformados aqui.", highlight: "Alugam-se"}
+          - {pt: "Aqui se fala português e espanhol.", highlight: "se fala"}
+        rules:
+          - {text: "En la pasiva sintética con *se*, el verbo concuerda en número con el sujeto; al inicio de frase el pronombre va detrás con guion.", correct: true}
+          - {text: "En la pasiva sintética, el verbo queda siempre en singular aunque el sustantivo sea plural."}
+          - {text: "El pronombre *se* siempre va antes del verbo, incluso al empezar la oración."}
+        apply:
+          - {text: "___ ingressos na entrada do teatro. (vender + se)", answers: ["Vendem-se"], dims: {kind: sintetica_se, tense: presente}}
+          - {text: "___ bicicleta perto do parque. (alugar + se)", answers: ["Aluga-se"], dims: {kind: sintetica_se, tense: presente}}
+        reviewed: true
+
+      - id: b1t5-1-ch-agente
+        type: choice
+        tag: b1.passiva
+        reserve: true
+        prompt: "O Rafa comenta quem criou a escultura da praça. Qual frase está certa?"
+        prompt_es: "El Rafa comenta quién creó la escultura de la plaza. ¿Qué frase está bien?"
+        options:
+          - {text: "A obra foi feita pela artista.", correct: true}
+          - {text: "A obra foi fazida pela artista.", rule: "El verbo *fazer* tiene participio irregular."}
+          - {text: "A obra foi feita da artista.", rule: "El agente de la pasiva se introduce con *por* y sus contracciones, no con *de*."}
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Reformas na cidade", context: "Sábado · 11:30 · o grupo comenta as novidades do bairro na fila da bilheteria", context_es: "Sábado · 11:30 · el grupo comenta las novedades del barrio en la fila de la boletería"}
+    exercises:
+      - id: b1t5-2-gap-reg-ar
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio regular de *reformar*."
+        context_es: "Completá con el participio regular de *reformar*."
+        text: "A biblioteca municipal foi ___ no mês passado."
+        answers: ["reformada"]
+        dims: {kind: regular, tense: partic}
+        errors:
+          - {answer: "reformado", rule: "El participio concuerda en género femenino con el sujeto."}
+          - {answer: "reformadas", rule: "El sujeto está en singular."}
+        reviewed: true
+
+      - id: b1t5-2-gap-reg-er
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio regular de *vender*."
+        context_es: "Completá con el participio regular de *vender*."
+        text: "Todos os quadros da mostra foram ___ ontem."
+        answers: ["vendidos"]
+        dims: {kind: regular, tense: partic}
+        errors:
+          - {answer: "vendido", rule: "El sujeto es masculino plural: falta la marca de plural."}
+          - {answer: "vendidas", rule: "El sujeto es masculino plural."}
+        reviewed: true
+
+      - id: b1t5-2-gap-irreg-fazer
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio irregular de *fazer*."
+        context_es: "Completá con el participio irregular de *fazer*."
+        text: "O mural do metrô foi ___ por artistas cariocas."
+        answers: ["feito"]
+        dims: {kind: irregular, tense: partic}
+        errors:
+          - {answer: "fazido", rule: "Este verbo usa participio irregular, no la terminación *-ido*."}
+          - {answer: "feita", rule: "El sujeto es masculino singular."}
+        reviewed: true
+
+      - id: b1t5-2-gap-irreg-dizer
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio irregular de *dizer*."
+        context_es: "Completá con el participio irregular de *dizer*."
+        text: "O horário da cerimônia já foi ___ no rádio."
+        answers: ["dito"]
+        dims: {kind: irregular, tense: partic}
+        errors:
+          - {answer: "dizido", rule: "Este verbo tiene participio irregular, sin *-ido*."}
+        reviewed: true
+
+      - id: b1t5-2-gap-irreg-por
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio irregular de *pôr*."
+        context_es: "Completá con el participio irregular de *pôr*."
+        text: "O novo mapa da cidade foi ___ na estação."
+        answers: ["posto"]
+        dims: {kind: irregular, tense: partic}
+        errors:
+          - {answer: "ponhado", rule: "Este verbo tiene participio irregular corto."}
+          - {answer: "posta", rule: "El sujeto es masculino singular."}
+        reviewed: true
+
+      - id: b1t5-2-gap-irreg-escrever
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio irregular de *escrever*."
+        context_es: "Completá con el participio irregular de *escrever*."
+        text: "A crônica sobre o parque foi ___ por uma jornalista jovem."
+        answers: ["escrita"]
+        dims: {kind: irregular, tense: partic}
+        errors:
+          - {answer: "escrevida", rule: "Este verbo tiene participio irregular."}
+          - {answer: "escrito", rule: "El sujeto es femenino singular."}
+        reviewed: true
+
+      - id: b1t5-2-gap-estar-fechar
+        type: gap
+        tag: b1.passiva
+        context: "Complete expressando o estado atual (estar + fechar)."
+        context_es: "Completá expresando el estado actual (estar + fechar)."
+        text: "Hoje as janelas do casarão ___ por causa da chuva."
+        answers: ["estão fechadas"]
+        dims: {kind: estado_estar, tense: presente}
+        errors:
+          - {answer: "são fechadas", rule: "Para describir un estado resultante actual se usa *estar*, no *ser*."}
+          - {answer: "estão fechado", rule: "El participio concuerda en femenino plural con el sujeto."}
+        reviewed: true
+
+      - id: b1t5-2-gap-vir
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio irregular de *vir*."
+        context_es: "Completá con el participio irregular de *vir*."
+        text: "Muitos turistas têm ___ ao museu neste mês."
+        answers: ["vindo"]
+        dims: {kind: irregular, tense: partic}
+        errors:
+          - {answer: "vido", rule: "El participio de *vir* coincide con su gerundio."}
+        reviewed: true
+
+      - id: b1t5-2-se-concordancia
+        type: spot-error
+        tag: b1.passiva
+        prompt: "Manchete de jornal sobre as obras na cidade. Há um erro."
+        prompt_es: "Titular de diario sobre las obras en la ciudad. Hay un error."
+        tokens: ["As", "praças", "antigas", "foram", "reformados", "neste", "ano."]
+        wrong: 4
+        corrections: ["reformadas"]
+        rule: "El participio en la voz pasiva concuerda en género femenino y número plural con el sujeto."
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+      - id: b1t5-2-ord-livro
+        type: order
+        tag: b1.passiva
+        prompt: "Monte a frase na voz passiva sobre a autoria da obra."
+        prompt_es: "Armá la frase en voz pasiva sobre la autoría de la obra."
+        chunks: ["pela autora", "foi escrito", "o livro"]
+        answers: [["o livro", "foi escrito", "pela autora"]]
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+      - id: b1t5-2-se-fazido
+        type: spot-error
+        tag: b1.passiva
+        prompt: "Comentário do Martín sobre o cinema restaurado. Há um erro."
+        prompt_es: "Comentario del Martín sobre el cine restaurado. Hay un error."
+        tokens: ["O", "restauro", "foi", "fazido", "com", "muito", "cuidado."]
+        wrong: 3
+        corrections: ["feito"]
+        rule: "El verbo *fazer* tiene participio irregular en portugués."
+        dims: {kind: irregular, tense: passado}
+        reviewed: true
+
+      - id: b1t5-2-ord-museu
+        type: order
+        tag: b1.passiva
+        prompt: "Organize a notícia sobre a abertura futura do espaço."
+        prompt_es: "Organizá la noticia sobre la apertura futura del espacio."
+        chunks: ["será inaugurado", "em junho", "o museu"]
+        answers: [["o museu", "será inaugurado", "em junho"], ["em junho", "o museu", "será inaugurado"]]
+        dims: {kind: passiva_ser, tense: futuro}
+        reviewed: true
+
+      - id: b1t5-2-ch-cobrir
+        type: choice
+        tag: b1.passiva
+        prompt: "A Ana olha para o teto novo do pátio central. Qual frase está certa?"
+        prompt_es: "La Ana mira el techo nuevo del patio central. ¿Qué frase está bien?"
+        options:
+          - {text: "O jardim foi coberto de vidro.", correct: true}
+          - {text: "O jardim foi cobrido de vidro.", rule: "El verbo *cobrir* usa participio irregular en la voz pasiva."}
+          - {text: "O jardim foi coberta de vidro.", rule: "El participio tiene que concordar en masculino con el sujeto."}
+        dims: {kind: irregular, tense: passado}
+        reviewed: true
+
+      - id: b1t5-2-ord-aqui-fala
+        type: order
+        tag: b1.passiva
+        prompt: "Monte o aviso da recepção sobre o idioma usado ali."
+        prompt_es: "Armá el cartel de recepción sobre el idioma usado allí."
+        chunks: ["português", "aqui", "se fala"]
+        answers: [["aqui", "se fala", "português"]]
+        dims: {kind: sintetica_se, tense: presente}
+        reviewed: true
+
+      # Reserva
+      - id: b1t5-2-se-aluga-se
+        type: spot-error
+        tag: b1.passiva
+        reserve: true
+        prompt: "Placa na janela de um edifício no centro. Há um erro."
+        prompt_es: "Cartel en la ventana de un edificio en el centro. Hay un error."
+        tokens: ["Aluga-se", "salas", "amplas", "neste", "prédio."]
+        wrong: 0
+        corrections: ["Alugam-se"]
+        rule: "En la pasiva sintética, el verbo concuerda en plural con el sustantivo."
+        dims: {kind: sintetica_se, tense: presente}
+        reviewed: true
+
+      - id: b1t5-2-ord-porta-aberta
+        type: order
+        tag: b1.passiva
+        reserve: true
+        prompt: "Descreva o estado atual da entrada principal."
+        prompt_es: "Describí el estado actual de la entrada principal."
+        chunks: ["aberta", "a porta", "está"]
+        answers: [["a porta", "está", "aberta"]]
+        dims: {kind: estado_estar, tense: presente}
+        reviewed: true
+
+      - id: b1t5-2-se-escrevido
+        type: spot-error
+        tag: b1.passiva
+        reserve: true
+        prompt: "Nota do Tom sobre o guia turístico. Há um erro."
+        prompt_es: "Nota del Tom sobre la guía turística. Hay un error."
+        tokens: ["O", "texto", "foi", "escrevido", "em", "três", "línguas."]
+        wrong: 3
+        corrections: ["escrito"]
+        rule: "El verbo *escrever* tiene participio irregular."
+        dims: {kind: irregular, tense: passado}
+        reviewed: true
+
+      - id: b1t5-2-ord-vende-se
+        type: order
+        tag: b1.passiva
+        reserve: true
+        prompt: "Monte o anúncio imobiliário curto."
+        prompt_es: "Armá el aviso inmobiliario corto."
+        chunks: ["perto da praia", "vende-se", "casa"]
+        answers: [["vende-se", "casa", "perto da praia"]]
+        dims: {kind: sintetica_se, tense: presente}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Boletim cultural do Rio", context: "Sábado · 14:00 · a Lea lê a nota sobre a reinauguração no centro histórico", context_es: "Sábado · 14:00 · la Lea lee la nota sobre la reinauguración en el centro histórico"}
+    exercises:
+      - id: b1t5-3-read-museu
+        type: reading
+        title: "Museu do Porto reabre após reforma"
+        text: |
+          Após dois anos de obras, o Museu do Porto será inaugurado novamente neste sábado. O prédio antigo foi reformado por uma equipe de arquitetos do Rio, e o teto do pátio central foi coberto de vidro para aproveitar a luz natural.
+          A nova exposição foi feita com fotos raras da cidade e textos escritos por historiadores locais. Segundo a direção, todas as salas já estão prontas e as portas estarão abertas das dez às dezoito horas.
+          Na entrada, vendem-se catálogos ilustrados e aqui também se fala espanhol no atendimento aos visitantes. Os ingressos para o fim de semana já foram decididos: a entrada será gratuita no domingo.
+        questions:
+          - tag: b1.passiva
+            prompt: "Quem realizou a reforma do prédio antigo?"
+            options:
+              - {text: "Uma equipe de arquitetos do Rio.", correct: true}
+              - {text: "Um grupo de historiadores locais.", rule: "Ellos escribieron los textos de la muestra.", content: true}
+              - {text: "Os visitantes do fim de semana.", rule: "El texto los menciona al hablar de la atención y las entradas.", content: true}
+            dims: {kind: passiva_ser, tense: passado}
+          - tag: b1.passiva
+            prompt: "O que mudou no teto do pátio central?"
+            options:
+              - {text: "Ele foi coberto de vidro.", correct: true}
+              - {text: "Ele foi pintado de azul.", rule: "El texto habla de aprovechar la luz natural con vidrio.", content: true}
+              - {text: "Ele continua fechado para obras.", rule: "Todas las salas ya están listas para el sábado.", content: true}
+            dims: {kind: irregular, tense: passado}
+          - tag: b1.passiva
+            prompt: "O que pode ser comprado na entrada do museu?"
+            options:
+              - {text: "Catálogos ilustrados.", correct: true}
+              - {text: "Fotos raras originais.", rule: "Las fotos raras forman parte de la exposición.", content: true}
+              - {text: "Ingressos pagos para o domingo.", rule: "El domingo la entrada será gratuita.", content: true}
+            dims: {kind: sintetica_se, tense: presente}
+          - tag: b1.passiva
+            prompt: "Qual é a situação atual das salas segundo a direção?"
+            options:
+              - {text: "Todas já estão prontas.", correct: true}
+              - {text: "Elas só abrem no mês que vem.", rule: "El museo reabre este mismo sábado.", content: true}
+              - {text: "Metade delas ainda está fechada.", rule: "La dirección informa que el espacio completo ya está listo.", content: true}
+            dims: {kind: estado_estar, tense: presente}
+        reviewed: true
+
+      - id: b1t5-3-tr-livro
+        type: translate
+        tag: b1.passiva
+        from: es
+        source: "El libro fue escrito por la autora."
+        answers: ["O livro foi escrito pela autora."]
+        dims: {kind: passiva_ser, tense: passado}
+        errors:
+          - {answer: "O livro foi escrevido pela autora.", rule: "El verbo *escrever* tiene participio irregular."}
+          - {answer: "O livro foi escrito por a autora.", rule: "La preposición *por* se contrae obligatoriamente con el artículo femenino."}
+        reviewed: true
+
+      - id: b1t5-3-se-abrida
+        type: spot-error
+        tag: b1.passiva
+        prompt: "Aviso na entrada da biblioteca. Há um erro."
+        prompt_es: "Aviso en la entrada de la biblioteca. Hay un error."
+        tokens: ["A", "exposição", "está", "abrida", "desde", "segunda-feira."]
+        wrong: 3
+        corrections: ["aberta"]
+        rule: "El verbo *abrir* tiene participio irregular y concuerda con el sujeto femenino."
+        dims: {kind: estado_estar, tense: presente}
+        reviewed: true
+
+      - id: b1t5-3-tr-casas
+        type: translate
+        tag: b1.passiva
+        from: es
+        source: "Las casas fueron reformadas el año pasado."
+        answers: ["As casas foram reformadas no ano passado."]
+        dims: {kind: passiva_ser, tense: passado}
+        errors:
+          - {answer: "As casas foram reformado no ano passado.", rule: "El participio concuerda en femenino plural con el sujeto."}
+          - {answer: "As casas foram reformadas o ano passado.", rule: "En portugués las expresiones temporales como 'el año pasado' llevan contracción de *em + o*."}
+        reviewed: true
+
+      - id: b1t5-3-se-vende-plural
+        type: spot-error
+        tag: b1.passiva
+        prompt: "Cartaz na fachada do prédio. Há um erro."
+        prompt_es: "Cartel en la fachada del edificio. Hay un error."
+        tokens: ["Vende-se", "apartamentos", "novos", "nesta", "rua."]
+        wrong: 0
+        corrections: ["Vendem-se"]
+        rule: "En la pasiva sintética, el verbo va en plural cuando el sustantivo es plural."
+        dims: {kind: sintetica_se, tense: presente}
+        reviewed: true
+
+      - id: b1t5-3-tr-projeto
+        type: translate
+        tag: b1.passiva
+        from: es
+        source: "El proyecto fue hecho por el equipo."
+        answers: ["O projeto foi feito pela equipe."]
+        dims: {kind: irregular, tense: passado}
+        errors:
+          - {answer: "O projeto foi fazido pela equipe.", rule: "El verbo *fazer* usa participio irregular en portugués."}
+          - {answer: "O projeto foi feito pelo equipe.", rule: "En portugués el sustantivo correspondiente a 'equipo' es femenino y pide la contracción femenina de *por*."}
+        reviewed: true
+
+      - id: b1t5-3-se-dizido
+        type: spot-error
+        tag: b1.passiva
+        prompt: "Resumo do Leo sobre a coletiva de imprensa. Há um erro."
+        prompt_es: "Resumen del Leo sobre la conferencia de prensa. Hay un error."
+        tokens: ["Tudo", "foi", "dizido", "com", "clareza", "na", "reunião."]
+        wrong: 2
+        corrections: ["dito"]
+        rule: "El verbo *dizer* tiene participio irregular."
+        dims: {kind: irregular, tense: passado}
+        reviewed: true
+
+      - id: b1t5-3-tr-porta
+        type: translate
+        tag: b1.passiva
+        from: es
+        source: "La puerta está abierta y las ventanas están cerradas."
+        answers: ["A porta está aberta e as janelas estão fechadas."]
+        dims: {kind: estado_estar, tense: presente}
+        errors:
+          - {answer: "A porta está abrida e as janelas estão fechadas.", rule: "El verbo *abrir* tiene participio irregular."}
+          - {answer: "A porta é aberta e as janelas são fechadas.", rule: "Para describir un estado resultante actual se usa *estar*, no *ser*."}
+        reviewed: true
+
+      - id: b1t5-3-se-agente-por
+        type: spot-error
+        tag: b1.passiva
+        prompt: "Legenda de uma foto no museu. Há um erro."
+        prompt_es: "Epígrafe de una foto en el museo. Hay un error."
+        tokens: ["O", "teatro", "foi", "construído", "pela", "arquiteto", "famoso."]
+        wrong: 4
+        corrections: ["pelo"]
+        rule: "La contracción de *por* con el artículo debe concordar en masculino con *arquiteto*."
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+      # Reserva
+      - id: b1t5-3-tr-alugam
+        type: translate
+        tag: b1.passiva
+        reserve: true
+        from: es
+        source: "Se alquilan apartamentos cerca del parque."
+        answers: ["Alugam-se apartamentos perto do parque."]
+        dims: {kind: sintetica_se, tense: presente}
+        errors:
+          - {answer: "Aluga-se apartamentos perto do parque.", rule: "En la pasiva sintética, el verbo concuerda en plural con el sustantivo."}
+          - {answer: "Se alugam apartamentos perto do parque.", rule: "En portugués escrito no se empieza la oración con el pronombre átono."}
+        reviewed: true
+
+      - id: b1t5-3-se-ponhado
+        type: spot-error
+        tag: b1.passiva
+        reserve: true
+        prompt: "Mensagem da Ana sobre o novo cartaz. Há um erro."
+        prompt_es: "Mensaje de la Ana sobre el nuevo cartel. Hay un error."
+        tokens: ["O", "quadro", "foi", "ponhado", "na", "parede", "principal."]
+        wrong: 3
+        corrections: ["posto"]
+        rule: "El verbo *pôr* tiene participio irregular."
+        dims: {kind: irregular, tense: passado}
+        reviewed: true
+
+      - id: b1t5-3-tr-museu-futuro
+        type: translate
+        tag: b1.passiva
+        reserve: true
+        from: es
+        source: "El museo será inaugurado el domingo."
+        answers: ["O museu será inaugurado no domingo."]
+        dims: {kind: passiva_ser, tense: futuro}
+        errors:
+          - {answer: "O museu será inaugurada no domingo.", rule: "El participio concuerda en masculino con el sujeto."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Visita ao espaço cultural", context: "Sábado · 16:00 · você passeia pelas galerias com o Rafa e o Tom", context_es: "Sábado · 16:00 · paseás por las galerías con el Rafa y el Tom"}
+    field: cultura
+    exercises:
+      - id: b1t5-4-sit-exposicao
+        type: situation
+        scene: {title: "Na mostra principal", context: "16:10 · você comenta o material de divulgação com a guia", context_es: "16:10 · comentás el material de difusión con la guía"}
+        bubbles:
+          - {who: them, text: "Vocês gostaram da exposição nova? Ela levou meses de preparo."}
+          - {who: me, text: "Muito! Li no jornal que o catálogo ___ (ser + publicar) ontem e que as fotos ___ (ser + escolher) pela curadora."}
+        gaps:
+          - tag: b1.passiva
+            answers: ["foi publicado"]
+            dims: {kind: passiva_ser, tense: passado}
+            errors:
+              - {answer: "foi publicada", rule: "El sujeto es masculino singular."}
+          - tag: b1.passiva
+            answers: ["foram escolhidas"]
+            dims: {kind: passiva_ser, tense: passado}
+            errors:
+              - {answer: "foram escolhidos", rule: "El sujeto es femenino plural."}
+        reviewed: true
+
+      - id: b1t5-4-tf-ativa-passiva-1
+        type: transform
+        tag: b1.passiva
+        source: "A prefeitura reformou a praça."
+        instruction: "Passe a frase para a voz passiva analítica começando com *A praça*."
+        answers: ["A praça foi reformada pela prefeitura."]
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+      - id: b1t5-4-sit-horarios
+        type: situation
+        scene: {title: "Na recepção do museu", context: "16:25 · você esclarece dúvidas sobre o atendimento", context_es: "16:25 · consultás dudas sobre la atención"}
+        bubbles:
+          - {who: them, text: "O jardim interno abre todos os dias, mas hoje choveu forte."}
+          - {who: me, text: "Entendi! Então a porta do jardim ___ (estar + fechar) agora, mas a livraria ainda ___ (estar + abrir)?"}
+        gaps:
+          - tag: b1.passiva
+            answers: ["está fechada"]
+            dims: {kind: estado_estar, tense: presente}
+            errors:
+              - {answer: "é fechada", rule: "Para el estado actual se usa *estar*."}
+          - tag: b1.passiva
+            answers: ["está aberta"]
+            dims: {kind: estado_estar, tense: presente}
+            errors:
+              - {answer: "está abrida", rule: "El verbo *abrir* tiene participio irregular."}
+        reviewed: true
+
+      - id: b1t5-4-gap-decidido
+        type: gap
+        tag: b1.passiva
+        context: "Complete na voz passiva no passado (ser + decidir)."
+        context_es: "Completá en voz pasiva en pasado (ser + decidir)."
+        text: "O novo horário do metrô ___ ontem à noite."
+        answers: ["foi decidido"]
+        dims: {kind: regular, tense: passado}
+        errors:
+          - {answer: "foi decidida", rule: "El sujeto es masculino singular."}
+        reviewed: true
+
+      - id: b1t5-4-sit-reforma
+        type: situation
+        scene: {title: "No pátio central", context: "16:40 · você comenta a arquitetura do prédio antigo", context_es: "16:40 · comentás la arquitectura del edificio antiguo"}
+        bubbles:
+          - {who: them, text: "Este prédio tem mais de cem anos e passou por uma grande obra."}
+          - {who: me, text: "Dá para ver! O projeto ___ (ser + fazer) com muito cuidado e o pátio ___ (ser + cobrir) de vidro."}
+        gaps:
+          - tag: b1.passiva
+            answers: ["foi feito"]
+            dims: {kind: irregular, tense: passado}
+            errors:
+              - {answer: "foi fazido", rule: "El verbo *fazer* tiene participio irregular."}
+          - tag: b1.passiva
+            answers: ["foi coberto"]
+            dims: {kind: irregular, tense: passado}
+            errors:
+              - {answer: "foi cobrido", rule: "El verbo *cobrir* tiene participio irregular."}
+        reviewed: true
+
+      - id: b1t5-4-tf-ativa-passiva-2
+        type: transform
+        tag: b1.passiva
+        source: "Os moradores pintaram os muros."
+        instruction: "Passe a frase para a voz passiva analítica começando com *Os muros*."
+        answers: ["Os muros foram pintados pelos moradores."]
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+      - id: b1t5-4-gap-visto
+        type: gap
+        tag: b1.passiva
+        context: "Complete com o particípio irregular de *ver*."
+        context_es: "Completá con el participio irregular de *ver*."
+        text: "Aquele filme brasileiro já foi ___ por milhões de pessoas."
+        answers: ["visto"]
+        dims: {kind: irregular, tense: partic}
+        errors:
+          - {answer: "verido", rule: "El verbo *ver* tiene participio irregular."}
+        reviewed: true
+
+      - id: b1t5-4-sit-anuncios
+        type: situation
+        scene: {title: "Saindo para a rua", context: "17:00 · vocês observam as placas do bairro", context_es: "17:00 · observan los carteles del barrio"}
+        bubbles:
+          - {who: them, text: "Este quarteirão mudou muito depois da reforma do museu! Tem vários imóveis disponíveis."}
+          - {who: me, text: "Verdade! Naquela esquina ___ (vender + se) casa antiga e no prédio ao lado ___ (alugar + se) apartamentos."}
+        gaps:
+          - tag: b1.passiva
+            answers: ["vende-se"]
+            dims: {kind: sintetica_se, tense: presente}
+            errors:
+              - {answer: "vendem-se", rule: "El sustantivo *casa* está en singular."}
+          - tag: b1.passiva
+            answers: ["alugam-se"]
+            dims: {kind: sintetica_se, tense: presente}
+            errors:
+              - {answer: "aluga-se", rule: "El sustantivo *apartamentos* está en plural."}
+        reviewed: true
+
+      - id: b1t5-4-gap-posto
+        type: gap
+        tag: b1.passiva
+        context: "Complete na voz passiva no passado (ser + pôr)."
+        context_es: "Completá en voz pasiva en pasado (ser + pôr)."
+        text: "Um banco novo ___ debaixo da árvore da praça."
+        answers: ["foi posto"]
+        dims: {kind: irregular, tense: passado}
+        errors:
+          - {answer: "foi ponhado", rule: "El verbo *pôr* tiene participio irregular corto."}
+        reviewed: true
+
+      - id: b1t5-4-dict-museu
+        type: dictation
+        tag: b1.passiva
+        text: "O museu foi reformado pela prefeitura e já está aberto."
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+      # Reserva
+      - id: b1t5-4-tf-ativa-passiva-3
+        type: transform
+        tag: b1.passiva
+        reserve: true
+        source: "A autora escreveu o livro em 2024."
+        instruction: "Passe a frase para a voz passiva analítica começando com *O livro*."
+        answers: ["O livro foi escrito pela autora em 2024."]
+        dims: {kind: passiva_ser, tense: passado}
+        reviewed: true
+
+      - id: b1t5-4-gap-fala-se
+        type: gap
+        tag: b1.passiva
+        reserve: true
+        context: "Complete na voz passiva sintética com *falar*."
+        context_es: "Completá en voz pasiva sintética con *falar*."
+        text: "Aqui ___ português e espanhol no atendimento."
+        answers: ["se fala"]
+        dims: {kind: sintetica_se, tense: presente}
+        errors:
+          - {answer: "fala-se", rule: "Después del adverbio *aqui*, el pronombre átono suele ir delante del verbo."}
+        reviewed: true
+
+      - id: b1t5-4-dict-alugam
+        type: dictation
+        tag: b1.passiva
+        reserve: true
+        text: "Alugam-se apartamentos reformados perto da estação."
+        dims: {kind: sintetica_se, tense: presente}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Crônica do bairro", context: "Domingo · 11:00 · você envia uma mensagem ao grupo contando o que mudou na região", context_es: "Domingo · 11:00 · enviás un mensaje al grupo contando qué cambió en la zona"}
+    exercises:
+      - id: b1t5-5-wg-noticia
+        type: writing-guided
+        topic: b1.t5
+        prompt: "Escreva uma nota curta para o jornal do bairro sobre a reinauguração de um museu ou praça no Rio."
+        prompt_es: "Escribí una nota corta para el diario del barrio sobre la reinauguración de un museo o una plaza en Río."
+        constraints:
+          - "Usá al menos dos oraciones en voz pasiva analítica (*ser + particípio*)."
+          - "Incluí al menos un participio irregular (*feito, escrito, aberto, coberto, posto* o *visto*)."
+          - "Mencioná al agente de la pasiva usando *por / pelo / pela*."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Revisá que cada participio concuerde en género y número con su sujeto."
+          - "Usá *estar + particípio* para contar cómo quedó el lugar hoy."
+        checklist:
+          - "Hay al menos dos pasivas analíticas con concordancia correcta."
+          - "Incluiste un participio irregular bien escrito en portugués."
+          - "El agente de la pasiva lleva *por* o su contracción (*pelo / pela*)."
+        model: "A antiga praça do centro foi reformada pela prefeitura e será inaugurada neste domingo. O projeto foi feito por arquitetos locais, que criaram novas áreas de sombra. As árvores foram podadas e novos bancos foram postos perto da fonte. Hoje o espaço já está aberto ao público e oferece atividades gratuitas."
+        reviewed: true
+
+      - id: b1t5-5-wg-exposicao
+        type: writing-guided
+        topic: b1.t5
+        prompt: "Conte para a Ana como foi sua visita a uma exposição nova: o que foi feito, como o espaço está organizado e que avisos você viu na entrada."
+        prompt_es: "Contale a la Ana cómo fue tu visita a una exposición nueva: qué se hizo, cómo está organizado el espacio y qué carteles viste en la entrada."
+        constraints:
+          - "Combiná al menos una pasiva con *ser*, un estado con *estar* y una pasiva sintética con *se*."
+          - "Usá al menos un participio irregular (*escrito, aberto, visto* o *feito*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Para avisos en la entrada, usá *Vendem-se...*, *Alugam-se...* o *Aqui se fala...*"
+          - "No empieces ninguna oración con *Se* delante del verbo."
+        checklist:
+          - "Contrastaste bien *ser + particípio* (acción) y *estar + particípio* (estado)."
+          - "La pasiva sintética concuerda en número con el sustantivo."
+          - "El mensaje tiene saludo y cierre natural para la Ana."
+        model: "Oi, Ana! Ontem visitei a nova exposição no centro e adorei. O catálogo foi escrito por historiadores do Rio e o pátio interno foi coberto de vidro. Todas as salas já estão abertas e bem iluminadas. Na entrada, vendem-se livros ilustrados e aqui também se fala espanhol no atendimento. Vale muito a visita!"
+        reviewed: true
+
+      - id: b1t5-5-wf-reforma
+        type: writing-free
+        topic: b1.t5
+        prompt: "Descreva as mudanças recentes no seu bairro ou na sua cidade: o que foi reformado ou construído, o que ainda está fechado ou pronto e o que será inaugurado em breve."
+        prompt_es: "Describí los cambios recientes en tu barrio o ciudad: qué fue reformado o construido, qué sigue cerrado o listo y qué se inaugurará pronto."
+        tips:
+          - "Combiná verbos en pasado (*foi reformado*), presente de estado (*está aberto*) y futuro (*será inaugurado*)."
+          - "Revisá las contracciones *pelo / pela* y evitá calcos del español en los participios."
+        checklist:
+          - "Usaste voz pasiva analítica y estado resultante con naturalidad."
+          - "Todos los participios concuerdan en género y número."
+          - "El texto fluye como una crónica breve en portugués de Brasil."
+        model: "Nos últimos meses, muitas ruas do meu bairro foram reformadas pela prefeitura. Uma biblioteca comunitária foi construída perto da estação e o projeto foi feito com a ajuda dos moradores. As janelas do casarão antigo ainda estão fechadas por causa da pintura, mas o jardim já está aberto. No próximo mês será inaugurado um pequeno teatro, onde se vendem ingressos populares."
+        reviewed: true

@@ -1,0 +1,781 @@
+# C1 · Unidade 1 · Tema 3: Estilo nominal e texto acadêmico.
+# Escena: redacción de resúmenes académicos, informes de movilidad urbana y síntesis técnicas en Río (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.recurso: nominalizacao | impessoal | coesao | condensacao; dims.genero: resumo | relatorio | artigo | sintese.
+# Trampas para hispanohablantes:
+# - *a análise* es FEMENINO en portugués (en español es masculino: *el análisis*) y lleva tilde aguda.
+# - *a melhoria* es la forma estándar para mejoras estructurales/políticas públicas (*melhora* se reserva más para salud o clima).
+# - *crescimento* conserva el grupo *sc* (no ~~crecimento~~) y *desenvolvimento* no es ~~desarrolho~~.
+# - *investimento* (capital/recursos) vs. *inversão* (falso amigo: inversión de orden).
+# - *conforme* y *segundo* no llevan preposición (*conforme os dados*, *segundo a pesquisa*, nunca ~~conforme aos dados~~ ni ~~segundo da pesquisa~~).
+topic: c1.t3
+tags: [c1.estilo.nominal]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El estilo nominal condensa acciones en sustantivos abstractos para ganar precisión y densidad: *ampliar → ampliação*, *reduzir → redução*, *implementar → implementação*, *desenvolver → desenvolvimento*, *crescer → crescimento*, *melhorar → melhoria*, *analisar → análise*, *concluir → conclusão*, *investir → investimento*."
+    - "En textos académicos y técnicos de Brasil se evita la primera persona opinativa (*eu acho*, *a gente viu*) y se usan marcas de impersonalidad y atribución: *observa-se que*, *constata-se que*, *conforme os dados*, *segundo a pesquisa*."
+    - "La cohesión formal encadena causas, medios y temas mediante locuciones precisas: *diante desse cenário*, *por meio de*, *em virtude de*, *a partir de*, *no que diz respeito a*."
+    - "Trampas frecuentes para hispanohablantes: *a análise* es **femenino** (*da análise*, nunca ~~do análise~~), *a melhoria* designa avances estructurales (*a melhoria do transporte público*) y *investimento* traduce 'inversión' económica (no *inversão*)."
+  table:
+    head: ["Verbo / ideia", "Substantivo nominal", "Preposição / uso", "Exemplo acadêmico"]
+    rows:
+      - ["ampliar", "a ampliação", "de", "A ampliação da rede reduziu o tempo de viagem."]
+      - ["reduzir", "a redução", "de / em", "Constata-se a redução do tempo de espera."]
+      - ["implementar", "a implementação", "de", "A implementação do corredor começou em março."]
+      - ["desenvolver", "o desenvolvimento", "de", "O desenvolvimento do plano exigiu novos estudos."]
+      - ["crescer", "o crescimento", "de", "Em virtude do crescimento da frota, houve atrasos."]
+      - ["melhorar", "a melhoria", "de / em", "Com a melhoria do transporte, cresceu a demanda."]
+      - ["analisar", "a análise (fem.)", "de", "A partir da análise dos dados, definiram-se metas."]
+      - ["concluir", "a conclusão", "de / que", "A conclusão do estudo aponta três prioridades."]
+      - ["investir", "o investimento", "em", "O investimento em ciclovias elevou a segurança."]
+  more:
+    - "Condensación de cláusulas: en vez de *Quando o transporte público melhorou, mais pessoas usaram o metrô*, el estilo nominal sintetiza *Com a melhoria do transporte público, aumentou o uso do metrô*."
+    - "Sufijos productivos en portugués académico: *-ção* (*ampliação*, *redução*, *implementação*), *-mento* (*desenvolvimento*, *crescimento*, *investimento*), *-ia* (*melhoria*) y *-são* (*conclusão*)."
+    - "Atención a las contracciones obligatorias con locuciones: *a partir da análise*, *em virtude do crescimento*, *por meio da ampliação*, *no que diz respeito à tarifa* (con crase ante sustantivo femenino)."
+    - "Con *conforme* y *segundo* no se agrega preposición intermedia: se dice *conforme os dados* y *segundo a pesquisa* (nunca ~~conforme aos dados~~ ni ~~segundo da pesquisa~~)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Revisando o resumo", context: "Segunda · 14:00 · na biblioteca da universidade no Rio, a Ana e o Leo leem rascunhos para o seminário", context_es: "Lunes · 14:00 · en la biblioteca de la universidad en Río, la Ana y el Leo leen borradores para el seminario"}
+    exercises:
+      - id: c1t3-1-det-nominalizacao
+        type: detective
+        tag: c1.estilo.nominal
+        sentences:
+          - {pt: "A ampliação da rede de ciclovias reduziu o trânsito na zona sul.", highlight: "ampliação"}
+          - {pt: "O estudo aponta a redução dos atrasos nos corredores de ônibus.", highlight: "redução"}
+          - {pt: "Com a melhoria do transporte público, cresceu o uso do metrô.", highlight: "melhoria"}
+          - {pt: "O desenvolvimento de rotas integradas facilitou o deslocamento diário.", highlight: "desenvolvimento"}
+          - {pt: "A partir da análise dos dados, a equipe revisou o orçamento.", highlight: "análise"}
+        rules:
+          - {text: "El estilo nominal transforma verbos y procesos en sustantivos abstractos para condensar información en menos palabras.", correct: true}
+          - {text: "El texto académico evita usar sustantivos abstractos y prefiere encadenar verbos conjugados en primera persona."}
+          - {text: "Todos los sustantivos derivados de verbos en portugués son masculinos y terminan en *-mento*."}
+        apply:
+          - {text: "A ___ da rede de ciclovias diminuiu o trânsito. (ampliar)", answers: ["ampliação"], dims: {recurso: nominalizacao, genero: resumo}}
+          - {text: "O relatório destaca a ___ do transporte público. (melhorar)", answers: ["melhoria"], dims: {recurso: nominalizacao, genero: relatorio}}
+          - {text: "Com a ___ das emissões, o ar ficou mais limpo. (reduzir)", answers: ["redução"], dims: {recurso: nominalizacao, genero: artigo}}
+        curiosities: ["Fijate en el artículo de *a análise*: a diferencia del español (*el análisis*), en portugués es femenino."]
+        reviewed: true
+
+      - id: c1t3-1-det-impessoal
+        type: detective
+        tag: c1.estilo.nominal
+        sentences:
+          - {pt: "Observa-se que o tempo médio de viagem caiu nos últimos dois anos.", highlight: "Observa-se que"}
+          - {pt: "Constata-se que a integração tarifária atraiu novos passageiros.", highlight: "Constata-se que"}
+          - {pt: "Conforme os dados da secretaria, o fluxo cresceu no horário de pico.", highlight: "Conforme os dados"}
+          - {pt: "Segundo a pesquisa da universidade, a manutenção reduziu falhas.", highlight: "Segundo a pesquisa"}
+          - {pt: "Diante desse cenário, recomenda-se ampliar a frota elétrica.", highlight: "Diante desse cenário"}
+        rules:
+          - {text: "La prosa académica usa construcciones impersonales con *se*, atribución a fuentes y conectores de síntesis para mantener objetividad.", correct: true}
+          - {text: "En portugués académico es obligatorio empezar cada párrafo con *eu acho que* o *nós vimos que*."}
+          - {text: "Las expresiones que citan fuentes llevan siempre la preposición *a* antes del artículo."}
+        apply:
+          - {text: "___ que o número de ciclistas dobrou em dois anos. (observar + se)", answers: ["Observa-se"], dims: {recurso: impessoal, genero: resumo}}
+          - {text: "___ os dados da secretaria, os atrasos caíram. (conforme)", answers: ["Conforme"], dims: {recurso: coesao, genero: relatorio}}
+          - {text: "___ a pesquisa da equipe, a tarifa pesa no orçamento. (segundo)", answers: ["Segundo"], dims: {recurso: coesao, genero: artigo}}
+        reviewed: true
+
+      - id: c1t3-1-ch-registro
+        type: choice
+        tag: c1.estilo.nominal
+        prompt: "A Ana revisa a abertura de um resumo sobre mobilidade no Rio. Qual opção mantém o registro formal esperado?"
+        prompt_es: "La Ana revisa la apertura de un resumen sobre movilidad en Río. ¿Qué opción mantiene el registro formal esperado?"
+        options:
+          - {text: "Observa-se que a ampliação das ciclovias reduziu os congestionamentos.", correct: true}
+          - {text: "Eu acho que quando ampliaram as ciclovias o trânsito ficou bem melhor.", rule: "Evitá la primera persona opinativa y las cláusulas largas cuando el registro pide objetividad."}
+          - {text: "A gente viu que ampliar as ciclovias ajudou muito no trânsito.", rule: "El tono coloquial con *a gente* no corresponde a informes ni textos universitarios."}
+        dims: {recurso: impessoal, genero: resumo}
+        reviewed: true
+
+      - id: c1t3-1-ch-genero-analise
+        type: choice
+        tag: c1.estilo.nominal
+        prompt: "O Leo corrige uma frase do Martín sobre os indicadores coletados. Qual opção está correta?"
+        prompt_es: "El Leo corrige una frase del Martín sobre los indicadores recolectados. ¿Qué opción está bien?"
+        options:
+          - {text: "A partir da análise dos dados, definiram-se novas metas.", correct: true}
+          - {text: "A partir do análise dos dados, definiram-se novas metas.", rule: "A diferencia del español, ese sustantivo es femenino en portugués."}
+          - {text: "A partir da analise dos dados, definiram-se novas metas.", rule: "El sustantivo es esdrújulo y lleva tilde aguda en la segunda sílaba."}
+        dims: {recurso: nominalizacao, genero: relatorio}
+        reviewed: true
+
+      # Reserva
+      - id: c1t3-1-det-locucoes
+        type: detective
+        tag: c1.estilo.nominal
+        reserve: true
+        sentences:
+          - {pt: "O projeto avançou por meio da integração entre metrô e ônibus.", highlight: "por meio da"}
+          - {pt: "Em virtude do aumento da demanda, a linha ganhou novos trens.", highlight: "Em virtude do"}
+          - {pt: "A partir da leitura do relatório, ajustaram-se os prazos.", highlight: "A partir da"}
+          - {pt: "No que diz respeito à tarifa, o estudo propõe revisão gradual.", highlight: "No que diz respeito à"}
+        rules:
+          - {text: "Las locuciones prepositivas formales expresan medio, causa, punto de partida y delimitación temática con precisión.", correct: true}
+          - {text: "Estas locuciones nunca se contraen con los artículos que las siguen."}
+          - {text: "Son expresiones exclusivas del lenguaje oral informal."}
+        apply:
+          - {text: "O projeto avançou ___ da integração entre metrô e ônibus. (por meio)", answers: ["por meio"], dims: {recurso: coesao, genero: relatorio}}
+          - {text: "___ do aumento da demanda, a linha ganhou novos trens. (em virtude)", answers: ["Em virtude"], dims: {recurso: coesao, genero: artigo}}
+        reviewed: true
+
+      - id: c1t3-1-ch-melhoria
+        type: choice
+        tag: c1.estilo.nominal
+        reserve: true
+        prompt: "A Lea revisa o parágrafo final de um texto sobre o metrô carioca. Qual frase soa mais precisa?"
+        prompt_es: "La Lea revisa el párrafo final de un texto sobre el metro carioca. ¿Qué frase suena más precisa?"
+        options:
+          - {text: "O investimento contínuo garantiu a melhoria do serviço.", correct: true}
+          - {text: "O investimento contínuo garantiu a melhora do serviço.", rule: "Para calidad de servicios o políticas públicas se prefiere la forma terminada en *-ia*; la otra se usa más para salud o clima."}
+          - {text: "O investimento contínuo garantiu o melhoramento do serviço.", rule: "En informes de movilidad urbana en Brasil la forma habitual termina en *-ia*."}
+        dims: {recurso: nominalizacao, genero: sintese}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Lapidando o texto", context: "Terça · 10:30 · no laboratório, a equipe ajusta frases soltas do informe sobre o Rio", context_es: "Martes · 10:30 · en el laboratorio, el equipo ajusta frases sueltas del informe sobre Río"}
+    exercises:
+      - id: c1t3-2-gap-implementacao
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Transforme o verbo *implementar* em substantivo."
+        context_es: "Transformá el verbo *implementar* en sustantivo."
+        text: "A ___ do corredor expresso reduziu o tempo de viagem."
+        answers: ["implementação"]
+        dims: {recurso: nominalizacao, genero: relatorio}
+        errors:
+          - {answer: "implementacion", rule: "En portugués el sufijo equivalente a *-ción* se escribe *-ção*."}
+          - {answer: "implementamento", rule: "Este verbo forma su sustantivo nominal con el sufijo *-ção*."}
+        reviewed: true
+
+      - id: c1t3-2-gap-desenvolvimento
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Transforme o verbo *desenvolver* em substantivo."
+        context_es: "Transformá el verbo *desenvolver* en sustantivo."
+        text: "O ___ de aplicativos públicos facilitou o acesso aos horários."
+        answers: ["desenvolvimento"]
+        dims: {recurso: nominalizacao, genero: artigo}
+        errors:
+          - {answer: "desarrolho", rule: "Calco del español: el sustantivo deriva del verbo portugués *desenvolver* + *-mento*."}
+          - {answer: "desenvolvimiento", rule: "En portugués el sufijo es *-mento*, sin diptongo *-ie-*."}
+        reviewed: true
+
+      - id: c1t3-2-gap-crescimento
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Transforme o verbo *crescer* em substantivo."
+        context_es: "Transformá el verbo *crescer* en sustantivo."
+        text: "Em virtude do ___ da frota, o centro enfrenta mais lentidão."
+        answers: ["crescimento"]
+        dims: {recurso: nominalizacao, genero: relatorio}
+        errors:
+          - {answer: "crecimento", rule: "En portugués el derivado de *crescer* conserva el grupo *sc*."}
+          - {answer: "crecimiento", rule: "En portugués se mantiene *sc* y el sufijo es *-mento*, sin *-ie-*."}
+        reviewed: true
+
+      - id: c1t3-2-gap-conclusao
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Transforme o verbo *concluir* em substantivo."
+        context_es: "Transformá el verbo *concluir* en sustantivo."
+        text: "A ___ do estudo aponta a urgência de novas linhas."
+        answers: ["conclusão"]
+        dims: {recurso: nominalizacao, genero: resumo}
+        errors:
+          - {answer: "conclusion", rule: "En portugués termina con diptongo nasal *-são*."}
+          - {answer: "conclução", rule: "El derivado de *concluir* se escribe con *s* y no con *ç*."}
+        reviewed: true
+
+      - id: c1t3-2-gap-investimento
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Transforme o verbo *investir* em substantivo."
+        context_es: "Transformá el verbo *investir* en sustantivo."
+        text: "O ___ em manutenção preventiva evitou falhas nos trens."
+        answers: ["investimento"]
+        dims: {recurso: nominalizacao, genero: relatorio}
+        errors:
+          - {answer: "inversão", rule: "Falso amigo del español: para recursos financieros se usa el derivado masculino de *investir*."}
+          - {answer: "investição", rule: "Este verbo forma su sustantivo nominal con el sufijo *-mento*."}
+        reviewed: true
+
+      - id: c1t3-2-gap-constata-se
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Complete com a forma impessoal de *constatar* + *se*."
+        context_es: "Completá con la forma impersonal de *constatar* + *se*."
+        text: "___ que a maioria dos passageiros usa dois transportes por dia."
+        answers: ["Constata-se"]
+        dims: {recurso: impessoal, genero: resumo}
+        errors:
+          - {answer: "Se constata", rule: "En norma culta no se inicia la oración con el pronombre átono *se*: va unido al verbo con guion."}
+          - {answer: "Constatam-se", rule: "Cuando el verbo introduce una oración con *que*, permanece en tercera persona del singular."}
+        reviewed: true
+
+      - id: c1t3-2-gap-diante
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Complete o conector formal de retomada (*diante* + contração com *esse*)."
+        context_es: "Completá el conector formal de retomada (*diante* + contracción con *esse*)."
+        text: "___ cenário, a secretaria propôs ampliar os horários noturnos."
+        answers: ["Diante desse"]
+        dims: {recurso: coesao, genero: sintese}
+        errors:
+          - {answer: "Diante esse", rule: "La preposición *diante* exige *de*, que se contrae con el demostrativo."}
+          - {answer: "Ante esse", rule: "En portugués académico la locución habitual lleva *diante* + contracción con *de*."}
+        reviewed: true
+
+      - id: c1t3-2-gap-no-que-diz
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Complete a locução formal que delimita o tema (quatro palavras, sem preposição final)."
+        context_es: "Completá la locución formal que delimita el tema (cuatro palabras, sin preposición final)."
+        text: "___ à tarifa integrada, o relatório sugere subsídio parcial."
+        answers: ["No que diz respeito"]
+        dims: {recurso: coesao, genero: relatorio}
+        errors:
+          - {answer: "No que se refere", rule: "Esta locución lleva *diz* y el sustantivo equivalente a 'respecto' en portugués."}
+          - {answer: "No que diz respecto", rule: "En portugués no se escribe *ct*: el sustantivo lleva diptongo *ei*."}
+        reviewed: true
+
+      - id: c1t3-2-se-o-analise
+        type: spot-error
+        tag: c1.estilo.nominal
+        prompt: "Trecho do rascunho do Martín sobre o transporte. Há um erro."
+        prompt_es: "Tramo del borrador del Martín sobre el transporte. Hay un error."
+        tokens: ["A", "equipe", "publicou", "o", "análise", "sobre", "o", "metrô", "carioca."]
+        wrong: 3
+        corrections: ["a"]
+        rule: "En portugués, *análise* es sustantivo femenino, al revés que en español."
+        dims: {recurso: nominalizacao, genero: artigo}
+        reviewed: true
+
+      - id: c1t3-2-ord-partir-analise
+        type: order
+        tag: c1.estilo.nominal
+        prompt: "Ordene a frase sobre o ponto de partida do estudo."
+        prompt_es: "Ordená la frase sobre el punto de partida del estudio."
+        chunks: ["dos dados,", "a partir", "novas metas", "da análise", "definiram-se"]
+        answers: [["a partir", "da análise", "dos dados,", "definiram-se", "novas metas"]]
+        dims: {recurso: condensacao, genero: resumo}
+        reviewed: true
+
+      - id: c1t3-2-se-conforme-aos
+        type: spot-error
+        tag: c1.estilo.nominal
+        prompt: "Frase do Tom no boletim semanal. Há um erro."
+        prompt_es: "Frase del Tom en el boletín semanal. Hay un error."
+        tokens: ["Conforme", "aos", "dados", "da", "secretaria,", "o", "uso", "do", "trem", "cresceu."]
+        wrong: 1
+        corrections: ["os"]
+        rule: "En portugués, *conforme* introduce directamente el artículo definido sin preposición *a*."
+        dims: {recurso: coesao, genero: relatorio}
+        reviewed: true
+
+      - id: c1t3-2-ord-melhoria-transporte
+        type: order
+        tag: c1.estilo.nominal
+        prompt: "Ordene a frase condensada sobre mobilidade urbana."
+        prompt_es: "Ordená la frase condensada sobre movilidad urbana."
+        chunks: ["do transporte público,", "aumentou", "com a melhoria", "o número de usuários"]
+        answers: [["com a melhoria", "do transporte público,", "aumentou", "o número de usuários"]]
+        dims: {recurso: condensacao, genero: resumo}
+        reviewed: true
+
+      - id: c1t3-2-ch-condensar
+        type: choice
+        tag: c1.estilo.nominal
+        prompt: "Qual opção condensa melhor a ideia 'Porque a prefeitura investiu em trens, os atrasos caíram'?"
+        prompt_es: "¿Qué opción condensa mejor la idea 'Porque la municipalidad invirtió en trenes, bajaron los atrasos'?"
+        options:
+          - {text: "Com o investimento em trens, houve redução nos atrasos.", correct: true}
+          - {text: "Porque teve dinheiro para trens, os atrasos ficaram menores.", rule: "Esta opción mantiene un tono oral y evita la nominalización."}
+          - {text: "Investindo muito nos trens, a gente viu menos atrasos.", rule: "El gerundio informal y *a gente* rompen el estilo técnico."}
+        dims: {recurso: condensacao, genero: sintese}
+        reviewed: true
+
+      - id: c1t3-2-ord-virtude-crescimento
+        type: order
+        tag: c1.estilo.nominal
+        prompt: "Ordene a frase que explica a causa da lentidão."
+        prompt_es: "Ordená la frase que explica la causa de la lentitud."
+        chunks: ["da frota,", "o tempo de viagem", "em virtude", "do crescimento", "aumentou"]
+        answers: [["em virtude", "do crescimento", "da frota,", "o tempo de viagem", "aumentou"]]
+        dims: {recurso: condensacao, genero: relatorio}
+        reviewed: true
+
+      # Reserva
+      - id: c1t3-2-se-crecimento
+        type: spot-error
+        tag: c1.estilo.nominal
+        reserve: true
+        prompt: "Nota do Martín sobre a demanda do metrô. Há um erro."
+        prompt_es: "Nota del Martín sobre la demanda del metro. Hay un error."
+        tokens: ["O", "crecimento", "da", "demanda", "exigiu", "novos", "horários", "no", "metrô."]
+        wrong: 1
+        corrections: ["crescimento"]
+        rule: "En portugués el verbo *crescer* y su sustantivo derivado conservan el grupo consonántico *sc*."
+        dims: {recurso: nominalizacao, genero: relatorio}
+        reviewed: true
+
+      - id: c1t3-2-ord-por-meio
+        type: order
+        tag: c1.estilo.nominal
+        reserve: true
+        prompt: "Ordene a frase sobre o avanço do projeto."
+        prompt_es: "Ordená la frase sobre el avance del proyecto."
+        chunks: ["da ampliação", "o projeto", "por meio", "das ciclovias", "avançou"]
+        answers: [["o projeto", "avançou", "por meio", "da ampliação", "das ciclovias"], ["por meio", "da ampliação", "das ciclovias", "o projeto", "avançou"]]
+        dims: {recurso: coesao, genero: artigo}
+        reviewed: true
+
+      - id: c1t3-2-se-segundo-da
+        type: spot-error
+        tag: c1.estilo.nominal
+        reserve: true
+        prompt: "Frase do Rafa no resumo do seminário. Há um erro."
+        prompt_es: "Frase del Rafa en el resumen del seminario. Hay un error."
+        tokens: ["Segundo", "da", "pesquisa", "recente,", "a", "integração", "reduziu", "os", "custos."]
+        wrong: 1
+        corrections: ["a"]
+        rule: "*Segundo* funciona como preposición y precede directamente al artículo definido, sin *de*."
+        dims: {recurso: coesao, genero: resumo}
+        reviewed: true
+
+      - id: c1t3-2-ord-constata-se
+        type: order
+        tag: c1.estilo.nominal
+        reserve: true
+        prompt: "Ordene a constatação impessoal sobre o sistema."
+        prompt_es: "Ordená la constatación impersonal sobre el sistema."
+        chunks: ["que", "a eficiência", "constata-se", "cresceu", "do sistema"]
+        answers: [["constata-se", "que", "a eficiência", "do sistema", "cresceu"]]
+        dims: {recurso: impessoal, genero: resumo}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Resumo para o congresso", context: "Quarta · 16:00 · a Ana e o Rafa revisam um texto final antes de enviar para a banca", context_es: "Miércoles · 16:00 · la Ana y el Rafa revisan un texto final antes de enviarlo al tribunal"}
+    exercises:
+      - id: c1t3-3-read-mobilidade
+        type: reading
+        title: "Resumo: mobilidade sustentável na Zona Norte do Rio"
+        text: |
+          O presente estudo avalia o impacto das recentes intervenções na mobilidade urbana da Zona Norte do Rio de Janeiro. A partir da análise dos dados coletados entre 2022 e 2025, observa-se que o tempo médio de deslocamento diminuiu dezoito por cento nos bairros atendidos por corredores exclusivos.
+          Por meio da implementação de faixas prioritárias e da ampliação da rede de ciclovias, o sistema ganhou regularidade nos horários de pico. Em virtude do crescimento contínuo da frota particular, contudo, ainda persistem gargalos nas vias secundárias.
+          Conforme os registros da secretaria municipal, a integração tarifária elevou a adesão ao transporte coletivo. No que diz respeito à sustentabilidade financeira, constata-se que o investimento em manutenção preventiva reduz despesas emergenciais. Diante desse cenário, a conclusão da pesquisa recomenda a expansão planejada das linhas integradas.
+        questions:
+          - tag: c1.estilo.nominal
+            prompt: "Qual foi o principal resultado obtido entre 2022 e 2025 nos bairros com corredores exclusivos?"
+            options:
+              - {text: "A redução de dezoito por cento no tempo médio de deslocamento.", correct: true}
+              - {text: "O fim completo dos gargalos em todas as vias secundárias.", rule: "El texto señala que todavía persisten cuellos de botella en las vías secundarias.", content: true}
+              - {text: "A queda na adesão ao transporte coletivo.", rule: "Al contrario, la integración tarifaria elevó la adhesión.", content: true}
+            dims: {recurso: nominalizacao, genero: resumo}
+          - tag: c1.estilo.nominal
+            prompt: "Segundo o texto, o que ainda gera gargalos nas vias secundárias?"
+            options:
+              - {text: "O crescimento contínuo da frota particular.", correct: true}
+              - {text: "A ampliação da rede de ciclovias.", rule: "Las ciclovías contribuyeron a la regularidad del sistema.", content: true}
+              - {text: "A manutenção preventiva dos veículos.", rule: "El mantenimiento preventivo ayuda a reducir gastos de emergencia.", content: true}
+            dims: {recurso: coesao, genero: resumo}
+          - tag: c1.estilo.nominal
+            prompt: "O que o estudo constata sobre a manutenção preventiva?"
+            options:
+              - {text: "Que o investimento nessa área reduz despesas emergenciais.", correct: true}
+              - {text: "Que ela aumenta o custo total da secretaria.", rule: "El resumen afirma exactamente lo opuesto respecto a los gastos.", content: true}
+              - {text: "Que ela só funciona nas vias secundárias.", rule: "El texto vincula el mantenimiento a la sostenibilidad financiera general.", content: true}
+            dims: {recurso: impessoal, genero: resumo}
+          - tag: c1.estilo.nominal
+            prompt: "Qual é a recomendação final da pesquisa?"
+            options:
+              - {text: "A expansão planejada das linhas integradas.", correct: true}
+              - {text: "A substituição dos corredores exclusivos por carros.", rule: "Los corredores exclusivos mostraron resultados positivos.", content: true}
+              - {text: "O encerramento da integração tarifária.", rule: "La integración tarifaria impulsó el uso del transporte colectivo.", content: true}
+            dims: {recurso: nominalizacao, genero: resumo}
+        reviewed: true
+
+      - id: c1t3-3-tr-analise
+        type: translate
+        tag: c1.estilo.nominal
+        from: es
+        source: "A partir del análisis de los datos, se observa una reducción en los atrasos."
+        answers:
+          - "A partir da análise dos dados, observa-se uma redução nos atrasos."
+          - "A partir da análise dos dados, observa-se uma redução dos atrasos."
+        dims: {recurso: nominalizacao, genero: resumo}
+        errors:
+          - {answer: "A partir do análise dos dados, observa-se uma redução nos atrasos.", rule: "En portugués, *análise* es femenino y exige la contracción femenina."}
+          - {answer: "A partir da análise dos dados, se observa uma redução nos atrasos.", rule: "Después de coma en norma culta se prefiere la enclisis con guion."}
+        reviewed: true
+
+      - id: c1t3-3-se-do-analise
+        type: spot-error
+        tag: c1.estilo.nominal
+        prompt: "Trecho do relatório do Leo sobre o metrô. Há um erro."
+        prompt_es: "Tramo del informe del Leo sobre el metro. Hay un error."
+        tokens: ["A", "partir", "do", "análise", "dos", "indicadores,", "definiram-se", "três", "metas."]
+        wrong: 2
+        corrections: ["da"]
+        rule: "En portugués, *análise* es femenino, por eso la contracción con *de* debe concordar en femenino."
+        dims: {recurso: nominalizacao, genero: relatorio}
+        reviewed: true
+
+      - id: c1t3-3-tr-melhoria
+        type: translate
+        tag: c1.estilo.nominal
+        from: es
+        source: "Con la mejora del transporte público, creció el número de usuarios."
+        answers:
+          - "Com a melhoria do transporte público, cresceu o número de usuários."
+          - "Com a melhoria do transporte público, o número de usuários cresceu."
+        dims: {recurso: condensacao, genero: artigo}
+        errors:
+          - {answer: "Com a melhora do transporte público, cresceu o número de usuários.", rule: "Para calidad estructural de servicios públicos se usa el sustantivo terminado en *-ia*."}
+        reviewed: true
+
+      - id: c1t3-3-se-desarrolho
+        type: spot-error
+        tag: c1.estilo.nominal
+        prompt: "Frase do Martín no parecer técnico. Há um erro."
+        prompt_es: "Frase del Martín en el dictamen técnico. Hay un error."
+        tokens: ["O", "desarrolho", "de", "corredores", "exclusivos", "reduziu", "os", "atrasos."]
+        wrong: 1
+        corrections: ["desenvolvimento"]
+        rule: "*desarrolho* es un calco del español: el sustantivo correcto deriva del verbo *desenvolver*."
+        dims: {recurso: nominalizacao, genero: relatorio}
+        reviewed: true
+
+      - id: c1t3-3-tr-virtude
+        type: translate
+        tag: c1.estilo.nominal
+        from: es
+        source: "En virtud del crecimiento de la flota, se constata mayor lentitud."
+        answers:
+          - "Em virtude do crescimento da frota, constata-se maior lentidão."
+        dims: {recurso: coesao, genero: relatorio}
+        errors:
+          - {answer: "Em virtude do crecimento da frota, constata-se maior lentidão.", rule: "El derivado de *crescer* conserva el grupo *sc*."}
+        reviewed: true
+
+      - id: c1t3-3-se-em-virtude-ao
+        type: spot-error
+        tag: c1.estilo.nominal
+        prompt: "Anotação de Tom para o resumo em equipe. Há um erro."
+        prompt_es: "Anotación del Tom para el resumen del equipo. Hay un error."
+        tokens: ["Em", "virtude", "ao", "aumento", "da", "demanda,", "houve", "ampliação", "da", "frota."]
+        wrong: 2
+        corrections: ["do"]
+        rule: "La locución *em virtude* rige siempre la preposición *de*, contraída con el artículo masculino."
+        dims: {recurso: coesao, genero: resumo}
+        reviewed: true
+
+      - id: c1t3-3-tr-por-meio
+        type: translate
+        tag: c1.estilo.nominal
+        from: es
+        source: "El proyecto avanzó por medio de la ampliación de las ciclovías."
+        answers:
+          - "O projeto avançou por meio da ampliação das ciclovias."
+        dims: {recurso: coesao, genero: artigo}
+        errors:
+          - {answer: "O projeto avançou por meio de a ampliação das ciclovias.", rule: "En portugués la preposición *de* se contrae obligatoriamente con el artículo femenino."}
+        reviewed: true
+
+      - id: c1t3-3-se-crase-tarifa
+        type: spot-error
+        tag: c1.estilo.nominal
+        prompt: "Frase da Lea no capítulo de financiamento. Há um erro."
+        prompt_es: "Frase de la Lea en el capítulo de financiamiento. Hay un error."
+        tokens: ["No", "que", "diz", "respeito", "a", "tarifa,", "o", "estudo", "propõe", "revisão."]
+        wrong: 4
+        corrections: ["à"]
+        rule: "La locución rige preposición y se funde con el artículo femenino mediante crase."
+        dims: {recurso: coesao, genero: relatorio}
+        reviewed: true
+
+      # Reserva
+      - id: c1t3-3-tr-diante
+        type: translate
+        tag: c1.estilo.nominal
+        reserve: true
+        from: es
+        source: "Ante este escenario, se observa la necesidad de inversión pública."
+        answers:
+          - "Diante desse cenário, observa-se a necessidade de investimento público."
+          - "Diante deste cenário, observa-se a necessidade de investimento público."
+        dims: {recurso: coesao, genero: sintese}
+        errors:
+          - {answer: "Diante desse cenário, observa-se a necessidade de inversão pública.", rule: "Falso amigo del español: para recursos económicos se usa el derivado masculino de *investir*."}
+        reviewed: true
+
+      - id: c1t3-3-se-inversao
+        type: spot-error
+        tag: c1.estilo.nominal
+        reserve: true
+        prompt: "Frase do Martín sobre políticas públicas. Há um erro."
+        prompt_es: "Frase del Martín sobre políticas públicas. Hay un error."
+        tokens: ["O", "inversão", "em", "transporte", "limpo", "melhorou", "a", "qualidade", "do", "ar."]
+        wrong: 1
+        corrections: ["investimento"]
+        rule: "Falso amigo del español: *inversão* significa cambio de orden; para capital o recursos se usa el derivado masculino de *investir*."
+        dims: {recurso: nominalizacao, genero: artigo}
+        reviewed: true
+
+      - id: c1t3-3-tr-conforme
+        type: translate
+        tag: c1.estilo.nominal
+        reserve: true
+        from: es
+        source: "Conforme a los datos de la investigación, la conclusión es positiva."
+        answers:
+          - "Conforme os dados da pesquisa, a conclusão é positiva."
+        dims: {recurso: coesao, genero: resumo}
+        errors:
+          - {answer: "Conforme aos dados da pesquisa, a conclusão é positiva.", rule: "En portugués *conforme* no lleva preposición *a* antes del artículo."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Mesa de revisão", context: "Quinta · 15:00 · você colabora com a equipe para fechar o documento técnico no Rio", context_es: "Jueves · 15:00 · colaborás con el equipo para cerrar el documento técnico en Río"}
+    field: academico
+    exercises:
+      - id: c1t3-4-sit-resumo
+        type: situation
+        scene: {title: "Ajustando a introdução", context: "15:10 · a Ana pede sua ajuda com duas lacunas no parágrafo inicial", context_es: "15:10 · la Ana te pide ayuda con dos huecos del párrafo inicial"}
+        bubbles:
+          - {who: them, text: "Precisamos deixar a introdução mais impessoal e condensada. Como você completaria estas duas passagens?"}
+          - {who: me, text: "Eu escreveria assim: '___ (observar + se) que a ___ (ampliar) das linhas de metrô reduziu o tempo médio de viagem.'"}
+        gaps:
+          - tag: c1.estilo.nominal
+            answers: ["Observa-se"]
+            dims: {recurso: impessoal, genero: resumo}
+            errors:
+              - {answer: "Se observa", rule: "En registro formal no se empieza la oración con el pronombre átono."}
+          - tag: c1.estilo.nominal
+            answers: ["ampliação"]
+            dims: {recurso: nominalizacao, genero: resumo}
+            errors:
+              - {answer: "ampliamento", rule: "Este verbo forma su sustantivo nominal con el sufijo *-ção*."}
+        reviewed: true
+
+      - id: c1t3-4-tf-condensar-melhoria
+        type: transform
+        tag: c1.estilo.nominal
+        source: "Quando o transporte público melhorou, a demanda cresceu."
+        instruction: "Condense a primeira oração em um sintagma nominal começando com *Com a*."
+        answers:
+          - "Com a melhoria do transporte público, a demanda cresceu."
+          - "Com a melhoria do transporte público, cresceu a demanda."
+        dims: {recurso: condensacao, genero: resumo}
+        reviewed: true
+
+      - id: c1t3-4-sit-metodologia
+        type: situation
+        scene: {title: "Seção de metodologia", context: "15:25 · o Leo revisa o trecho sobre o levantamento de campo", context_es: "15:25 · el Leo revisa el tramo sobre el relevamiento de campo"}
+        bubbles:
+          - {who: them, text: "Neste parágrafo de metodologia, quero ligar os registros aos resultados sem usar primeira pessoa."}
+          - {who: me, text: "Fica bem claro assim: '___ (a partir de + artigo) ___ (analisar) dos registros, identificou-se o horário de maior demanda.'"}
+        gaps:
+          - tag: c1.estilo.nominal
+            answers: ["A partir da"]
+            dims: {recurso: coesao, genero: artigo}
+            errors:
+              - {answer: "A partir do", rule: "El sustantivo siguiente es femenino en portugués."}
+          - tag: c1.estilo.nominal
+            answers: ["análise"]
+            dims: {recurso: nominalizacao, genero: artigo}
+            errors:
+              - {answer: "analise", rule: "Es esdrújula y lleva tilde aguda en la segunda sílaba."}
+        reviewed: true
+
+      - id: c1t3-4-gap-por-meio
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Complete com a locução formal que indica instrumento ou via (duas palavras)."
+        context_es: "Completá con la locución formal que indica instrumento o vía (dos palabras)."
+        text: "A prefeitura modernizou as estações ___ da integração digital."
+        answers: ["por meio"]
+        dims: {recurso: coesao, genero: relatorio}
+        errors:
+          - {answer: "através", rule: "Para indicar instrumento o vía formal se prefiere la locución con *por* + sustantivo."}
+        reviewed: true
+
+      - id: c1t3-4-sit-diagnostico
+        type: situation
+        scene: {title: "Diagnóstico da frota", context: "15:40 · a Lea avalia as causas da lentidão nos corredores", context_es: "15:40 · la Lea evalúa las causas de la lentitud en los corredores"}
+        bubbles:
+          - {who: them, text: "Como podemos explicar a causa dos atrasos em um registro bem formal?"}
+          - {who: me, text: "Podemos usar: '___ (em virtude de + artigo) ___ (crescer) da frota, recomenda-se priorizar os ônibus elétricos.'"}
+        gaps:
+          - tag: c1.estilo.nominal
+            answers: ["Em virtude do"]
+            dims: {recurso: coesao, genero: relatorio}
+            errors:
+              - {answer: "Em virtude ao", rule: "Esta locución rige siempre la preposición *de* contraída con el artículo."}
+          - tag: c1.estilo.nominal
+            answers: ["crescimento"]
+            dims: {recurso: nominalizacao, genero: relatorio}
+            errors:
+              - {answer: "crecimento", rule: "Conserva el grupo *sc* del verbo *crescer*."}
+        reviewed: true
+
+      - id: c1t3-4-tf-impessoal-constatar
+        type: transform
+        tag: c1.estilo.nominal
+        source: "Nós constatamos que os atrasos diminuíram após a obra."
+        instruction: "Torne a frase impessoal substituindo *Nós constatamos* pela construção com *se*."
+        answers:
+          - "Constata-se que os atrasos diminuíram após a obra."
+        dims: {recurso: impessoal, genero: relatorio}
+        reviewed: true
+
+      - id: c1t3-4-gap-implementacao
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Nominalize o verbo *implementar*."
+        context_es: "Nominalizá el verbo *implementar*."
+        text: "Após a ___ das faixas exclusivas, o tempo de trajeto caiu."
+        answers: ["implementação"]
+        dims: {recurso: nominalizacao, genero: sintese}
+        errors:
+          - {answer: "implementacion", rule: "En portugués termina con el sufijo *-ção*."}
+        reviewed: true
+
+      - id: c1t3-4-sit-fechamento
+        type: situation
+        scene: {title: "Fechamento do parecer", context: "16:00 · o Rafa ajusta as recomendações finais para a secretaria municipal", context_es: "16:00 · el Rafa ajusta las recomendaciones finales para la secretaría municipal"}
+        bubbles:
+          - {who: them, text: "Para encerrar o parecer, falta destacar o papel dos recursos públicos e o impacto no serviço."}
+          - {who: me, text: "Eu fecharia assim: 'Conclui-se que o ___ (investir) contínuo promove a ___ (melhorar) do transporte coletivo.'"}
+        gaps:
+          - tag: c1.estilo.nominal
+            answers: ["investimento"]
+            dims: {recurso: nominalizacao, genero: sintese}
+            errors:
+              - {answer: "inversão", rule: "Falso amigo del español: para recursos financieros se usa el derivado masculino de *investir*."}
+          - tag: c1.estilo.nominal
+            answers: ["melhoria"]
+            dims: {recurso: nominalizacao, genero: sintese}
+            errors:
+              - {answer: "melhora", rule: "En informes de servicios públicos se prefiere la forma terminada en *-ia*."}
+        reviewed: true
+
+      - id: c1t3-4-gap-conclusao
+        type: gap
+        tag: c1.estilo.nominal
+        context: "Nominalize o verbo *concluir*."
+        context_es: "Nominalizá el verbo *concluir*."
+        text: "Conforme os dados coletados, a ___ do parecer é favorável."
+        answers: ["conclusão"]
+        dims: {recurso: nominalizacao, genero: sintese}
+        errors:
+          - {answer: "conclusion", rule: "En portugués termina en *-são*."}
+        reviewed: true
+
+      - id: c1t3-4-dict-resumo
+        type: dictation
+        tag: c1.estilo.nominal
+        text: "A partir da análise dos dados, observa-se a redução dos atrasos."
+        dims: {recurso: nominalizacao, genero: resumo}
+        reviewed: true
+
+      # Reserva
+      - id: c1t3-4-tf-condensar-ampliar
+        type: transform
+        tag: c1.estilo.nominal
+        reserve: true
+        source: "Porque a rede de ciclovias foi ampliada, o trânsito diminuiu."
+        instruction: "Condense a causa usando *Com a* + substantivo derivado de *ampliar*."
+        answers:
+          - "Com a ampliação da rede de ciclovias, o trânsito diminuiu."
+        dims: {recurso: condensacao, genero: artigo}
+        reviewed: true
+
+      - id: c1t3-4-gap-desenvolvimento
+        type: gap
+        tag: c1.estilo.nominal
+        reserve: true
+        context: "Nominalize o verbo *desenvolver*."
+        context_es: "Nominalizá el verbo *desenvolver*."
+        text: "O estudo acompanha o ___ de soluções sustentáveis no Rio."
+        answers: ["desenvolvimento"]
+        dims: {recurso: nominalizacao, genero: artigo}
+        errors:
+          - {answer: "desarrolho", rule: "Calco del español: deriva del verbo portugués *desenvolver*."}
+        reviewed: true
+
+      - id: c1t3-4-dict-cenario
+        type: dictation
+        tag: c1.estilo.nominal
+        reserve: true
+        text: "Diante desse cenário, recomenda-se o investimento em transporte coletivo."
+        dims: {recurso: coesao, genero: sintese}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Entrega acadêmica", context: "Sexta · 18:00 · você redige textos formais sobre mobilidade urbana no Rio", context_es: "Viernes · 18:00 · redactás textos formales sobre movilidad urbana en Río"}
+    exercises:
+      - id: c1t3-5-wg-resumo
+        type: writing-guided
+        topic: c1.t3
+        prompt: "Redija um resumo acadêmico curto (5 a 7 frases) sobre o impacto da ampliação das ciclovias e dos corredores de ônibus na mobilidade urbana do Rio de Janeiro."
+        prompt_es: "Redactá un resumen académico corto (5 a 7 oraciones) sobre el impacto de la ampliación de las ciclovías y los corredores de ómnibus en la movilidad urbana de Río de Janeiro."
+        constraints:
+          - "Usá al menos tres nominalizaciones (*ampliação*, *redução*, *melhoria*, *análise*, *implementação*, *crescimento* o *investimento*)."
+          - "Incluí al menos una marca impersonal (*observa-se que* o *constata-se que*) y un conector de atribución (*conforme os dados* o *segundo a pesquisa*)."
+          - "Evitá la primera persona singular (*eu*) y el tono coloquial."
+        tips:
+          - "Recordá que *a análise* es femenino (*a partir da análise dos dados*)."
+          - "Condensá las causas con sintagmas nominales: *Com a melhoria do transporte...*, *Em virtude do crescimento...*."
+        checklist:
+          - "El texto mantiene registro impersonal de principio a fin."
+          - "Usaste al menos tres nominalizaciones con género y ortografía correctos."
+          - "Incluiste atribución a fuentes y una conclusión sintética."
+        model: "O presente resumo examina os efeitos da ampliação da rede de ciclovias e dos corredores de ônibus no Rio de Janeiro. A partir da análise dos dados municipais, observa-se que o tempo médio de deslocamento diminuiu nos principais trajetos. Conforme os registros da secretaria, a implementação de faixas exclusivas elevou a regularidade do serviço. Em virtude do crescimento da frota particular, ainda existem gargalos em bairros periféricos. Diante desse cenário, constata-se a necessidade de investimento contínuo na melhoria do transporte público."
+        reviewed: true
+
+      - id: c1t3-5-wg-relatorio
+        type: writing-guided
+        topic: c1.t3
+        prompt: "Escreva uma síntese executiva para a secretaria de transportes apresentando os resultados de um levantamento sobre integração tarifária entre metrô e ônibus."
+        prompt_es: "Escribí una síntesis ejecutiva para la secretaría de transportes presentando los resultados de un relevamiento sobre integración tarifaria entre metro y ómnibus."
+        constraints:
+          - "Usá al menos dos locuciones formales (*por meio de*, *em virtude de*, *a partir de*, *diante desse cenário* o *no que diz respeito a*)."
+          - "Incluí una frase condensada con sintagma nominal al inicio (*Com a melhoria...* o *Após a implementação...*)."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Si usás *no que diz respeito a* antes de un sustantivo femenino, no olvides la crase (*à tarifa*, *à manutenção*)."
+          - "Cerrá con una recomendación clara usando *conclui-se que* o *recomenda-se*."
+        checklist:
+          - "Empleaste al menos dos locuciones cohesivas con sus contracciones correctas."
+          - "Evitaste falsos amigos del español (*inversão*, *desarrolho*, *crecimento*)."
+          - "La síntesis presenta diagnóstico, datos y recomendación."
+        model: "Segundo a pesquisa realizada em 2025, a integração tarifária entre metrô e ônibus ampliou o acesso ao transporte coletivo. Após a implementação do bilhete único em novas linhas, constata-se a redução do gasto mensal das famílias. Por meio do desenvolvimento de sistemas digitais de pagamento, o embarque tornou-se mais rápido nas estações centrais. No que diz respeito à manutenção da frota, o relatório aponta a urgência de modernização dos veículos antigos. Conclui-se que a continuidade do investimento público assegura a eficiência do sistema."
+        reviewed: true
+
+      - id: c1t3-5-wf-sintese
+        type: writing-free
+        topic: c1.t3
+        prompt: "Escolha um serviço público da sua cidade (transporte, saúde, educação ou gestão ambiental) e escreva um parágrafo acadêmico avaliando seus avanços e desafios atuais em estilo nominal."
+        prompt_es: "Elegí un servicio público de tu ciudad (transporte, salud, educación o gestión ambiental) y escribí un párrafo académico evaluando sus avances y desafíos actuales en estilo nominal."
+        tips:
+          - "Combiná nominalizaciones (*ampliação*, *redução*, *melhoria*, *desenvolvimento*) con marcas impersonales (*observa-se que*, *constata-se que*)."
+          - "Uní las ideas con conectores precisos (*conforme os dados*, *em virtude de*, *diante desse cenário*)."
+        checklist:
+          - "El párrafo evita la primera persona y expresiones coloquiales."
+          - "Las oraciones condensan acciones mediante sintagmas nominales."
+          - "Los conectores formales y las contracciones están bien usados."
+        model: "No que diz respeito à gestão ambiental urbana, observa-se um avanço gradual nos programas de coleta seletiva. A partir da análise dos indicadores locais, constata-se a redução do volume de resíduos enviados aos aterros. Com a ampliação dos pontos de entrega voluntária, cresceu a participação dos moradores nos bairros centrais. Em virtude da falta de infraestrutura em regiões afastadas, porém, a cobertura ainda permanece desigual. Diante desse cenário, a conclusão do levantamento destaca o papel do investimento público e da educação ambiental para a melhoria do serviço."
+        reviewed: true

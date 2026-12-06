@@ -1,0 +1,6 @@
+id: a2.u04
+level: A2
+title: "Caminhos e rotina"
+topics:
+  - {id: a2.t7, file: t7-por-para.yaml}
+  - {id: a2.t8, file: t8-reflexivos.yaml}

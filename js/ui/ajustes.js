@@ -53,14 +53,15 @@ export default async function ajustes(el, { store }) {
   };
 
   const settings = (await store.get('settings')) ?? {};
+  const saveSetting = patch => store.update(['settings'], v => ({ settings: { ...(v.settings ?? {}), ...patch } }));
   const name = h('input', { id: 'name', type: 'text', value: settings.name ?? '', autocomplete: 'off', autocapitalize: 'words', spellcheck: 'false',
-    onchange: async e => store.set('settings', { ...((await store.get('settings')) ?? {}), name: e.target.value.trim() }) });
+    onchange: e => saveSetting({ name: e.target.value.trim() }) });
 
   const theme = h('select', {
     id: 'theme',
-    onchange: async e => {
+    onchange: e => {
       applyTheme(e.target.value);
-      await store.set('settings', { ...((await store.get('settings')) ?? {}), theme: e.target.value });
+      return saveSetting({ theme: e.target.value });
     },
   },
   h('option', { value: 'light', selected: settings.theme !== 'dark' }, 'Claro'),
@@ -74,7 +75,7 @@ export default async function ajustes(el, { store }) {
     autocapitalize: 'off',
     spellcheck: 'false',
     placeholder: 'Opcional (APP_TOKEN del Worker)',
-    onchange: async e => store.set('settings', { ...((await store.get('settings')) ?? {}), grammarToken: e.target.value.trim() }),
+    onchange: e => saveSetting({ grammarToken: e.target.value.trim() }),
   });
 
   const customWordsArea = h('textarea', {
@@ -84,26 +85,26 @@ export default async function ajustes(el, { store }) {
     autocapitalize: 'words',
     spellcheck: 'false',
     placeholder: 'Ej: Córdoba, Matías, La Plata',
-    onchange: async e => {
+    onchange: e => {
       const words = e.target.value
         .split(/[\n,]+/)
         .map(w => w.trim())
         .filter(Boolean);
-      const curr = (await store.get('settings')) ?? {};
-      await store.set('settings', { ...curr, customWords: words });
+      return saveSetting({ customWords: words });
     },
   });
   customWordsArea.value = (settings.customWords ?? []).join('\n');
 
+  const reportsStatus = h('p', { class: 'status', role: 'status' });
   const exportarReportes = async () => {
     try {
       const date = new Date().toISOString().slice(0, 10);
       await saveFile(`portugues-reportes-${date}.json`, JSON.stringify({ reports: (await store.get('reports')) ?? [] }, null, 2));
-      status.className = 'status ok';
-      status.textContent = 'Reportes exportados.';
+      reportsStatus.className = 'status ok';
+      reportsStatus.textContent = 'Reportes exportados.';
     } catch (e) {
-      status.className = 'status bad';
-      status.textContent = e.name === 'AbortError' ? 'Exportación cancelada.' : `No se pudo exportar: ${e.message}`;
+      reportsStatus.className = 'status bad';
+      reportsStatus.textContent = e.name === 'AbortError' ? 'Exportación cancelada.' : `No se pudo exportar: ${e.message}`;
     }
   };
 
@@ -141,6 +142,7 @@ export default async function ajustes(el, { store }) {
       h('h2', {}, 'Reportes'),
       h('p', { class: 'muted' }, 'Los ejercicios que marcaste con ⚑. El archivo no incluye tu progreso.'),
       h('button', { type: 'button', onclick: exportarReportes }, 'Exportar reportes ⚑'),
+      reportsStatus,
     ),
     h('a', { class: 'button secondary', href: '#/pruebas' }, 'Pruebas del iPhone'),
     h('p', { class: 'muted' }, 'Pictogramas: ', h('a', { href: 'https://openmoji.org', target: '_blank', rel: 'noopener' }, 'OpenMoji'), ' (CC BY-SA 4.0)'),

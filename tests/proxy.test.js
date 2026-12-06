@@ -66,6 +66,9 @@ const nouns = nounIndex([
   {lemma: 'personagem', pos: 'noun', article: 'o', plural: 'personagens'},
   {lemma: 'personagem', pos: 'noun', article: 'a', plural: 'personagens'},
   {lemma: 'Portugal', pos: 'noun', article: null, plural: null},
+  {lemma: 'café da manhã', pos: 'noun', article: 'o', plural: 'cafés da manhã'},
+  {lemma: 'manhã', pos: 'noun', article: 'a', plural: 'manhãs'},
+  {lemma: 'Sábado', pos: 'noun', article: 'o', plural: 'sábados'},
   {lemma: 'morar', pos: 'verb'},
 ]);
 const err = (category, noun) => ({quote: 'a', occurrence: 1, category, noun});
@@ -89,6 +92,12 @@ test('recategorize: no toca sustantivos desconocidos, de dos géneros o sin art�
 
 test('recategorize: toma la última palabra si el modelo manda artículo y sustantivo', () => {
   assert.equal(recategorize(err('ART_FEM', 'a leite'), nouns).category, 'ART_MASC');
+});
+
+test('recategorize: prioriza el lema compuesto completo y normaliza mayúsculas del léxico', () => {
+  assert.equal(recategorize(err('ART_FEM', 'café da manhã'), nouns).category, 'ART_MASC');
+  assert.equal(recategorize(err('ART_FEM', 'o café da manhã'), nouns).category, 'ART_MASC');
+  assert.equal(recategorize(err('ART_FEM', 'sábado'), nouns).category, 'ART_MASC');
 });
 
 // prompt

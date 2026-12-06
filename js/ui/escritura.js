@@ -15,7 +15,11 @@ export const markList = marks => marks.length
   ? h('ol', { class: 'marks' }, marks.map(m => h('li', { class: m.kind === 'notice' ? 'muted' : null }, rich(m.text))))
   : h('p', { class: 'muted' }, 'LanguageTool no marcó nada. Ojo: no ve todo (sentido, estilo, alguna gramática).');
 
-export const verdict = ok => (ok ? h('span', { class: 'tag-ok' }, 'Sem erros') : h('span', { class: 'tag-bad' }, 'Com erros'));
+export const verdict = (ok, marks = []) => (!ok
+  ? h('span', { class: 'tag-bad' }, 'Com erros')
+  : marks.length
+    ? h('span', { class: 'tag-ok' }, 'Aprovado com avisos')
+    : h('span', { class: 'tag-ok' }, 'Sem erros'));
 
 // Checklist ("lo que LanguageTool no ve") y modelo del ejercicio, si los tiene.
 export const extras = ex => [
@@ -41,7 +45,7 @@ export default async function escritura(el, { store, content, params }) {
     h('h1', {}, 'Tu escritura'),
     h('p', { class: 'muted' }, `${title} · Etapa ${notice.step}`),
     notice.scene && h('p', {}, rich(notice.scene)),
-    h('div', { class: 'card' }, verdict(notice.ok), marked(notice.text, marks), markList(marks)),
+    h('div', { class: 'card' }, verdict(notice.ok, marks), marked(notice.text, marks), markList(marks)),
     ...extras(ex).flat().filter(Boolean),
     h('a', { class: 'button', href: `#/tema/${encodeURIComponent(notice.topic)}` }, 'Ver el tema'),
     home,

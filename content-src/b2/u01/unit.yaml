@@ -1,0 +1,7 @@
+id: b2.u01
+level: B2
+title: "Precisão e nuances"
+topics:
+  - {id: b2.t1, file: t1-subj-adverbial.yaml}
+  - {id: b2.t2, file: t2-subj-compostos.yaml}
+  - {id: b2.t3, file: t3-relativos.yaml}

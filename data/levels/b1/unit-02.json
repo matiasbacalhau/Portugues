@@ -1,0 +1,3852 @@
+{
+ "id": "b1.u02",
+ "level": "B1",
+ "title": "Condições e infinito",
+ "topics": [
+  {
+   "topic": "b1.t3",
+   "tags": [
+    "b1.subj.imperfeito"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "El **imperfeito do subjuntivo** en portugués usa **solo la terminación *-sse*** (nunca el *-ra* del español): se parte de la 3.ª persona del plural del pretérito perfecto, se quita *-ram* y se agrega *-sse / -ssemos / -ssem* (*falaram → falasse*, *tiveram → tivesse*, *foram → fosse*, *puderam → pudesse*).",
+     "En **nós**, el imperfeito do subjuntivo lleva siempre acento gráfico en la vocal anterior a *-ssemos*: *falássemos*, *tivéssemos*, *pudéssemos*, *fôssemos*, *abríssemos*.",
+     "El **condicional** (*futuro do pretérito*) se forma con el infinitivo + *-ia, -ia, -íamos, -iam* (*viajaria, gostaria, iria*). Solo hay **3 verbos irregulares**: *fazer → faria*, *dizer → diria*, *trazer → traria*. Todos los demás —incluidos *ter, poder, saber, querer, vir*— son regulares (*teria, poderia, saberia, quereria, viria*).",
+     "Se combinan para expresar hipótesis (*Se eu tivesse tempo, viajaria mais*), pedidos o deseos corteses (*Eu gostaria de um café*, *Você poderia ajudar?*) y comparaciones irreales con *como se* (*Ele fala como se morasse aqui*)."
+    ],
+    "table": {
+     "head": [
+      "Verbo",
+      "Pret. perf. (eles)",
+      "Imperf. subjuntivo (eu · nós · eles)",
+      "Condicional (eu · nós · eles)"
+     ],
+     "rows": [
+      [
+       "falar",
+       "falaram",
+       "falasse · falássemos · falassem",
+       "falaria · falaríamos · falariam"
+      ],
+      [
+       "comer",
+       "comeram",
+       "comesse · comêssemos · comessem",
+       "comeria · comeríamos · comeriam"
+      ],
+      [
+       "abrir",
+       "abriram",
+       "abrisse · abríssemos · abrissem",
+       "abriria · abriríamos · abririam"
+      ],
+      [
+       "ter",
+       "tiveram",
+       "tivesse · tivéssemos · tivessem",
+       "teria · teríamos · teriam"
+      ],
+      [
+       "ser / ir",
+       "foram",
+       "fosse · fôssemos · fossem",
+       "seria / iria · seríamos / iríamos"
+      ],
+      [
+       "poder",
+       "puderam",
+       "pudesse · pudéssemos · pudessem",
+       "poderia · poderíamos · poderiam"
+      ],
+      [
+       "fazer",
+       "fizeram",
+       "fizesse · fizéssemos · fizessem",
+       "faria · faríamos · fariam"
+      ],
+      [
+       "dizer",
+       "disseram",
+       "dissesse · disséssemos · dissessem",
+       "diria · diríamos · diriam"
+      ],
+      [
+       "trazer",
+       "trouxeram",
+       "trouxesse · trouxéssemos · trouxessem",
+       "traria · traríamos · trariam"
+      ]
+     ]
+    },
+    "more": [
+     "Después de *como se* va siempre el imperfeito do subjuntivo, incluso al hablar del presente: *Ela conhece o bairro como se morasse aqui há dez anos.*",
+     "Para pedir algo con cortesía, evitá calcar el español *quisiera*: en portugués se dice *Eu gostaria de...*, *Você poderia...?* o *Eu queria...* (*quisesse* solo aparece en cláusulas con *se*, *como se* o *tomara que*).",
+     "En el portugués hablado de Brasil es muy común reemplazar el condicional por el imperfecto del indicativo en la consecuencia (*Se eu tivesse dinheiro, comprava uma casa*), pero el condicional (*compraria*) sigue siendo la forma estándar en textos y pedidos formales.",
+     "Otros irregulares frecuentes del imperfeito do subjuntivo que salen directo del pretérito perfecto: *estivesse* (*estiveram*), *viesse* (*vieram*), *soubesse* (*souberam*), *desse* (*deram*), *pusesse* (*puseram*), *quisesse* (*quiseram*)."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Se a gente morasse no Brasil",
+      "context": "Sábado · 17:00 · na varanda o grupo imagina outra vida em uma cidade brasileira",
+      "context_es": "Sábado · 17:00 · en el balcón el grupo imagina otra vida en una ciudad brasileña"
+     },
+     "exercises": [
+      {
+       "id": "b1t3-1-det-sse",
+       "type": "detective",
+       "tag": "b1.subj.imperfeito",
+       "sentences": [
+        {
+         "pt": "Se eu morasse no litoral, nadaria todas as manhãs.",
+         "highlight": "morasse"
+        },
+        {
+         "pt": "Se você tivesse férias em julho, poderia conhecer o sul.",
+         "highlight": "tivesse"
+        },
+        {
+         "pt": "Se o Tom pudesse escolher, trabalharia de casa.",
+         "highlight": "pudesse"
+        },
+        {
+         "pt": "Se nós fôssemos de trem, veríamos toda a paisagem.",
+         "highlight": "fôssemos"
+        },
+        {
+         "pt": "Se eles viessem para cá, adorariam o bairro.",
+         "highlight": "viessem"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El imperfecto del subjuntivo en portugués usa siempre terminaciones con *-sse* (*-sse, -ssemos, -ssem*), derivadas de la tercera persona plural del pretérito perfecto.",
+         "correct": true
+        },
+        {
+         "text": "Igual que en español, el imperfecto del subjuntivo alterna libremente entre *-ra* y *-sse*."
+        },
+        {
+         "text": "En portugués, después de *se* en una hipótesis se usa siempre el futuro del indicativo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Se eu ___ mais tempo livre, estudaria música. (ter)",
+         "answers": [
+          "tivesse"
+         ],
+         "dims": {
+          "person": "eu",
+          "form": "subj"
+         }
+        },
+        {
+         "text": "Se a Ana ___ perto do mar, caminharia na praia todo dia. (morar)",
+         "answers": [
+          "morasse"
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "subj"
+         }
+        },
+        {
+         "text": "Se nós ___ de ônibus, gastaríamos bem menos. (ir)",
+         "answers": [
+          "fôssemos"
+         ],
+         "dims": {
+          "person": "nos",
+          "form": "subj"
+         }
+        }
+       ],
+       "curiosities": [
+        "A diferencia del español (*tuviera/tuviese*), el portugués nunca usa *-ra* para el imperfecto del subjuntivo."
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "ônibus",
+        "casa",
+        "morar",
+        "ter",
+        "ir",
+        "tempo",
+        "dia",
+        "mar",
+        "manhã",
+        "férias",
+        "música"
+       ]
+      },
+      {
+       "id": "b1t3-1-det-cond",
+       "type": "detective",
+       "tag": "b1.subj.imperfeito",
+       "sentences": [
+        {
+         "pt": "Com mais férias, eu viajaria para o Nordeste.",
+         "highlight": "viajaria"
+        },
+        {
+         "pt": "Eu gostaria de conhecer uma cidade pequena em Minas.",
+         "highlight": "gostaria"
+        },
+        {
+         "pt": "Com uma ciclovia nova, o bairro teria menos trânsito.",
+         "highlight": "teria"
+        },
+        {
+         "pt": "Você poderia recomendar um bom café por aqui?",
+         "highlight": "poderia"
+        },
+        {
+         "pt": "Se tivesse outra chance, o Leo faria o mesmo curso.",
+         "highlight": "faria"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El condicional se forma con el infinitivo más *-ia, -íamos, -iam*; *ter* y *poder* son regulares y solo *fazer, dizer, trazer* acortan la raíz.",
+         "correct": true
+        },
+        {
+         "text": "Verbos como *ter* y *poder* son irregulares en condicional y pierden la vocal del infinitivo."
+        },
+        {
+         "text": "El condicional termina en *-sse* igual que el imperfecto del subjuntivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Se eu ganhasse um ano sabático, ___ por várias regiões. (viajar)",
+         "answers": [
+          "viajaria"
+         ],
+         "dims": {
+          "person": "eu",
+          "form": "cond"
+         }
+        },
+        {
+         "text": "Você ___ me emprestar o mapa da cidade? (poder)",
+         "answers": [
+          "poderia"
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "cortesia"
+         }
+        },
+        {
+         "text": "No seu lugar, o Rafa ___ a mesma escolha. (fazer)",
+         "answers": [
+          "faria"
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "cond"
+         }
+        }
+       ],
+       "curiosities": [
+        "Recordá los únicos tres irregulares del condicional en portugués: *fazer → faria*, *dizer → diria*, *trazer → traria*."
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "fazer",
+        "poder",
+        "viajar",
+        "mapa",
+        "ano",
+        "curso",
+        "férias"
+       ]
+      },
+      {
+       "id": "b1t3-1-ch-hipotese",
+       "type": "choice",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "O Rafa imagina o que aconteceria com mais horas livres na semana. Qual frase está certa?",
+       "prompt_es": "El Rafa imagina qué pasaría con más horas libres en la semana. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Se eu tivesse mais tempo, aprenderia a tocar violão.",
+         "correct": true
+        },
+        {
+         "text": "Se eu teria mais tempo, aprenderia a tocar violão.",
+         "rule": "En la condición introducida por *se* va el imperfecto del subjuntivo, no el condicional."
+        },
+        {
+         "text": "Se eu tenho mais tempo, aprenderia a tocar violão.",
+         "rule": "Para una hipótesis irreal, el verbo tras *se* va en imperfecto del subjuntivo, no en presente."
+        },
+        {
+         "text": "Se eu tive mais tempo, aprenderia a tocar violão.",
+         "rule": "El pretérito perfecto indica un hecho pasado real; para hipótesis se usa el imperfecto del subjuntivo."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t3-1-ch-como-se",
+       "type": "choice",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "A Lea comenta o jeito natural como o Martín fala português. Qual frase está certa?",
+       "prompt_es": "La Lea comenta la manera natural en que el Martín habla portugués. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Ele fala português como se morasse no Brasil há anos.",
+         "correct": true
+        },
+        {
+         "text": "Ele fala português como se mora no Brasil há anos.",
+         "rule": "Después de *como se* se usa siempre el imperfecto del subjuntivo, no el presente del indicativo."
+        },
+        {
+         "text": "Ele fala português como se moraria no Brasil há anos.",
+         "rule": "Después de *como se* va el imperfecto del subjuntivo, nunca el condicional."
+        },
+        {
+         "text": "Ele fala português como se morará no Brasil há anos.",
+         "rule": "Después de *como se* se usa el imperfecto del subjuntivo, no el futuro."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "como_se"
+       },
+       "reviewed": true,
+       "words": [
+        "Brasil",
+        "ano"
+       ]
+      },
+      {
+       "id": "b1t3-1-det-como-se",
+       "type": "detective",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "A Ana fala de Recife como se fosse a cidade dela.",
+         "highlight": "fosse"
+        },
+        {
+         "pt": "O Leo cozinha feijoada como se soubesse todos os segredos.",
+         "highlight": "soubesse"
+        },
+        {
+         "pt": "Você anda de metrô como se estivesse aqui há meses.",
+         "highlight": "estivesse"
+        },
+        {
+         "pt": "Eles conversam como se conhecessem a vizinhança inteira.",
+         "highlight": "conhecessem"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La locución *como se* exige siempre imperfecto del subjuntivo, incluso cuando la oración principal está en presente.",
+         "correct": true
+        },
+        {
+         "text": "Después de *como se* el verbo va en condicional si la acción es presente."
+        },
+        {
+         "text": "Después de *como se* se usa el presente del indicativo para comparar."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O Tom dirige pela cidade, como se ___ todas as avenidas. (conhecer)",
+         "answers": [
+          "conhecesse"
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "como_se"
+         }
+        },
+        {
+         "text": "A Lea e o Rafa se cumprimentam como se ___ amigos antigos. (ser)",
+         "answers": [
+          "fossem"
+         ],
+         "dims": {
+          "person": "eles",
+          "form": "como_se"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "cozinha",
+        "amigo",
+        "ser",
+        "metrô",
+        "mês"
+       ]
+      },
+      {
+       "id": "b1t3-1-ch-cortesia",
+       "type": "choice",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "prompt": "Você está em uma padaria brasileira e faz um pedido educado. Qual frase soa natural?",
+       "prompt_es": "Estás en una panadería brasileña y hacés un pedido educado. ¿Qué frase suena natural?",
+       "options": [
+        {
+         "text": "Eu gostaria de pedir um café com leite, por favor.",
+         "correct": true
+        },
+        {
+         "text": "Eu quisesse pedir um café com leite, por favor.",
+         "rule": "En portugués no se usa el imperfecto del subjuntivo solo para pedir algo con cortesía: se usa el condicional."
+        },
+        {
+         "text": "Eu gostasse de pedir um café com leite, por favor.",
+         "rule": "Para deseos corteses se usa el condicional, no el imperfecto del subjuntivo."
+        },
+        {
+         "text": "Eu gostarei de pedir um café com leite, por favor.",
+         "rule": "Para pedidos corteses se usa el condicional, no el futuro del indicativo."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "cortesia"
+       },
+       "reviewed": true,
+       "words": [
+        "café",
+        "leite",
+        "pedir"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Projetos para a cidade ideal",
+      "context": "Sábado · 19:00 · os amigos conversam sobre melhorias imaginárias no bairro",
+      "context_es": "Sábado · 19:00 · los amigos conversan sobre mejoras imaginarias en el barrio"
+     },
+     "exercises": [
+      {
+       "id": "b1t3-2-gap-eu-ter",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete a condição hipotética com o imperfeito do subjuntivo (ter).",
+       "context_es": "Completá la condición hipotética con el imperfecto del subjuntivo (ter).",
+       "text": "Se eu ___ uma bicicleta nova, iria para o trabalho pedalando.",
+       "answers": [
+        "tivesse"
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "subj"
+       },
+       "errors": [
+        {
+         "answer": "tuviera",
+         "rule": "En portugués nunca se usa *-ra*: el imperfecto del subjuntivo se forma con *-sse* a partir de *tiveram*."
+        },
+        {
+         "answer": "teria",
+         "rule": "Después de *se* en una hipótesis va el imperfecto del subjuntivo, no el condicional."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "bicicleta",
+        "ter",
+        "trabalho"
+       ]
+      },
+      {
+       "id": "b1t3-2-gap-nos-poder",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete com a primeira pessoa do plural do imperfeito do subjuntivo (poder).",
+       "context_es": "Completá con la primera persona del plural del imperfecto del subjuntivo (poder).",
+       "text": "Se nós ___ plantar mais árvores, a rua ficaria mais fresca.",
+       "answers": [
+        "pudéssemos"
+       ],
+       "dims": {
+        "person": "nos",
+        "form": "subj"
+       },
+       "errors": [
+        {
+         "answer": "pudiéramos",
+         "rule": "En portugués el imperfecto del subjuntivo termina siempre en *-ssemos*, nunca en *-ramos*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "poder",
+        "rua"
+       ]
+      },
+      {
+       "id": "b1t3-2-gap-eles-fazer",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete a hipótese com o imperfeito do subjuntivo (fazer).",
+       "context_es": "Completá la hipótesis con el imperfecto del subjuntivo (fazer).",
+       "text": "Se eles ___ uma ciclovia na avenida, menos carros passariam por ali.",
+       "answers": [
+        "fizessem"
+       ],
+       "dims": {
+        "person": "eles",
+        "form": "subj"
+       },
+       "errors": [
+        {
+         "answer": "fazerem",
+         "rule": "En una hipótesis irreal con *se* va el imperfecto del subjuntivo en *-ssem*, no el futuro del subjuntivo."
+        },
+        {
+         "answer": "fariam",
+         "rule": "En la condición introducida por *se* va el imperfecto del subjuntivo, no el condicional."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fazer",
+        "hipótese"
+       ]
+      },
+      {
+       "id": "b1t3-2-gap-ela-ir",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete a hipótese sobre a Ana com o imperfeito do subjuntivo (ir).",
+       "context_es": "Completá la hipótesis sobre la Ana con el imperfecto del subjuntivo (ir).",
+       "text": "Se a Ana ___ morar em Salvador, visitaria a praia todo fim de semana.",
+       "answers": [
+        "fosse"
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "subj"
+       },
+       "errors": [
+        {
+         "answer": "fuera",
+         "rule": "En portugués nunca se usa *-ra*: partí de *foram* y agregá *-sse*."
+        },
+        {
+         "answer": "iria",
+         "rule": "Después de *se* va el imperfecto del subjuntivo, no el condicional."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "morar",
+        "ir",
+        "semana",
+        "fim",
+        "hipótese"
+       ]
+      },
+      {
+       "id": "b1t3-2-gap-eu-gostar",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete o pedido cortês com o condicional (gostar).",
+       "context_es": "Completá el pedido cortés con el condicional (gostar).",
+       "text": "Eu ___ de reservar uma mesa perto da janela.",
+       "answers": [
+        "gostaria"
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "cortesia"
+       },
+       "errors": [
+        {
+         "answer": "gostasse",
+         "rule": "Para expresar un deseo cortés se usa el condicional en *-ia*, no el subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "janela",
+        "mesa",
+        "gostar"
+       ]
+      },
+      {
+       "id": "b1t3-2-gap-nos-viajar",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete a consequência com o condicional (viajar).",
+       "context_es": "Completá la consecuencia con el condicional (viajar).",
+       "text": "Com um feriado mais longo, nós ___ para Minas Gerais.",
+       "answers": [
+        "viajaríamos"
+       ],
+       "dims": {
+        "person": "nos",
+        "form": "cond"
+       },
+       "reviewed": true,
+       "words": [
+        "viajar",
+        "feriado"
+       ]
+      },
+      {
+       "id": "b1t3-2-gap-ele-dizer",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete com o condicional irregular (dizer).",
+       "context_es": "Completá con el condicional irregular (dizer).",
+       "text": "Se você perguntasse ao Leo, ele ___ a mesma coisa.",
+       "answers": [
+        "diria"
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "cond"
+       },
+       "errors": [
+        {
+         "answer": "dizeria",
+         "rule": "*dizer* es uno de los tres verbos irregulares en condicional y pierde la sílaba *-ze-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dizer"
+       ]
+      },
+      {
+       "id": "b1t3-2-gap-eles-trazer",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete com o condicional irregular (trazer).",
+       "context_es": "Completá con el condicional irregular (trazer).",
+       "text": "Se o encontro fosse no parque, os vizinhos ___ cadeiras e comida.",
+       "answers": [
+        "trariam"
+       ],
+       "dims": {
+        "person": "eles",
+        "form": "cond"
+       },
+       "errors": [
+        {
+         "answer": "trazeriam",
+         "rule": "*trazer* es irregular en condicional y acorta su raíz antes de *-riam*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "cadeira",
+        "vizinho",
+        "parque",
+        "encontro",
+        "trazer"
+       ]
+      },
+      {
+       "id": "b1t3-2-se-se-teria",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Mensagem do Tom sobre um sonho antigo. Há um erro.",
+       "prompt_es": "Mensaje del Tom sobre un sueño antiguo. Hay un error.",
+       "tokens": [
+        "Se",
+        "eu",
+        "teria",
+        "mais",
+        "dinheiro,",
+        "abriria",
+        "uma",
+        "livraria."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tivesse"
+       ],
+       "rule": "Después de *se* en una hipótesis irreal se usa el imperfecto del subjuntivo en *-sse*, no el condicional.",
+       "dims": {
+        "person": "eu",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": [
+        "dinheiro"
+       ]
+      },
+      {
+       "id": "b1t3-2-ord-se-tivesse",
+       "type": "order",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Monte a frase condicional sobre chegar mais cedo.",
+       "prompt_es": "Armá la frase condicional sobre llegar más temprano.",
+       "chunks": [
+        "mais cedo",
+        "Se eu",
+        "tivesse tempo,",
+        "chegaria"
+       ],
+       "answers": [
+        [
+         "Se eu",
+         "tivesse tempo,",
+         "chegaria",
+         "mais cedo"
+        ]
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t3-2-se-nos-acento",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Comentário da Lea sobre a reunião do bairro. Há um erro.",
+       "prompt_es": "Comentario de la Lea sobre la reunión del barrio. Hay un error.",
+       "tokens": [
+        "Se",
+        "nós",
+        "falassemos",
+        "mais",
+        "devagar,",
+        "todos",
+        "entenderiam",
+        "melhor."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "falássemos"
+       ],
+       "rule": "La forma de *nós* del imperfecto del subjuntivo lleva siempre acento gráfico antes de *-ssemos*.",
+       "dims": {
+        "person": "nos",
+        "form": "subj"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-2-ord-poderia-abrir",
+       "type": "order",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Faça um pedido educado para abrir a janela.",
+       "prompt_es": "Hacé un pedido educado para abrir la ventana.",
+       "chunks": [
+        "a janela?",
+        "Você",
+        "abrir",
+        "poderia"
+       ],
+       "answers": [
+        [
+         "Você",
+         "poderia",
+         "abrir",
+         "a janela?"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "cortesia"
+       },
+       "reviewed": true,
+       "words": [
+        "janela",
+        "abrir"
+       ]
+      },
+      {
+       "id": "b1t3-2-ch-irregular-fazer",
+       "type": "choice",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "A Lea pergunta qual seria a reação do Tom se ele ganhasse um ano sabático. Qual resposta está certa?",
+       "prompt_es": "La Lea pregunta cuál sería la reacción del Tom si ganara un año sabático. ¿Qué respuesta está bien?",
+       "options": [
+        {
+         "text": "Eu faria uma viagem longa pelo interior do Brasil.",
+         "correct": true
+        },
+        {
+         "text": "Eu fizesse uma viagem longa pelo interior do Brasil.",
+         "rule": "En la consecuencia de una hipótesis se usa el condicional, no el imperfecto del subjuntivo."
+        },
+        {
+         "text": "Eu farei uma viagem longa pelo interior do Brasil.",
+         "rule": "Para una hipótesis imaginaria se usa el condicional, no el futuro del indicativo."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "cond"
+       },
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "Brasil"
+       ]
+      },
+      {
+       "id": "b1t3-2-ord-como-se-fosse",
+       "type": "order",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Complete a observação sobre o sotaque do amigo.",
+       "prompt_es": "Armá la observación sobre el acento del amigo.",
+       "chunks": [
+        "Ele fala",
+        "como se",
+        "daqui",
+        "fosse"
+       ],
+       "answers": [
+        [
+         "Ele fala",
+         "como se",
+         "fosse",
+         "daqui"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "como_se"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-2-se-quisesse-cortesia",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "prompt": "Pedido do Martín no café da esquina. Há um erro.",
+       "prompt_es": "Pedido del Martín en el café de la esquina. Hay un error.",
+       "tokens": [
+        "Eu",
+        "quisesse",
+        "uma",
+        "xícara",
+        "de",
+        "chá,",
+        "por",
+        "favor."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "queria"
+       ],
+       "rule": "En portugués no se usa el imperfecto del subjuntivo para pedidos corteses: usá el imperfecto del indicativo o *gostaria de*.",
+       "dims": {
+        "person": "eu",
+        "form": "cortesia"
+       },
+       "reviewed": true,
+       "words": [
+        "xícara",
+        "chá"
+       ]
+      },
+      {
+       "id": "b1t3-2-ord-gostaria-morar",
+       "type": "order",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "prompt": "Expresse o desejo de viver perto da praia.",
+       "prompt_es": "Expresá el deseo de vivir cerca de la playa.",
+       "chunks": [
+        "perto do mar",
+        "Eu",
+        "de morar",
+        "gostaria"
+       ],
+       "answers": [
+        [
+         "Eu",
+         "gostaria",
+         "de morar",
+         "perto do mar"
+        ]
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "cortesia"
+       },
+       "reviewed": true,
+       "words": [
+        "morar",
+        "mar"
+       ]
+      },
+      {
+       "id": "b1t3-2-se-como-se-era",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "prompt": "Comentário da Ana sobre um vizinho barulhento. Há um erro.",
+       "prompt_es": "Comentario de la Ana sobre un vecino ruidoso. Hay un error.",
+       "tokens": [
+        "O",
+        "vizinho",
+        "age",
+        "como",
+        "se",
+        "era",
+        "o",
+        "dono",
+        "da",
+        "rua."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "fosse"
+       ],
+       "rule": "Después de *como se* va siempre el imperfecto del subjuntivo en *-sse*, nunca el indicativo.",
+       "dims": {
+        "person": "ele",
+        "form": "como_se"
+       },
+       "reviewed": true,
+       "words": [
+        "vizinho",
+        "rua"
+       ]
+      },
+      {
+       "id": "b1t3-2-ord-se-soubessem",
+       "type": "order",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "prompt": "Monte a hipótese sobre os vizinhos ajudarem no projeto.",
+       "prompt_es": "Armá la hipótesis sobre los vecinos ayudando en el proyecto.",
+       "chunks": [
+        "eles",
+        "a verdade,",
+        "ajudariam",
+        "Se soubessem"
+       ],
+       "answers": [
+        [
+         "Se soubessem",
+         "a verdade,",
+         "eles",
+         "ajudariam"
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Uma carta sobre o bairro dos sonhos",
+      "context": "Domingo · 11:00 · a Ana lê uma coluna de opinião sobre como transformar a cidade",
+      "context_es": "Domingo · 11:00 · la Ana lee una columna de opinión sobre cómo transformar la ciudad"
+     },
+     "exercises": [
+      {
+       "id": "b1t3-3-read-cidade",
+       "type": "reading",
+       "title": "E se a nossa cidade fosse mais humana?",
+       "text": "Todo domingo eu caminho pelo centro e imagino como seria a nossa rotina se a prefeitura pensasse primeiro nas pessoas.\nSe o bairro tivesse mais parques arborizados e calçadas largas, as famílias sairiam muito mais de casa. Se os ônibus passassem com regularidade, menos moradores dependeriam do carro e o ar ficaria mais limpo.\nTambém penso na cultura: se nós pudéssemos abrir a biblioteca pública nos fins de semana, muitos estudantes teriam um lugar silencioso para ler. Hoje algumas ruas parecem desertas à noite, como se ninguém morasse ali.\nPor isso, se eu pudesse fazer um pedido direto ao prefeito, eu diria: nós gostaríamos de uma cidade feita para caminhar, conversar e descansar.\n",
+       "questions": [
+        {
+         "tag": "b1.subj.imperfeito",
+         "prompt": "Segundo o texto, o que aconteceria se o bairro tivesse mais parques e calçadas largas?",
+         "options": [
+          {
+           "text": "As famílias sairiam muito mais de casa.",
+           "correct": true
+          },
+          {
+           "text": "Os ônibus passariam com menos frequência.",
+           "rule": "Los colectivos aparecen en la oración siguiente como otra mejora.",
+           "content": true
+          },
+          {
+           "text": "A biblioteca fecharia nos fins de semana.",
+           "rule": "El texto propone abrir la biblioteca los fines de semana.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eles",
+          "form": "hipotese"
+         }
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "prompt": "Qual seria o efeito de ter ônibus mais regulares?",
+         "options": [
+          {
+           "text": "Menos moradores dependeriam do carro e o ar ficaria mais limpo.",
+           "correct": true
+          },
+          {
+           "text": "As ruas ficariam desertas à noite.",
+           "rule": "Las calles desiertas describen la situación actual, no la mejora.",
+           "content": true
+          },
+          {
+           "text": "Os estudantes perderiam o espaço de leitura.",
+           "rule": "El espacio de lectura depende de la biblioteca pública.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eles",
+          "form": "hipotese"
+         }
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "prompt": "Como o texto descreve algumas ruas durante a noite hoje?",
+         "options": [
+          {
+           "text": "Como se ninguém morasse ali.",
+           "correct": true
+          },
+          {
+           "text": "Cheias de famílias passeando.",
+           "rule": "Eso ocurriría solo si hubiera más parques y veredas anchas.",
+           "content": true
+          },
+          {
+           "text": "Com muito trânsito de ônibus.",
+           "rule": "El texto dice que parecen desiertas de noche.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "como_se"
+         }
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "prompt": "O que a autora diria ao prefeito se pudesse fazer um pedido direto?",
+         "options": [
+          {
+           "text": "Que os moradores gostariam de uma cidade feita para caminhar, conversar e descansar.",
+           "correct": true
+          },
+          {
+           "text": "Que o centro precisa de mais avenidas para carros.",
+           "rule": "Al contrario, busca reducir la dependencia del auto.",
+           "content": true
+          },
+          {
+           "text": "Que as famílias deveriam se mudar para o interior.",
+           "rule": "El pedido apunta a mejorar el propio barrio.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "nos",
+          "form": "cortesia"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ônibus",
+        "casa",
+        "família",
+        "estudante",
+        "abrir",
+        "fazer",
+        "descansar",
+        "caminhar",
+        "ler",
+        "rua",
+        "centro",
+        "parque",
+        "semana",
+        "fim",
+        "cultura"
+       ]
+      },
+      {
+       "id": "b1t3-3-tr-se-tivesse-viajaria",
+       "type": "translate",
+       "tag": "b1.subj.imperfeito",
+       "from": "es",
+       "source": "Si yo tuviera más tiempo, viajaría por todo Brasil.",
+       "answers": [
+        "Se eu tivesse mais tempo, viajaria por todo o Brasil.",
+        "Se eu tivesse mais tempo, eu viajaria por todo o Brasil.",
+        "Se eu tivesse mais tempo, viajaria pelo Brasil todo."
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "hipotese"
+       },
+       "errors": [
+        {
+         "answer": "Se eu tuviera mais tempo, viajaria por todo o Brasil.",
+         "rule": "En portugués el imperfecto del subjuntivo termina siempre en *-sse*, nunca en *-ra*."
+        },
+        {
+         "answer": "Se eu teria mais tempo, viajaria por todo o Brasil.",
+         "rule": "Después de *se* en una hipótesis va el imperfecto del subjuntivo, no el condicional."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Brasil",
+        "tempo"
+       ]
+      },
+      {
+       "id": "b1t3-3-se-tuviera",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Frase do Martín sobre o bairro ideal. Há um erro.",
+       "prompt_es": "Frase del Martín sobre el barrio ideal. Hay un error.",
+       "tokens": [
+        "Se",
+        "a",
+        "gente",
+        "tuviera",
+        "um",
+        "parque",
+        "perto,",
+        "caminharia",
+        "todo",
+        "dia."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "tivesse"
+       ],
+       "rule": "En portugués el imperfecto del subjuntivo nunca termina en *-ra*: usá la forma en *-sse* de *ter*.",
+       "dims": {
+        "person": "ele",
+        "form": "subj"
+       },
+       "reviewed": true,
+       "words": [
+        "parque",
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t3-3-tr-gostaria-morar",
+       "type": "translate",
+       "tag": "b1.subj.imperfeito",
+       "from": "es",
+       "source": "Me gustaría vivir en una ciudad con más parques.",
+       "answers": [
+        "Eu gostaria de morar em uma cidade com mais parques.",
+        "Gostaria de morar em uma cidade com mais parques.",
+        "Eu gostaria de morar numa cidade com mais parques.",
+        "Gostaria de morar numa cidade com mais parques."
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "cortesia"
+       },
+       "errors": [
+        {
+         "answer": "Me gostaria morar em uma cidade com mais parques.",
+         "rule": "En portugués *gostar* lleva sujeto personal (*eu*) y preposición *de*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "morar",
+        "parque"
+       ]
+      },
+      {
+       "id": "b1t3-3-se-podria",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Pedido do Leo durante uma palestra. Há um erro.",
+       "prompt_es": "Pedido del Leo durante una charla. Hay un error.",
+       "tokens": [
+        "Você",
+        "podria",
+        "falar",
+        "um",
+        "pouco",
+        "mais",
+        "devagar,",
+        "por",
+        "favor?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "poderia"
+       ],
+       "rule": "En portugués *poder* es regular en condicional: mantiene la *e* del infinitivo antes de *-ia*.",
+       "dims": {
+        "person": "ele",
+        "form": "cortesia"
+       },
+       "reviewed": true,
+       "words": [
+        "falar"
+       ]
+      },
+      {
+       "id": "b1t3-3-tr-voce-poderia",
+       "type": "translate",
+       "tag": "b1.subj.imperfeito",
+       "from": "es",
+       "source": "¿Podría decirme dónde queda la biblioteca? (con você)",
+       "answers": [
+        "Você poderia me dizer onde fica a biblioteca?",
+        "Você poderia dizer onde fica a biblioteca?"
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "cortesia"
+       },
+       "errors": [
+        {
+         "answer": "Você podria me dizer onde fica a biblioteca?",
+         "rule": "*poder* es regular en condicional en portugués y conserva la *e* del infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dizer"
+       ]
+      },
+      {
+       "id": "b1t3-3-se-faria-condicao",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Comentário do Rafa sobre o trânsito da cidade. Há um erro.",
+       "prompt_es": "Comentario del Rafa sobre el tránsito de la ciudad. Hay un error.",
+       "tokens": [
+        "Se",
+        "o",
+        "prefeito",
+        "faria",
+        "mais",
+        "ciclovias,",
+        "o",
+        "trânsito",
+        "melhoraria."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "fizesse"
+       ],
+       "rule": "En la cláusula con *se* va el imperfecto del subjuntivo, no el condicional.",
+       "dims": {
+        "person": "ele",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-3-tr-como-se-fosse",
+       "type": "translate",
+       "tag": "b1.subj.imperfeito",
+       "from": "es",
+       "source": "Ella conoce el barrio como si fuera de aquí.",
+       "answers": [
+        "Ela conhece o bairro como se fosse daqui."
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "como_se"
+       },
+       "errors": [
+        {
+         "answer": "Ela conhece o bairro como se fuera daqui.",
+         "rule": "En portugués el imperfecto del subjuntivo de *ser* usa *-sse*, nunca *-ra*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-3-se-fossemos-acento",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "prompt": "Recado da Lea para o grupo antes do passeio. Há um erro.",
+       "prompt_es": "Mensaje de la Lea para el grupo antes del paseo. Hay un error.",
+       "tokens": [
+        "Se",
+        "nós",
+        "fossemos",
+        "de",
+        "ônibus,",
+        "gastaríamos",
+        "bem",
+        "menos."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "fôssemos"
+       ],
+       "rule": "La forma de *nós* del imperfecto del subjuntivo de *ir/ser* lleva acento circunflejo obligatorio.",
+       "dims": {
+        "person": "nos",
+        "form": "subj"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus"
+       ]
+      },
+      {
+       "id": "b1t3-3-tr-se-soubesse",
+       "type": "translate",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "from": "es",
+       "source": "Si supiéramos la dirección, iríamos caminando.",
+       "answers": [
+        "Se nós soubéssemos o endereço, iríamos caminhando.",
+        "Se soubéssemos o endereço, iríamos caminhando.",
+        "Se nós soubéssemos o endereço, nós iríamos caminhando."
+       ],
+       "dims": {
+        "person": "nos",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": [
+        "endereço"
+       ]
+      },
+      {
+       "id": "b1t3-3-se-tendria",
+       "type": "spot-error",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "prompt": "Anotação do Tom sobre a qualidade de vida no bairro. Há um erro.",
+       "prompt_es": "Anotación del Tom sobre la calidad de vida en el barrio. Hay un error.",
+       "tokens": [
+        "Com",
+        "menos",
+        "barulho,",
+        "o",
+        "bairro",
+        "tendria",
+        "mais",
+        "qualidade",
+        "de",
+        "vida."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "teria"
+       ],
+       "rule": "En portugués *ter* es regular en condicional: se forma directamente desde el infinitivo más *-ia*.",
+       "dims": {
+        "person": "ele",
+        "form": "cond"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-3-tr-se-pudessem",
+       "type": "translate",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "from": "es",
+       "source": "Si ellos pudieran, vivirían cerca de la playa.",
+       "answers": [
+        "Se eles pudessem, morariam perto da praia.",
+        "Se eles pudessem, eles morariam perto da praia."
+       ],
+       "dims": {
+        "person": "eles",
+        "form": "hipotese"
+       },
+       "errors": [
+        {
+         "answer": "Se eles pudieran, morariam perto da praia.",
+         "rule": "En portugués nunca se usa *-ra*: el imperfecto del subjuntivo de *poder* termina en *-ssem*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Reunião de vizinhos e pedidos no bairro",
+      "context": "Segunda · 18:30 · você conversa com moradores e funcionários sobre ideias para a cidade",
+      "context_es": "Lunes · 18:30 · conversás con vecinos y empleados sobre ideas para la ciudad"
+     },
+     "field": "sociedade",
+     "exercises": [
+      {
+       "id": "b1t3-4-sit-prefeitura",
+       "type": "situation",
+       "scene": {
+        "title": "Na associação de moradores",
+        "context": "18:35 · você discute propostas de transporte com a Ana",
+        "context_es": "18:35 · discutís propuestas de transporte con la Ana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O trânsito na avenida está cada vez pior. O que você acha que mudaria esse cenário?"
+        },
+        {
+         "who": "me",
+         "text": "Se a prefeitura ___ (investir) mais em transporte público, menos pessoas ___ (usar) o carro todos os dias."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "investisse"
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "subj"
+         },
+         "errors": [
+          {
+           "answer": "investiria",
+           "rule": "Después de *se* en una hipótesis va el imperfecto del subjuntivo, no el condicional."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "usariam"
+         ],
+         "dims": {
+          "person": "eles",
+          "form": "cond"
+         },
+         "errors": [
+          {
+           "answer": "usassem",
+           "rule": "En la consecuencia de la hipótesis va el condicional."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia",
+        "transporte",
+        "público"
+       ]
+      },
+      {
+       "id": "b1t3-4-tf-hipotese-morar",
+       "type": "transform",
+       "tag": "b1.subj.imperfeito",
+       "source": "Eu tenho tempo e estudo música.",
+       "instruction": "Transforme em uma hipótese começando com *Se eu* (imperfeito do subjuntivo + condicional).",
+       "answers": [
+        "Se eu tivesse tempo, estudaria música.",
+        "Se eu tivesse tempo, eu estudaria música."
+       ],
+       "dims": {
+        "person": "eu",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo",
+        "música"
+       ]
+      },
+      {
+       "id": "b1t3-4-sit-cafe",
+       "type": "situation",
+       "scene": {
+        "title": "No café da praça",
+        "context": "19:00 · você faz um pedido educado ao atendente",
+        "context_es": "19:00 · hacés un pedido educado al mozo"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Boa noite! O que posso servir para você hoje?"
+        },
+        {
+         "who": "me",
+         "text": "Boa noite! Eu ___ (gostar) de um café coado, e você ___ (poder) trazer um copo de água também?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "gostaria"
+         ],
+         "dims": {
+          "person": "eu",
+          "form": "cortesia"
+         },
+         "errors": [
+          {
+           "answer": "gostasse",
+           "rule": "Para expresar un pedido cortés se usa el condicional."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "poderia"
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "cortesia"
+         },
+         "errors": [
+          {
+           "answer": "podria",
+           "rule": "*poder* es regular en condicional y mantiene la *e* del infinitivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "copo",
+        "café",
+        "água",
+        "gostar",
+        "poder",
+        "trazer"
+       ]
+      },
+      {
+       "id": "b1t3-4-gap-como-se-saber",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete a comparação com o imperfeito do subjuntivo (saber).",
+       "context_es": "Completá la comparación con el imperfecto del subjuntivo (saber).",
+       "text": "O Martín explica a história do bairro como se ___ tudo de cor.",
+       "answers": [
+        "soubesse"
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "como_se"
+       },
+       "errors": [
+        {
+         "answer": "sabesse",
+         "rule": "El pretérito perfecto de *saber* es *souberam*, por eso la raíz del subjuntivo es irregular."
+        },
+        {
+         "answer": "saberia",
+         "rule": "Después de *como se* va siempre el imperfecto del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "cor",
+        "saber",
+        "história"
+       ]
+      },
+      {
+       "id": "b1t3-4-sit-praca",
+       "type": "situation",
+       "scene": {
+        "title": "Planejando a praça do bairro",
+        "context": "19:20 · você conversa com a Lea sobre melhorias na praça",
+        "context_es": "19:20 · charlás con la Lea sobre mejoras en la plaza"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "A praça tem sombra boa, mas quase ninguém fica muito tempo ali."
+        },
+        {
+         "who": "me",
+         "text": "Verdade. Se nós ___ (pôr) mais bancos de madeira, os idosos ___ (ter) um lugar tranquilo para conversar."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "puséssemos"
+         ],
+         "dims": {
+          "person": "nos",
+          "form": "subj"
+         },
+         "errors": [
+          {
+           "answer": "pôrmos",
+           "rule": "Después de *se* en una hipótesis irreal va el imperfecto del subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "teriam"
+         ],
+         "dims": {
+          "person": "eles",
+          "form": "cond"
+         },
+         "errors": [
+          {
+           "answer": "tendriam",
+           "rule": "*ter* es completamente regular en condicional en portugués."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "tempo",
+        "praça",
+        "banco",
+        "pôr"
+       ]
+      },
+      {
+       "id": "b1t3-4-tf-cortesia-ajudar",
+       "type": "transform",
+       "tag": "b1.subj.imperfeito",
+       "source": "Você pode me ajudar com este formulário?",
+       "instruction": "Deixe o pedido mais cortês usando o condicional.",
+       "answers": [
+        "Você poderia me ajudar com este formulário?"
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "cortesia"
+       },
+       "reviewed": true,
+       "words": [
+        "ajudar"
+       ]
+      },
+      {
+       "id": "b1t3-4-gap-se-vir",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete a hipótese com o imperfeito do subjuntivo (vir).",
+       "context_es": "Completá la hipótesis con el imperfecto del subjuntivo (vir).",
+       "text": "Se os seus amigos ___ para o Brasil em julho, nós conheceríamos o litoral juntos.",
+       "answers": [
+        "viessem"
+       ],
+       "dims": {
+        "person": "eles",
+        "form": "subj"
+       },
+       "errors": [
+        {
+         "answer": "vinhessem",
+         "rule": "El pretérito perfecto de *vir* es *vieram*, sin *nh*."
+        },
+        {
+         "answer": "viriam",
+         "rule": "En la cláusula con *se* va el imperfecto del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "amigo",
+        "Brasil",
+        "vir",
+        "hipótese"
+       ]
+      },
+      {
+       "id": "b1t3-4-sit-mudanca",
+       "type": "situation",
+       "scene": {
+        "title": "Conversa sobre mudança",
+        "context": "19:45 · o Rafa pede uma opinião sobre morar em outra cidade",
+        "context_es": "19:45 · el Rafa pide un consejo sobre mudarse a otra ciudad"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Estou pensando em sair da capital, mas ainda tenho dúvidas. O que você me aconselha?"
+        },
+        {
+         "who": "me",
+         "text": "Se você ___ (estar) procurando mais silêncio, eu ___ (dizer) para tentar uma cidade menor no interior."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "estivesse"
+         ],
+         "dims": {
+          "person": "ele",
+          "form": "subj"
+         },
+         "errors": [
+          {
+           "answer": "estuviera",
+           "rule": "En portugués el imperfecto del subjuntivo de *estar* termina en *-sse*, nunca en *-ra*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "diria"
+         ],
+         "dims": {
+          "person": "eu",
+          "form": "cond"
+         },
+         "errors": [
+          {
+           "answer": "dizeria",
+           "rule": "*dizer* es irregular en condicional y acorta su raíz."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar",
+        "sair",
+        "dizer"
+       ]
+      },
+      {
+       "id": "b1t3-4-gap-se-dar",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "context": "Complete a hipótese com o imperfeito do subjuntivo (dar).",
+       "context_es": "Completá la hipótesis con el imperfecto del subjuntivo (dar).",
+       "text": "Se o horário ___ certo, a gente passaria na livraria antes do jantar.",
+       "answers": [
+        "desse"
+       ],
+       "dims": {
+        "person": "ele",
+        "form": "subj"
+       },
+       "errors": [
+        {
+         "answer": "dasse",
+         "rule": "El pretérito perfecto de *dar* es *deram*, por eso lleva *e*."
+        },
+        {
+         "answer": "daria",
+         "rule": "Después de *se* en una hipótesis va el imperfecto del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jantar",
+        "dar",
+        "horário",
+        "hipótese"
+       ]
+      },
+      {
+       "id": "b1t3-4-dict-cidade",
+       "type": "dictation",
+       "tag": "b1.subj.imperfeito",
+       "text": "Se tivéssemos mais áreas verdes, a cidade seria muito mais agradável.",
+       "dims": {
+        "person": "nos",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-4-tf-hipotese-nos",
+       "type": "transform",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "source": "Nós moramos perto e vamos a pé.",
+       "instruction": "Transforme em uma hipótese começando com *Se nós* (imperfeito do subjuntivo + condicional).",
+       "answers": [
+        "Se nós morássemos perto, iríamos a pé.",
+        "Se nós morássemos perto, nós iríamos a pé."
+       ],
+       "dims": {
+        "person": "nos",
+        "form": "hipotese"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-4-gap-se-querer",
+       "type": "gap",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "context": "Complete a hipótese com o imperfeito do subjuntivo (querer).",
+       "context_es": "Completá la hipótesis con el imperfecto del subjuntivo (querer).",
+       "text": "Se eles ___ participar do projeto, precisariam se inscrever até sexta.",
+       "answers": [
+        "quisessem"
+       ],
+       "dims": {
+        "person": "eles",
+        "form": "subj"
+       },
+       "errors": [
+        {
+         "answer": "queressem",
+         "rule": "El pretérito perfecto de *querer* es *quiseram*, con *i* y *s*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "querer",
+        "projeto",
+        "hipótese"
+       ]
+      },
+      {
+       "id": "b1t3-4-dict-cortesia",
+       "type": "dictation",
+       "tag": "b1.subj.imperfeito",
+       "reserve": true,
+       "text": "Eu gostaria de morar em um bairro onde as pessoas pudessem caminhar com calma.",
+       "dims": {
+        "person": "eu",
+        "form": "cortesia"
+       },
+       "reviewed": true,
+       "words": [
+        "morar",
+        "caminhar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "A cidade onde eu moraria",
+      "context": "Segunda · 20:00 · você escreve suas ideias sobre morar no Brasil e melhorar a vida urbana",
+      "context_es": "Lunes · 20:00 · escribís tus ideas sobre vivir en Brasil y mejorar la vida urbana"
+     },
+     "exercises": [
+      {
+       "id": "b1t3-5-wg-morar-brasil",
+       "type": "writing-guided",
+       "topic": "b1.t3",
+       "prompt": "Imagine que você pudesse passar um ano morando em uma cidade brasileira. Conte onde moraria e como seria a sua rotina lá.",
+       "prompt_es": "Imaginá que pudieras pasar un año viviendo en una ciudad brasileña. Contá dónde vivirías y cómo sería tu rutina allá.",
+       "constraints": [
+        "Usá al menos tres hipótesis con *se + imperfeito do subjuntivo + condicional*.",
+        "Incluí un deseo cortés con *Eu gostaria de...*",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Recordá usar siempre *-sse* tras *se* (*se eu pudesse*, *se eu morasse*, *se tivesse*).",
+        "Aprovechá los condicionales regulares (*teria*, *poderia*, *viajaria*) y alguno irregular (*faria*, *diria*)."
+       ],
+       "checklist": [
+        "Ningún imperfecto del subjuntivo termina en *-ra*.",
+        "Usaste el condicional en las consecuencias, sin formas del español como *podria* o *tendria*.",
+        "Incluiste *Eu gostaria de...* y describiste tu rutina imaginaria."
+       ],
+       "model": "Se eu pudesse escolher qualquer cidade do Brasil para morar por um ano, eu escolheria Florianópolis. Eu gostaria de viver perto da praia para começar o dia caminhando na areia. Se eu tivesse um trabalho remoto, faria pausas à tarde para nadar no mar e estudar português com moradores locais. Nos fins de semana, eu viajaria pelas ilhas vizinhas e conheceria praias pequenas. Se meus amigos viessem me visitar, nós alugaríamos uma casa grande e cozinharíamos juntos todas as noites.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-5-wg-melhorias-bairro",
+       "type": "writing-guided",
+       "topic": "b1.t3",
+       "prompt": "Escreva uma mensagem educada para a associação de moradores propondo três melhorias para o seu bairro.",
+       "prompt_es": "Escribí un mensaje educado para la asociación de vecinos proponiendo tres mejoras para tu barrio.",
+       "constraints": [
+        "Incluí al menos dos pedidos corteses (*Eu gostaria de...*, *Vocês poderiam...?*).",
+        "Explicá el beneficio de tus ideas usando al menos dos hipótesis con *se + imperfeito do subjuntivo + condicional*.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Abrí con un saludo cordial (*Olá, pessoal da associação!*) y presentá cada propuesta con claridad.",
+        "Si usás *nós*, revisá el acento en *pudéssemos*, *tivéssemos* o *teríamos*."
+       ],
+       "checklist": [
+        "Los pedidos suenan educados con *gostaria de* y *poderia/poderiam*.",
+        "Cada cláusula con *se* usa imperfeito do subjuntivo en *-sse*.",
+        "El mensaje tiene saludo, tres propuestas concretas y despedida."
+       ],
+       "model": "Olá, pessoal da associação de moradores! Eu gostaria de compartilhar algumas ideias para melhorar o nosso bairro. Se a prefeitura plantasse mais árvores nas calçadas, caminhar durante a tarde seria muito mais agradável. Além disso, se nós tivéssemos uma ciclovia segura até a estação, mais vizinhos deixariam o carro em casa. Vocês poderiam levar essas sugestões para a próxima reunião com a subprefeitura? Eu também gostaria de ajudar na organização de uma feira cultural na praça aos domingos. Agradeço muito pela atenção!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t3-5-wf-cidade-ideal",
+       "type": "writing-free",
+       "topic": "b1.t3",
+       "prompt": "Descreva a sua cidade ideal: como seriam as ruas, o transporte, a convivência entre vizinhos e o que você faria no tempo livre se morasse nesse lugar.",
+       "prompt_es": "Describí tu ciudad ideal: cómo serían las calles, el transporte, la convivencia entre vecinos y qué harías en tu tiempo libre si vivieras en ese lugar.",
+       "tips": [
+        "Combiná hipótesis (*Se eu morasse lá...*, *Se houvesse...*), condicionales (*seria*, *teria*, *faria*) y al menos una comparación con *como se* + imperfeito do subjuntivo.",
+        "Revisá la concordancia y los acentos de *nós* (*fôssemos*, *pudéssemos*, *viveríamos*)."
+       ],
+       "checklist": [
+        "Usaste imperfeito do subjuntivo en *-sse* después de *se* y de *como se*.",
+        "Conjugaste correctamente los condicionales regulares e irregulares (*faria*, *diria*, *traria*).",
+        "El texto describe varios aspectos concretos de la ciudad ideal."
+       ],
+       "model": "Na minha cidade ideal, as ruas seriam arborizadas e tranquilas, como se cada bairro fosse um pequeno parque. Se o transporte público funcionasse bem dia e noite, quase ninguém precisaria de carro particular e o silêncio voltaria para as avenidas. Se nós tivéssemos bibliotecas abertas até tarde e praças com música ao vivo, as pessoas passariam muito mais tempo conversando fora de casa. Se eu morasse em um lugar assim, eu faria quase tudo a pé e leria um livro diferente toda semana em algum café da esquina. Com certeza, eu diria que essa cidade traria mais saúde e calma para todo mundo.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "b1.t4",
+   "tags": [
+    "b1.infinitivo.pessoal"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "¡Rasgo único del portugués que no existe en español! El **infinitivo pessoal** se flexiona en persona y número cuando el infinitivo tiene un sujeto explícito o distinto del verbo principal: *para nós irmos*, *antes de vocês saírem*, *É importante estudarmos*.",
+     "La formación es **100% regular para todos los verbos** (incluso *ser*, *ir*, *fazer*, *ter*, *ver*, *vir*): con *eu / você / ele / ela / a gente* queda igual al infinitivo; con *nós* se suma **-mos**; con *vocês / eles / elas* se suma **-em**.",
+     "Donde el español necesita *para que / antes de que / sin que + subjuntivo* (*para que ellos vean*, *sin que sepan*), el portugués prefiere *preposição + sujeito + infinitivo pessoal*: *para eles verem*, *sem eles saberem*.",
+     "Cuidá el contraste con el **infinitivo impessoal** (si el sujeto es el mismo o genérico, no se flexiona: *Nós queremos viajar*, *É bom descansar*) y con el **futuro do subjuntivo** en irregulares: *para eles fazerem* (infinitivo pessoal) vs *quando eles fizerem* (futuro do subjuntivo)."
+    ],
+    "table": {
+     "head": [
+      "Pessoa",
+      "Terminação",
+      "falar / fazer / ir",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "eu / você / ele / ela / a gente",
+       "Ø (infinitivo)",
+       "falar / fazer / ir",
+       "Trouxe o roteiro para a Ana ler."
+      ],
+      [
+       "nós",
+       "+ -mos",
+       "falarmos / fazermos / irmos",
+       "É importante chegarmos cedo."
+      ],
+      [
+       "vocês / eles / elas",
+       "+ -em",
+       "falarem / fazerem / irem",
+       "Antes de vocês saírem, fechem a sala."
+      ],
+      [
+       "Contraste: mesmo sujeito",
+       "impessoal",
+       "queremos viajar / podem entrar",
+       "Nós queremos apresentar hoje."
+      ],
+      [
+       "Contraste: futuro do subjuntivo",
+       "raiz irregular",
+       "fazerem ≠ fizerem · irmos ≠ formos",
+       "Para eles fazerem (inf.) vs Quando eles fizerem (fut. subj.)."
+      ]
+     ]
+    },
+    "more": [
+     "Con expresiones impersonales (*É importante*, *É melhor*, *É bom*, *É necessário*, *Convém*), si querés señalar quién hace la acción, flexionás el infinitivo: *É importante chegarmos na hora* ('Es importante que lleguemos a tiempo'), *É melhor vocês esperarem aqui*.",
+     "Después de preposiciones (*para*, *antes de*, *depois de*, *sem*, *por*, *apesar de*, *ao*), el infinitivo pessoal evita el subjuntivo del español: *por estarmos cansados* ('por estar / porque estábamos cansados'), *depois de eles terminarem* ('después de que terminen').",
+     "Nunca uses la raíz irregular del futuro do subjuntivo después de preposiciones: se dice *para eles fazerem* (no ~~para eles fizerem~~), *antes de nós irmos* (no ~~antes de nós formos~~), *sem vocês terem* (no ~~sem vocês tiverem~~).",
+     "Si el verbo principal ya comparte exactamente el mismo sujeto y va pegado al infinitivo (*Nós precisamos estudar*, *Eles decidiram ficar*), dejá el infinitivo sin flexión."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Reunião do projeto cultural",
+      "context": "Segunda · 10:00 · a equipe planeja uma oficina comunitária no centro do Rio",
+      "context_es": "Lunes · 10:00 · el equipo planifica un taller comunitario en el centro de Río"
+     },
+     "exercises": [
+      {
+       "id": "b1t4-1-det-formas",
+       "type": "detective",
+       "tag": "b1.infinitivo.pessoal",
+       "sentences": [
+        {
+         "pt": "Eu reservei a sala para nós começarmos na hora.",
+         "highlight": "começarmos"
+        },
+        {
+         "pt": "A Ana mandou os arquivos para vocês revisarem hoje.",
+         "highlight": "revisarem"
+        },
+        {
+         "pt": "O Rafa preparou o café para eles beberem na pausa.",
+         "highlight": "beberem"
+        },
+        {
+         "pt": "É importante chegarmos antes das nove.",
+         "highlight": "chegarmos"
+        },
+        {
+         "pt": "Trouxe o caderno para a Lea anotar as ideias.",
+         "highlight": "anotar"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El infinitivo pessoal es siempre regular: queda igual en singular, suma *-mos* con *nós* y suma *-em* con *vocês / eles / elas*.",
+         "correct": true
+        },
+        {
+         "text": "El infinitivo pessoal cambia la vocal de la raíz según la conjugación."
+        },
+        {
+         "text": "El infinitivo pessoal solo existe para verbos terminados en *-ar*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A Ana abriu o documento para nós ___ o roteiro. (editar)",
+         "answers": [
+          "editarmos"
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "prep"
+         }
+        },
+        {
+         "text": "O Leo imprimiu o mapa para eles ___ o endereço. (encontrar)",
+         "answers": [
+          "encontrarem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "prep"
+         }
+        },
+        {
+         "text": "É bom vocês ___ o microfone antes da oficina. (testar)",
+         "answers": [
+          "testarem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "impessoal"
+         }
+        }
+       ],
+       "curiosities": [
+        "En español esto no existe: *para nós começarmos* equivale a 'para que empecemos' y *para vocês revisarem* a 'para que revisen'."
+       ],
+       "reviewed": true,
+       "words": [
+        "documento",
+        "sala",
+        "café",
+        "endereço",
+        "mapa",
+        "hora",
+        "caderno",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "b1t4-1-det-irregulares",
+       "type": "detective",
+       "tag": "b1.infinitivo.pessoal",
+       "sentences": [
+        {
+         "pt": "Reservei duas vans para nós irmos todos juntos ao centro.",
+         "highlight": "irmos"
+        },
+        {
+         "pt": "Mandei as fotos para eles verem o espaço da oficina.",
+         "highlight": "verem"
+        },
+        {
+         "pt": "Antes de vocês fazerem o cadastro, leiam o regulamento.",
+         "highlight": "fazerem"
+        },
+        {
+         "pt": "Por estarmos sem internet, adiamos a reunião.",
+         "highlight": "estarmos"
+        },
+        {
+         "pt": "Eles saíram cedo sem nós sabermos o motivo.",
+         "highlight": "sabermos"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Incluso verbos muy irregulares (*ir*, *ver*, *fazer*, *estar*, *saber*) forman el infinitivo pessoal directo sobre el infinitivo, agregando *-mos* o *-em*.",
+         "correct": true
+        },
+        {
+         "text": "Los verbos irregulares usan la raíz del futuro do subjuntivo (*formos*, *virem*, *fizerem*) después de preposiciones."
+        },
+        {
+         "text": "Los verbos irregulares nunca se flexionan en infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A Ana ligou a tela para eles ___ o vídeo completo. (ver)",
+         "answers": [
+          "verem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "prep"
+         }
+        },
+        {
+         "text": "É melhor nós ___ de metrô por causa do trânsito. (ir)",
+         "answers": [
+          "irmos"
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "impessoal"
+         }
+        },
+        {
+         "text": "Comprei tintas novas para vocês ___ os cartazes. (fazer)",
+         "answers": [
+          "fazerem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "prep"
+         }
+        }
+       ],
+       "curiosities": [
+        "Recordá la regla de oro: el infinitivo pessoal es 100% regular en TODO el idioma portugués (*fazerem*, *irmos*, *terem*, *virem* de *vir*, *porem* de *pôr*)."
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "fazer",
+        "ver",
+        "centro",
+        "metrô",
+        "foto",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b1t4-1-ch-para-eles",
+       "type": "choice",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "O Tom preparou o resumo do projeto para o grupo de voluntários ler. Qual frase está certa?",
+       "prompt_es": "El Tom preparó el resumen del proyecto para que lo lea el grupo de voluntarios. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O Tom enviou o resumo para eles lerem antes da reunião.",
+         "correct": true
+        },
+        {
+         "text": "O Tom enviou o resumo para eles leram antes da reunião.",
+         "rule": "Después de *para* hace falta el infinitivo flexionado en *-em*, no el pretérito perfeito."
+        },
+        {
+         "text": "O Tom enviou o resumo para eles leem antes da reunião.",
+         "rule": "Después de *para* no va el presente de indicativo, sino el infinitivo flexionado."
+        },
+        {
+         "text": "O Tom enviou o resumo para eles lermos antes da reunião.",
+         "rule": "Con sujeto *eles*, la terminación del infinitivo pessoal es *-em*, no *-mos*."
+        }
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": [
+        "reunião"
+       ]
+      },
+      {
+       "id": "b1t4-1-ch-impessoal",
+       "type": "choice",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "A Ana fala sobre uma regra geral de convivência na casa, sem apontar um sujeito específico. Qual frase está mais natural?",
+       "prompt_es": "La Ana habla sobre una regla general de convivencia en la casa, sin señalar un sujeto específico. ¿Qué frase es más natural?",
+       "options": [
+        {
+         "text": "É importante respeitar o silêncio depois das dez.",
+         "correct": true
+        },
+        {
+         "text": "É importante respeitarem o silêncio depois das dez, sem sujeito nenhum.",
+         "rule": "Cuando la afirmación es general y no apunta a un grupo concreto, se usa el infinitivo sin flexión."
+        },
+        {
+         "text": "É importante respeitamos o silêncio depois das dez.",
+         "rule": "Después de *É importante* sin *que*, el verbo va en infinitivo, no en presente."
+        }
+       ],
+       "dims": {
+        "person": "sg",
+        "use": "contraste"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-1-det-contraste",
+       "type": "detective",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Nós queremos terminar o relatório hoje.",
+         "highlight": "terminar"
+        },
+        {
+         "pt": "Eles decidiram organizar a sala cedo.",
+         "highlight": "organizar"
+        },
+        {
+         "pt": "É melhor vocês esperarem na recepção.",
+         "highlight": "esperarem"
+        },
+        {
+         "pt": "É necessário trazermos o documento original.",
+         "highlight": "trazermos"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Cuando el infinitivo depende de un verbo con el mismo sujeto (*queremos*, *decidiram*), queda sin flexión; con expresiones impersonales y sujeto definido, se flexiona.",
+         "correct": true
+        },
+        {
+         "text": "Siempre que el sujeto está en plural, todos los infinitivos de la oración llevan *-mos* o *-em*."
+        },
+        {
+         "text": "Con expresiones impersonales nunca se puede flexionar el infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Nós precisamos ___ o horário da oficina hoje. (confirmar)",
+         "answers": [
+          "confirmar"
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "contraste"
+         }
+        },
+        {
+         "text": "É bom nós ___ as cadeiras antes do público chegar. (arrumar)",
+         "answers": [
+          "arrumarmos"
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "impessoal"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "documento",
+        "cadeira",
+        "sala",
+        "chegar",
+        "horário",
+        "público",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b1t4-1-ch-fazerem",
+       "type": "choice",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "prompt": "A Lea deixou os materiais prontos na mesa para o Rafa e o Martín montarem o painel. Qual frase está certa?",
+       "prompt_es": "La Lea dejó los materiales listos en la mesa para que el Rafa y el Martín armen el panel. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Deixei os materiais na mesa para eles fazerem o painel.",
+         "correct": true
+        },
+        {
+         "text": "Deixei os materiais na mesa para eles fizerem o painel.",
+         "rule": "*fizerem* es futuro do subjuntivo (para *quando / se*); después de *para* va el infinitivo pessoal regular."
+        },
+        {
+         "text": "Deixei os materiais na mesa para eles fazemos o painel.",
+         "rule": "Con *eles* corresponde la terminación de tercera persona del plural, no la de *nós*."
+        }
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": [
+        "mesa"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Preparando a oficina",
+      "context": "Terça · 14:00 · você ajusta recados e avisos do grupo de trabalho",
+      "context_es": "Martes · 14:00 · ajustás recados y avisos del grupo de trabajo"
+     },
+     "exercises": [
+      {
+       "id": "b1t4-2-gap-nos-chegar",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *nós* (chegar).",
+       "context_es": "Completá con el infinitivo pessoal de *nós* (chegar).",
+       "text": "É importante ___ antes das nove para abrir o auditório.",
+       "answers": [
+        "chegarmos"
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "impessoal"
+       },
+       "errors": [
+        {
+         "answer": "chegamos",
+         "rule": "Falta la *-r* del infinitivo antes de *-mos* (*chegamos* es presente/pretérito)."
+        },
+        {
+         "answer": "cheguemos",
+         "rule": "Sin *que*, el portugués usa el infinitivo pessoal, no el presente de subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "abrir"
+       ]
+      },
+      {
+       "id": "b1t4-2-gap-eles-ver",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *eles* (ver).",
+       "context_es": "Completá con el infinitivo pessoal de *eles* (ver).",
+       "text": "Eu mandei a planilha para eles ___ o cronograma.",
+       "answers": [
+        "verem"
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "virem",
+         "rule": "*virem* es futuro do subjuntivo de *ver* (o infinitivo pessoal de *vir*); después de *para* va la forma regular de *ver*."
+        },
+        {
+         "answer": "vejam",
+         "rule": "Después de *para* sin *que*, se usa el infinitivo pessoal, no el subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ver"
+       ]
+      },
+      {
+       "id": "b1t4-2-gap-voces-sair",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *vocês* (sair).",
+       "context_es": "Completá con el infinitivo pessoal de *vocês* (sair).",
+       "text": "Antes de vocês ___ da sala, desliguem o projetor.",
+       "answers": [
+        "saírem"
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "saiam",
+         "rule": "Después de *antes de*, el portugués usa el infinitivo pessoal, no el subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "sair"
+       ]
+      },
+      {
+       "id": "b1t4-2-gap-nos-ir",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *nós* (ir).",
+       "context_es": "Completá con el infinitivo pessoal de *nós* (ir).",
+       "text": "O Rafa chamou um carro maior para nós ___ juntos ao evento.",
+       "answers": [
+        "irmos"
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "formos",
+         "rule": "*formos* es futuro do subjuntivo (para *quando / se*); después de *para* va el infinitivo pessoal regular."
+        },
+        {
+         "answer": "vamos",
+         "rule": "Después de *para* sin *que*, va el infinitivo flexionado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "evento"
+       ]
+      },
+      {
+       "id": "b1t4-2-gap-eles-fazer",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *eles* (fazer).",
+       "context_es": "Completá con el infinitivo pessoal de *eles* (fazer).",
+       "text": "A Ana explicou as regras para eles ___ o exercício sem dúvidas.",
+       "answers": [
+        "fazerem"
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "errors": [
+        {
+         "answer": "fizerem",
+         "rule": "*fizerem* es futuro do subjuntivo; el infinitivo pessoal se forma siempre directo sobre el infinitivo."
+        },
+        {
+         "answer": "façam",
+         "rule": "Después de *para* sin *que*, se usa el infinitivo flexionado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fazer"
+       ]
+      },
+      {
+       "id": "b1t4-2-gap-nos-estar",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *nós* (estar).",
+       "context_es": "Completá con el infinitivo pessoal de *nós* (estar).",
+       "text": "Por ___ cansados da viagem, adiamos o ensaio para amanhã.",
+       "answers": [
+        "estarmos"
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "estamos",
+         "rule": "Falta la *-r* del infinitivo antes de *-mos*."
+        },
+        {
+         "answer": "estivermos",
+         "rule": "*estivermos* es futuro do subjuntivo; después de *por* va el infinitivo pessoal regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "estar"
+       ]
+      },
+      {
+       "id": "b1t4-2-gap-eles-saber",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *eles* (saber).",
+       "context_es": "Completá con el infinitivo pessoal de *eles* (saber).",
+       "text": "O Leo mudou o horário sem eles ___ de nada.",
+       "answers": [
+        "saberem"
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "souberem",
+         "rule": "*souberem* es futuro do subjuntivo; después de *sem* se usa el infinitivo pessoal regular."
+        },
+        {
+         "answer": "saibam",
+         "rule": "Sin *que*, después de *sem* va el infinitivo flexionado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "saber",
+        "horário"
+       ]
+      },
+      {
+       "id": "b1t4-2-gap-impessoal-viajar",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo adequado (mesmo sujeito do verbo principal).",
+       "context_es": "Completá con el infinitivo adecuado (mismo sujeto que el verbo principal).",
+       "text": "Nós queremos ___ (viajar) para Salvador depois do projeto.",
+       "answers": [
+        "viajar"
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "contraste"
+       },
+       "errors": [
+        {
+         "answer": "viajarmos",
+         "rule": "Cuando el sujeto es el mismo que el del verbo principal pegado (*queremos*), el infinitivo queda sin flexión."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viajar",
+        "projeto"
+       ]
+      },
+      {
+       "id": "b1t4-2-se-fizerem",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Recado do Martín no grupo do projeto. Há um erro.",
+       "prompt_es": "Recado del Martín en el grupo del proyecto. Hay un error.",
+       "tokens": [
+        "Deixei",
+        "a",
+        "lista",
+        "na",
+        "mesa",
+        "para",
+        "eles",
+        "fizerem",
+        "as",
+        "compras."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "fazerem"
+       ],
+       "rule": "Después de *para* se usa el infinitivo pessoal (100% regular sobre el infinitivo), no el futuro do subjuntivo.",
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "lista"
+       ]
+      },
+      {
+       "id": "b1t4-2-ord-para-nos-irmos",
+       "type": "order",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Diga que a Ana reservou ingressos visando a ida do grupo ao teatro.",
+       "prompt_es": "Decí que la Ana reservó entradas para que vayamos al teatro.",
+       "chunks": [
+        "ao teatro.",
+        "para nós",
+        "reservou ingressos",
+        "irmos",
+        "A Ana"
+       ],
+       "answers": [
+        [
+         "A Ana",
+         "reservou ingressos",
+         "para nós",
+         "irmos",
+         "ao teatro."
+        ]
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": [
+        "ingresso",
+        "teatro"
+       ]
+      },
+      {
+       "id": "b1t4-2-se-chegamos",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Aviso do Leo sobre o horário da oficina. Há um erro.",
+       "prompt_es": "Aviso del Leo sobre el horario del taller. Hay un error.",
+       "tokens": [
+        "É",
+        "melhor",
+        "chegamos",
+        "mais",
+        "cedo",
+        "para",
+        "arrumar",
+        "a",
+        "sala."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "chegarmos"
+       ],
+       "rule": "Después de *É melhor* sin *que* va el infinitivo pessoal: infinitivo completo + *-mos*.",
+       "dims": {
+        "person": "nos",
+        "use": "impessoal"
+       },
+       "reviewed": true,
+       "words": [
+        "sala"
+       ]
+      },
+      {
+       "id": "b1t4-2-ord-antes-voces",
+       "type": "order",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Peça que o pessoal apague as luzes antes da partida.",
+       "prompt_es": "Pedí que apaguen las luces antes de irse.",
+       "chunks": [
+        "apaguem as luzes.",
+        "vocês",
+        "saírem,",
+        "Antes de"
+       ],
+       "answers": [
+        [
+         "Antes de",
+         "vocês",
+         "saírem,",
+         "apaguem as luzes."
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": [
+        "luz"
+       ]
+      },
+      {
+       "id": "b1t4-2-ch-contraste-futuro",
+       "type": "choice",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "A Ana compara dois momentos no cronograma: a entrega dos textos e a publicação. Qual frase usa as duas formas corretamente?",
+       "prompt_es": "La Ana compara dos momentos en el cronograma: la entrega de los textos y la publicación. ¿Qué frase usa bien las dos formas?",
+       "options": [
+        {
+         "text": "Separei os textos para eles fazerem a revisão; quando eles fizerem tudo, publicamos.",
+         "correct": true
+        },
+        {
+         "text": "Separei os textos para eles fizerem a revisão; quando eles fazerem tudo, publicamos.",
+         "rule": "Están invertidos: *para* pide infinitivo pessoal regular y *quando* pide futuro do subjuntivo."
+        },
+        {
+         "text": "Separei os textos para eles fazerem a revisão; quando eles fazerem tudo, publicamos.",
+         "rule": "Con *quando* referido al futuro hace falta el futuro do subjuntivo (raíz irregular), no el infinitivo."
+        }
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": [
+        "texto"
+       ]
+      },
+      {
+       "id": "b1t4-2-ord-bom-saberem",
+       "type": "order",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Diga que convém que eles fiquem cientes do novo horário.",
+       "prompt_es": "Decí que es bueno que ellos sepan el nuevo horario.",
+       "chunks": [
+        "o novo horário.",
+        "eles",
+        "saberem",
+        "É bom"
+       ],
+       "answers": [
+        [
+         "É bom",
+         "eles",
+         "saberem",
+         "o novo horário."
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "impessoal"
+       },
+       "reviewed": true,
+       "words": [
+        "horário"
+       ]
+      },
+      {
+       "id": "b1t4-2-se-formos",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "prompt": "Mensagem da Lea sobre o transporte. Há um erro.",
+       "prompt_es": "Mensaje de la Lea sobre el transporte. Hay un error.",
+       "tokens": [
+        "O",
+        "Rafa",
+        "alugou",
+        "uma",
+        "van",
+        "para",
+        "nós",
+        "formos",
+        "à",
+        "feira."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "irmos"
+       ],
+       "rule": "*formos* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular de *ir*.",
+       "dims": {
+        "person": "nos",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": [
+        "feira"
+       ]
+      },
+      {
+       "id": "b1t4-2-ord-sem-saberem",
+       "type": "order",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "prompt": "Conte que o Tom trocou a senha sem avisar o pessoal.",
+       "prompt_es": "Contá que el Tom cambió la clave sin que ellos lo supieran.",
+       "chunks": [
+        "sem eles",
+        "a senha",
+        "O Tom",
+        "saberem.",
+        "trocou"
+       ],
+       "answers": [
+        [
+         "O Tom",
+         "trocou",
+         "a senha",
+         "sem eles",
+         "saberem."
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": [
+        "senha"
+       ]
+      },
+      {
+       "id": "b1t4-2-se-tiverem",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "prompt": "Nota da Ana no quadro de avisos. Há um erro.",
+       "prompt_es": "Nota de la Ana en el pizarrón de avisos. Hay un error.",
+       "tokens": [
+        "Organizamos",
+        "a",
+        "pasta",
+        "para",
+        "vocês",
+        "tiverem",
+        "acesso",
+        "rápido."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "terem"
+       ],
+       "rule": "*tiverem* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular de *ter*.",
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-2-ord-melhor-esperarem",
+       "type": "order",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "prompt": "Aconselhe que o grupo aguarde na recepção.",
+       "prompt_es": "Aconsejá que es mejor que esperen en la recepción.",
+       "chunks": [
+        "na recepção.",
+        "vocês",
+        "esperarem",
+        "É melhor"
+       ],
+       "answers": [
+        [
+         "É melhor",
+         "vocês",
+         "esperarem",
+         "na recepção."
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "impessoal"
+       },
+       "reviewed": true,
+       "words": [
+        "recepção"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Regras da casa e da oficina",
+      "context": "Quarta · 19:00 · a Ana manda o guia prático da semana para todos os participantes",
+      "context_es": "Miércoles · 19:00 · la Ana manda la guía práctica de la semana para todos los participantes"
+     },
+     "exercises": [
+      {
+       "id": "b1t4-3-read-guia",
+       "type": "reading",
+       "title": "Guia rápido para a semana da oficina",
+       "text": "Pessoal, tudo pronto para a nossa oficina de fotografia no centro!\nPara começarmos sem atraso na quinta-feira, é importante chegarmos à sala até as 8h30. O Rafa já deixou as câmeras separadas para vocês testarem tudo antes da abertura.\nNa casa compartilhada, combinamos algumas regras simples para todos viverem bem: antes de vocês saírem pela manhã, confiram se a janela da cozinha está fechada. Também é importante lavar a louça logo após usar, sem deixar acumular na pia.\nO Leo e a Lea prepararam um mapa dos cafés da região para nós irmos almoçar perto do centro cultural. Se vocês tiverem qualquer dúvida, mandem mensagem no grupo — é melhor conversarmos antes do evento do que resolver tudo em cima da hora.\nAté quinta!\nAna\n",
+       "questions": [
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "prompt": "Por que a Ana pede para o grupo chegar até as 8h30?",
+         "options": [
+          {
+           "text": "Para começarem a oficina sem atraso na quinta-feira.",
+           "correct": true
+          },
+          {
+           "text": "Porque o Rafa ainda precisa comprar as câmeras.",
+           "rule": "El texto dice que el Rafa ya dejó las cámaras separadas.",
+           "content": true
+          },
+          {
+           "text": "Porque os cafés do centro fecham às nove.",
+           "rule": "El mapa de cafés es para el almuerzo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "prep"
+         }
+        },
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "prompt": "O que o pessoal precisa conferir antes de sair da casa pela manhã?",
+         "options": [
+          {
+           "text": "Se a janela da cozinha está fechada.",
+           "correct": true
+          },
+          {
+           "text": "Se as câmeras estão carregadas no quarto.",
+           "rule": "Las cámaras ya están separadas en la sala del taller.",
+           "content": true
+          },
+          {
+           "text": "Se o Leo preparou o café da manhã.",
+           "rule": "El Leo y la Lea prepararon un mapa de cafés de la zona.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "prep"
+         }
+        },
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "prompt": "Por que a Ana escreve «é importante lavar a louça» sem flexionar o verbo?",
+         "options": [
+          {
+           "text": "Porque é uma regra geral para qualquer pessoa, sem sujeito específico.",
+           "correct": true
+          },
+          {
+           "text": "Porque o verbo *lavar* não tem infinitivo pessoal.",
+           "rule": "Todos los verbos en portugués tienen infinitivo pessoal regular.",
+           "content": true
+          },
+          {
+           "text": "Porque só a Ana lava a louça na casa.",
+           "rule": "Es una regla general de convivencia para toda la casa.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "sg",
+          "use": "contraste"
+         }
+        },
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "prompt": "No texto, por que aparece «Se vocês tiverem» em vez de «Se vocês terem»?",
+         "options": [
+          {
+           "text": "Porque depois de *se* em condição futura usa-se o futuro do subjuntivo, e não o infinitivo pessoal.",
+           "correct": true
+          },
+          {
+           "text": "Porque *ter* é irregular no infinitivo pessoal.",
+           "rule": "El infinitivo pessoal de *ter* es 100% regular (*terem*).",
+           "content": true
+          },
+          {
+           "text": "Porque *vocês* nunca aceita infinitivo pessoal.",
+           "rule": "*vocês* usa infinitivo pessoal con *-em* después de preposiciones (*para vocês testarem*).",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "futuro_subj"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "café da manhã",
+        "mensagem",
+        "casa",
+        "janela",
+        "sala",
+        "cozinha",
+        "pia",
+        "café",
+        "feira",
+        "comprar",
+        "ter",
+        "centro",
+        "mapa",
+        "hora",
+        "manhã",
+        "evento"
+       ]
+      },
+      {
+       "id": "b1t4-3-tr-importante-estudarmos",
+       "type": "translate",
+       "tag": "b1.infinitivo.pessoal",
+       "from": "es",
+       "source": "Es importante que estudiemos juntos hoy.",
+       "answers": [
+        "É importante estudarmos juntos hoje.",
+        "É importante nós estudarmos juntos hoje."
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "impessoal"
+       },
+       "errors": [
+        {
+         "answer": "É importante que estudamos juntos hoje.",
+         "rule": "Sin *que*, el portugués prefiere el infinitivo pessoal en *-mos*."
+        },
+        {
+         "answer": "É importante estudamos juntos hoje.",
+         "rule": "Falta la *-r* del infinitivo antes de *-mos*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-3-se-virem-ver",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Mensagem do Rafa sobre a exposição de fotos. Há um erro.",
+       "prompt_es": "Mensaje del Rafa sobre la exposición de fotos. Hay un error.",
+       "tokens": [
+        "Montamos",
+        "o",
+        "painel",
+        "na",
+        "entrada",
+        "para",
+        "eles",
+        "virem",
+        "as",
+        "fotos."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "verem"
+       ],
+       "rule": "*virem* aquí se confunde con *vir* o con el futuro do subjuntivo de *ver*: después de *para* va el infinitivo pessoal regular de *ver*.",
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": [
+        "foto"
+       ]
+      },
+      {
+       "id": "b1t4-3-tr-antes-sairem",
+       "type": "translate",
+       "tag": "b1.infinitivo.pessoal",
+       "from": "es",
+       "source": "Antes de que salgan, cierren la puerta.",
+       "answers": [
+        "Antes de vocês saírem, fechem a porta.",
+        "Antes de saírem, fechem a porta."
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "Antes de que vocês saiam, fechem a porta.",
+         "rule": "En portugués es mucho más natural usar *Antes de + infinitivo pessoal*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "porta"
+       ]
+      },
+      {
+       "id": "b1t4-3-se-queremos-flex",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Frase do Tom no planejamento da equipe. Há um erro de uso.",
+       "prompt_es": "Frase del Tom en la planificación del equipo. Hay un error de uso.",
+       "tokens": [
+        "Nós",
+        "precisamos",
+        "revisarmos",
+        "o",
+        "orçamento",
+        "ainda",
+        "hoje."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "revisar"
+       ],
+       "rule": "Cuando el infinitivo sigue directo a un verbo con el mismo sujeto (*precisamos*), queda sin flexión.",
+       "dims": {
+        "person": "nos",
+        "use": "contraste"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-3-tr-para-eles-verem",
+       "type": "translate",
+       "tag": "b1.infinitivo.pessoal",
+       "from": "es",
+       "source": "Traje los planos para que ellos vean el proyecto.",
+       "answers": [
+        "Trouxe as plantas para eles verem o projeto.",
+        "Eu trouxe as plantas para eles verem o projeto.",
+        "Trouxe os planos para eles verem o projeto.",
+        "Eu trouxe os planos para eles verem o projeto."
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "Trouxe os planos para eles virem o projeto.",
+         "rule": "Después de *para* va el infinitivo pessoal regular de *ver*, no el futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "planta",
+        "plano",
+        "projeto"
+       ]
+      },
+      {
+       "id": "b1t4-3-se-estivermos",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Explicação do Leo sobre o atraso. Há um erro.",
+       "prompt_es": "Explicación del Leo sobre el atraso. Hay un error.",
+       "tokens": [
+        "Por",
+        "estivermos",
+        "sem",
+        "sinal,",
+        "não",
+        "lemos",
+        "o",
+        "aviso."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "estarmos"
+       ],
+       "rule": "*estivermos* es futuro do subjuntivo; después de la preposición *por* va el infinitivo pessoal regular de *estar*.",
+       "dims": {
+        "person": "nos",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-3-tr-depois-chegarmos",
+       "type": "translate",
+       "tag": "b1.infinitivo.pessoal",
+       "from": "es",
+       "source": "Tras llegar nosotros, hacemos una pausa.",
+       "answers": [
+        "Após chegarmos, fazemos uma pausa.",
+        "Após nós chegarmos, fazemos uma pausa."
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "Após chegamos, fazemos uma pausa.",
+         "rule": "Falta la *-r* del infinitivo antes de *-mos*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-3-se-sabem",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "prompt": "Comentário da Lea sobre uma surpresa para o grupo. Há um erro.",
+       "prompt_es": "Comentario de la Lea sobre una sorpresa para el grupo. Hay un error.",
+       "tokens": [
+        "A",
+        "Ana",
+        "organizou",
+        "o",
+        "lanche",
+        "sem",
+        "eles",
+        "sabem",
+        "de",
+        "nada."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "saberem"
+       ],
+       "rule": "Después de *sem* hace falta el infinitivo pessoal (infinitivo + *-em*), no el presente de indicativo.",
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-3-tr-melhor-esperarem",
+       "type": "translate",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "from": "es",
+       "source": "Es mejor que ustedes esperen aquí.",
+       "answers": [
+        "É melhor vocês esperarem aqui."
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "impessoal"
+       },
+       "errors": [
+        {
+         "answer": "É melhor vocês esperam aqui.",
+         "rule": "Después de *É melhor* sin *que*, va el infinitivo pessoal en *-em*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-3-se-puderem",
+       "type": "spot-error",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "prompt": "Aviso do Rafa sobre o horário da sala. Há um erro.",
+       "prompt_es": "Aviso del Rafa sobre el horario de la sala. Hay un error.",
+       "tokens": [
+        "Abrimos",
+        "mais",
+        "cedo",
+        "para",
+        "vocês",
+        "puderem",
+        "ensaiar",
+        "com",
+        "calma."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "poderem"
+       ],
+       "rule": "*puderem* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular de *poder*.",
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-3-tr-sem-saberem",
+       "type": "translate",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "from": "es",
+       "source": "Salimos sin que ellos supieran.",
+       "answers": [
+        "Saímos sem eles saberem.",
+        "Nós saímos sem eles saberem."
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "errors": [
+        {
+         "answer": "Saímos sem eles souberem.",
+         "rule": "Después de *sem* va el infinitivo pessoal regular de *saber*, no el futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Bastidores da oficina no Rio",
+      "context": "Quinta · 08:30 · você coordena os últimos detalhes com a equipe no centro cultural",
+      "context_es": "Jueves · 08:30 · coordinás los últimos detalles con el equipo en el centro cultural"
+     },
+     "field": "cultura",
+     "exercises": [
+      {
+       "id": "b1t4-4-sit-abertura",
+       "type": "situation",
+       "scene": {
+        "title": "Na entrada do auditório",
+        "context": "08:35 · a Ana pergunta sobre o cronograma da manhã",
+        "context_es": "08:35 · la Ana pregunta por el cronograma de la mañana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O pessoal já recebeu o roteiro da oficina?"
+        },
+        {
+         "who": "me",
+         "text": "Sim! Eu imprimi cópias para eles ___ (ler) na entrada, e é importante nós ___ (começar) pontualmente às nove."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "lerem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "prep"
+         },
+         "errors": [
+          {
+           "answer": "leem",
+           "rule": "Después de *para* va el infinitivo flexionado (infinitivo + *-em*)."
+          }
+         ]
+        },
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "começarmos"
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "impessoal"
+         },
+         "errors": [
+          {
+           "answer": "começamos",
+           "rule": "Falta la *-r* del infinitivo antes de *-mos*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ler"
+       ]
+      },
+      {
+       "id": "b1t4-4-tf-para-que-vejam",
+       "type": "transform",
+       "tag": "b1.infinitivo.pessoal",
+       "source": "Enviei o mapa para que eles vejam o caminho.",
+       "instruction": "Reescreva a frase trocando *para que + subjuntivo* por *para + infinitivo pessoal*.",
+       "answers": [
+        "Enviei o mapa para eles verem o caminho."
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": [
+        "mapa"
+       ]
+      },
+      {
+       "id": "b1t4-4-sit-equipamento",
+       "type": "situation",
+       "scene": {
+        "title": "Na mesa de som",
+        "context": "08:45 · o Rafa confere as câmeras com o Leo e o Tom",
+        "context_es": "08:45 · el Rafa revisa las cámaras con el Leo y el Tom"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Deixo os tripés montados perto do palco?"
+        },
+        {
+         "who": "me",
+         "text": "Deixa, sim! Antes de vocês ___ (sair) da mesa de som, testem o áudio para eles ___ (fazer) a gravação sem ruído."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "saírem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "prep"
+         }
+        },
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "fazerem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "futuro_subj"
+         },
+         "errors": [
+          {
+           "answer": "fizerem",
+           "rule": "Después de *para* va el infinitivo pessoal regular, no el futuro do subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "fazer",
+        "sair"
+       ]
+      },
+      {
+       "id": "b1t4-4-gap-nos-ter",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *nós* (ter).",
+       "context_es": "Completá con el infinitivo pessoal de *nós* (ter).",
+       "text": "A Lea reservou a sala maior para nós ___ espaço suficiente.",
+       "answers": [
+        "termos"
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "futuro_subj"
+       },
+       "errors": [
+        {
+         "answer": "tivermos",
+         "rule": "*tivermos* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "ter"
+       ]
+      },
+      {
+       "id": "b1t4-4-sit-casa",
+       "type": "situation",
+       "scene": {
+        "title": "Regras da casa",
+        "context": "12:30 · na pausa do almoço, a Lea fala sobre a convivência",
+        "context_es": "12:30 · en la pausa del almuerzo, la Lea habla sobre la convivencia"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O pessoal novo já sabe como funciona a cozinha da casa?"
+        },
+        {
+         "who": "me",
+         "text": "Já expliquei: é bom eles ___ (saber) onde ficam as chaves, e nós precisamos ___ (combinar) a escala de limpeza hoje."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "saberem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "impessoal"
+         },
+         "errors": [
+          {
+           "answer": "souberem",
+           "rule": "Después de *é bom* va el infinitivo pessoal regular, no el futuro do subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "combinar"
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "contraste"
+         },
+         "errors": [
+          {
+           "answer": "combinarmos",
+           "rule": "Con el mismo sujeto pegado a *precisamos*, se mantiene el infinitivo sin flexión."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chave",
+        "casa",
+        "cozinha",
+        "saber"
+       ]
+      },
+      {
+       "id": "b1t4-4-tf-importante-que",
+       "type": "transform",
+       "tag": "b1.infinitivo.pessoal",
+       "source": "É importante que nós cheguemos cedo.",
+       "instruction": "Reescreva a frase sem *que*, usando o infinitivo pessoal.",
+       "answers": [
+        "É importante nós chegarmos cedo.",
+        "É importante chegarmos cedo."
+       ],
+       "dims": {
+        "person": "nos",
+        "use": "impessoal"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-4-gap-eles-trazer",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo pessoal de *eles* (trazer).",
+       "context_es": "Completá con el infinitivo pessoal de *eles* (trazer).",
+       "text": "Avisei no grupo para eles ___ os cadernos de anotações.",
+       "answers": [
+        "trazerem"
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "errors": [
+        {
+         "answer": "trouxerem",
+         "rule": "*trouxerem* es futuro do subjuntivo; después de *para* se usa el infinitivo pessoal regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "caderno",
+        "trazer"
+       ]
+      },
+      {
+       "id": "b1t4-4-sit-encerramento",
+       "type": "situation",
+       "scene": {
+        "title": "Fechando o dia",
+        "context": "17:30 · o Martín organiza o encerramento da oficina",
+        "context_es": "17:30 · el Martín organiza el cierre del taller"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vamos jantar perto do centro cultural depois da oficina?"
+        },
+        {
+         "who": "me",
+         "text": "Ótima ideia! Após nós ___ (arrumar) a sala, é melhor vocês ___ (esperar) na portaria para irmos juntos."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "arrumarmos"
+         ],
+         "dims": {
+          "person": "nos",
+          "use": "prep"
+         },
+         "errors": [
+          {
+           "answer": "arrumamos",
+           "rule": "Falta la *-r* del infinitivo antes de *-mos*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.infinitivo.pessoal",
+         "answers": [
+          "esperarem"
+         ],
+         "dims": {
+          "person": "eles",
+          "use": "impessoal"
+         },
+         "errors": [
+          {
+           "answer": "esperam",
+           "rule": "Después de *é melhor* sin *que*, va el infinitivo pessoal en *-em*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "jantar",
+        "esperar",
+        "centro"
+       ]
+      },
+      {
+       "id": "b1t4-4-gap-impessoal-descansar",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "context": "Complete com o infinitivo adequado para uma frase genérica.",
+       "context_es": "Completá con el infinitivo adecuado para una frase genérica.",
+       "text": "Após um dia intenso de trabalho, é fundamental ___ (descansar) bem.",
+       "answers": [
+        "descansar"
+       ],
+       "dims": {
+        "person": "sg",
+        "use": "contraste"
+       },
+       "errors": [
+        {
+         "answer": "descansarmos",
+         "rule": "Como es una afirmación general sin sujeto definido, se usa el infinitivo sin flexión."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "descansar",
+        "dia",
+        "trabalho"
+       ]
+      },
+      {
+       "id": "b1t4-4-dict-oficina",
+       "type": "dictation",
+       "tag": "b1.infinitivo.pessoal",
+       "text": "É importante chegarmos cedo para eles verem tudo pronto.",
+       "dims": {
+        "person": "nos",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-4-tf-antes-que",
+       "type": "transform",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "source": "Antes que vocês saiam, fechem as janelas.",
+       "instruction": "Reescreva a frase usando *Antes de + infinitivo pessoal*.",
+       "answers": [
+        "Antes de vocês saírem, fechem as janelas."
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": [
+        "janela"
+       ]
+      },
+      {
+       "id": "b1t4-4-gap-eles-poder",
+       "type": "gap",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "context": "Complete com o infinitivo pessoal de *eles* (poder).",
+       "context_es": "Completá con el infinitivo pessoal de *eles* (poder).",
+       "text": "Deixamos o resumo gravado para eles ___ revisar em casa.",
+       "answers": [
+        "poderem"
+       ],
+       "dims": {
+        "person": "eles",
+        "use": "futuro_subj"
+       },
+       "errors": [
+        {
+         "answer": "puderem",
+         "rule": "*puderem* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "poder"
+       ]
+      },
+      {
+       "id": "b1t4-4-dict-regras",
+       "type": "dictation",
+       "tag": "b1.infinitivo.pessoal",
+       "reserve": true,
+       "text": "Antes de vocês saírem, é melhor fecharmos todas as janelas.",
+       "dims": {
+        "person": "eles",
+        "use": "prep"
+       },
+       "reviewed": true,
+       "words": [
+        "janela"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Organizando a próxima atividade",
+      "context": "Sexta · 11:00 · você redige instruções para a equipe e para os novos moradores da casa",
+      "context_es": "Viernes · 11:00 · redactás instrucciones para el equipo y para los nuevos moradores de la casa"
+     },
+     "exercises": [
+      {
+       "id": "b1t4-5-wg-oficina",
+       "type": "writing-guided",
+       "topic": "b1.t4",
+       "prompt": "Escreva uma mensagem no grupo do projeto organizando uma oficina ou apresentação em equipe no fim de semana.",
+       "prompt_es": "Escribí un mensaje en el grupo del proyecto organizando un taller o presentación en equipo el fin de semana.",
+       "constraints": [
+        "Usá al menos dos formas de *infinitivo pessoal* con *nós* (*-mos*) y dos con *vocês / eles* (*-em*).",
+        "Incluí al menos un verbo que sea irregular en futuro do subjuntivo (*fazerem*, *irmos*, *verem*, *terem*) usado correctamente como infinitivo pessoal.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Combiná preposiciones (*para*, *antes de*, *depois de*) y expresiones impersonales (*É importante*, *É melhor*).",
+        "Acordate: después de preposición nunca va *fizerem* ni *formos*, siempre *fazerem* e *irmos*."
+       ],
+       "checklist": [
+        "Usaste *-mos* con *nós* y *-em* con *vocês / eles*.",
+        "Ningún infinitivo pessoal tomó raíz del futuro do subjuntivo.",
+        "Mantuviste el infinitivo sin flexión cuando el sujeto coincidía con el verbo principal."
+       ],
+       "model": "Oi, pessoal! Reservei a sala do centro cultural para nós fazermos o ensaio geral no sábado de manhã. É importante chegarmos às nove para organizar o projetor sem pressa. Também enviei o roteiro atualizado para vocês verem a ordem das falas antes do encontro. Antes de vocês saírem de casa, confiram se os arquivos estão na pasta compartilhada. Após terminarmos o ensaio, podemos almoçar perto da praça.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-5-wg-regras",
+       "type": "writing-guided",
+       "topic": "b1.t4",
+       "prompt": "Escreva um breve guia de convivência para novos hóspedes ou colegas de casa compartilhada no Rio.",
+       "prompt_es": "Escribí una breve guía de convivencia para nuevos huéspedes o compañeros de casa compartida en Río.",
+       "constraints": [
+        "Incluí al menos una regla general con infinitivo impessoal (*É importante + infinitivo*) y tres frases con infinitivo pessoal.",
+        "Usá al menos una preposición como *antes de*, *sem* o *por*.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Para reglas generales sin sujeto definido, dejá el infinitivo sin flexión (*É importante manter a cozinha limpa*).",
+        "Cuando te dirigís a *vocês* o *nós*, flexioná el infinitivo (*antes de vocês saírem*, *para nós vivermos bem*)."
+       ],
+       "checklist": [
+        "Contrastaste bien el infinitivo impessoal (regla general) con el infinitivo pessoal.",
+        "Todas las formas flexionadas terminan en *-rmos* o *-rem*.",
+        "El tono es claro, amable y natural en portugués de Brasil."
+       ],
+       "model": "Sejam muito bem-vindos à nossa casa! Combinamos algumas regras simples para todos viverem com conforto aqui. É importante manter a cozinha organizada depois das refeições. Antes de vocês saírem pela manhã, confiram se a porta da varanda está trancada. Também é melhor conversarmos no grupo antes de convidar visitas para jantar, para ninguém ficar sem saber. Assim nós conseguimos aproveitar bem a convivência durante toda a semana.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t4-5-wf-projeto",
+       "type": "writing-free",
+       "topic": "b1.t4",
+       "prompt": "Imagine que você coordena uma viagem em grupo ou um evento cultural no Brasil. Escreva um texto explicando a preparação, os combinados com a equipe e o que fazer caso surja algum imprevisto.",
+       "prompt_es": "Imaginá que coordinás un viaje en grupo o un evento cultural en Brasil. Escribí un texto explicando la preparación, los acuerdos con el equipo y qué hacer si surge algún imprevisto.",
+       "tips": [
+        "Mezclá infinitivo pessoal (*para nós irmos*, *antes de eles chegarem*) con futuro do subjuntivo cuando corresponda (*quando eles chegarem*, *se vocês tiverem dúvidas*).",
+        "Variá las preposiciones: *para*, *antes de*, *depois de*, *sem*, *por*."
+       ],
+       "checklist": [
+        "Usaste el infinitivo pessoal con naturalidad después de preposiciones y expresiones impersonales.",
+        "Diferenciaste correctamente el infinitivo pessoal del futuro do subjuntivo en verbos irregulares.",
+        "El texto tiene buena cohesión y refleja portugués brasileño natural."
+       ],
+       "model": "Estamos nos últimos preparativos para a nossa mostra de cinema no Rio, e cada detalhe conta para tudo dar certo. O Rafa já montou a tabela de horários para nós termos controle de cada sessão. É fundamental chegarmos uma hora antes para os técnicos testarem o som e a imagem com calma. Pedi aos voluntários para eles fazerem o credenciamento na entrada, sem os convidados precisarem esperar na fila. Se vocês tiverem qualquer imprevisto no caminho, avisem logo no grupo: é muito melhor resolvermos juntos antes da abertura do que improvisar na última hora.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

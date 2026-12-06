@@ -1,0 +1,760 @@
+# A1 · Unidade 6 · Tema 1: Pretérito perfeito regular (introdução).
+# Escena: lunes por la mañana en la Pousada Maré — contando lo que pasó en el viaje del fin de semana.
+# dims.person: eu | ele | nos | eles; dims.conj: ar | er | ir | orto.
+# Trampas para hispanohablantes:
+# - *eu* en -ar termina en *-ei* (*falei*, *viajei*, *comprei* — nunca *-é*), y en -er/-ir termina en *-i* sin tilde (*comi*, *escrevi*, *abri*, *dormi*).
+# - *você/ele/ela/a gente* termina en *-ou / -eu / -iu* (*falou*, *comeu*, *abriu* — nunca *-ó / -ió*).
+# - *vocês/eles/elas* termina en *-aram / -eram / -iram* (*falaram*, *comeram*, *abriram* — nunca *-aron / -ieron*).
+# - Ajustes ortográficos solo en *eu*: -car → -quei (*fiquei*), -gar → -guei (*cheguei*), -çar → -cei (*comecei*).
+topic: a1.u6.t1
+tags: [a1.perfeito.regular]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El *pretérito perfeito* cuenta acciones terminadas en el pasado. Sus terminaciones regulares cambian según el grupo del verbo: **-ar** (*falei, falou, falamos, falaram*), **-er** (*comi, comeu, comemos, comeram*) e **-ir** (*abri, abriu, abrimos, abriram*)."
+    - "Ojo con *eu*: en **-ar** termina siempre en **-ei** (*falei, viajei, comprei* — nunca *-é*); en **-er** e **-ir** termina en **-i** sin tilde (*comi, escrevi, abri, dormi* — nunca *-í*)."
+    - "En singular (*você / ele / ela / a gente*) termina en **-ou / -eu / -iu** (*falou, comeu, abriu* — nunca *-ó / -ió*). En plural (*vocês / eles / elas*) termina en **-aram / -eram / -iram** con *-m* final (nunca *-aron / -ieron*)."
+    - "Tres ajustes de escritura solo en *eu* (para mantener el sonido antes de *-ei*): **-car → -quei** (*fiquei*), **-gar → -guei** (*cheguei*), **-çar → -cei** (*comecei*, sin cedilla)."
+  table:
+    head: ["Persona", "-ar (falar)", "-er (comer)", "-ir (abrir)"]
+    rows:
+      - ["eu", "falei", "comi", "abri"]
+      - ["você / ele / ela / a gente", "falou", "comeu", "abriu"]
+      - ["nós", "falamos", "comemos", "abrimos"]
+      - ["vocês / eles / elas", "falaram", "comeram", "abriram"]
+  more:
+    - "Marcadores típicos de pasado terminado: *ontem* (ayer), *anteontem* (anteayer), *no sábado passado* (el sábado pasado), *na semana passada* (la semana pasada)."
+    - "En el Brasil cotidiano, las formas de *nós* (*falamos*, *comemos*, *abrimos*) se escriben igual que en presente: el contexto y los marcadores de tiempo indican que es pasado."
+    - "Los ajustes ortográficos (*-quei, -guei, -cei*) pasan únicamente en *eu*; el resto de las personas queda totalmente regular (*Ele ficou*, *Eles chegaram*, *Nós começamos*)."
+    - "En la negación, *não* va siempre antes del verbo (*Ontem eu não trabalhei*, *Eles não saíram cedo*). Las preguntas mantienen el mismo orden (*Você dormiu bem?*)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Café da manhã na pousada", context: "Segunda · 8:30 · na cozinha da pousada o grupo toma café e comenta a viagem do fim de semana", context_es: "Lunes · 8:30 · en la cocina de la pousada el grupo toma café y comenta el viaje del fin de semana"}
+    exercises:
+      - id: u6t1-1-det-ar
+        type: detective
+        tag: a1.perfeito.regular
+        sentences:
+          - {pt: "Ontem eu falei com a recepcionista.", highlight: "falei"}
+          - {pt: "No sábado passado o Leo viajou de barco.", highlight: "viajou"}
+          - {pt: "A gente caminhou até a cachoeira.", highlight: "caminhou"}
+          - {pt: "Nós nadamos no mar de manhã.", highlight: "nadamos"}
+          - {pt: "Elas tiraram muitas fotos na ilha.", highlight: "tiraram"}
+        rules:
+          - {text: "En los verbos regulares en -ar, el pasado cambia a *-ei* (*eu*), *-ou* (*você/ele/ela/a gente*), *-amos* (*nós*) y *-aram* (*vocês/eles/elas*).", correct: true}
+          - {text: "En los verbos en -ar, la primera persona termina en *-é* y la tercera del singular en *-ó*, igual que en español."}
+          - {text: "En portugués, *vocês/eles/elas* termina en *-aron* para los verbos en -ar."}
+        apply:
+          - {text: "Ontem eu ___ frutas na feira. (comprar)", answers: ["comprei"], dims: {person: eu, conj: ar}}
+          - {text: "No sábado a Ana ___ um bolo de cenoura. (preparar)", answers: ["preparou"], dims: {person: ele, conj: ar}}
+          - {text: "Eles ___ na areia depois da trilha. (descansar)", answers: ["descansaram"], dims: {person: eles, conj: ar}}
+        curiosities: ["Diferencia clave con el español: en portugués la tercera persona del plural termina en *-aram* con *-m*, nunca en *-aron*."]
+        reviewed: true
+
+      - id: u6t1-1-det-er-ir
+        type: detective
+        tag: a1.perfeito.regular
+        sentences:
+          - {pt: "Ontem eu comi peixe grelhado no cais.", highlight: "comi"}
+          - {pt: "O Tom bebeu água de coco na praia.", highlight: "bebeu"}
+          - {pt: "Nós corremos na beira do mar.", highlight: "corremos"}
+          - {pt: "A Lea dormiu nove horas depois do passeio.", highlight: "dormiu"}
+          - {pt: "Eles abriram a janela cedo.", highlight: "abriram"}
+        rules:
+          - {text: "Los verbos en -er e -ir terminan en *-i* sin tilde en *eu*, en *-eu / -iu* en *você/ele/ela/a gente*, y en *-eram / -iram* en plural.", correct: true}
+          - {text: "En *eu*, los verbos en -er e -ir llevan tilde en la última letra (*-í*), igual que en español."}
+          - {text: "En *você/ele/ela*, tanto -er como -ir terminan en *-ió*."}
+        apply:
+          - {text: "Ontem à noite eu ___ um cartão-postal para a minha família. (escrever)", answers: ["escrevi"], dims: {person: eu, conj: er}}
+          - {text: "O Rafa ___ a porta da varanda cedo. (abrir)", answers: ["abriu"], dims: {person: ele, conj: ir}}
+          - {text: "Vocês ___ bem depois da caminhada? (dormir)", answers: ["dormiram"], dims: {person: eles, conj: ir}}
+        reviewed: true
+
+      - id: u6t1-1-ch-eu-ar
+        type: choice
+        tag: a1.perfeito.regular
+        prompt: "O Leo conta uma ação dele do fim de semana. Qual frase está certa?"
+        prompt_es: "El Leo cuenta una acción suya del fin de semana. ¿Qué frase está bien?"
+        options:
+          - {text: "Ontem eu viajei de ônibus até o porto.", correct: true}
+          - {text: "Ontem eu viajé de ônibus até o porto.", rule: "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."}
+          - {text: "Ontem eu viajou de ônibus até o porto.", rule: "Esa terminación corresponde a la tercera persona del singular, no a *eu*."}
+          - {text: "Ontem eu viaji de ônibus até o porto.", rule: "La terminación *-i* es para verbos en -er e -ir, no para verbos en -ar."}
+        dims: {person: eu, conj: ar}
+        reviewed: true
+
+      - id: u6t1-1-ch-orto
+        type: choice
+        tag: a1.perfeito.regular
+        prompt: "A Ana conta o horário da chegada dela à pousada. Qual frase está certa?"
+        prompt_es: "La Ana cuenta a qué hora llegó a la pousada. ¿Qué frase está bien?"
+        options:
+          - {text: "Ontem eu cheguei bem cedo.", correct: true}
+          - {text: "Ontem eu chegei bem cedo.", rule: "En verbos terminados en -gar, hace falta escribir *gu* antes de *-ei* para mantener el sonido."}
+          - {text: "Ontem eu chegé bem cedo.", rule: "En portugués no se usa *-é* y además hace falta ajustar la ortografía antes de *-ei*."}
+        dims: {person: eu, conj: orto}
+        reviewed: true
+
+      # Reserva
+      - id: u6t1-1-det-orto
+        type: detective
+        tag: a1.perfeito.regular
+        reserve: true
+        sentences:
+          - {pt: "Ontem eu fiquei na varanda lendo.", highlight: "fiquei"}
+          - {pt: "No sábado eu cheguei cedo ao porto.", highlight: "cheguei"}
+          - {pt: "Anteontem eu comecei um livro novo.", highlight: "comecei"}
+          - {pt: "Na praia eu busquei sombra debaixo da árvore.", highlight: "busquei"}
+          - {pt: "No almoço eu paguei a conta do grupo.", highlight: "paguei"}
+        rules:
+          - {text: "Solo en *eu*, los verbos terminados en -car, -gar y -çar ajustan su escritura antes de *-ei* (*-quei*, *-guei*, *-cei*) para mantener el sonido.", correct: true}
+          - {text: "Ese cambio de escritura se aplica a todas las personas del pasado."}
+          - {text: "Los verbos en -çar mantienen la cedilla delante de la letra *e*."}
+        apply:
+          - {text: "No sábado eu ___ violão na varanda. (tocar)", answers: ["toquei"], dims: {person: eu, conj: orto}}
+          - {text: "Ontem eu ___ peixe no restaurante do cais. (almoçar)", answers: ["almocei"], dims: {person: eu, conj: orto}}
+        reviewed: true
+
+      - id: u6t1-1-ch-eles
+        type: choice
+        tag: a1.perfeito.regular
+        reserve: true
+        prompt: "O Rafa conta o passeio do Tom e do Leo no domingo. Qual frase está certa?"
+        prompt_es: "El Rafa cuenta el paseo del Tom y del Leo el domingo. ¿Qué frase está bien?"
+        options:
+          - {text: "No domingo eles caminharam até a praia deserta.", correct: true}
+          - {text: "No domingo eles caminharon até a praia deserta.", rule: "*-aron* es del español: en portugués la tercera persona del plural termina con *-m*."}
+          - {text: "No domingo eles caminhou até a praia deserta.", rule: "Esa forma es del singular y el sujeto está en plural."}
+        dims: {person: eles, conj: ar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Lembranças do passeio", context: "Segunda · 9:15 · cada pessoa conta um detalhe da viagem na mesa do café", context_es: "Lunes · 9:15 · cada persona cuenta un detalle del viaje en la mesa del desayuno"}
+    exercises:
+      - id: u6t1-2-gap-eu-falar
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito (falar)."
+        context_es: "Completá en pretérito perfeito (falar)."
+        text: "Ontem eu ___ com o motorista do barco."
+        answers: ["falei"]
+        dims: {person: eu, conj: ar}
+        errors:
+          - {answer: "falé", rule: "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."}
+          - {answer: "falou", rule: "Esa terminación es para *você/ele/ela*, no para *eu*."}
+        reviewed: true
+
+      - id: u6t1-2-gap-ele-comer
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito (comer)."
+        context_es: "Completá en pretérito perfeito (comer)."
+        text: "No sábado o Tom ___ arroz com feijão no cais."
+        answers: ["comeu"]
+        dims: {person: ele, conj: er}
+        errors:
+          - {answer: "comió", rule: "*-ió* es del español: los verbos en -er usan *-eu* en tercera persona del singular."}
+          - {answer: "comi", rule: "Esa terminación corresponde a *eu*, no a la tercera persona."}
+        reviewed: true
+
+      - id: u6t1-2-gap-eu-abrir
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito (abrir)."
+        context_es: "Completá en pretérito perfeito (abrir)."
+        text: "De manhã cedo eu ___ todas as janelas do quarto."
+        answers: ["abri"]
+        dims: {person: eu, conj: ir}
+        errors:
+          - {answer: "abriu", rule: "Esa forma es para *você/ele/ela*, no para *eu*."}
+        reviewed: true
+
+      - id: u6t1-2-gap-nos-nadar
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito (nadar)."
+        context_es: "Completá en pretérito perfeito (nadar)."
+        text: "No sábado passado nós ___ na cachoeira."
+        answers: ["nadamos"]
+        dims: {person: nos, conj: ar}
+        errors:
+          - {answer: "nadaram", rule: "Esa terminación es para *vocês/eles/elas*, no para *nós*."}
+        reviewed: true
+
+      - id: u6t1-2-gap-eles-beber
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito (beber)."
+        context_es: "Completá en pretérito perfeito (beber)."
+        text: "Depois da trilha, eles ___ suco de maracujá."
+        answers: ["beberam"]
+        dims: {person: eles, conj: er}
+        errors:
+          - {answer: "bebieron", rule: "*-ieron* es del español: en portugués los verbos en -er terminan en *-eram*."}
+          - {answer: "bebeu", rule: "El sujeto es plural (*eles*), no singular."}
+        reviewed: true
+
+      - id: u6t1-2-gap-a-gente-dormir
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete com *a gente* no passado (dormir)."
+        context_es: "Completá con *a gente* en pasado (dormir)."
+        text: "Ontem a gente ___ muito bem depois da viagem."
+        answers: ["dormiu"]
+        dims: {person: ele, conj: ir}
+        errors:
+          - {answer: "dormimos", rule: "*a gente* conjuga siempre en tercera persona del singular."}
+          - {answer: "dormió", rule: "*-ió* es del español: en portugués los verbos en -ir usan *-iu* en singular."}
+        reviewed: true
+
+      - id: u6t1-2-gap-eu-ficar
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito com ajuste ortográfico (ficar)."
+        context_es: "Completá en pretérito perfeito con ajuste ortográfico (ficar)."
+        text: "Na semana passada eu ___ três dias na pousada."
+        answers: ["fiquei"]
+        dims: {person: eu, conj: orto}
+        errors:
+          - {answer: "ficei", rule: "En verbos en -car, la *c* cambia a *qu* antes de *-ei* para mantener el sonido fuerte."}
+          - {answer: "ficou", rule: "Esa forma es para la tercera persona del singular, no para *eu*."}
+        reviewed: true
+
+      - id: u6t1-2-gap-eu-comecar
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito com ajuste ortográfico (começar)."
+        context_es: "Completá en pretérito perfeito con ajuste ortográfico (começar)."
+        text: "Anteontem eu ___ a ler um romance brasileiro."
+        answers: ["comecei"]
+        dims: {person: eu, conj: orto}
+        errors:
+          - {answer: "começei", rule: "En portugués nunca se escribe cedilla antes de la letra *e*."}
+          - {answer: "começou", rule: "Esa terminación es para *você/ele/ela*, no para *eu*."}
+        reviewed: true
+
+      - id: u6t1-2-se-eu-compre
+        type: spot-error
+        tag: a1.perfeito.regular
+        prompt: "Mensagem do Leo no grupo da pousada. Há um erro."
+        prompt_es: "Mensaje del Leo en el grupo de la pousada. Hay un error."
+        tokens: ["Ontem", "eu", "compré", "pão", "fresco", "na", "padaria."]
+        wrong: 2
+        corrections: ["comprei"]
+        rule: "*-é* es del español: en portugués *eu* en verbos terminados en -ar usa *-ei*."
+        dims: {person: eu, conj: ar}
+        reviewed: true
+
+      - id: u6t1-2-ord-ontem-viajei
+        type: order
+        tag: a1.perfeito.regular
+        prompt: "Conte como foi o seu deslocamento pelo mar no dia anterior."
+        prompt_es: "Contás cómo fue tu viaje por mar el día anterior."
+        chunks: ["de barco", "eu", "ontem", "viajei"]
+        answers: [["ontem", "eu", "viajei", "de barco"], ["eu", "viajei", "de barco", "ontem"]]
+        dims: {person: eu, conj: ar}
+        reviewed: true
+
+      - id: u6t1-2-se-ela-comio
+        type: spot-error
+        tag: a1.perfeito.regular
+        prompt: "Frase do Martín sobre o almoço. Há um erro."
+        prompt_es: "Frase del Martín sobre el almuerzo. Hay un error."
+        tokens: ["No", "sábado", "a", "Lea", "comió", "peixe", "no", "restaurante."]
+        wrong: 4
+        corrections: ["comeu"]
+        rule: "*-ió* es del español: en portugués la tercera persona del singular en -er termina en *-eu*."
+        dims: {person: ele, conj: er}
+        reviewed: true
+
+      - id: u6t1-2-ord-eles-abriram
+        type: order
+        tag: a1.perfeito.regular
+        prompt: "Conte o que o Tom e o Leo fizeram para ventilar o ambiente."
+        prompt_es: "Contás qué hicieron el Tom y el Leo para ventilar el ambiente."
+        chunks: ["as janelas", "eles", "abriram", "da sala"]
+        answers: [["eles", "abriram", "as janelas", "da sala"]]
+        dims: {person: eles, conj: ir}
+        reviewed: true
+
+      - id: u6t1-2-ch-tempo
+        type: choice
+        tag: a1.perfeito.regular
+        prompt: "O Martín pergunta para a Ana sobre o descanso dela. Qual frase está certa?"
+        prompt_es: "El Martín le pregunta a la Ana por su descanso. ¿Qué frase está bien?"
+        options:
+          - {text: "Ana, você dormiu bem ontem à noite?", correct: true}
+          - {text: "Ana, você dormió bem ontem à noite?", rule: "*-ió* es del español: en portugués los verbos en -ir terminan en *-iu* en tercera persona del singular."}
+          - {text: "Ana, você dormi bem ontem à noite?", rule: "La terminación *-i* es para *eu*, no para *você*."}
+        dims: {person: ele, conj: ir}
+        reviewed: true
+
+      - id: u6t1-2-ord-nos-nao-trabalhamos
+        type: order
+        tag: a1.perfeito.regular
+        prompt: "Diga que o grupo teve folga no fim de semana."
+        prompt_es: "Decís que el grupo tuvo día libre el fin de semana."
+        chunks: ["no domingo", "não", "nós", "trabalhamos"]
+        answers: [["no domingo", "nós", "não", "trabalhamos"], ["nós", "não", "trabalhamos", "no domingo"]]
+        dims: {person: nos, conj: ar}
+        reviewed: true
+
+      # Reserva
+      - id: u6t1-2-se-eles-falarom
+        type: spot-error
+        tag: a1.perfeito.regular
+        reserve: true
+        prompt: "Recado do Tom sobre a trilha. Há um erro."
+        prompt_es: "Nota del Tom sobre el sendero. Hay un error."
+        tokens: ["Eles", "falarom", "com", "o", "guia", "da", "ilha."]
+        wrong: 1
+        corrections: ["falaram"]
+        rule: "En portugués, la tercera persona del plural de los verbos en -ar termina en *-aram*."
+        dims: {person: eles, conj: ar}
+        reviewed: true
+
+      - id: u6t1-2-ord-cheguei-cedo
+        type: order
+        tag: a1.perfeito.regular
+        reserve: true
+        prompt: "Conte em que momento você retornou da rua."
+        prompt_es: "Contás en qué momento regresaste de la calle."
+        chunks: ["à pousada", "cheguei", "cedo", "eu"]
+        answers: [["eu", "cheguei", "cedo", "à pousada"]]
+        dims: {person: eu, conj: orto}
+        reviewed: true
+
+      - id: u6t1-2-se-eu-chegei
+        type: spot-error
+        tag: a1.perfeito.regular
+        reserve: true
+        prompt: "Anotação do Martín no caderno. Há um erro."
+        prompt_es: "Anotación del Martín en el cuaderno. Hay un error."
+        tokens: ["Anteontem", "eu", "chegei", "tarde", "do", "centro."]
+        wrong: 2
+        corrections: ["cheguei"]
+        rule: "En verbos en -gar, la *g* pasa a *gu* antes de *-ei* para conservar el sonido."
+        dims: {person: eu, conj: orto}
+        reviewed: true
+
+      - id: u6t1-2-ord-a-gente-almocou
+        type: order
+        tag: a1.perfeito.regular
+        reserve: true
+        prompt: "Conte onde o grupo teve a refeição do meio-dia."
+        prompt_es: "Contás dónde tuvo el almuerzo el grupo."
+        chunks: ["no cais", "a gente", "almoçou", "no sábado"]
+        answers: [["no sábado", "a gente", "almoçou", "no cais"], ["a gente", "almoçou", "no cais", "no sábado"]]
+        dims: {person: ele, conj: ar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Diário da viagem", context: "Segunda · 10:00 · a Ana publica um resumo do passeio no grupo da pousada", context_es: "Lunes · 10:00 · la Ana publica un resumen del paseo en el grupo de la pousada"}
+    exercises:
+      - id: u6t1-3-read-viagem
+        type: reading
+        title: "Resumo do nosso fim de semana!"
+        text: |
+          Oi, pessoal! Que fim de semana incrível na ilha!
+          No sábado de manhã, nós acordamos cedo e pegamos o barco das nove. Eu cheguei ao cais antes de todo mundo e comprei água para a trilha.
+          Quando chegamos à praia grande, o Tom e o Leo caminharam até a cachoeira e nadaram lá. Eu e a Lea ficamos na areia: nós escutamos música, bebemos água de coco e conversamos bastante.
+          À uma da tarde, todo mundo almoçou no restaurante do porto. O Rafa comeu peixe com salada, e a gente gostou muito da comida. Ontem voltamos à pousada cansados, mas dormimos muito bem!
+          Ana
+        questions:
+          - tag: a1.perfeito.regular
+            prompt: "O que a Ana comprou antes do embarque?"
+            options:
+              - {text: "Água para a trilha.", correct: true}
+              - {text: "Frutas na feira.", rule: "Ela menciona outra coisa no segundo parágrafo.", content: true}
+              - {text: "Um livro novo.", rule: "Ela não fala de livros nessa mensagem.", content: true}
+            dims: {person: eu, conj: ar}
+          - tag: a1.perfeito.regular
+            prompt: "O que o Tom e o Leo fizeram na ilha?"
+            options:
+              - {text: "Caminharam até a cachoeira e nadaram.", correct: true}
+              - {text: "Ficaram na areia escutando música.", rule: "Esse foi o plano da Ana e da Lea.", content: true}
+              - {text: "Voltaram cedo para a pousada.", rule: "Todo mundo voltou apenas no domingo.", content: true}
+            dims: {person: eles, conj: ar}
+          - tag: a1.perfeito.regular
+            prompt: "Qual prato o Rafa escolheu no restaurante do porto?"
+            options:
+              - {text: "Peixe com salada.", correct: true}
+              - {text: "Apenas água de coco.", rule: "A Ana e a Lea beberam água de coco na areia.", content: true}
+              - {text: "Arroz com feijão.", rule: "O texto menciona outro prato no último parágrafo.", content: true}
+            dims: {person: ele, conj: er}
+          - tag: a1.perfeito.regular
+            prompt: "Como terminou o domingo na pousada?"
+            options:
+              - {text: "Eles voltaram cansados e dormiram muito bem.", correct: true}
+              - {text: "Ninguém conseguiu descansar.", rule: "Veja a última frase antes da assinatura.", content: true}
+              - {text: "O grupo saiu para jantar no centro.", rule: "O texto não fala de saída à noite.", content: true}
+            dims: {person: nos, conj: ir}
+        reviewed: true
+
+      - id: u6t1-3-tr-eu-falei
+        type: translate
+        tag: a1.perfeito.regular
+        from: es
+        source: "Ayer hablé con Ana."
+        answers: ["Ontem eu falei com a Ana.", "Ontem falei com a Ana."]
+        dims: {person: eu, conj: ar}
+        errors:
+          - {answer: "Ontem eu falé com a Ana.", rule: "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."}
+          - {answer: "Ontem falé com a Ana.", rule: "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."}
+        reviewed: true
+
+      - id: u6t1-3-se-voce-viajo
+        type: spot-error
+        tag: a1.perfeito.regular
+        prompt: "Pergunta da Lea para o Rafa. Há um erro."
+        prompt_es: "Pregunta de la Lea para el Rafa. Hay un error."
+        tokens: ["Você", "viajó", "no", "sábado", "passado?"]
+        wrong: 1
+        corrections: ["viajou"]
+        rule: "*-ó* es del español: en portugués la tercera persona del singular en -ar termina en *-ou*."
+        dims: {person: ele, conj: ar}
+        reviewed: true
+
+      - id: u6t1-3-tr-ele-comeu
+        type: translate
+        tag: a1.perfeito.regular
+        from: es
+        source: "El sábado pasado él comió pescado."
+        answers: ["No sábado passado ele comeu peixe."]
+        dims: {person: ele, conj: er}
+        errors:
+          - {answer: "No sábado passado ele comió peixe.", rule: "*-ió* es del español: los verbos en -er terminan en *-eu* en tercera persona del singular."}
+        reviewed: true
+
+      - id: u6t1-3-se-eles-bebieron
+        type: spot-error
+        tag: a1.perfeito.regular
+        prompt: "Frase do Martín sobre o grupo. Há um erro."
+        prompt_es: "Frase del Martín sobre el grupo. Hay un error."
+        tokens: ["Ontem", "eles", "bebieron", "suco", "na", "varanda."]
+        wrong: 2
+        corrections: ["beberam"]
+        rule: "*-ieron* es del español: en portugués la tercera persona del plural de los verbos en -er termina en *-eram*."
+        dims: {person: eles, conj: er}
+        reviewed: true
+
+      - id: u6t1-3-tr-eu-abri
+        type: translate
+        tag: a1.perfeito.regular
+        from: es
+        source: "Ayer abrí la ventana temprano."
+        answers: ["Ontem eu abri a janela cedo.", "Ontem abri a janela cedo."]
+        dims: {person: eu, conj: ir}
+        reviewed: true
+
+      - id: u6t1-3-se-eu-ficei
+        type: spot-error
+        tag: a1.perfeito.regular
+        prompt: "Mensagem do Tom sobre a semana passada. Há um erro."
+        prompt_es: "Mensaje del Tom sobre la semana pasada. Hay un error."
+        tokens: ["Na", "semana", "passada", "eu", "ficei", "em", "casa."]
+        wrong: 4
+        corrections: ["fiquei"]
+        rule: "En verbos terminados en -car, la *c* pasa a *qu* antes de *-ei*."
+        dims: {person: eu, conj: orto}
+        reviewed: true
+
+      - id: u6t1-3-tr-eles-caminharam
+        type: translate
+        tag: a1.perfeito.regular
+        from: es
+        source: "Ellos caminaron en la playa."
+        answers: ["Eles caminharam na praia."]
+        dims: {person: eles, conj: ar}
+        errors:
+          - {answer: "Eles caminharon na praia.", rule: "*-aron* es del español: en portugués el plural en -ar termina en *-aram*."}
+        reviewed: true
+
+      - id: u6t1-3-se-eu-comecei
+        type: spot-error
+        tag: a1.perfeito.regular
+        prompt: "Anotação do Leo sobre os estudos. Há um erro."
+        prompt_es: "Anotación del Leo sobre sus estudios. Hay un error."
+        tokens: ["Anteontem", "eu", "começei", "um", "curso", "de", "português."]
+        wrong: 2
+        corrections: ["comecei"]
+        rule: "En portugués nunca se usa cedilla delante de la letra *e*."
+        dims: {person: eu, conj: orto}
+        reviewed: true
+
+      # Reserva
+      - id: u6t1-3-tr-a-gente-dormiu
+        type: translate
+        tag: a1.perfeito.regular
+        reserve: true
+        from: es
+        source: "Ayer dormimos bien. (con a gente)"
+        answers: ["Ontem a gente dormiu bem.", "A gente dormiu bem ontem."]
+        dims: {person: ele, conj: ir}
+        errors:
+          - {answer: "Ontem a gente dormimos bem.", rule: "*a gente* conjuga siempre en tercera persona del singular."}
+        reviewed: true
+
+      - id: u6t1-3-se-ela-abrio
+        type: spot-error
+        tag: a1.perfeito.regular
+        reserve: true
+        prompt: "Recado do Rafa sobre a manhã. Há um erro."
+        prompt_es: "Nota del Rafa sobre la mañana. Hay un error."
+        tokens: ["A", "Ana", "abrió", "o", "portão", "da", "pousada."]
+        wrong: 2
+        corrections: ["abriu"]
+        rule: "*-ió* es del español: en portugués los verbos en -ir terminan en *-iu* en singular."
+        dims: {person: ele, conj: ir}
+        reviewed: true
+
+      - id: u6t1-3-tr-eu-cheguei
+        type: translate
+        tag: a1.perfeito.regular
+        reserve: true
+        from: es
+        source: "Anteayer llegué temprano."
+        answers: ["Anteontem eu cheguei cedo.", "Anteontem cheguei cedo."]
+        dims: {person: eu, conj: orto}
+        errors:
+          - {answer: "Anteontem eu chegei cedo.", rule: "En verbos en -gar, hace falta agregar *u* antes de *-ei*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Conversas da segunda-feira", context: "Segunda · 11:00 · você conversa na pousada sobre as atividades do fim de semana", context_es: "Lunes · 11:00 · charlás en la pousada sobre las actividades del fin de semana"}
+    field: viagem
+    exercises:
+      - id: u6t1-4-sit-recepcao
+        type: situation
+        scene: {title: "Na recepção da pousada", context: "11:05 · a recepcionista pergunta sobre o passeio de sábado", context_es: "11:05 · la recepcionista pregunta por el paseo del sábado"}
+        bubbles:
+          - {who: them, text: "Bom dia! Vocês aproveitaram bem o sábado na ilha?"}
+          - {who: me, text: "Muito! Eu ___ (caminhar) até o mirante e nós ___ (nadar) na cachoeira."}
+        gaps:
+          - tag: a1.perfeito.regular
+            answers: ["caminhei"]
+            dims: {person: eu, conj: ar}
+            errors:
+              - {answer: "caminhé", rule: "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."}
+          - tag: a1.perfeito.regular
+            answers: ["nadamos"]
+            dims: {person: nos, conj: ar}
+            errors:
+              - {answer: "nadaram", rule: "Esa terminación es para *vocês/eles/elas*, no para *nós*."}
+        reviewed: true
+
+      - id: u6t1-4-tf-passado-falar
+        type: transform
+        tag: a1.perfeito.regular
+        source: "Eu falo com a Lea hoje."
+        instruction: "Passe a frase para o pretérito perfeito trocando *hoje* por *ontem*."
+        answers: ["Eu falei com a Lea ontem.", "Falei com a Lea ontem.", "Ontem eu falei com a Lea.", "Ontem falei com a Lea."]
+        dims: {person: eu, conj: ar}
+        reviewed: true
+
+      - id: u6t1-4-sit-cozinha
+        type: situation
+        scene: {title: "Na cozinha da pousada", context: "11:30 · o Martín pergunta sobre o almoço no cais", context_es: "11:30 · el Martín pregunta por el almuerzo en el muelle"}
+        bubbles:
+          - {who: them, text: "Vocês gostaram do restaurante perto do porto?"}
+          - {who: me, text: "Sim! Eu ___ (comer) peixe assado e a Ana ___ (beber) suco natural de manga."}
+        gaps:
+          - tag: a1.perfeito.regular
+            answers: ["comi"]
+            dims: {person: eu, conj: er}
+          - tag: a1.perfeito.regular
+            answers: ["bebeu"]
+            dims: {person: ele, conj: er}
+            errors:
+              - {answer: "bebió", rule: "*-ió* es del español: los verbos en -er usan *-eu* en singular."}
+        reviewed: true
+
+      - id: u6t1-4-gap-eles-abrir
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito (abrir)."
+        context_es: "Completá en pretérito perfeito (abrir)."
+        text: "Na semana passada eles ___ uma cafeteria perto da praia."
+        answers: ["abriram"]
+        dims: {person: eles, conj: ir}
+        errors:
+          - {answer: "abrieron", rule: "*-ieron* es del español: en portugués los verbos en -ir usan *-iram* en plural."}
+        reviewed: true
+
+      - id: u6t1-4-sit-varanda
+        type: situation
+        scene: {title: "Na varanda", context: "12:00 · você conversa com o Rafa sobre a noite de sábado", context_es: "12:00 · charlás con el Rafa sobre la noche del sábado"}
+        bubbles:
+          - {who: them, text: "E depois do barco, vocês saíram para passear no centro?"}
+          - {who: me, text: "Não, eu ___ (ficar) na pousada porque estava cansado, e o Tom e o Leo ___ (dormir) cedo."}
+        gaps:
+          - tag: a1.perfeito.regular
+            answers: ["fiquei"]
+            dims: {person: eu, conj: orto}
+            errors:
+              - {answer: "ficei", rule: "En verbos en -car, la *c* cambia a *qu* antes de *-ei*."}
+          - tag: a1.perfeito.regular
+            answers: ["dormiram"]
+            dims: {person: eles, conj: ir}
+            errors:
+              - {answer: "dormieron", rule: "*-ieron* es del español: en portugués los verbos en -ir usan *-iram* en plural."}
+        reviewed: true
+
+      - id: u6t1-4-tf-passado-eles
+        type: transform
+        tag: a1.perfeito.regular
+        source: "Eles escrevem mensagens hoje."
+        instruction: "Passe a frase para o pretérito perfeito começando com *Ontem* e tirando *hoje*."
+        answers: ["Ontem eles escreveram mensagens."]
+        dims: {person: eles, conj: er}
+        reviewed: true
+
+      - id: u6t1-4-gap-eu-chegar
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Complete no pretérito perfeito com ajuste ortográfico (chegar)."
+        context_es: "Completá en pretérito perfeito con ajuste ortográfico (chegar)."
+        text: "Ontem eu ___ ao porto dez minutos antes do barco."
+        answers: ["cheguei"]
+        dims: {person: eu, conj: orto}
+        errors:
+          - {answer: "chegei", rule: "En verbos terminados en -gar, la *g* pasa a *gu* antes de *-ei*."}
+        reviewed: true
+
+      - id: u6t1-4-sit-mensagem
+        type: situation
+        scene: {title: "Mensagem para a família", context: "12:30 · você responde uma mensagem de áudio da sua irmã", context_es: "12:30 · respondés un audio de tu hermana"}
+        bubbles:
+          - {who: them, text: "Oi! Como foi o domingo por aí? Você conseguiu descansar?"}
+          - {who: me, text: "Consegui, sim! De manhã eu ___ (começar) um livro novo e à tarde a gente ___ (almoçar) na varanda."}
+        gaps:
+          - tag: a1.perfeito.regular
+            answers: ["comecei"]
+            dims: {person: eu, conj: orto}
+            errors:
+              - {answer: "começei", rule: "En portugués nunca se usa cedilla antes de la letra *e*."}
+          - tag: a1.perfeito.regular
+            answers: ["almoçou"]
+            dims: {person: ele, conj: ar}
+            errors:
+              - {answer: "almoçamos", rule: "*a gente* conjuga siempre en tercera persona del singular."}
+        reviewed: true
+
+      - id: u6t1-4-gap-voce-assistir
+        type: gap
+        tag: a1.perfeito.regular
+        context: "Pergunte para a Lea no pretérito perfeito (assistir)."
+        context_es: "Preguntale a la Lea en pretérito perfeito (assistir)."
+        text: "Lea, você ___ ao filme brasileiro ontem à noite?"
+        answers: ["assistiu"]
+        dims: {person: ele, conj: ir}
+        errors:
+          - {answer: "assistió", rule: "*-ió* es del español: los verbos en -ir usan *-iu* en tercera persona del singular."}
+        reviewed: true
+
+      - id: u6t1-4-dict-sabado
+        type: dictation
+        tag: a1.perfeito.regular
+        text: "No sábado passado eu caminhei na praia e comi peixe."
+        dims: {person: eu, conj: ar}
+        reviewed: true
+
+      # Reserva
+      - id: u6t1-4-tf-passado-nos
+        type: transform
+        tag: a1.perfeito.regular
+        reserve: true
+        source: "Nós compramos frutas hoje."
+        instruction: "Passe a frase para o pretérito perfeito trocando *hoje* por *anteontem*."
+        answers: ["Nós compramos frutas anteontem.", "Compramos frutas anteontem.", "Anteontem nós compramos frutas.", "Anteontem compramos frutas."]
+        dims: {person: nos, conj: ar}
+        reviewed: true
+
+      - id: u6t1-4-gap-eu-pagar
+        type: gap
+        tag: a1.perfeito.regular
+        reserve: true
+        context: "Complete no pretérito perfeito com ajuste ortográfico (pagar)."
+        context_es: "Completá en pretérito perfeito con ajuste ortográfico (pagar)."
+        text: "Ontem eu ___ a passagem do barco com cartão."
+        answers: ["paguei"]
+        dims: {person: eu, conj: orto}
+        errors:
+          - {answer: "pagei", rule: "En verbos en -gar, hace falta escribir *gu* antes de *-ei*."}
+        reviewed: true
+
+      - id: u6t1-4-dict-domingo
+        type: dictation
+        tag: a1.perfeito.regular
+        reserve: true
+        text: "Ontem eu cheguei cedo e dormi muito bem."
+        dims: {person: eu, conj: orto}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Contando o fim de semana", context: "Segunda · 14:00 · você escreve um relato curto sobre a viagem do fim de semana", context_es: "Lunes · 14:00 · escribís un relato corto sobre el viaje del fin de semana"}
+    exercises:
+      - id: u6t1-5-wg-viagem
+        type: writing-guided
+        topic: a1.u6.t1
+        prompt: "Conte para um amigo como você passou o fim de semana na pousada com o grupo."
+        prompt_es: "Contale a un amigo cómo pasaste el fin de semana en la pousada con el grupo."
+        constraints:
+          - "Usá verbos regulares de los tres grupos (-ar, -er e -ir) en pretérito perfeito."
+          - "Incluí al menos dos marcadores de pasado (*ontem*, *no sábado passado*, *anteontem*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Recordá las terminaciones de *eu*: *-ei* (-ar) y *-i* sin tilde (-er/-ir)."
+          - "Para *eles/elas* usá *-aram / -eram / -iram* con *-m* final."
+        checklist:
+          - "Conjugaste verbos de -ar, -er e -ir sin mezclar terminaciones del español."
+          - "Usaste al menos dos personas distintas (*eu*, *nós*, *a gente* o *eles*)."
+          - "Incluiste marcadores de tiempo pasado."
+        model: "Oi! No sábado passado nós acordamos cedo e viajamos de barco até a ilha. Eu caminhei na praia, nadei na cachoeira e comi peixe com salada no cais. O Tom e o Leo tiraram muitas fotos e beberam água de coco. Ontem a gente voltou à pousada e dormiu muito bem."
+        reviewed: true
+
+      - id: u6t1-5-wg-ontem
+        type: writing-guided
+        topic: a1.u6.t1
+        prompt: "A Ana pediu um resumo rápido do seu domingo. Escreva uma mensagem contando o que você fez e o que evitou fazer."
+        prompt_es: "La Ana pidió un resumen rápido de tu domingo. Escribí un mensaje contando qué hiciste y qué evitaste hacer."
+        constraints:
+          - "Usá al menos un verbo con ajuste ortográfico en *eu* (*fiquei*, *cheguei* o *comecei*)."
+          - "Incluí al menos una negación con *não*."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "En *eu*, *-car → -quei*, *-gar → -guei*, *-çar → -cei*."
+          - "*não* va siempre antes del verbo: *Eu não trabalhei*, *Nós não saímos*."
+        checklist:
+          - "Escribiste bien el ajuste ortográfico en *eu*."
+          - "Incluiste al menos una oración negativa."
+          - "Tiene saludo y tono natural de mensaje."
+        model: "Oi, Ana! Ontem eu fiquei na pousada durante a manhã porque não trabalhei. Eu comecei um livro novo na varanda e escrevi uma mensagem para a minha irmã. Depois do almoço eu caminhei um pouco no centro e cheguei cedo para descansar. A gente conversou na sala e dormiu às dez."
+        reviewed: true
+
+      - id: u6t1-5-wf-semana
+        type: writing-free
+        topic: a1.u6.t1
+        prompt: "Escreva um texto curto contando algo marcante da semana passada: onde você ficou, com quem falou, o que comeu e como terminou o dia."
+        prompt_es: "Escribí un texto corto contando algo lindo de la semana pasada: dónde te quedaste, con quién hablaste, qué comiste y cómo terminó el día."
+        tips:
+          - "Conectá los momentos del día: *De manhã*, *Depois do almoço*, *À noite*."
+          - "Revisá las terminaciones en *eu* (*-ei / -i*) y en plural (*-aram / -eram / -iram*)."
+        checklist:
+          - "Usaste el pretérito perfeito regular sin formas del español (*-é*, *-ó*, *-ió*, *-aron*)."
+          - "Incluiste detalles de lugar, comida y compañía."
+          - "El relato tiene principio, desarrollo y cierre claros."
+        model: "Na semana passada eu viajei com meus amigos para o litoral. De manhã nós chegamos cedo e ficamos numa pousada pequena perto do mar. Eu falei com a recepcionista, abri a janela do quarto e descansei um pouco. Depois do almoço a gente caminhou na areia e comeu peixe fresco no restaurante do cais. À noite eu escutei música na varanda e dormi muito tranquilo."
+        reviewed: true

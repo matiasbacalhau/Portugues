@@ -3,7 +3,7 @@ import { h, rich, inSpanish } from '../ui/dom.js';
 import { answerInput } from '../ui/inputs.js';
 import { onceButton } from './common.js';
 
-const list = (title, items) => items?.length ? [h('h2', {}, title), h('ul', {}, items.map(t => h('li', {}, rich(t))))] : [];
+const list = (title, items) => items?.length ? [h('h2', { lang: 'pt-BR' }, title), h('ul', {}, items.map(t => h('li', {}, rich(t))))] : [];
 
 export function render(ex, el, { submit }) {
   const input = answerInput({ multiline: true, label: 'Seu texto' });

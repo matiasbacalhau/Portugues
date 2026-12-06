@@ -1,0 +1,3855 @@
+{
+ "id": "b1.u03",
+ "level": "B1",
+ "title": "Vozes e tempos",
+ "topics": [
+  {
+   "topic": "b1.t5",
+   "tags": [
+    "b1.passiva"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Los participios regulares terminan en **-ado** (verbos en *-ar*: *falado, publicado, reformado*) y en **-ido** (verbos en *-er/-ir*: *vendido, construído, decidido*).",
+     "Ojo con los participios irregulares en contraste con el español: *fazer → **feito***, *dizer → **dito***, *pôr → **posto***, *ver → **visto***, *abrir → **aberto***, *cobrir → **coberto***, *escrever → **escrito*** y *vir → **vindo***.",
+     "La **voz pasiva analítica** se forma con *ser + particípio* (concordando en género y número) y el agente con *por / pelo / pela*: *O livro foi escrito pela autora*, *As casas foram reformadas*, *O museu será inaugurado*.",
+     "Usá *estar + particípio* para un **estado resultante** (*A porta está aberta*, *As janelas estão fechadas*) y la **pasiva sintética** con *se* para avisos y anuncios (*Vende-se casa*, *Alugam-se apartamentos*, *Aqui se fala português*)."
+    ],
+    "table": {
+     "head": [
+      "Tipo / Infinitivo",
+      "Particípio / Estrutura",
+      "Exemplo no Brasil"
+     ],
+     "rows": [
+      [
+       "-ar (regular)",
+       "-ado",
+       "O prédio foi reformado."
+      ],
+      [
+       "-er / -ir (regular)",
+       "-ido",
+       "Os ingressos foram vendidos."
+      ],
+      [
+       "fazer / dizer / pôr",
+       "feito / dito / posto",
+       "O projeto foi feito pela equipe."
+      ],
+      [
+       "abrir / cobrir / escrever / ver / vir",
+       "aberto / coberto / escrito / visto / vindo",
+       "O livro foi escrito no Rio."
+      ],
+      [
+       "estar + particípio",
+       "estado resultante",
+       "As janelas estão fechadas."
+      ],
+      [
+       "verbo + se (sintética)",
+       "concorda com o sujeito",
+       "Alugam-se apartamentos no centro."
+      ]
+     ]
+    },
+    "more": [
+     "Diferencia entre *ser* y *estar*: *A porta foi aberta às dez* describe la acción puntual; *A porta está aberta agora* describe el resultado vigente.",
+     "Cuando mencionás quién hizo la acción, *por* se contrae con el artículo definido: *pelo arquiteto*, *pela autora*, *pelos moradores*, *pelas equipes*.",
+     "En la pasiva sintética, el verbo concuerda en número con el sustantivo (*Vende-se casa* / *Vendem-se casas*). Al empezar la oración el pronombre va detrás con guion; con un adverbio delante pasa a proclisis (*Aqui se fala português*).",
+     "Recordá que en portugués no existen ~~hecho~~, ~~dicho~~ ni ~~puesto~~: usá siempre *feito*, *dito* y *posto*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Notícias do centro do Rio",
+      "context": "Sábado · 10:00 · a Ana e o Leo leem o jornal local antes de visitar um espaço cultural",
+      "context_es": "Sábado · 10:00 · la Ana y el Leo leen el diario local antes de visitar un espacio cultural"
+     },
+     "exercises": [
+      {
+       "id": "b1t5-1-det-passiva-ser",
+       "type": "detective",
+       "tag": "b1.passiva",
+       "sentences": [
+        {
+         "pt": "O livro foi escrito pela autora carioca.",
+         "highlight": "foi escrito"
+        },
+        {
+         "pt": "A praça foi reformada pela prefeitura.",
+         "highlight": "foi reformada"
+        },
+        {
+         "pt": "Os quadros foram restaurados no ano passado.",
+         "highlight": "foram restaurados"
+        },
+        {
+         "pt": "As casas antigas foram pintadas de azul.",
+         "highlight": "foram pintadas"
+        },
+        {
+         "pt": "O novo museu será inaugurado em maio.",
+         "highlight": "será inaugurado"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En la pasiva analítica con *ser*, el participio concuerda en género y número con el sujeto de la oración.",
+         "correct": true
+        },
+        {
+         "text": "En la pasiva analítica, el participio queda siempre en masculino singular."
+        },
+        {
+         "text": "El agente de la pasiva se introduce siempre con la preposición *de*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A ponte ___ no século passado. (ser + construir)",
+         "answers": [
+          "foi construída"
+         ],
+         "dims": {
+          "kind": "passiva_ser",
+          "tense": "passado"
+         }
+        },
+        {
+         "text": "Os ingressos ___ ontem. (ser + vender)",
+         "answers": [
+          "foram vendidos"
+         ],
+         "dims": {
+          "kind": "passiva_ser",
+          "tense": "passado"
+         }
+        },
+        {
+         "text": "O parque ___ amanhã. (ser + inaugurar)",
+         "answers": [
+          "será inaugurado"
+         ],
+         "dims": {
+          "kind": "passiva_ser",
+          "tense": "futuro"
+         }
+        }
+       ],
+       "curiosities": [
+        "Cuando aparece quien realiza la acción, se usa *por* o sus contracciones (*pelo, pela, pelos, pelas*)."
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "ser",
+        "vender",
+        "parque",
+        "ingresso",
+        "livro",
+        "ano",
+        "ponte",
+        "praça",
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t5-1-det-irregulares",
+       "type": "detective",
+       "tag": "b1.passiva",
+       "sentences": [
+        {
+         "pt": "O projeto foi feito por arquitetos locais.",
+         "highlight": "feito"
+        },
+        {
+         "pt": "O aviso já foi dito na reunião.",
+         "highlight": "dito"
+        },
+        {
+         "pt": "O quadro raro foi visto por mil pessoas.",
+         "highlight": "visto"
+        },
+        {
+         "pt": "O cartaz foi posto na entrada principal.",
+         "highlight": "posto"
+        },
+        {
+         "pt": "A exposição já está aberta ao público.",
+         "highlight": "aberta"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Varios verbos frecuentes tienen participios irregulares que no terminan en *-ado* ni *-ido*, y concuerdan igual en género y número.",
+         "correct": true
+        },
+        {
+         "text": "Todos los verbos en portugués forman el participio agregando *-ado* o *-ido*."
+        },
+        {
+         "text": "Los participios irregulares nunca cambian al femenino ni al plural."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O relatório foi ___ pela equipe. (escrever)",
+         "answers": [
+          "escrito"
+         ],
+         "dims": {
+          "kind": "irregular",
+          "tense": "partic"
+         }
+        },
+        {
+         "text": "O teto do teatro foi ___ de vidro. (cobrir)",
+         "answers": [
+          "coberto"
+         ],
+         "dims": {
+          "kind": "irregular",
+          "tense": "partic"
+         }
+        },
+        {
+         "text": "A galeria está ___ até as seis. (abrir)",
+         "answers": [
+          "aberta"
+         ],
+         "dims": {
+          "kind": "estado_estar",
+          "tense": "presente"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "escrever",
+        "abrir",
+        "reunião",
+        "projeto",
+        "teatro",
+        "exposição",
+        "público",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b1t5-1-ch-ser-estar",
+       "type": "choice",
+       "tag": "b1.passiva",
+       "prompt": "O Leo passa na frente do prédio às duas da tarde e vê que o público pode entrar. Qual frase descreve esse resultado atual?",
+       "prompt_es": "El Leo pasa frente al edificio a las dos de la tarde y ve que el público puede entrar. ¿Qué frase describe ese resultado actual?",
+       "options": [
+        {
+         "text": "A porta está aberta.",
+         "correct": true
+        },
+        {
+         "text": "A porta foi aberta.",
+         "rule": "Con el auxiliar *ser* se expresa la acción puntual, no el resultado vigente ahora."
+        },
+        {
+         "text": "A porta está abrida.",
+         "rule": "Ese verbo tiene participio irregular, sin la terminación *-ida*."
+        },
+        {
+         "text": "A porta está aberto.",
+         "rule": "El participio tiene que concordar en género femenino con el sujeto."
+        }
+       ],
+       "dims": {
+        "kind": "estado_estar",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "porta"
+       ]
+      },
+      {
+       "id": "b1t5-1-ch-sintetica",
+       "type": "choice",
+       "tag": "b1.passiva",
+       "prompt": "Um prédio no centro tem vários imóveis disponíveis para locação. Qual placa está certa?",
+       "prompt_es": "Un edificio en el centro tiene varios inmuebles disponibles para alquiler. ¿Qué cartel está bien?",
+       "options": [
+        {
+         "text": "Alugam-se apartamentos.",
+         "correct": true
+        },
+        {
+         "text": "Aluga-se apartamentos.",
+         "rule": "En la pasiva sintética, el verbo concuerda en plural con el sustantivo que lo sigue."
+        },
+        {
+         "text": "Se alugam apartamentos.",
+         "rule": "En portugués escrito no se inicia la oración con el pronombre átono delante del verbo."
+        }
+       ],
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "apartamento"
+       ]
+      },
+      {
+       "id": "b1t5-1-det-sintetica",
+       "type": "detective",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Vende-se casa antiga perto da praia.",
+         "highlight": "Vende-se"
+        },
+        {
+         "pt": "Vendem-se livros usados na feira.",
+         "highlight": "Vendem-se"
+        },
+        {
+         "pt": "Aluga-se sala comercial no centro.",
+         "highlight": "Aluga-se"
+        },
+        {
+         "pt": "Alugam-se apartamentos reformados aqui.",
+         "highlight": "Alugam-se"
+        },
+        {
+         "pt": "Aqui se fala português e espanhol.",
+         "highlight": "se fala"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En la pasiva sintética con *se*, el verbo concuerda en número con el sujeto; al inicio de frase el pronombre va detrás con guion.",
+         "correct": true
+        },
+        {
+         "text": "En la pasiva sintética, el verbo queda siempre en singular aunque el sustantivo sea plural."
+        },
+        {
+         "text": "El pronombre *se* siempre va antes del verbo, incluso al empezar la oración."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ ingressos na entrada do teatro. (vender + se)",
+         "answers": [
+          "Vendem-se"
+         ],
+         "dims": {
+          "kind": "sintetica_se",
+          "tense": "presente"
+         }
+        },
+        {
+         "text": "___ bicicleta perto do parque. (alugar + se)",
+         "answers": [
+          "Aluga-se"
+         ],
+         "dims": {
+          "kind": "sintetica_se",
+          "tense": "presente"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "casa",
+        "apartamento",
+        "sala",
+        "bicicleta",
+        "feira",
+        "vender",
+        "centro",
+        "parque",
+        "ingresso",
+        "livro",
+        "teatro"
+       ]
+      },
+      {
+       "id": "b1t5-1-ch-agente",
+       "type": "choice",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "prompt": "O Rafa comenta quem criou a escultura da praça. Qual frase está certa?",
+       "prompt_es": "El Rafa comenta quién creó la escultura de la plaza. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "A obra foi feita pela artista.",
+         "correct": true
+        },
+        {
+         "text": "A obra foi fazida pela artista.",
+         "rule": "El verbo *fazer* tiene participio irregular."
+        },
+        {
+         "text": "A obra foi feita da artista.",
+         "rule": "El agente de la pasiva se introduce con *por* y sus contracciones, no con *de*."
+        }
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "obra"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Reformas na cidade",
+      "context": "Sábado · 11:30 · o grupo comenta as novidades do bairro na fila da bilheteria",
+      "context_es": "Sábado · 11:30 · el grupo comenta las novedades del barrio en la fila de la boletería"
+     },
+     "exercises": [
+      {
+       "id": "b1t5-2-gap-reg-ar",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio regular de *reformar*.",
+       "context_es": "Completá con el participio regular de *reformar*.",
+       "text": "A biblioteca municipal foi ___ no mês passado.",
+       "answers": [
+        "reformada"
+       ],
+       "dims": {
+        "kind": "regular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "reformado",
+         "rule": "El participio concuerda en género femenino con el sujeto."
+        },
+        {
+         "answer": "reformadas",
+         "rule": "El sujeto está en singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mês"
+       ]
+      },
+      {
+       "id": "b1t5-2-gap-reg-er",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio regular de *vender*.",
+       "context_es": "Completá con el participio regular de *vender*.",
+       "text": "Todos os quadros da mostra foram ___ ontem.",
+       "answers": [
+        "vendidos"
+       ],
+       "dims": {
+        "kind": "regular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "vendido",
+         "rule": "El sujeto es masculino plural: falta la marca de plural."
+        },
+        {
+         "answer": "vendidas",
+         "rule": "El sujeto es masculino plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "vender"
+       ]
+      },
+      {
+       "id": "b1t5-2-gap-irreg-fazer",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio irregular de *fazer*.",
+       "context_es": "Completá con el participio irregular de *fazer*.",
+       "text": "O mural do metrô foi ___ por artistas cariocas.",
+       "answers": [
+        "feito"
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "fazido",
+         "rule": "Este verbo usa participio irregular, no la terminación *-ido*."
+        },
+        {
+         "answer": "feita",
+         "rule": "El sujeto es masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fazer",
+        "metrô"
+       ]
+      },
+      {
+       "id": "b1t5-2-gap-irreg-dizer",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio irregular de *dizer*.",
+       "context_es": "Completá con el participio irregular de *dizer*.",
+       "text": "O horário da cerimônia já foi ___ no rádio.",
+       "answers": [
+        "dito"
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "dizido",
+         "rule": "Este verbo tiene participio irregular, sin *-ido*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "horário",
+        "dizer"
+       ]
+      },
+      {
+       "id": "b1t5-2-gap-irreg-por",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio irregular de *pôr*.",
+       "context_es": "Completá con el participio irregular de *pôr*.",
+       "text": "O novo mapa da cidade foi ___ na estação.",
+       "answers": [
+        "posto"
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "ponhado",
+         "rule": "Este verbo tiene participio irregular corto."
+        },
+        {
+         "answer": "posta",
+         "rule": "El sujeto es masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estação",
+        "mapa",
+        "pôr"
+       ]
+      },
+      {
+       "id": "b1t5-2-gap-irreg-escrever",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio irregular de *escrever*.",
+       "context_es": "Completá con el participio irregular de *escrever*.",
+       "text": "A crônica sobre o parque foi ___ por uma jornalista jovem.",
+       "answers": [
+        "escrita"
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "escrevida",
+         "rule": "Este verbo tiene participio irregular."
+        },
+        {
+         "answer": "escrito",
+         "rule": "El sujeto es femenino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "escrever",
+        "parque"
+       ]
+      },
+      {
+       "id": "b1t5-2-gap-estar-fechar",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete expressando o estado atual (estar + fechar).",
+       "context_es": "Completá expresando el estado actual (estar + fechar).",
+       "text": "Hoje as janelas do casarão ___ por causa da chuva.",
+       "answers": [
+        "estão fechadas"
+       ],
+       "dims": {
+        "kind": "estado_estar",
+        "tense": "presente"
+       },
+       "errors": [
+        {
+         "answer": "são fechadas",
+         "rule": "Para describir un estado resultante actual se usa *estar*, no *ser*."
+        },
+        {
+         "answer": "estão fechado",
+         "rule": "El participio concuerda en femenino plural con el sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "janela",
+        "estar",
+        "chuva"
+       ]
+      },
+      {
+       "id": "b1t5-2-gap-vir",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio irregular de *vir*.",
+       "context_es": "Completá con el participio irregular de *vir*.",
+       "text": "Muitos turistas têm ___ ao museu neste mês.",
+       "answers": [
+        "vindo"
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "vido",
+         "rule": "El participio de *vir* coincide con su gerundio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "vir",
+        "mês",
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t5-2-se-concordancia",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "prompt": "Manchete de jornal sobre as obras na cidade. Há um erro.",
+       "prompt_es": "Titular de diario sobre las obras en la ciudad. Hay un error.",
+       "tokens": [
+        "As",
+        "praças",
+        "antigas",
+        "foram",
+        "reformados",
+        "neste",
+        "ano."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "reformadas"
+       ],
+       "rule": "El participio en la voz pasiva concuerda en género femenino y número plural con el sujeto.",
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "ano",
+        "praça"
+       ]
+      },
+      {
+       "id": "b1t5-2-ord-livro",
+       "type": "order",
+       "tag": "b1.passiva",
+       "prompt": "Monte a frase na voz passiva sobre a autoria da obra.",
+       "prompt_es": "Armá la frase en voz pasiva sobre la autoría de la obra.",
+       "chunks": [
+        "pela autora",
+        "foi escrito",
+        "o livro"
+       ],
+       "answers": [
+        [
+         "o livro",
+         "foi escrito",
+         "pela autora"
+        ]
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "b1t5-2-se-fazido",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "prompt": "Comentário do Martín sobre o cinema restaurado. Há um erro.",
+       "prompt_es": "Comentario del Martín sobre el cine restaurado. Hay un error.",
+       "tokens": [
+        "O",
+        "restauro",
+        "foi",
+        "fazido",
+        "com",
+        "muito",
+        "cuidado."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "feito"
+       ],
+       "rule": "El verbo *fazer* tiene participio irregular en portugués.",
+       "dims": {
+        "kind": "irregular",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t5-2-ord-museu",
+       "type": "order",
+       "tag": "b1.passiva",
+       "prompt": "Organize a notícia sobre a abertura futura do espaço.",
+       "prompt_es": "Organizá la noticia sobre la apertura futura del espacio.",
+       "chunks": [
+        "será inaugurado",
+        "em junho",
+        "o museu"
+       ],
+       "answers": [
+        [
+         "o museu",
+         "será inaugurado",
+         "em junho"
+        ],
+        [
+         "em junho",
+         "o museu",
+         "será inaugurado"
+        ]
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "futuro"
+       },
+       "reviewed": true,
+       "words": [
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t5-2-ch-cobrir",
+       "type": "choice",
+       "tag": "b1.passiva",
+       "prompt": "A Ana olha para o teto novo do pátio central. Qual frase está certa?",
+       "prompt_es": "La Ana mira el techo nuevo del patio central. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O jardim foi coberto de vidro.",
+         "correct": true
+        },
+        {
+         "text": "O jardim foi cobrido de vidro.",
+         "rule": "El verbo *cobrir* usa participio irregular en la voz pasiva."
+        },
+        {
+         "text": "O jardim foi coberta de vidro.",
+         "rule": "El participio tiene que concordar en masculino con el sujeto."
+        }
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "jardim"
+       ]
+      },
+      {
+       "id": "b1t5-2-ord-aqui-fala",
+       "type": "order",
+       "tag": "b1.passiva",
+       "prompt": "Monte o aviso da recepção sobre o idioma usado ali.",
+       "prompt_es": "Armá el cartel de recepción sobre el idioma usado allí.",
+       "chunks": [
+        "português",
+        "aqui",
+        "se fala"
+       ],
+       "answers": [
+        [
+         "aqui",
+         "se fala",
+         "português"
+        ]
+       ],
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t5-2-se-aluga-se",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "prompt": "Placa na janela de um edifício no centro. Há um erro.",
+       "prompt_es": "Cartel en la ventana de un edificio en el centro. Hay un error.",
+       "tokens": [
+        "Aluga-se",
+        "salas",
+        "amplas",
+        "neste",
+        "prédio."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Alugam-se"
+       ],
+       "rule": "En la pasiva sintética, el verbo concuerda en plural con el sustantivo.",
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "sala"
+       ]
+      },
+      {
+       "id": "b1t5-2-ord-porta-aberta",
+       "type": "order",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "prompt": "Descreva o estado atual da entrada principal.",
+       "prompt_es": "Describí el estado actual de la entrada principal.",
+       "chunks": [
+        "aberta",
+        "a porta",
+        "está"
+       ],
+       "answers": [
+        [
+         "a porta",
+         "está",
+         "aberta"
+        ]
+       ],
+       "dims": {
+        "kind": "estado_estar",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "porta"
+       ]
+      },
+      {
+       "id": "b1t5-2-se-escrevido",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "prompt": "Nota do Tom sobre o guia turístico. Há um erro.",
+       "prompt_es": "Nota del Tom sobre la guía turística. Hay un error.",
+       "tokens": [
+        "O",
+        "texto",
+        "foi",
+        "escrevido",
+        "em",
+        "três",
+        "línguas."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "escrito"
+       ],
+       "rule": "El verbo *escrever* tiene participio irregular.",
+       "dims": {
+        "kind": "irregular",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "texto",
+        "língua"
+       ]
+      },
+      {
+       "id": "b1t5-2-ord-vende-se",
+       "type": "order",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "prompt": "Monte o anúncio imobiliário curto.",
+       "prompt_es": "Armá el aviso inmobiliario corto.",
+       "chunks": [
+        "perto da praia",
+        "vende-se",
+        "casa"
+       ],
+       "answers": [
+        [
+         "vende-se",
+         "casa",
+         "perto da praia"
+        ]
+       ],
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "casa"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Boletim cultural do Rio",
+      "context": "Sábado · 14:00 · a Lea lê a nota sobre a reinauguração no centro histórico",
+      "context_es": "Sábado · 14:00 · la Lea lee la nota sobre la reinauguración en el centro histórico"
+     },
+     "exercises": [
+      {
+       "id": "b1t5-3-read-museu",
+       "type": "reading",
+       "title": "Museu do Porto reabre após reforma",
+       "text": "Após dois anos de obras, o Museu do Porto será inaugurado novamente neste sábado. O prédio antigo foi reformado por uma equipe de arquitetos do Rio, e o teto do pátio central foi coberto de vidro para aproveitar a luz natural.\nA nova exposição foi feita com fotos raras da cidade e textos escritos por historiadores locais. Segundo a direção, todas as salas já estão prontas e as portas estarão abertas das dez às dezoito horas.\nNa entrada, vendem-se catálogos ilustrados e aqui também se fala espanhol no atendimento aos visitantes. Os ingressos para o fim de semana já foram decididos: a entrada será gratuita no domingo.\n",
+       "questions": [
+        {
+         "tag": "b1.passiva",
+         "prompt": "Quem realizou a reforma do prédio antigo?",
+         "options": [
+          {
+           "text": "Uma equipe de arquitetos do Rio.",
+           "correct": true
+          },
+          {
+           "text": "Um grupo de historiadores locais.",
+           "rule": "Ellos escribieron los textos de la muestra.",
+           "content": true
+          },
+          {
+           "text": "Os visitantes do fim de semana.",
+           "rule": "El texto los menciona al hablar de la atención y las entradas.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "passiva_ser",
+          "tense": "passado"
+         }
+        },
+        {
+         "tag": "b1.passiva",
+         "prompt": "O que mudou no teto do pátio central?",
+         "options": [
+          {
+           "text": "Ele foi coberto de vidro.",
+           "correct": true
+          },
+          {
+           "text": "Ele foi pintado de azul.",
+           "rule": "El texto habla de aprovechar la luz natural con vidrio.",
+           "content": true
+          },
+          {
+           "text": "Ele continua fechado para obras.",
+           "rule": "Todas las salas ya están listas para el sábado.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "irregular",
+          "tense": "passado"
+         }
+        },
+        {
+         "tag": "b1.passiva",
+         "prompt": "O que pode ser comprado na entrada do museu?",
+         "options": [
+          {
+           "text": "Catálogos ilustrados.",
+           "correct": true
+          },
+          {
+           "text": "Fotos raras originais.",
+           "rule": "Las fotos raras forman parte de la exposición.",
+           "content": true
+          },
+          {
+           "text": "Ingressos pagos para o domingo.",
+           "rule": "El domingo la entrada será gratuita.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "sintetica_se",
+          "tense": "presente"
+         }
+        },
+        {
+         "tag": "b1.passiva",
+         "prompt": "Qual é a situação atual das salas segundo a direção?",
+         "options": [
+          {
+           "text": "Todas já estão prontas.",
+           "correct": true
+          },
+          {
+           "text": "Elas só abrem no mês que vem.",
+           "rule": "El museo reabre este mismo sábado.",
+           "content": true
+          },
+          {
+           "text": "Metade delas ainda está fechada.",
+           "rule": "La dirección informa que el espacio completo ya está listo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "estado_estar",
+          "tense": "presente"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "porta",
+        "sala",
+        "luz",
+        "ingresso",
+        "hora",
+        "semana",
+        "foto",
+        "mês",
+        "ano",
+        "fim",
+        "museu",
+        "exposição",
+        "obra",
+        "texto"
+       ]
+      },
+      {
+       "id": "b1t5-3-tr-livro",
+       "type": "translate",
+       "tag": "b1.passiva",
+       "from": "es",
+       "source": "El libro fue escrito por la autora.",
+       "answers": [
+        "O livro foi escrito pela autora."
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "errors": [
+        {
+         "answer": "O livro foi escrevido pela autora.",
+         "rule": "El verbo *escrever* tiene participio irregular."
+        },
+        {
+         "answer": "O livro foi escrito por a autora.",
+         "rule": "La preposición *por* se contrae obligatoriamente con el artículo femenino."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "b1t5-3-se-abrida",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "prompt": "Aviso na entrada da biblioteca. Há um erro.",
+       "prompt_es": "Aviso en la entrada de la biblioteca. Hay un error.",
+       "tokens": [
+        "A",
+        "exposição",
+        "está",
+        "abrida",
+        "desde",
+        "segunda-feira."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "aberta"
+       ],
+       "rule": "El verbo *abrir* tiene participio irregular y concuerda con el sujeto femenino.",
+       "dims": {
+        "kind": "estado_estar",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "feira",
+        "exposição"
+       ]
+      },
+      {
+       "id": "b1t5-3-tr-casas",
+       "type": "translate",
+       "tag": "b1.passiva",
+       "from": "es",
+       "source": "Las casas fueron reformadas el año pasado.",
+       "answers": [
+        "As casas foram reformadas no ano passado."
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "errors": [
+        {
+         "answer": "As casas foram reformado no ano passado.",
+         "rule": "El participio concuerda en femenino plural con el sujeto."
+        },
+        {
+         "answer": "As casas foram reformadas o ano passado.",
+         "rule": "En portugués las expresiones temporales como 'el año pasado' llevan contracción de *em + o*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "ano"
+       ]
+      },
+      {
+       "id": "b1t5-3-se-vende-plural",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "prompt": "Cartaz na fachada do prédio. Há um erro.",
+       "prompt_es": "Cartel en la fachada del edificio. Hay un error.",
+       "tokens": [
+        "Vende-se",
+        "apartamentos",
+        "novos",
+        "nesta",
+        "rua."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Vendem-se"
+       ],
+       "rule": "En la pasiva sintética, el verbo va en plural cuando el sustantivo es plural.",
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "apartamento",
+        "rua"
+       ]
+      },
+      {
+       "id": "b1t5-3-tr-projeto",
+       "type": "translate",
+       "tag": "b1.passiva",
+       "from": "es",
+       "source": "El proyecto fue hecho por el equipo.",
+       "answers": [
+        "O projeto foi feito pela equipe."
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "passado"
+       },
+       "errors": [
+        {
+         "answer": "O projeto foi fazido pela equipe.",
+         "rule": "El verbo *fazer* usa participio irregular en portugués."
+        },
+        {
+         "answer": "O projeto foi feito pelo equipe.",
+         "rule": "En portugués el sustantivo correspondiente a 'equipo' es femenino y pide la contracción femenina de *por*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "projeto"
+       ]
+      },
+      {
+       "id": "b1t5-3-se-dizido",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "prompt": "Resumo do Leo sobre a coletiva de imprensa. Há um erro.",
+       "prompt_es": "Resumen del Leo sobre la conferencia de prensa. Hay un error.",
+       "tokens": [
+        "Tudo",
+        "foi",
+        "dizido",
+        "com",
+        "clareza",
+        "na",
+        "reunião."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "dito"
+       ],
+       "rule": "El verbo *dizer* tiene participio irregular.",
+       "dims": {
+        "kind": "irregular",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "reunião"
+       ]
+      },
+      {
+       "id": "b1t5-3-tr-porta",
+       "type": "translate",
+       "tag": "b1.passiva",
+       "from": "es",
+       "source": "La puerta está abierta y las ventanas están cerradas.",
+       "answers": [
+        "A porta está aberta e as janelas estão fechadas."
+       ],
+       "dims": {
+        "kind": "estado_estar",
+        "tense": "presente"
+       },
+       "errors": [
+        {
+         "answer": "A porta está abrida e as janelas estão fechadas.",
+         "rule": "El verbo *abrir* tiene participio irregular."
+        },
+        {
+         "answer": "A porta é aberta e as janelas são fechadas.",
+         "rule": "Para describir un estado resultante actual se usa *estar*, no *ser*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "porta",
+        "janela"
+       ]
+      },
+      {
+       "id": "b1t5-3-se-agente-por",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "prompt": "Legenda de uma foto no museu. Há um erro.",
+       "prompt_es": "Epígrafe de una foto en el museo. Hay un error.",
+       "tokens": [
+        "O",
+        "teatro",
+        "foi",
+        "construído",
+        "pela",
+        "arquiteto",
+        "famoso."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "pelo"
+       ],
+       "rule": "La contracción de *por* con el artículo debe concordar en masculino con *arquiteto*.",
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "teatro"
+       ]
+      },
+      {
+       "id": "b1t5-3-tr-alugam",
+       "type": "translate",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "from": "es",
+       "source": "Se alquilan apartamentos cerca del parque.",
+       "answers": [
+        "Alugam-se apartamentos perto do parque."
+       ],
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "errors": [
+        {
+         "answer": "Aluga-se apartamentos perto do parque.",
+         "rule": "En la pasiva sintética, el verbo concuerda en plural con el sustantivo."
+        },
+        {
+         "answer": "Se alugam apartamentos perto do parque.",
+         "rule": "En portugués escrito no se empieza la oración con el pronombre átono."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "apartamento",
+        "parque"
+       ]
+      },
+      {
+       "id": "b1t5-3-se-ponhado",
+       "type": "spot-error",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "prompt": "Mensagem da Ana sobre o novo cartaz. Há um erro.",
+       "prompt_es": "Mensaje de la Ana sobre el nuevo cartel. Hay un error.",
+       "tokens": [
+        "O",
+        "quadro",
+        "foi",
+        "ponhado",
+        "na",
+        "parede",
+        "principal."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "posto"
+       ],
+       "rule": "El verbo *pôr* tiene participio irregular.",
+       "dims": {
+        "kind": "irregular",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t5-3-tr-museu-futuro",
+       "type": "translate",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "from": "es",
+       "source": "El museo será inaugurado el domingo.",
+       "answers": [
+        "O museu será inaugurado no domingo."
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "futuro"
+       },
+       "errors": [
+        {
+         "answer": "O museu será inaugurada no domingo.",
+         "rule": "El participio concuerda en masculino con el sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "museu"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Visita ao espaço cultural",
+      "context": "Sábado · 16:00 · você passeia pelas galerias com o Rafa e o Tom",
+      "context_es": "Sábado · 16:00 · paseás por las galerías con el Rafa y el Tom"
+     },
+     "field": "cultura",
+     "exercises": [
+      {
+       "id": "b1t5-4-sit-exposicao",
+       "type": "situation",
+       "scene": {
+        "title": "Na mostra principal",
+        "context": "16:10 · você comenta o material de divulgação com a guia",
+        "context_es": "16:10 · comentás el material de difusión con la guía"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês gostaram da exposição nova? Ela levou meses de preparo."
+        },
+        {
+         "who": "me",
+         "text": "Muito! Li no jornal que o catálogo ___ (ser + publicar) ontem e que as fotos ___ (ser + escolher) pela curadora."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "foi publicado"
+         ],
+         "dims": {
+          "kind": "passiva_ser",
+          "tense": "passado"
+         },
+         "errors": [
+          {
+           "answer": "foi publicada",
+           "rule": "El sujeto es masculino singular."
+          }
+         ]
+        },
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "foram escolhidas"
+         ],
+         "dims": {
+          "kind": "passiva_ser",
+          "tense": "passado"
+         },
+         "errors": [
+          {
+           "answer": "foram escolhidos",
+           "rule": "El sujeto es femenino plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "ser",
+        "foto",
+        "mês",
+        "exposição"
+       ]
+      },
+      {
+       "id": "b1t5-4-tf-ativa-passiva-1",
+       "type": "transform",
+       "tag": "b1.passiva",
+       "source": "A prefeitura reformou a praça.",
+       "instruction": "Passe a frase para a voz passiva analítica começando com *A praça*.",
+       "answers": [
+        "A praça foi reformada pela prefeitura."
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "praça"
+       ]
+      },
+      {
+       "id": "b1t5-4-sit-horarios",
+       "type": "situation",
+       "scene": {
+        "title": "Na recepção do museu",
+        "context": "16:25 · você esclarece dúvidas sobre o atendimento",
+        "context_es": "16:25 · consultás dudas sobre la atención"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O jardim interno abre todos os dias, mas hoje choveu forte."
+        },
+        {
+         "who": "me",
+         "text": "Entendi! Então a porta do jardim ___ (estar + fechar) agora, mas a livraria ainda ___ (estar + abrir)?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "está fechada"
+         ],
+         "dims": {
+          "kind": "estado_estar",
+          "tense": "presente"
+         },
+         "errors": [
+          {
+           "answer": "é fechada",
+           "rule": "Para el estado actual se usa *estar*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "está aberta"
+         ],
+         "dims": {
+          "kind": "estado_estar",
+          "tense": "presente"
+         },
+         "errors": [
+          {
+           "answer": "está abrida",
+           "rule": "El verbo *abrir* tiene participio irregular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "porta",
+        "jardim",
+        "estar",
+        "abrir",
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t5-4-gap-decidido",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete na voz passiva no passado (ser + decidir).",
+       "context_es": "Completá en voz pasiva en pasado (ser + decidir).",
+       "text": "O novo horário do metrô ___ ontem à noite.",
+       "answers": [
+        "foi decidido"
+       ],
+       "dims": {
+        "kind": "regular",
+        "tense": "passado"
+       },
+       "errors": [
+        {
+         "answer": "foi decidida",
+         "rule": "El sujeto es masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ser",
+        "decidir",
+        "metrô",
+        "horário"
+       ]
+      },
+      {
+       "id": "b1t5-4-sit-reforma",
+       "type": "situation",
+       "scene": {
+        "title": "No pátio central",
+        "context": "16:40 · você comenta a arquitetura do prédio antigo",
+        "context_es": "16:40 · comentás la arquitectura del edificio antiguo"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Este prédio tem mais de cem anos e passou por uma grande obra."
+        },
+        {
+         "who": "me",
+         "text": "Dá para ver! O projeto ___ (ser + fazer) com muito cuidado e o pátio ___ (ser + cobrir) de vidro."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "foi feito"
+         ],
+         "dims": {
+          "kind": "irregular",
+          "tense": "passado"
+         },
+         "errors": [
+          {
+           "answer": "foi fazido",
+           "rule": "El verbo *fazer* tiene participio irregular."
+          }
+         ]
+        },
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "foi coberto"
+         ],
+         "dims": {
+          "kind": "irregular",
+          "tense": "passado"
+         },
+         "errors": [
+          {
+           "answer": "foi cobrido",
+           "rule": "El verbo *cobrir* tiene participio irregular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ser",
+        "fazer",
+        "ver",
+        "ano",
+        "projeto",
+        "obra"
+       ]
+      },
+      {
+       "id": "b1t5-4-tf-ativa-passiva-2",
+       "type": "transform",
+       "tag": "b1.passiva",
+       "source": "Os moradores pintaram os muros.",
+       "instruction": "Passe a frase para a voz passiva analítica começando com *Os muros*.",
+       "answers": [
+        "Os muros foram pintados pelos moradores."
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t5-4-gap-visto",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete com o particípio irregular de *ver*.",
+       "context_es": "Completá con el participio irregular de *ver*.",
+       "text": "Aquele filme brasileiro já foi ___ por milhões de pessoas.",
+       "answers": [
+        "visto"
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "partic"
+       },
+       "errors": [
+        {
+         "answer": "verido",
+         "rule": "El verbo *ver* tiene participio irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ver",
+        "filme"
+       ]
+      },
+      {
+       "id": "b1t5-4-sit-anuncios",
+       "type": "situation",
+       "scene": {
+        "title": "Saindo para a rua",
+        "context": "17:00 · vocês observam as placas do bairro",
+        "context_es": "17:00 · observan los carteles del barrio"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Este quarteirão mudou muito depois da reforma do museu! Tem vários imóveis disponíveis."
+        },
+        {
+         "who": "me",
+         "text": "Verdade! Naquela esquina ___ (vender + se) casa antiga e no prédio ao lado ___ (alugar + se) apartamentos."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "vende-se"
+         ],
+         "dims": {
+          "kind": "sintetica_se",
+          "tense": "presente"
+         },
+         "errors": [
+          {
+           "answer": "vendem-se",
+           "rule": "El sustantivo *casa* está en singular."
+          }
+         ]
+        },
+        {
+         "tag": "b1.passiva",
+         "answers": [
+          "alugam-se"
+         ],
+         "dims": {
+          "kind": "sintetica_se",
+          "tense": "presente"
+         },
+         "errors": [
+          {
+           "answer": "aluga-se",
+           "rule": "El sustantivo *apartamentos* está en plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "apartamento",
+        "vender",
+        "esquina",
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t5-4-gap-posto",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "context": "Complete na voz passiva no passado (ser + pôr).",
+       "context_es": "Completá en voz pasiva en pasado (ser + pôr).",
+       "text": "Um banco novo ___ debaixo da árvore da praça.",
+       "answers": [
+        "foi posto"
+       ],
+       "dims": {
+        "kind": "irregular",
+        "tense": "passado"
+       },
+       "errors": [
+        {
+         "answer": "foi ponhado",
+         "rule": "El verbo *pôr* tiene participio irregular corto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ser",
+        "praça",
+        "banco",
+        "pôr"
+       ]
+      },
+      {
+       "id": "b1t5-4-dict-museu",
+       "type": "dictation",
+       "tag": "b1.passiva",
+       "text": "O museu foi reformado pela prefeitura e já está aberto.",
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t5-4-tf-ativa-passiva-3",
+       "type": "transform",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "source": "A autora escreveu o livro em 2024.",
+       "instruction": "Passe a frase para a voz passiva analítica começando com *O livro*.",
+       "answers": [
+        "O livro foi escrito pela autora em 2024."
+       ],
+       "dims": {
+        "kind": "passiva_ser",
+        "tense": "passado"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "b1t5-4-gap-fala-se",
+       "type": "gap",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "context": "Complete na voz passiva sintética com *falar*.",
+       "context_es": "Completá en voz pasiva sintética con *falar*.",
+       "text": "Aqui ___ português e espanhol no atendimento.",
+       "answers": [
+        "se fala"
+       ],
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "errors": [
+        {
+         "answer": "fala-se",
+         "rule": "Después del adverbio *aqui*, el pronombre átono suele ir delante del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "falar"
+       ]
+      },
+      {
+       "id": "b1t5-4-dict-alugam",
+       "type": "dictation",
+       "tag": "b1.passiva",
+       "reserve": true,
+       "text": "Alugam-se apartamentos reformados perto da estação.",
+       "dims": {
+        "kind": "sintetica_se",
+        "tense": "presente"
+       },
+       "reviewed": true,
+       "words": [
+        "apartamento",
+        "estação"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Crônica do bairro",
+      "context": "Domingo · 11:00 · você envia uma mensagem ao grupo contando o que mudou na região",
+      "context_es": "Domingo · 11:00 · enviás un mensaje al grupo contando qué cambió en la zona"
+     },
+     "exercises": [
+      {
+       "id": "b1t5-5-wg-noticia",
+       "type": "writing-guided",
+       "topic": "b1.t5",
+       "prompt": "Escreva uma nota curta para o jornal do bairro sobre a reinauguração de um museu ou praça no Rio.",
+       "prompt_es": "Escribí una nota corta para el diario del barrio sobre la reinauguración de un museo o una plaza en Río.",
+       "constraints": [
+        "Usá al menos dos oraciones en voz pasiva analítica (*ser + particípio*).",
+        "Incluí al menos un participio irregular (*feito, escrito, aberto, coberto, posto* o *visto*).",
+        "Mencioná al agente de la pasiva usando *por / pelo / pela*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Revisá que cada participio concuerde en género y número con su sujeto.",
+        "Usá *estar + particípio* para contar cómo quedó el lugar hoy."
+       ],
+       "checklist": [
+        "Hay al menos dos pasivas analíticas con concordancia correcta.",
+        "Incluiste un participio irregular bien escrito en portugués.",
+        "El agente de la pasiva lleva *por* o su contracción (*pelo / pela*)."
+       ],
+       "model": "A antiga praça do centro foi reformada pela prefeitura e será inaugurada neste domingo. O projeto foi feito por arquitetos locais, que criaram novas áreas de sombra. As árvores foram podadas e novos bancos foram postos perto da fonte. Hoje o espaço já está aberto ao público e oferece atividades gratuitas.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t5-5-wg-exposicao",
+       "type": "writing-guided",
+       "topic": "b1.t5",
+       "prompt": "Conte para a Ana como foi sua visita a uma exposição nova: o que foi feito, como o espaço está organizado e que avisos você viu na entrada.",
+       "prompt_es": "Contale a la Ana cómo fue tu visita a una exposición nueva: qué se hizo, cómo está organizado el espacio y qué carteles viste en la entrada.",
+       "constraints": [
+        "Combiná al menos una pasiva con *ser*, un estado con *estar* y una pasiva sintética con *se*.",
+        "Usá al menos un participio irregular (*escrito, aberto, visto* o *feito*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Para avisos en la entrada, usá *Vendem-se...*, *Alugam-se...* o *Aqui se fala...*",
+        "No empieces ninguna oración con *Se* delante del verbo."
+       ],
+       "checklist": [
+        "Contrastaste bien *ser + particípio* (acción) y *estar + particípio* (estado).",
+        "La pasiva sintética concuerda en número con el sustantivo.",
+        "El mensaje tiene saludo y cierre natural para la Ana."
+       ],
+       "model": "Oi, Ana! Ontem visitei a nova exposição no centro e adorei. O catálogo foi escrito por historiadores do Rio e o pátio interno foi coberto de vidro. Todas as salas já estão abertas e bem iluminadas. Na entrada, vendem-se livros ilustrados e aqui também se fala espanhol no atendimento. Vale muito a visita!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t5-5-wf-reforma",
+       "type": "writing-free",
+       "topic": "b1.t5",
+       "prompt": "Descreva as mudanças recentes no seu bairro ou na sua cidade: o que foi reformado ou construído, o que ainda está fechado ou pronto e o que será inaugurado em breve.",
+       "prompt_es": "Describí los cambios recientes en tu barrio o ciudad: qué fue reformado o construido, qué sigue cerrado o listo y qué se inaugurará pronto.",
+       "tips": [
+        "Combiná verbos en pasado (*foi reformado*), presente de estado (*está aberto*) y futuro (*será inaugurado*).",
+        "Revisá las contracciones *pelo / pela* y evitá calcos del español en los participios."
+       ],
+       "checklist": [
+        "Usaste voz pasiva analítica y estado resultante con naturalidad.",
+        "Todos los participios concuerdan en género y número.",
+        "El texto fluye como una crónica breve en portugués de Brasil."
+       ],
+       "model": "Nos últimos meses, muitas ruas do meu bairro foram reformadas pela prefeitura. Uma biblioteca comunitária foi construída perto da estação e o projeto foi feito com a ajuda dos moradores. As janelas do casarão antigo ainda estão fechadas por causa da pintura, mas o jardim já está aberto. No próximo mês será inaugurado um pequeno teatro, onde se vendem ingressos populares.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "b1.t6",
+   "tags": [
+    "b1.mais.que.perfeito"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Para hablar de una acción que ocurrió **antes de otra acción pasada** (el equivalente al español *había hecho*), Brasil usa **ter en imperfecto** (*tinha, tinha, tínhamos, tinham*) + **participio**: *Quando cheguei ao porto, o barco já tinha saído.*",
+     "Primera trampa para hispanohablantes: en portugués cotidiano se usa **ter** (*eu tinha visto*, *nós tínhamos comprado*), **no** *había* (*havia + particípio* queda reservado a textos formales).",
+     "El participio con *ter* es **siempre invariable** (masculino singular): nunca concuerda con el sujeto ni con el objeto (*A Ana tinha chegado*, *Elas tinham comprado as passagens*).",
+     "Siete participios irregulares muy frecuentes que van con *tinha*: **feito** (*fazer*), **dito** (*dizer*), **visto** (*ver*), **posto** (*pôr*), **aberto** (*abrir*), **escrito** (*escrever*) y **vindo** (*vir*)."
+    ],
+    "table": {
+     "head": [
+      "Pessoa",
+      "Ter (imperfeito)",
+      "Particípio (invariável)",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "eu",
+       "tinha",
+       "chegado / feito",
+       "Eu já tinha feito a reserva."
+      ],
+      [
+       "você / ele / ela / a gente",
+       "tinha",
+       "saído / visto",
+       "Quando liguei, ela já tinha saído."
+      ],
+      [
+       "nós",
+       "tínhamos",
+       "comprado / dito",
+       "Nós nunca tínhamos visto o mar."
+      ],
+      [
+       "vocês / eles / elas",
+       "tinham",
+       "aberto / escrito",
+       "Eles já tinham escrito a mensagem."
+      ]
+     ]
+    },
+    "more": [
+     "Participios regulares: verbos en *-ar* forman *-ado* (*chegar → chegado*, *comprar → comprado*); verbos en *-er* e *-ir* forman *-ido* (*comer → comido*, *sair → saído*, *perder → perdido*).",
+     "Cuidá la tilde de **tínhamos** (esdrújula, siempre en la *i*) y de **saído** / **caído** (hiato con *i* tónica).",
+     "Contraste de línea temporal: el **mais-que-perfeito** marca el hecho anterior (*o trem já tinha partido*) y el **pretérito perfeito** marca el hecho posterior (*quando chegamos à estação*).",
+     "En literatura, prensa o textos jurídicos existen dos formas cultas equivalentes: *havia + particípio* (*o barco havia saído*) y el *mais-que-perfeito simples* (*o barco saíra*). En conversación y escritura normal, usá siempre *tinha + particípio*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Histórias de viagem na varanda",
+      "context": "Sábado · 18:00 · os hóspedes trocam causos antigos de viagens na pousada",
+      "context_es": "Sábado · 18:00 · los huéspedes intercambian anécdotas viejas de viajes en la pousada"
+     },
+     "exercises": [
+      {
+       "id": "b1t6-1-det-ter-participio",
+       "type": "detective",
+       "tag": "b1.mais.que.perfeito",
+       "sentences": [
+        {
+         "pt": "Quando cheguei ao porto, o barco já tinha saído.",
+         "highlight": "tinha saído"
+        },
+        {
+         "pt": "A Ana já tinha reservado os quartos antes da alta temporada.",
+         "highlight": "tinha reservado"
+        },
+        {
+         "pt": "Antes de morar no Rio, nós nunca tínhamos conhecido uma praia assim.",
+         "highlight": "tínhamos conhecido"
+        },
+        {
+         "pt": "Quando o Rafa chegou à cozinha, eles já tinham preparado o café.",
+         "highlight": "tinham preparado"
+        },
+        {
+         "pt": "Eu já tinha comprado a passagem quando o voo mudou de horário.",
+         "highlight": "tinha comprado"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Para expresar una acción anterior a otra en el pasado, el portugués usa el auxiliar *ter* en imperfecto más el participio masculino singular invariable.",
+         "correct": true
+        },
+        {
+         "text": "El participio cambia a femenino o plural según el género y el número del sujeto."
+        },
+        {
+         "text": "En portugués coloquial es obligatorio usar *haver* en presente junto con el infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Quando o ônibus parou, a Lea já tinha ___ ao ponto. (chegar)",
+         "answers": [
+          "chegado"
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "reg"
+         }
+        },
+        {
+         "text": "Eu percebi tarde que tinha ___ a chave do quarto. (perder)",
+         "answers": [
+          "perdido"
+         ],
+         "dims": {
+          "person": "eu",
+          "participle": "reg"
+         }
+        },
+        {
+         "text": "Quando o Tom entrou na sala, nós já ___ jantado. (ter)",
+         "answers": [
+          "tínhamos"
+         ],
+         "dims": {
+          "person": "nos",
+          "participle": "reg"
+         }
+        }
+       ],
+       "curiosities": [
+        "A diferencia del español (*había*), el portugués cotidiano elige el verbo *ter* como auxiliar del tiempo compuesto."
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "chave",
+        "praia",
+        "ônibus",
+        "sala",
+        "cozinha",
+        "café",
+        "morar",
+        "chegar",
+        "ter",
+        "horário",
+        "barco",
+        "passagem",
+        "tarde"
+       ]
+      },
+      {
+       "id": "b1t6-1-det-irregulares",
+       "type": "detective",
+       "tag": "b1.mais.que.perfeito",
+       "sentences": [
+        {
+         "pt": "Eu já tinha feito o check-in pelo celular antes de ir ao aeroporto.",
+         "highlight": "tinha feito"
+        },
+        {
+         "pt": "O Leo não lembrava o que o guia tinha dito no passeio.",
+         "highlight": "tinha dito"
+        },
+        {
+         "pt": "Antes dessa viagem, nós nunca tínhamos visto o mar.",
+         "highlight": "tínhamos visto"
+        },
+        {
+         "pt": "A Ana tinha posto o mapa em cima da mesa da recepção.",
+         "highlight": "tinha posto"
+        },
+        {
+         "pt": "Quando chegamos à loja, eles ainda não tinham aberto a porta.",
+         "highlight": "tinham aberto"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Verbos como *fazer*, *dizer*, *ver*, *pôr*, *abrir*, *escrever* y *vir* usan participios irregulares invariables con el auxiliar *ter* en imperfecto.",
+         "correct": true
+        },
+        {
+         "text": "Todos los participios portugueses terminan siempre en *-ado* o *-ido*, sin excepciones."
+        },
+        {
+         "text": "Los participios irregulares solo se usan en primera persona del singular."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O Martín já tinha ___ o endereço no caderno. (escrever)",
+         "answers": [
+          "escrito"
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "irreg"
+         }
+        },
+        {
+         "text": "Antes de dezembro, eu nunca tinha ___ ao Brasil. (vir)",
+         "answers": [
+          "vindo"
+         ],
+         "dims": {
+          "person": "eu",
+          "participle": "irreg"
+         }
+        },
+        {
+         "text": "Os amigos já ___ visto aquele filme antes. (ter)",
+         "answers": [
+          "tinham"
+         ],
+         "dims": {
+          "person": "eles",
+          "participle": "irreg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "viagem",
+        "porta",
+        "mesa",
+        "celular",
+        "amigo",
+        "Brasil",
+        "escrever",
+        "ter",
+        "ir",
+        "vir",
+        "endereço",
+        "mapa",
+        "filme",
+        "loja",
+        "caderno",
+        "passeio",
+        "mar"
+       ]
+      },
+      {
+       "id": "b1t6-1-ch-auxiliar",
+       "type": "choice",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "O Leo conta que, ao chegar à estação, o trem não estava mais lá. Qual frase está natural em português do Brasil?",
+       "prompt_es": "El Leo cuenta que, al llegar a la estación, el tren ya no estaba ahí. ¿Qué frase suena natural en portugués de Brasil?",
+       "options": [
+        {
+         "text": "Quando cheguei à estação, o trem já tinha partido.",
+         "correct": true
+        },
+        {
+         "text": "Quando cheguei à estação, o trem já había partido.",
+         "rule": "Esa forma del auxiliar es del español; en portugués se usa el imperfecto de *ter*."
+        },
+        {
+         "text": "Quando cheguei à estação, o trem já tinha partida.",
+         "rule": "El participio con el auxiliar es siempre invariable en masculino singular."
+        },
+        {
+         "text": "Quando cheguei à estação, o trem já tem partido.",
+         "rule": "Para una acción anterior a otro hecho pasado, el auxiliar va en imperfecto, no en presente."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "estação"
+       ]
+      },
+      {
+       "id": "b1t6-1-ch-invariavel",
+       "type": "choice",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "A Ana e a Lea comentam sobre as malas antes do voo. Qual frase está correta?",
+       "prompt_es": "La Ana y la Lea comentan sobre las valijas antes del vuelo. ¿Qué frase es correcta?",
+       "options": [
+        {
+         "text": "Elas já tinham fechado as malas antes do táxi chegar.",
+         "correct": true
+        },
+        {
+         "text": "Elas já tinham fechadas as malas antes do táxi chegar.",
+         "rule": "Con el auxiliar *ter*, el participio es invariable y nunca concuerda en femenino ni en plural."
+        },
+        {
+         "text": "Elas já tinha fechado as malas antes do táxi chegar.",
+         "rule": "Con sujeto plural hace falta la tercera persona plural del auxiliar."
+        }
+       ],
+       "dims": {
+        "person": "eles",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "mala",
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t6-1-det-linha-tempo",
+       "type": "detective",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Quando a chuva começou, nós já tínhamos entrado na pousada.",
+         "highlight": "tínhamos entrado"
+        },
+        {
+         "pt": "O Tom ligou, mas a Lea já tinha saído para a praia.",
+         "highlight": "tinha saído"
+        },
+        {
+         "pt": "Eu reconheci a rua porque já tinha passado por ali antes.",
+         "highlight": "tinha passado"
+        },
+        {
+         "pt": "Quando abriram o restaurante, os clientes já tinham formado fila.",
+         "highlight": "tinham formado"
+        },
+        {
+         "pt": "Ela devolveu o livro que tinha pegado na biblioteca.",
+         "highlight": "tinha pegado"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El tiempo compuesto con *ter* en imperfecto marca la acción que ocurrió primero; el pretérito perfecto marca la acción posterior.",
+         "correct": true
+        },
+        {
+         "text": "Ambos tiempos verbales indican acciones simultáneas en el futuro."
+        },
+        {
+         "text": "El pretérito perfecto siempre ocurre antes que el tiempo compuesto."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Quando cheguei à cozinha, o café já ___ esfriado. (ter)",
+         "answers": [
+          "tinha"
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "reg"
+         }
+        },
+        {
+         "text": "Nós ___ avisado a recepção antes de sair. (ter)",
+         "answers": [
+          "tínhamos"
+         ],
+         "dims": {
+          "person": "nos",
+          "participle": "reg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "recepção",
+        "praia",
+        "cozinha",
+        "café",
+        "ter",
+        "sair",
+        "rua",
+        "restaurante",
+        "livro",
+        "chuva"
+       ]
+      },
+      {
+       "id": "b1t6-1-ch-feito",
+       "type": "choice",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "prompt": "O Rafa explica por que o jantar ficou pronto tão cedo. Qual frase está certa?",
+       "prompt_es": "El Rafa explica por qué la cena estuvo lista tan temprano. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu já tinha feito o molho de manhã.",
+         "correct": true
+        },
+        {
+         "text": "Eu já tinha fazido o molho de manhã.",
+         "rule": "El verbo *fazer* tiene participio irregular, no termina en *-ido*."
+        },
+        {
+         "text": "Eu já había feito o molho de manhã.",
+         "rule": "El auxiliar en portugués es *ter* en imperfecto, nunca la forma del español."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "manhã"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Desencontros no passeio",
+      "context": "Sábado · 19:00 · o grupo relembra cada contratempo da viagem",
+      "context_es": "Sábado · 19:00 · el grupo recuerda cada contratiempo del viaje"
+     },
+     "exercises": [
+      {
+       "id": "b1t6-2-gap-eu-chegar",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (chegar).",
+       "context_es": "Completá en pluscuamperfecto compuesto (chegar).",
+       "text": "Quando você ligou, eu já ___ à pousada.",
+       "answers": [
+        "tinha chegado"
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "reg"
+       },
+       "errors": [
+        {
+         "answer": "había chegado",
+         "rule": "En portugués se usa el imperfecto de *ter*, no del español *haber*."
+        },
+        {
+         "answer": "tinha chegar",
+         "rule": "Después del auxiliar hace falta el participio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t6-2-gap-ela-sair",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (sair).",
+       "context_es": "Completá en pluscuamperfecto compuesto (sair).",
+       "text": "Fui procurar a Ana, mas ela já ___ para o mercado.",
+       "answers": [
+        "tinha saído"
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "reg"
+       },
+       "errors": [
+        {
+         "answer": "tinha saída",
+         "rule": "El participio con *ter* es siempre invariable en masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mercado",
+        "sair"
+       ]
+      },
+      {
+       "id": "b1t6-2-gap-nos-ver",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (ver).",
+       "context_es": "Completá en pluscuamperfecto compuesto (ver).",
+       "text": "Antes de viajar para a Bahia, nós nunca ___ baleias.",
+       "answers": [
+        "tínhamos visto"
+       ],
+       "dims": {
+        "person": "nos",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tínhamos vido",
+         "rule": "El participio de *ver* es irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viajar",
+        "ver"
+       ]
+      },
+      {
+       "id": "b1t6-2-gap-eles-fazer",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (fazer).",
+       "context_es": "Completá en pluscuamperfecto compuesto (fazer).",
+       "text": "Quando o guia chegou, o Leo e o Tom já ___ as malas.",
+       "answers": [
+        "tinham feito"
+       ],
+       "dims": {
+        "person": "eles",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tinham fazido",
+         "rule": "El verbo *fazer* tiene participio irregular."
+        },
+        {
+         "answer": "tinha feito",
+         "rule": "Con sujeto plural hace falta la tercera persona plural del auxiliar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mala",
+        "fazer"
+       ]
+      },
+      {
+       "id": "b1t6-2-gap-ele-dizer",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (dizer).",
+       "context_es": "Completá en pluscuamperfecto compuesto (dizer).",
+       "text": "Eu fiz exatamente o que o Rafa ___ na véspera.",
+       "answers": [
+        "tinha dito"
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tinha dicho",
+         "rule": "*dicho* es del español; en portugués el participio irregular lleva *-t-*."
+        },
+        {
+         "answer": "tinha dizido",
+         "rule": "El verbo *dizer* tiene participio irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dizer"
+       ]
+      },
+      {
+       "id": "b1t6-2-gap-ela-abrir",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (abrir).",
+       "context_es": "Completá en pluscuamperfecto compuesto (abrir).",
+       "text": "A padaria ainda não ___ quando passamos na esquina.",
+       "answers": [
+        "tinha aberto"
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tinha abierto",
+         "rule": "*abierto* es del español; en portugués no hay diptongo *ie*."
+        },
+        {
+         "answer": "tinha abrido",
+         "rule": "Con *ter*, el verbo *abrir* usa el participio irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "padaria",
+        "abrir",
+        "esquina"
+       ]
+      },
+      {
+       "id": "b1t6-2-gap-eu-escrever",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (escrever).",
+       "context_es": "Completá en pluscuamperfecto compuesto (escrever).",
+       "text": "Percebi no aeroporto que eu ___ o número do voo errado.",
+       "answers": [
+        "tinha escrito"
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tinha escrevido",
+         "rule": "El verbo *escrever* usa participio irregular con *ter*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "escrever"
+       ]
+      },
+      {
+       "id": "b1t6-2-gap-a-gente-por",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete com *a gente* no mais-que-perfeito composto (pôr).",
+       "context_es": "Completá con *a gente* en pluscuamperfecto compuesto (pôr).",
+       "text": "Choveu de repente, mas a gente já ___ os casacos na mochila.",
+       "answers": [
+        "tinha posto"
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tinha puesto",
+         "rule": "*puesto* es del español; en portugués no lleva diptongo *ue*."
+        },
+        {
+         "answer": "tínhamos posto",
+         "rule": "*a gente* conjuga en tercera persona del singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mochila",
+        "casaco",
+        "pôr"
+       ]
+      },
+      {
+       "id": "b1t6-2-se-habia",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Relato do Martín sobre o passeio de barco. Há um erro.",
+       "prompt_es": "Relato del Martín sobre el paseo en barco. Hay un error.",
+       "tokens": [
+        "Quando",
+        "chegamos",
+        "ao",
+        "porto,",
+        "o",
+        "barco",
+        "já",
+        "había",
+        "saído."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "tinha"
+       ],
+       "rule": "En portugués se usa el imperfecto de *ter*, no la forma del español.",
+       "dims": {
+        "person": "ele",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "barco"
+       ]
+      },
+      {
+       "id": "b1t6-2-ord-navio",
+       "type": "order",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Conte o que ocorreu com a embarcação antes de vocês chegarem.",
+       "prompt_es": "Contá qué ocurrió con la embarcación antes de que llegaran.",
+       "chunks": [
+        "partido",
+        "já",
+        "o navio",
+        "tinha"
+       ],
+       "answers": [
+        [
+         "o navio",
+         "já",
+         "tinha",
+         "partido"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t6-2-se-concordancia",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Mensagem da Lea sobre as passagens. Há um erro.",
+       "prompt_es": "Mensaje de la Lea sobre los pasajes. Hay un error.",
+       "tokens": [
+        "Elas",
+        "já",
+        "tinham",
+        "compradas",
+        "os",
+        "bilhetes",
+        "no",
+        "site."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "comprado"
+       ],
+       "rule": "El participio con el auxiliar *ter* es siempre invariable en masculino singular.",
+       "dims": {
+        "person": "eles",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t6-2-ord-nunca-visto",
+       "type": "order",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Diga que aquela foi a primeira vez que vocês olharam o oceano.",
+       "prompt_es": "Decí que aquella fue la primera vez que miraron el océano.",
+       "chunks": [
+        "o mar",
+        "visto",
+        "nós",
+        "nunca",
+        "tínhamos"
+       ],
+       "answers": [
+        [
+         "nós",
+         "nunca",
+         "tínhamos",
+         "visto",
+         "o mar"
+        ]
+       ],
+       "dims": {
+        "person": "nos",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "mar"
+       ]
+      },
+      {
+       "id": "b1t6-2-ch-vindo",
+       "type": "choice",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "O Tom explica que conhecia a cidade porque estivera lá dois anos antes. Qual frase está certa?",
+       "prompt_es": "El Tom explica que conocía la ciudad porque había estado allí dos años antes. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu já tinha vindo ao Rio em 2023.",
+         "correct": true
+        },
+        {
+         "text": "Eu já tinha venido ao Rio em 2023.",
+         "rule": "Esa forma es del español; en portugués el participio de *vir* coincide con el gerundio."
+        },
+        {
+         "text": "Eu já tinha vir ao Rio em 2023.",
+         "rule": "Después del auxiliar hace falta el participio, no el infinitivo."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "vir"
+       ]
+      },
+      {
+       "id": "b1t6-2-ord-ela-escrito",
+       "type": "order",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Explique que a Ana deixou o recado antes de sair.",
+       "prompt_es": "Explicá que la Ana redactó la nota antes de irse.",
+       "chunks": [
+        "o bilhete",
+        "tinha",
+        "ela",
+        "escrito",
+        "já"
+       ],
+       "answers": [
+        [
+         "ela",
+         "já",
+         "tinha",
+         "escrito",
+         "o bilhete"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t6-2-se-tinhamos-acento",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "prompt": "Recado do Leo no grupo da viagem. Há um erro.",
+       "prompt_es": "Nota del Leo en el grupo del viaje. Hay un error.",
+       "tokens": [
+        "Nós",
+        "tinhamos",
+        "reservado",
+        "dois",
+        "quartos",
+        "na",
+        "pousada."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "tínhamos"
+       ],
+       "rule": "La primera persona plural del imperfecto de *ter* es esdrújula y lleva tilde en la *i*.",
+       "dims": {
+        "person": "nos",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "quarto"
+       ]
+      },
+      {
+       "id": "b1t6-2-ord-eles-feito",
+       "type": "order",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "prompt": "Conte que os colegas concluíram a inscrição antes do prazo.",
+       "prompt_es": "Contá que los compañeros completaron la inscripción antes del plazo.",
+       "chunks": [
+        "a reserva",
+        "eles",
+        "feito",
+        "tinham",
+        "já"
+       ],
+       "answers": [
+        [
+         "eles",
+         "já",
+         "tinham",
+         "feito",
+         "a reserva"
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "reserva"
+       ]
+      },
+      {
+       "id": "b1t6-2-se-abierto",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "prompt": "Comentário do Rafa sobre o museu. Há um erro.",
+       "prompt_es": "Comentario del Rafa sobre el museo. Hay un error.",
+       "tokens": [
+        "O",
+        "museu",
+        "ainda",
+        "não",
+        "tinha",
+        "abierto",
+        "às",
+        "nove."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "aberto"
+       ],
+       "rule": "Esa forma con *ie* es del español; el participio portugués de *abrir* no tiene diptongo.",
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t6-2-ord-eu-posto",
+       "type": "order",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "prompt": "Avise que guardou o documento na bolsa antes de sair.",
+       "prompt_es": "Avisá que guardaste el documento en el bolso antes de salir.",
+       "chunks": [
+        "na mochila",
+        "o passaporte",
+        "posto",
+        "tinha",
+        "eu"
+       ],
+       "answers": [
+        [
+         "eu",
+         "tinha",
+         "posto",
+         "o passaporte",
+         "na mochila"
+        ]
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "mochila",
+        "passaporte"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "O dia em que perdemos a balsa",
+      "context": "Sábado · 19:30 · o Leo lê o relato de um imprevisto numa ilha",
+      "context_es": "Sábado · 19:30 · el Leo lee el relato de un imprevisto en una isla"
+     },
+     "exercises": [
+      {
+       "id": "b1t6-3-read-balsa",
+       "type": "reading",
+       "title": "O dia em que perdemos a balsa",
+       "text": "No ano passado, eu e a Lea decidimos passar um fim de semana em Ilha Grande. A Ana já tinha avisado que a última balsa saía às seis da tarde, mas o trânsito na estrada atrasou toda a viagem.\nQuando chegamos ao cais, o barco já tinha saído dez minutos antes. Pior ainda: eu tinha esquecido o carregador do celular na pousada, e a Lea tinha posto os agasalhos na mochila que ficou no carro do Rafa.\nPor sorte, o dono de um quiosque ajudou a gente. Ele contou que já tinha visto muitos turistas passarem pela mesma situação e indicou uma hospedagem simples perto do porto. No fim das contas, foi ótimo: antes daquela noite, nós nunca tínhamos visto um céu tão estrelado à beira do mar.\n",
+       "questions": [
+        {
+         "tag": "b1.mais.que.perfeito",
+         "prompt": "O que aconteceu quando o Leo e a Lea chegaram ao cais?",
+         "options": [
+          {
+           "text": "A última balsa já tinha partido dez minutos antes.",
+           "correct": true
+          },
+          {
+           "text": "A balsa ainda não tinha chegado ao porto.",
+           "rule": "En el relato, la embarcación ya se había ido.",
+           "content": true
+          },
+          {
+           "text": "O cais estava fechado por causa da chuva.",
+           "rule": "El problema fue el tránsito en la ruta, no la lluvia.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "reg"
+         }
+        },
+        {
+         "tag": "b1.mais.que.perfeito",
+         "prompt": "Qual contratempo o Leo teve além de perder a balsa?",
+         "options": [
+          {
+           "text": "Ele tinha esquecido o carregador do celular na pousada.",
+           "correct": true
+          },
+          {
+           "text": "Ele tinha perdido o documento no ônibus.",
+           "rule": "El texto habla del cargador del celular, no del documento.",
+           "content": true
+          },
+          {
+           "text": "Ele não tinha reservado a hospedagem na ilha.",
+           "rule": "Ese detalle no se menciona en el relato.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "reg"
+         }
+        },
+        {
+         "tag": "b1.mais.que.perfeito",
+         "prompt": "Como o dono do quiosque reagiu ao problema deles?",
+         "options": [
+          {
+           "text": "Com tranquilidade, porque já tinha visto muitos turistas na mesma situação.",
+           "correct": true
+          },
+          {
+           "text": "Com surpresa, porque nunca tinha recebido visitantes ali.",
+           "rule": "Al contrario, ya había visto muchos casos iguales.",
+           "content": true
+          },
+          {
+           "text": "Ele ligou para a Ana buscar o grupo de carro.",
+           "rule": "Les recomendó un alojamiento sencillo cerca del puerto.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "irreg"
+         }
+        },
+        {
+         "tag": "b1.mais.que.perfeito",
+         "prompt": "Na frase «nós nunca tínhamos visto um céu tão estrelado», o tempo verbal indica que:",
+         "options": [
+          {
+           "text": "Eles nunca tiveram essa experiência antes daquela noite.",
+           "correct": true
+          },
+          {
+           "text": "Eles ainda estão olhando o céu neste momento.",
+           "rule": "El tiempo compuesto ubica un hecho anterior a otro punto del pasado.",
+           "content": true
+          },
+          {
+           "text": "Eles planejam voltar para a ilha no ano que vem.",
+           "rule": "La frase habla de una experiencia previa a aquella noche.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "nos",
+          "participle": "irreg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "mochila",
+        "documento",
+        "noite",
+        "viagem",
+        "ônibus",
+        "celular",
+        "semana",
+        "barco",
+        "ilha",
+        "estrada",
+        "chuva",
+        "mar",
+        "tarde",
+        "ano",
+        "minuto",
+        "fim"
+       ]
+      },
+      {
+       "id": "b1t6-3-tr-eu-feito",
+       "type": "translate",
+       "tag": "b1.mais.que.perfeito",
+       "from": "es",
+       "source": "Yo ya había hecho la reserva.",
+       "answers": [
+        "Eu já tinha feito a reserva.",
+        "Já tinha feito a reserva."
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Eu já había feito a reserva.",
+         "rule": "En portugués se usa el imperfecto de *ter*, no *había*."
+        },
+        {
+         "answer": "Eu já tinha fazido a reserva.",
+         "rule": "El verbo *fazer* usa participio irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "reserva"
+       ]
+      },
+      {
+       "id": "b1t6-3-se-dicho",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Comentário do Tom na sala. Há um erro.",
+       "prompt_es": "Comentario del Tom en la sala. Hay un error.",
+       "tokens": [
+        "A",
+        "Ana",
+        "já",
+        "tinha",
+        "dicho",
+        "o",
+        "horário",
+        "do",
+        "ônibus."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "dito"
+       ],
+       "rule": "Esa forma es del español; en portugués el participio irregular de *dizer* termina en *-to*.",
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "horário"
+       ]
+      },
+      {
+       "id": "b1t6-3-tr-nos-visto",
+       "type": "translate",
+       "tag": "b1.mais.que.perfeito",
+       "from": "es",
+       "source": "Nosotros nunca habíamos visto el mar.",
+       "answers": [
+        "Nós nunca tínhamos visto o mar.",
+        "Nunca tínhamos visto o mar."
+       ],
+       "dims": {
+        "person": "nos",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Nós nunca habíamos visto o mar.",
+         "rule": "En portugués se usa el imperfecto de *ter*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mar"
+       ]
+      },
+      {
+       "id": "b1t6-3-se-puesto",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Anotação do Leo sobre a mochila. Há um erro.",
+       "prompt_es": "Nota del Leo sobre la mochila. Hay un error.",
+       "tokens": [
+        "Eu",
+        "tinha",
+        "puesto",
+        "a",
+        "chave",
+        "no",
+        "bolso",
+        "da",
+        "jaqueta."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "posto"
+       ],
+       "rule": "Esa forma con *ue* es del español; el participio portugués de *pôr* no tiene diptongo.",
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "chave",
+        "jaqueta"
+       ]
+      },
+      {
+       "id": "b1t6-3-tr-barco-saido",
+       "type": "translate",
+       "tag": "b1.mais.que.perfeito",
+       "from": "es",
+       "source": "Cuando llegamos, el barco ya había salido.",
+       "answers": [
+        "Quando chegamos, o barco já tinha saído."
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "reg"
+       },
+       "errors": [
+        {
+         "answer": "Quando chegamos, o barco já había saído.",
+         "rule": "En portugués se usa el imperfecto de *ter*, no *había*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "barco"
+       ]
+      },
+      {
+       "id": "b1t6-3-se-chegadas",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Mensagem do Rafa para a recepção. Há um erro.",
+       "prompt_es": "Mensaje del Rafa para la recepción. Hay un error.",
+       "tokens": [
+        "As",
+        "hóspedes",
+        "já",
+        "tinham",
+        "chegadas",
+        "quando",
+        "a",
+        "chuva",
+        "começou."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "chegado"
+       ],
+       "rule": "El participio con el auxiliar *ter* es siempre invariable en masculino singular.",
+       "dims": {
+        "person": "eles",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "hóspede",
+        "chuva"
+       ]
+      },
+      {
+       "id": "b1t6-3-tr-eles-escrito",
+       "type": "translate",
+       "tag": "b1.mais.que.perfeito",
+       "from": "es",
+       "source": "Ellos ya habían escrito el mensaje.",
+       "answers": [
+        "Eles já tinham escrito a mensagem."
+       ],
+       "dims": {
+        "person": "eles",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Eles já tinham escrevido a mensagem.",
+         "rule": "El verbo *escrever* usa participio irregular con *ter*."
+        },
+        {
+         "answer": "Eles já tinham escrita a mensagem.",
+         "rule": "El participio con *ter* es invariable en masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mensagem"
+       ]
+      },
+      {
+       "id": "b1t6-3-se-habiamos",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "prompt": "Frase do Martín sobre o jantar. Há um erro.",
+       "prompt_es": "Frase del Martín sobre la cena. Hay un error.",
+       "tokens": [
+        "Nós",
+        "já",
+        "habíamos",
+        "comido",
+        "antes",
+        "de",
+        "ir",
+        "ao",
+        "teatro."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tínhamos"
+       ],
+       "rule": "En portugués se usa el imperfecto de *ter* en primera persona plural, con tilde en la *i*.",
+       "dims": {
+        "person": "nos",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "ir",
+        "teatro"
+       ]
+      },
+      {
+       "id": "b1t6-3-tr-ela-aberto",
+       "type": "translate",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "from": "es",
+       "source": "La tienda todavía no había abierto.",
+       "answers": [
+        "A loja ainda não tinha aberto."
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "A loja ainda não tinha abierto.",
+         "rule": "*abierto* es del español; en portugués no lleva diptongo *ie*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "loja"
+       ]
+      },
+      {
+       "id": "b1t6-3-se-venido",
+       "type": "spot-error",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "prompt": "Comentário da Lea na varanda. Há um erro.",
+       "prompt_es": "Comentario de la Lea en el balcón. Hay un error.",
+       "tokens": [
+        "Eu",
+        "nunca",
+        "tinha",
+        "venido",
+        "ao",
+        "Brasil",
+        "no",
+        "inverno."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "vindo"
+       ],
+       "rule": "Esa forma es del español; el participio portugués de *vir* coincide con su gerundio.",
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "Brasil"
+       ]
+      },
+      {
+       "id": "b1t6-3-tr-eu-vindo",
+       "type": "translate",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "from": "es",
+       "source": "Antes de este año, yo nunca había venido a Río.",
+       "answers": [
+        "Antes deste ano, eu nunca tinha vindo ao Rio.",
+        "Antes deste ano, nunca tinha vindo ao Rio."
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Antes deste ano, eu nunca tinha venido ao Rio.",
+         "rule": "*venido* es del español; el participio portugués de *vir* es más corto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ano"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Conversa de fim de tarde",
+      "context": "Sábado · 20:00 · você conta perrengues e descobertas de viagens anteriores para o pessoal",
+      "context_es": "Sábado · 20:00 · contás contratiempos y descubrimientos de viajes anteriores al grupo"
+     },
+     "field": "sociedade",
+     "exercises": [
+      {
+       "id": "b1t6-4-sit-aeroporto",
+       "type": "situation",
+       "scene": {
+        "title": "No aeroporto",
+        "context": "20:05 · o Rafa pergunta por que você quase perdeu o voo",
+        "context_es": "20:05 · el Rafa pregunta por qué casi perdés el vuelo"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Por que vocês correram tanto no aeroporto ontem?"
+        },
+        {
+         "who": "me",
+         "text": "Porque quando chegamos ao aeroporto, o embarque já ___ (ter + começar) e nós ainda não ___ (ter + conferir) o portão!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tinha começado"
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "reg"
+         },
+         "errors": [
+          {
+           "answer": "había começado",
+           "rule": "En portugués se usa el imperfecto de *ter*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tínhamos conferido"
+         ],
+         "dims": {
+          "person": "nos",
+          "participle": "reg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b1t6-4-tf-onibus",
+       "type": "transform",
+       "tag": "b1.mais.que.perfeito",
+       "source": "O ônibus saiu às sete horas.",
+       "instruction": "Reescreva a frase no mais-que-perfeito composto para indicar um fato anterior no passado.",
+       "answers": [
+        "O ônibus tinha saído às sete horas."
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "hora"
+       ]
+      },
+      {
+       "id": "b1t6-4-sit-restaurante",
+       "type": "situation",
+       "scene": {
+        "title": "No restaurante",
+        "context": "20:10 · a Ana pergunta sobre o jantar no centro",
+        "context_es": "20:10 · la Ana pregunta sobre la cena en el centro"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês conseguiram mesa naquele restaurante famoso?"
+        },
+        {
+         "who": "me",
+         "text": "Sim, por sorte eu já ___ (ter + fazer) a reserva na véspera, mas a cozinha quase fechou porque eles já ___ (ter + servir) o último turno."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tinha feito"
+         ],
+         "dims": {
+          "person": "eu",
+          "participle": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "tinha fazido",
+           "rule": "El verbo *fazer* usa participio irregular."
+          }
+         ]
+        },
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tinham servido"
+         ],
+         "dims": {
+          "person": "eles",
+          "participle": "reg"
+         },
+         "errors": [
+          {
+           "answer": "tinha servido",
+           "rule": "Con *eles*, el auxiliar va en tercera persona plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "reserva",
+        "mesa",
+        "cozinha",
+        "ter",
+        "fazer",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "b1t6-4-gap-ele-dizer",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (dizer).",
+       "context_es": "Completá en pluscuamperfecto compuesto (dizer).",
+       "text": "O guia confirmou exatamente o que você ___ na recepção.",
+       "answers": [
+        "tinha dito"
+       ],
+       "dims": {
+        "person": "ele",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tinha dicho",
+         "rule": "*dicho* es del español; el participio portugués lleva *-t-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "dizer"
+       ]
+      },
+      {
+       "id": "b1t6-4-sit-trilha",
+       "type": "situation",
+       "scene": {
+        "title": "Na trilha",
+        "context": "20:15 · o Tom pergunta como foi a caminhada até o mirante",
+        "context_es": "20:15 · el Tom pregunta cómo fue la caminata hasta el mirador"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês já conheciam o caminho até o mirante?"
+        },
+        {
+         "who": "me",
+         "text": "Não! Antes daquele domingo, eu nunca ___ (ter + vir) a esse parque, mas a Lea já ___ (ter + ver) o mapa inteiro no celular."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tinha vindo"
+         ],
+         "dims": {
+          "person": "eu",
+          "participle": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "tinha venido",
+           "rule": "*venido* es del español; el participio portugués de *vir* coincide con el gerundio."
+          }
+         ]
+        },
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tinha visto"
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "tinha vido",
+           "rule": "El verbo *ver* tiene participio irregular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "celular",
+        "ter",
+        "vir",
+        "ver",
+        "parque",
+        "mapa"
+       ]
+      },
+      {
+       "id": "b1t6-4-tf-eles-abrir",
+       "type": "transform",
+       "tag": "b1.mais.que.perfeito",
+       "source": "Eles abriram a loja antes das nove.",
+       "instruction": "Reescreva a frase no mais-que-perfeito composto.",
+       "answers": [
+        "Eles tinham aberto a loja antes das nove."
+       ],
+       "dims": {
+        "person": "eles",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "loja"
+       ]
+      },
+      {
+       "id": "b1t6-4-gap-nos-escrever",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (escrever).",
+       "context_es": "Completá en pluscuamperfecto compuesto (escrever).",
+       "text": "Quando a resposta chegou, nós já ___ dois e-mails.",
+       "answers": [
+        "tínhamos escrito"
+       ],
+       "dims": {
+        "person": "nos",
+        "participle": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "tínhamos escrevido",
+         "rule": "El verbo *escrever* usa participio irregular con *ter*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "escrever"
+       ]
+      },
+      {
+       "id": "b1t6-4-sit-chuva",
+       "type": "situation",
+       "scene": {
+        "title": "Chuva na praia",
+        "context": "20:20 · a Lea pergunta se vocês se molharam na volta",
+        "context_es": "20:20 · la Lea pregunta si se mojaron a la vuelta"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês pegaram aquela chuva forte na praia?"
+        },
+        {
+         "who": "me",
+         "text": "Quase! A gente já ___ (ter + pôr) tudo na mochila e o ônibus já ___ (ter + chegar) ao ponto quando o temporal começou."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tinha posto"
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "tinha puesto",
+           "rule": "*puesto* es del español; el participio portugués de *pôr* no tiene diptongo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.mais.que.perfeito",
+         "answers": [
+          "tinha chegado"
+         ],
+         "dims": {
+          "person": "ele",
+          "participle": "reg"
+         },
+         "errors": [
+          {
+           "answer": "había chegado",
+           "rule": "En portugués el auxiliar es *ter* en imperfecto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mochila",
+        "praia",
+        "ônibus",
+        "chegar",
+        "ter",
+        "chuva",
+        "pôr"
+       ]
+      },
+      {
+       "id": "b1t6-4-gap-eles-perder",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "context": "Complete no mais-que-perfeito composto (perder).",
+       "context_es": "Completá en pluscuamperfecto compuesto (perder).",
+       "text": "Os turistas perceberam no táxi que ___ o endereço do hotel.",
+       "answers": [
+        "tinham perdido"
+       ],
+       "dims": {
+        "person": "eles",
+        "participle": "reg"
+       },
+       "errors": [
+        {
+         "answer": "tinha perdido",
+         "rule": "Con sujeto plural hace falta la tercera persona plural del auxiliar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "endereço"
+       ]
+      },
+      {
+       "id": "b1t6-4-dict-porto",
+       "type": "dictation",
+       "tag": "b1.mais.que.perfeito",
+       "text": "Quando chegamos ao porto, o barco já tinha saído e a loja tinha fechado.",
+       "dims": {
+        "person": "ele",
+        "participle": "reg"
+       },
+       "reviewed": true,
+       "words": [
+        "loja",
+        "barco"
+       ]
+      },
+      {
+       "id": "b1t6-4-tf-nos-fazer",
+       "type": "transform",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "source": "Nós fizemos todas as compras de manhã.",
+       "instruction": "Reescreva a frase no mais-que-perfeito composto.",
+       "answers": [
+        "Nós tínhamos feito todas as compras de manhã."
+       ],
+       "dims": {
+        "person": "nos",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "manhã"
+       ]
+      },
+      {
+       "id": "b1t6-4-gap-eu-esquecer",
+       "type": "gap",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "context": "Complete no mais-que-perfeito composto (esquecer).",
+       "context_es": "Completá en pluscuamperfecto compuesto (esquecer).",
+       "text": "Na porta do quarto, eu lembrei que ___ a chave na recepção.",
+       "answers": [
+        "tinha esquecido"
+       ],
+       "dims": {
+        "person": "eu",
+        "participle": "reg"
+       },
+       "errors": [
+        {
+         "answer": "había esquecido",
+         "rule": "En portugués se usa el imperfecto de *ter*, no del español."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "chave",
+        "recepção",
+        "porta",
+        "esquecer"
+       ]
+      },
+      {
+       "id": "b1t6-4-dict-mar",
+       "type": "dictation",
+       "tag": "b1.mais.que.perfeito",
+       "reserve": true,
+       "text": "Antes de morar no Rio, nós nunca tínhamos visto o mar.",
+       "dims": {
+        "person": "nos",
+        "participle": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "morar",
+        "mar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Crônica de viagem",
+      "context": "Sábado · 21:00 · você registra uma memória marcante no caderno da pousada",
+      "context_es": "Sábado · 21:00 · registrás un recuerdo especial en el cuaderno de la pousada"
+     },
+     "exercises": [
+      {
+       "id": "b1t6-5-wg-imprevisto",
+       "type": "writing-guided",
+       "topic": "b1.t6",
+       "prompt": "Conte um pequeno imprevisto de viagem (um atraso, um objeto esquecido ou um mal-entendido) explicando o que já acontecera antes de você perceber o problema.",
+       "prompt_es": "Contá un pequeño imprevisto de viaje (un retraso, un objeto olvidado o un malentendido) explicando qué había pasado antes de que te dieras cuenta del problema.",
+       "constraints": [
+        "Usá al menos tres formas de *ter* en imperfecto + participio (*tinha*, *tínhamos* o *tinham*).",
+        "Incluí al menos un participio irregular (*feito*, *dito*, *visto*, *posto*, *aberto*, *escrito* o *vindo*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Combiná el *pretérito perfeito* (el momento en que te diste cuenta) con *tinha + particípio* (lo que había ocurrido antes).",
+        "Acordate: el participio es siempre masculino singular (*tinha esquecido*, *tinham saído*)."
+       ],
+       "checklist": [
+        "Usaste *ter* en imperfecto (y nunca *había*).",
+        "Incluiste al menos un participio irregular correcto.",
+        "La secuencia temporal entre los dos pasados quedó clara."
+       ],
+       "model": "No mês passado, eu e o Leo quase perdemos o ônibus para Paraty. Quando chegamos à rodoviária, o embarque já tinha começado e a fila estava enorme. Na hora de mostrar os documentos, percebi que tinha posto a carteira no fundo da mochila grande. Por sorte, o Leo já tinha feito a cópia das passagens no celular e conseguimos subir a tempo.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t6-5-wg-primeira-vez",
+       "type": "writing-guided",
+       "topic": "b1.t6",
+       "prompt": "Escreva para a Ana contando duas experiências novas que você viveu na sua última viagem e que nunca conhecera antes.",
+       "prompt_es": "Escribile a la Ana contando dos experiencias nuevas que viviste en tu último viaje y que nunca habías conocido antes.",
+       "constraints": [
+        "Usá *nunca tinha* o *nunca tínhamos* al menos dos veces.",
+        "Variá las personas (*eu*, *nós* o *eles*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Estructuras útiles: *Antes dessa viagem, eu nunca tinha visto...*, *Nós nunca tínhamos provado...*.",
+        "Cuidá la tilde en *tínhamos* y en *saído*."
+       ],
+       "checklist": [
+        "Usaste *nunca tinha / tínhamos* con participios invariables.",
+        "Pusiste tilde en *tínhamos* si usaste *nós*.",
+        "El mensaje suena natural y cercano."
+       ],
+       "model": "Oi, Ana! Adorei o passeio de ontem pela costa. Antes dessa viagem ao Brasil, eu nunca tinha visto uma praia cercada de mata tão verde. Nós também nunca tínhamos provado açaí fresco após uma trilha longa, e foi delicioso. Quando voltamos para a pousada, o Rafa já tinha preparado um bolo quente para todo mundo.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t6-5-wf-historia",
+       "type": "writing-free",
+       "topic": "b1.t6",
+       "prompt": "Imagine uma cena de reencontro ou uma história curiosa de viagem com os amigos da pousada. Escreva um parágrafo conectando o que ocorreu naquele dia com tudo o que já se passara antes.",
+       "prompt_es": "Imaginá una escena de reencuentro o una historia curiosa de viaje con los amigos de la pousada. Escribí un párrafo conectando lo que ocurrió aquel día con todo lo que ya había pasado antes.",
+       "tips": [
+        "Alterná *pretérito perfeito* (eventos principales) y *mais-que-perfeito composto* (antecedentes).",
+        "Probá combinar participios regulares (*chegado*, *saído*, *comprado*) con irregulares (*feito*, *dito*, *visto*, *posto*, *aberto*, *escrito*, *vindo*)."
+       ],
+       "checklist": [
+        "Usaste *tinha / tínhamos / tinham* + participio invariable en todo el relato.",
+        "No aparecieron formas del español (*había*, *dicho*, *abierto*, *puesto*, *venido*).",
+        "La historia tiene inicio, desarrollo y cierre claros."
+       ],
+       "model": "No domingo de manhã, decidimos visitar a feira antiga do centro. A Lea já tinha dito que o lugar ficava cheio cedo, mas mesmo assim saímos atrasados. Quando chegamos à praça, quase todas as barracas já tinham aberto e os músicos já tinham começado a tocar samba. Mesmo assim, encontramos um café tranquilo onde o Tom já tinha vindo meses antes. Eu nunca tinha visto tanta gente animada tão cedo num domingo, e acabamos ficando ali até a hora do almoço.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

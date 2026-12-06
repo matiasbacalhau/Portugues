@@ -36,13 +36,13 @@ export function render(ex, el, { submit, ctx }) {
     const btn = onceButton('Verificar', () => submit({ rule, apply: inputs.map(x => x.input.value()) }),
       () => inputs.every(x => x.input.value().trim() !== ''));
     inputs.forEach(x => x.input.addEventListener('input', btn.refresh));
-    applyBox.replaceChildren(h('h2', {}, 'Agora, aplique'), ...inputs.map(x => x.node), btn);
+    applyBox.replaceChildren(h('h2', { lang: 'pt-BR' }, 'Agora, aplique'), ...inputs.map(x => x.node), btn);
     inputs[0]?.input.focus();
   };
 
   el.append(
     h('ul', { class: 'card sentences' }, ex.sentences.map(highlighted)),
-    h('p', {}, 'O que muda e quando?'),
+    h('p', { lang: 'pt-BR' }, 'O que muda e quando?'),
     ...rules, applyBox,
   );
   // Al retomar con la regla ya elegida (ctx.rule): queda fija y se sigue con la parte de aplicar.

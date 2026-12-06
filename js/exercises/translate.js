@@ -10,5 +10,5 @@ export function render(ex, el, { submit }) {
   const btn = onceButton('Verificar', () => submit(input.value()), () => input.value().trim() !== '');
   input.addEventListener('input', btn.refresh);
   onEnter(input, () => btn.click());
-  el.append(h('p', { class: 'muted' }, FROM[ex.from] ?? FROM.es), h('p', { class: 'sentence', lang: ex.from }, rich(ex.source)), input, btn);
+  el.append(h('p', { class: 'muted', lang: 'pt-BR' }, FROM[ex.from] ?? FROM.es), h('p', { class: 'sentence', lang: ex.from }, rich(ex.source)), input, btn);
 }

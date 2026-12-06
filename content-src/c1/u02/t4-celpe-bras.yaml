@@ -1,0 +1,772 @@
+# C1 · Unidade 2 · Tema 4: Tarefas integradas do Celpe-Bras.
+# Escena: oficina de preparação para o exame Celpe-Bras com simulados de imprensa e comunidade (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.genre: carta | oficio | resenha | comunicado.
+# Trampas para hispanohablantes:
+# - En Brasil una nota de prensa se llama *matéria* o *reportagem* (no *nota* ni *artigo* informativo), y un relevamiento es *levantamento*.
+# - El saludo formal estándar en Brasil es *Prezado(a)* (*Prezada redação*, *Prezado diretor*), no *Estimado(a)*.
+# - *Diante do exposto* (no *expuesto*), *Cabe ressaltar que* (con doble *s*), *A meu ver* (no *a meu parecer*).
+# - Tras *É imprescindível que*, *É fundamental que* o *Sugerimos que*, el verbo va siempre en presente del subjuntivo.
+topic: c1.t4
+tags: [c1.celpe.bras]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El examen Celpe-Bras evalúa la **adecuación al género textual**, al interlocutor y al propósito comunicativo, integrando información de las fuentes con voz propia y sin copiar fragmentos."
+    - "Los cuatro géneros escritos centrales son la **Carta do leitor** (*Prezada redação*, reacción a una publicación), el **Ofício / Requerimento** (*Prezado diretor*, *Diante do exposto*), la **Resenha crítica** (análisis de obra cultural) y el **Comunicado / Folheto informativo** (orientación al público)."
+    - "Para citar fuentes y tomar postura en portugués brasileño usá marcadores fijos: *Segundo a matéria*, *De acordo com o levantamento*, *A meu ver*, *Cabe ressaltar que* y *É imprescindível que* (+ presente del subjuntivo)."
+    - "Cuidá los calcos del español: en prensa brasileña se dice *matéria* o *reportagem* (no *artigo* informativo), el saludo formal es *Prezado(a)* (no *Estimado*) y *ressaltar* lleva doble *s*."
+  table:
+    head: ["Gênero / Movimento", "Fórmula típica (PT-BR)", "Registro e interlocutor", "Função na tarefa"]
+    rows:
+      - ["Carta do leitor", "Prezada redação, ...", "Formal moderado · jornal ou revista", "Reagir a uma reportagem com opinião fundamentada."]
+      - ["Ofício / Requerimento", "Prezado diretor, ... Diante do exposto, ...", "Formal institucional · autoridade", "Solicitar providências ou propor mudanças formais."]
+      - ["Resenha crítica", "A obra aborda... / Cabe ressaltar que...", "Semiformal a formal · público leitor", "Apresentar, avaliar e recomendar livro, filme ou mostra."]
+      - ["Comunicado / Folheto", "Informamos que... / Participe...", "Claro e direto · comunidade geral", "Divulgar orientações, serviços ou eventos públicos."]
+      - ["Citação e argumento", "Segundo a matéria / A meu ver / É imprescindível que...", "Qualquer tarefa integrada", "Integrar dados da fonte e sustentar argumento próprio."]
+  more:
+    - "En Brasil, *matéria* y *reportagem* designan una pieza periodística informativa, mientras que *levantamento* o *pesquisa* equivalen a un relevamiento o estudio de datos."
+    - "El tratamiento *Prezado(a)* concuerda en género y número con el destinatario: *Prezada redação*, *Prezado diretor*, *Prezados moradores*."
+    - "Las fórmulas de necesidad y recomendación con *que* rigen siempre presente del subjuntivo: *É imprescindível que a prefeitura amplie o horário* (no ~~amplia~~)."
+    - "En el cierre del texto, evitá exclamaciones forzadas y despedidas demasiado coloquiales en géneros formales; una oración completa como *Agradeço pela atenção.* cierra con naturalidad."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Oficina de preparação", context: "Segunda · 19:00 · a turma analisa textos reais de simulados brasileiros na biblioteca", context_es: "Lunes · 19:00 · el grupo analiza textos reales de simulacros brasileños en la biblioteca"}
+    exercises:
+      - id: c1t4-1-det-generos
+        type: detective
+        tag: c1.celpe.bras
+        sentences:
+          - {pt: "Prezada redação, escrevo sobre a reportagem publicada ontem.", highlight: "Prezada redação"}
+          - {pt: "Prezado diretor, solicito a ampliação do acervo da biblioteca.", highlight: "Prezado diretor"}
+          - {pt: "Diante do exposto, requeremos a revisão do calendário escolar.", highlight: "Diante do exposto"}
+          - {pt: "Informamos aos moradores que a coleta seletiva começa na terça.", highlight: "Informamos aos moradores"}
+          - {pt: "A mostra reúne obras inéditas e merece a visita do público.", highlight: "merece a visita do público"}
+        rules:
+          - {text: "Cada género textual exige una apertura, un registro y un cierre coherentes con el interlocutor y el propósito comunicativo.", correct: true}
+          - {text: "Todos los textos del examen usan la misma apertura formal sin importar a quién van dirigidos."}
+          - {text: "En las tareas integradas conviene copiar las frases exactas de la fuente sin adaptarlas al género pedido."}
+        apply:
+          - {text: "___ redação, acompanhei com interesse a reportagem de domingo.", answers: ["Prezada"], dims: {genre: carta}}
+          - {text: "Diante do ___, solicitamos a reforma da quadra esportiva.", answers: ["exposto"], dims: {genre: oficio}}
+          - {text: "___ aos usuários que o posto funcionará até as 18h.", answers: ["Informamos"], dims: {genre: comunicado}}
+        curiosities: ["En el Celpe-Bras, sostener el género y hablarle al interlocutor real pesa tanto como la corrección gramatical."]
+        reviewed: true
+
+      - id: c1t4-1-det-movimentos
+        type: detective
+        tag: c1.celpe.bras
+        sentences:
+          - {pt: "Segundo a matéria, o transporte público ganhou novas linhas.", highlight: "Segundo a matéria"}
+          - {pt: "De acordo com o levantamento, a reciclagem cresceu no bairro.", highlight: "De acordo com o levantamento"}
+          - {pt: "A meu ver, a proposta resolve apenas parte do problema.", highlight: "A meu ver"}
+          - {pt: "Cabe ressaltar que o projeto beneficia toda a comunidade.", highlight: "Cabe ressaltar que"}
+          - {pt: "É imprescindível que a prefeitura amplie as ciclovias.", highlight: "É imprescindível que"}
+        rules:
+          - {text: "Los marcadores de atribución citan la fuente con precisión, mientras que las fórmulas de valoración introducen la postura propia y exigen subjuntivo tras expresiones de necesidad.", correct: true}
+          - {text: "Las expresiones de opinión personal y las citas de la fuente cumplen exactamente la misma función discursiva."}
+          - {text: "Después de *É imprescindível que*, el verbo principal va siempre en presente del indicativo."}
+        apply:
+          - {text: "___ a matéria, o festival atraiu visitantes de todo o estado.", answers: ["Segundo"], dims: {genre: carta}}
+          - {text: "A meu ___, o filme equilibra humor e crítica social.", answers: ["ver"], dims: {genre: resenha}}
+          - {text: "Cabe ___ que a entrada na exposição é gratuita.", answers: ["ressaltar"], dims: {genre: comunicado}}
+        reviewed: true
+
+      - id: c1t4-1-ch-carta
+        type: choice
+        tag: c1.celpe.bras
+        prompt: "A Ana leu uma reportagem num jornal de São Paulo e quer enviar uma carta do leitor. Qual abertura é a mais adequada?"
+        prompt_es: "La Ana leyó una nota en un diario de San Pablo y quiere enviar una carta de lector. ¿Qué apertura es la más adecuada?"
+        options:
+          - {text: "Prezada redação, escrevo a respeito da reportagem sobre mobilidade urbana.", correct: true}
+          - {text: "Oi, pessoal do jornal! Adorei o texto de ontem sobre mobilidade urbana.", rule: "El saludo demasiado coloquial no corresponde al registro esperado ante un medio de prensa."}
+          - {text: "Ao excelentíssimo senhor editor, vimos por meio desta oficiar nossa opinião.", rule: "El tono burocrático propio de un expediente oficial resulta excesivo para un medio periodístico."}
+          - {text: "Caros moradores, leiam a reportagem sobre mobilidade urbana hoje mesmo.", rule: "El destinatario no coincide con el medio que publicó la nota."}
+        dims: {genre: carta}
+        reviewed: true
+
+      - id: c1t4-1-ch-resenha
+        type: choice
+        tag: c1.celpe.bras
+        prompt: "O Leo precisa escrever uma resenha crítica sobre um documentário brasileiro para uma revista cultural. Qual frase combina com esse gênero?"
+        prompt_es: "El Leo tiene que escribir una reseña crítica sobre un documental brasileño para una revista cultural. ¿Qué frase encaja con ese género?"
+        options:
+          - {text: "O documentário articula depoimentos sensíveis com uma montagem ágil, embora deixe questões econômicas em aberto.", correct: true}
+          - {text: "Diante do exposto, solicito a exibição imediata do documentário na sala principal.", rule: "Esa fórmula pertenece a una solicitud institucional, no a un análisis cultural."}
+          - {text: "Informamos que o documentário será exibido às 19h no auditório central.", rule: "Un aviso operativo solo anuncia horarios, sin evaluar la obra."}
+          - {text: "Prezada redação, discordo totalmente da entrevista publicada na edição anterior.", rule: "Esa apertura corresponde a una reacción ante una publicación periodística."}
+        dims: {genre: resenha}
+        reviewed: true
+
+      # Reserva
+      - id: c1t4-1-det-subjuntivo
+        type: detective
+        tag: c1.celpe.bras
+        reserve: true
+        sentences:
+          - {pt: "É imprescindível que a escola ofereça oficinas de leitura.", highlight: "ofereça"}
+          - {pt: "É fundamental que os moradores participem da audiência pública.", highlight: "participem"}
+          - {pt: "Sugerimos que a direção amplie o horário de atendimento.", highlight: "amplie"}
+          - {pt: "Convém que o comunicado chegue a todas as famílias.", highlight: "chegue"}
+        rules:
+          - {text: "Las construcciones de necesidad, conveniencia o recomendación con *que* rigen presente del subjuntivo en la subordinada.", correct: true}
+          - {text: "Las recomendaciones institucionales llevan siempre el verbo en infinitivo después de *que*."}
+          - {text: "Solo las cartas informales emplean el presente del subjuntivo en portugués."}
+        apply:
+          - {text: "É imprescindível que o projeto ___ o acesso à cultura. (garantir)", answers: ["garanta"], dims: {genre: oficio}}
+          - {text: "Sugerimos que a equipe ___ os dados antes da reunião. (revisar)", answers: ["revise"], dims: {genre: oficio}}
+        reviewed: true
+
+      - id: c1t4-1-ch-comunicado
+        type: choice
+        tag: c1.celpe.bras
+        reserve: true
+        prompt: "A Lea prepara um folheto informativo sobre doação de livros no bairro. Qual trecho cumpre melhor a função desse gênero?"
+        prompt_es: "La Lea prepara un folleto informativo sobre donación de libros en el barrio. ¿Qué fragmento cumple mejor la función de ese género?"
+        options:
+          - {text: "Traga seus livros em bom estado até sexta-feira, das 9h às 17h, na biblioteca comunitária.", correct: true}
+          - {text: "Diante do exposto, requeremos o deferimento da entrega dos exemplares.", rule: "El lenguaje jurídico burocrático aleja al público general de una campaña comunitaria."}
+          - {text: "A obra revela uma narrativa densa e merece a atenção dos leitores mais exigentes.", rule: "Ese comentario evalúa un título específico, como en un comentario literario."}
+        dims: {genre: comunicado}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Banco de expressões", context: "Terça · 18:30 · o grupo treina fórmulas de abertura, citação e fechamento para cada tipo de texto", context_es: "Martes · 18:30 · el grupo entrena fórmulas de apertura, cita y cierre para cada tipo de texto"}
+    exercises:
+      - id: c1t4-2-gap-prezada
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete a saudação formal de uma carta do leitor (feminino)."
+        context_es: "Completá el saludo formal de una carta de lector (femenino)."
+        text: "___ redação, acompanho o jornal há anos e gostaria de comentar a reportagem de ontem."
+        answers: ["Prezada"]
+        dims: {genre: carta}
+        errors:
+          - {answer: "Estimada", rule: "En el portugués brasileño formal se emplea el tratamiento habitual con *p-*, no el calco del español."}
+          - {answer: "Prezado", rule: "El sustantivo *redação* es femenino y exige concordancia."}
+        reviewed: true
+
+      - id: c1t4-2-gap-exposto
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete a fórmula de conclusão de um ofício institucional."
+        context_es: "Completá la fórmula de conclusión de un oficio institucional."
+        text: "Diante do ___, solicitamos a instalação de iluminação na praça."
+        answers: ["exposto"]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "expuesto", rule: "Ese participio es del español; en portugués no lleva diptongo *-ue-*."}
+          - {answer: "explicado", rule: "En documentos institucionales brasileños se usa el participio fijo de *expor*."}
+        reviewed: true
+
+      - id: c1t4-2-gap-materia
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete a referência à reportagem publicada no jornal."
+        context_es: "Completá la referencia a la nota publicada en el diario."
+        text: "Segundo a ___, mais de metade dos entrevistados usa bicicleta no bairro."
+        answers: ["matéria"]
+        dims: {genre: carta}
+        errors:
+          - {answer: "nota", rule: "En prensa brasileña, un texto periodístico informativo se denomina con un sustantivo femenino terminado en *-éria*."}
+          - {answer: "artigo", rule: "El sustantivo esperado es femenino y designa una pieza periodística informativa."}
+        reviewed: true
+
+      - id: c1t4-2-gap-levantamento
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete a citação de dados estatísticos de uma pesquisa."
+        context_es: "Completá la cita de datos estadísticos de una investigación."
+        text: "De acordo com o ___, o consumo de energia caiu no último trimestre."
+        answers: ["levantamento"]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "relevamiento", rule: "Esa forma es del español; en portugués deriva del verbo *levantar*."}
+          - {answer: "encuesta", rule: "En portugués se usa un sustantivo masculino terminado en *-mento*."}
+        reviewed: true
+
+      - id: c1t4-2-gap-meu-ver
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete a expressão de opinião pessoal em registro formal."
+        context_es: "Completá la expresión de opinión personal en registro formal."
+        text: "A meu ___, a campanha precisa alcançar também os estudantes do ensino médio."
+        answers: ["ver"]
+        dims: {genre: carta}
+        errors:
+          - {answer: "parecer", rule: "La locución fija brasileña usa un verbo monosílabo de percepción visual en infinitivo."}
+          - {answer: "entender", rule: "La fórmula corta con *A meu...* termina con un verbo monosílabo."}
+        reviewed: true
+
+      - id: c1t4-2-gap-ressaltar
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete o marcador que evidencia um ponto importante no comunicado."
+        context_es: "Completá el marcador que destaca un punto importante en el comunicado."
+        text: "Cabe ___ que o acesso ao curso gratuito não exige experiência prévia."
+        answers: ["ressaltar", "destacar"]
+        dims: {genre: comunicado}
+        errors:
+          - {answer: "resaltar", rule: "Entre vocales, el sonido /s/ en portugués se escribe con doble *s*."}
+        reviewed: true
+
+      - id: c1t4-2-gap-imprescindivel
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete com o verbo no presente do subjuntivo (ampliar)."
+        context_es: "Completá con el verbo en presente del subjuntivo (ampliar)."
+        text: "É imprescindível que a prefeitura ___ os horários do transporte noturno."
+        answers: ["amplie"]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "amplia", rule: "Tras *É imprescindível que*, el verbo debe ir en presente del subjuntivo, no en indicativo."}
+        reviewed: true
+
+      - id: c1t4-2-gap-ofereca
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete com o verbo no presente do subjuntivo (oferecer)."
+        context_es: "Completá con el verbo en presente del subjuntivo (oferecer)."
+        text: "Sugerimos que o centro cultural ___ oficinas gratuitas aos sábados."
+        answers: ["ofereça"]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "oferece", rule: "Con *Sugerimos que* hace falta el presente del subjuntivo."}
+          - {answer: "ofrezca", rule: "Esa conjugación es del español; en portugués lleva cedilla y no lleva *z*."}
+        reviewed: true
+
+      - id: c1t4-2-se-estimada
+        type: spot-error
+        tag: c1.celpe.bras
+        prompt: "Início da carta do leitor escrita pelo Martín. Há um erro de adequação."
+        prompt_es: "Inicio de la carta de lector escrita por el Martín. Hay un error de adecuación."
+        tokens: ["Estimada", "redação,", "escrevo", "sobre", "a", "matéria", "publicada", "ontem."]
+        wrong: 0
+        corrections: ["Prezada"]
+        rule: "En cartas formales en Brasil se emplea el tratamiento habitual con *p-* en lugar del calco del español."
+        dims: {genre: carta}
+        reviewed: true
+
+      - id: c1t4-2-ord-segundo-materia
+        type: order
+        tag: c1.celpe.bras
+        prompt: "Organize a frase que cita dados de uma reportagem."
+        prompt_es: "Ordená la frase que cita datos de una nota periodística."
+        chunks: ["aumentou muito.", "o consumo", "Segundo a matéria,", "de energia"]
+        answers: [["Segundo a matéria,", "o consumo", "de energia", "aumentou muito."]]
+        dims: {genre: carta}
+        reviewed: true
+
+      - id: c1t4-2-se-resaltar
+        type: spot-error
+        tag: c1.celpe.bras
+        prompt: "Trecho de uma resenha revisada pelo Tom. Há um erro de ortografia."
+        prompt_es: "Fragmento de una reseña revisada por el Tom. Hay un error de ortografía."
+        tokens: ["Cabe", "resaltar", "que", "o", "elenco", "entrega", "atuações", "memoráveis."]
+        wrong: 1
+        corrections: ["ressaltar"]
+        rule: "Para mantener el sonido de /s/ entre vocales en portugués hace falta escribir doble *s*."
+        dims: {genre: resenha}
+        reviewed: true
+
+      - id: c1t4-2-ord-diante-exposto
+        type: order
+        tag: c1.celpe.bras
+        prompt: "Organize o pedido final de um ofício."
+        prompt_es: "Ordená el pedido final de un oficio."
+        chunks: ["do horário.", "a revisão", "Diante do exposto,", "solicitamos"]
+        answers: [["Diante do exposto,", "solicitamos", "a revisão", "do horário."]]
+        dims: {genre: oficio}
+        reviewed: true
+
+      - id: c1t4-2-ch-fechamento
+        type: choice
+        tag: c1.celpe.bras
+        prompt: "O Rafa concluiu um requerimento dirigido à diretoria da escola. Qual despedida mantém o registro adequado?"
+        prompt_es: "El Rafa terminó un pedido dirigido a la dirección de la escuela. ¿Qué despedida mantiene el registro adecuado?"
+        options:
+          - {text: "Agradeço pela atenção e coloco-me à disposição para mais esclarecimentos.", correct: true}
+          - {text: "Um abraço enorme e obrigadão por tudo, galera!", rule: "El cierre coloquial rompe el registro institucional del pedido."}
+          - {text: "É isso aí, espero que vocês resolvam logo esse problema.", rule: "El tono informal y exigente no corresponde a un documento oficial."}
+          - {text: "Fica a dica para quem quiser visitar o espaço no fim de semana.", rule: "Ese cierre informal corresponde a una recomendación recreativa, no a una solicitud formal."}
+        dims: {genre: oficio}
+        reviewed: true
+
+      - id: c1t4-2-ord-imprescindivel
+        type: order
+        tag: c1.celpe.bras
+        prompt: "Organize o argumento em defesa do projeto."
+        prompt_es: "Ordená el argumento en defensa del proyecto."
+        chunks: ["a biblioteca", "É imprescindível", "que", "receba novos livros."]
+        answers: [["É imprescindível", "que", "a biblioteca", "receba novos livros."]]
+        dims: {genre: oficio}
+        reviewed: true
+
+      # Reserva
+      - id: c1t4-2-se-subjuntivo
+        type: spot-error
+        tag: c1.celpe.bras
+        reserve: true
+        prompt: "Frase do Leo em uma carta do leitor. Há um erro verbal."
+        prompt_es: "Frase del Leo en una carta de lector. Hay un error verbal."
+        tokens: ["É", "imprescindível", "que", "o", "município", "investe", "em", "creches."]
+        wrong: 5
+        corrections: ["invista"]
+        rule: "Después de *É imprescindível que*, el verbo debe conjugarse en presente del subjuntivo."
+        dims: {genre: carta}
+        reviewed: true
+
+      - id: c1t4-2-ord-meu-ver
+        type: order
+        tag: c1.celpe.bras
+        reserve: true
+        prompt: "Organize o comentário crítico sobre uma exposição."
+        prompt_es: "Ordená el comentario crítico sobre una exposición."
+        chunks: ["a curadoria", "A meu ver,", "acertou", "na escolha das obras."]
+        answers: [["A meu ver,", "a curadoria", "acertou", "na escolha das obras."]]
+        dims: {genre: resenha}
+        reviewed: true
+
+      - id: c1t4-2-se-acordo
+        type: spot-error
+        tag: c1.celpe.bras
+        reserve: true
+        prompt: "Trecho de um comunicado revisado pela Ana. Há um erro de preposição."
+        prompt_es: "Fragmento de un comunicado revisado por la Ana. Hay un error de preposición."
+        tokens: ["De", "acordo", "ao", "levantamento,", "o", "projeto", "cresceu", "neste", "ano."]
+        wrong: 2
+        corrections: ["com o"]
+        rule: "La locución de atribución en portugués se construye con *com*, nunca con *a*."
+        dims: {genre: comunicado}
+        reviewed: true
+
+      - id: c1t4-2-ord-cabe-ressaltar
+        type: order
+        tag: c1.celpe.bras
+        reserve: true
+        prompt: "Organize a observação de um folheto comunitário."
+        prompt_es: "Ordená la observación de un folleto comunitario."
+        chunks: ["o curso", "Cabe ressaltar", "que", "é totalmente gratuito."]
+        answers: [["Cabe ressaltar", "que", "o curso", "é totalmente gratuito."]]
+        dims: {genre: comunicado}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Simulado de leitura e revisão", context: "Quarta · 19:00 · a turma analisa uma carta publicada no jornal e corrige rascunhos de colegas", context_es: "Miércoles · 19:00 · el grupo analiza una carta publicada en el diario y corrige borradores de compañeros"}
+    exercises:
+      - id: c1t4-3-read-carta
+        type: reading
+        title: "Carta do leitor: bibliotecas de bairro em risco"
+        text: |
+          Prezada redação,
+
+          Escrevo em resposta à reportagem publicada no último domingo sobre a redução do horário das bibliotecas de bairro. Segundo a matéria, quatro unidades fecharam as portas aos sábados por falta de equipe.
+
+          De acordo com o levantamento citado pelo jornal, mais de sessenta por cento dos frequentadores são estudantes que dependem do espaço para pesquisar e estudar em silêncio. Cabe ressaltar que, em muitas regiões, a biblioteca pública é o único local com acesso gratuito a livros e computadores.
+
+          A meu ver, cortar o atendimento nos fins de semana prejudica justamente quem mais precisa desse serviço. É imprescindível que a prefeitura amplie as parcerias com universidades locais e garanta o funcionamento aos sábados.
+
+          Agradeço pela atenção.
+          Mariana Silva
+        questions:
+          - tag: c1.celpe.bras
+            prompt: "Qual é o objetivo principal da carta enviada por Mariana?"
+            options:
+              - {text: "Reagir à reportagem e defender a manutenção do horário das bibliotecas aos sábados.", correct: true}
+              - {text: "Divulgar o endereço de uma nova livraria no bairro.", rule: "La autora se refiere a bibliotecas públicas existentes, no a un comercio.", content: true}
+              - {text: "Resenhar um livro publicado por estudantes da cidade.", rule: "No se evalúa ninguna obra literaria en el texto.", content: true}
+            dims: {genre: carta}
+          - tag: c1.celpe.bras
+            prompt: "O que indica o levantamento citado na carta?"
+            options:
+              - {text: "Que a maioria dos usuários são estudantes que dependem da biblioteca para estudar.", correct: true}
+              - {text: "Que os moradores deixaram de frequentar as unidades aos sábados.", rule: "El cierre ocurrió por falta de personal, no por falta de público.", content: true}
+              - {text: "Que todas as escolas já possuem computadores gratuitos suficientes.", rule: "El texto señala justamente que la biblioteca es el único lugar con ese acceso en varias zonas.", content: true}
+            dims: {genre: carta}
+          - tag: c1.celpe.bras
+            prompt: "Qual medida a autora propõe no terceiro parágrafo?"
+            options:
+              - {text: "Ampliar parcerias com universidades para manter o atendimento aos sábados.", correct: true}
+              - {text: "Cobrar uma taxa mensal dos frequentadores nos fins de semana.", rule: "La carta defiende el acceso gratuito, no el cobro de tasas.", content: true}
+              - {text: "Transferir todos os livros para um único prédio no centro.", rule: "La autora busca sostener las unidades de barrio.", content: true}
+            dims: {genre: carta}
+          - tag: c1.celpe.bras
+            prompt: "Que função cumpre a expressão «Cabe ressaltar que» no texto?"
+            options:
+              - {text: "Destacar um argumento relevante mantendo o tom formal da carta.", correct: true}
+              - {text: "Encerrar o documento com um pedido burocrático padrão.", rule: "Ese marcador aparece en el desarrollo para subrayar un punto, no en el cierre.", content: true}
+              - {text: "Substituir a citação dos dados publicados pelo jornal.", rule: "Los datos ya se citaron antes; aquí se añade una observación relevante.", content: true}
+            dims: {genre: carta}
+        reviewed: true
+
+      - id: c1t4-3-tr-segundo-materia
+        type: translate
+        tag: c1.celpe.bras
+        from: es
+        source: "Según la nota, el museo ampliará su horario en julio."
+        answers: ["Segundo a matéria, o museu ampliará seu horário em julho.", "Segundo a matéria, o museu ampliará o horário em julho.", "De acordo com a matéria, o museu ampliará seu horário em julho.", "De acordo com a matéria, o museu ampliará o horário em julho."]
+        dims: {genre: carta}
+        errors:
+          - {answer: "Segundo o artigo, o museu ampliará seu horário em julho.", rule: "En prensa brasileña, una nota informativa se denomina con un sustantivo femenino, no *artigo*."}
+        reviewed: true
+
+      - id: c1t4-3-se-expuesto
+        type: spot-error
+        tag: c1.celpe.bras
+        prompt: "Trecho do ofício redigido pelo Martín. Há um erro de forma."
+        prompt_es: "Fragmento del oficio redactado por el Martín. Hay un error de forma."
+        tokens: ["Diante", "do", "expuesto,", "solicitamos", "a", "manutenção", "da", "iluminação", "pública."]
+        wrong: 2
+        corrections: ["exposto,"]
+        rule: "El participio del verbo *expor* en portugués no lleva diptongo *-ue-*."
+        dims: {genre: oficio}
+        reviewed: true
+
+      - id: c1t4-3-tr-imprescindivel
+        type: translate
+        tag: c1.celpe.bras
+        from: es
+        source: "Es imprescindible que la escuela ofrezca más talleres."
+        answers: ["É imprescindível que a escola ofereça mais oficinas."]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "É imprescindível que a escola oferece mais oficinas.", rule: "Tras la expresión de necesidad con *que*, el verbo va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: c1t4-3-se-prezado-redacao
+        type: spot-error
+        tag: c1.celpe.bras
+        prompt: "Saudação da carta da Lea. Há um erro de concordância."
+        prompt_es: "Saludo de la carta de la Lea. Hay un error de concordancia."
+        tokens: ["Prezado", "redação,", "gostaria", "de", "comentar", "a", "reportagem", "de", "domingo."]
+        wrong: 0
+        corrections: ["Prezada"]
+        rule: "El adjetivo de saludo debe concordar en género femenino con *redação*."
+        dims: {genre: carta}
+        reviewed: true
+
+      - id: c1t4-3-tr-levantamento
+        type: translate
+        tag: c1.celpe.bras
+        from: es
+        source: "De acuerdo con el relevamiento, el reciclaje aumentó en la ciudad."
+        answers: ["De acordo com o levantamento, a reciclagem aumentou na cidade."]
+        dims: {genre: carta}
+        errors:
+          - {answer: "De acordo com o relevamiento, a reciclagem aumentou na cidade.", rule: "El sustantivo brasileño deriva del verbo *levantar* y termina en *-mento*."}
+        reviewed: true
+
+      - id: c1t4-3-se-garante
+        type: spot-error
+        tag: c1.celpe.bras
+        prompt: "Proposta no ofício do Tom. Há um erro verbal."
+        prompt_es: "Propuesta en el oficio del Tom. Hay un error verbal."
+        tokens: ["É", "imprescindível", "que", "o", "projeto", "garante", "vagas", "para", "todos."]
+        wrong: 5
+        corrections: ["garanta"]
+        rule: "Tras *É imprescindível que*, el verbo *garantir* debe ir en presente del subjuntivo."
+        dims: {genre: oficio}
+        reviewed: true
+
+      - id: c1t4-3-tr-meu-ver
+        type: translate
+        tag: c1.celpe.bras
+        from: es
+        source: "A mi ver, la película trata el tema con sensibilidad."
+        answers: ["A meu ver, o filme trata o tema com sensibilidade.", "A meu ver, o filme trata do tema com sensibilidade."]
+        dims: {genre: resenha}
+        errors:
+          - {answer: "A meu parecer, o filme trata o tema com sensibilidade.", rule: "La locución brasileña fija usa el verbo de percepción visual en infinitivo."}
+        reviewed: true
+
+      - id: c1t4-3-se-embora
+        type: spot-error
+        tag: c1.celpe.bras
+        prompt: "Trecho de uma resenha revisada pelo Leo. Há um erro verbal."
+        prompt_es: "Fragmento de una reseña revisada por el Leo. Hay un error verbal."
+        tokens: ["A", "exposição", "aborda", "temas", "atuais,", "embora", "deixa", "algumas", "lacunas."]
+        wrong: 6
+        corrections: ["deixe"]
+        rule: "La conjunción concesiva *embora* exige siempre presente del subjuntivo."
+        dims: {genre: resenha}
+        reviewed: true
+
+      # Reserva
+      - id: c1t4-3-tr-cabe-ressaltar
+        type: translate
+        tag: c1.celpe.bras
+        reserve: true
+        from: es
+        source: "Cabe resaltar que la entrada es gratuita."
+        answers: ["Cabe ressaltar que a entrada é gratuita.", "Cabe destacar que a entrada é gratuita."]
+        dims: {genre: comunicado}
+        errors:
+          - {answer: "Cabe resaltar que a entrada é gratuita.", rule: "En portugués se escribe con doble *s* entre vocales."}
+        reviewed: true
+
+      - id: c1t4-3-se-amplia
+        type: spot-error
+        tag: c1.celpe.bras
+        reserve: true
+        prompt: "Trecho de um ofício da Ana. Há um erro verbal."
+        prompt_es: "Fragmento de un oficio de la Ana. Hay un error verbal."
+        tokens: ["Diante", "do", "exposto,", "requeremos", "que", "a", "direção", "amplia", "o", "prazo."]
+        wrong: 7
+        corrections: ["amplie"]
+        rule: "Después de *requeremos que*, el verbo va en presente del subjuntivo."
+        dims: {genre: oficio}
+        reviewed: true
+
+      - id: c1t4-3-tr-diante-exposto
+        type: translate
+        tag: c1.celpe.bras
+        reserve: true
+        from: es
+        source: "Ante lo expuesto, solicitamos la reforma de la biblioteca."
+        answers: ["Diante do exposto, solicitamos a reforma da biblioteca."]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "Ante o exposto, solicitamos a reforma da biblioteca.", rule: "En oficios brasileños la fórmula estándar comienza con *Diante...*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Simulado completo em dupla", context: "Quinta · 20:00 · você e o Rafa resolvem quatro tarefas rápidas de preparação para a prova", context_es: "Jueves · 20:00 · vos y el Rafa resuelven cuatro tareas rápidas de preparación para el examen"}
+    field: midia
+    exercises:
+      - id: c1t4-4-sit-carta
+        type: situation
+        scene: {title: "Carta do leitor", context: "20:05 · você reage a uma reportagem sobre ciclovias", context_es: "20:05 · reaccionás a una nota sobre ciclovías"}
+        bubbles:
+          - {who: them, text: "Você já decidiu como abrir a carta para o jornal e citar a reportagem?"}
+          - {who: me, text: "Sim! Vou escrever: ___ (saudação formal feminina) redação, ___ (conector de citação) a matéria de domingo, o número de ciclistas dobrou no último ano."}
+        gaps:
+          - tag: c1.celpe.bras
+            answers: ["Prezada"]
+            dims: {genre: carta}
+            errors:
+              - {answer: "Estimada", rule: "En Brasil se usa la fórmula formal habitual con *p-*."}
+          - tag: c1.celpe.bras
+            answers: ["segundo", "conforme"]
+            dims: {genre: carta}
+            errors:
+              - {answer: "de acordo", rule: "Sin *com*, hace falta un conector directo antes de *a matéria*."}
+        reviewed: true
+
+      - id: c1t4-4-tf-imprescindivel
+        type: transform
+        tag: c1.celpe.bras
+        source: "A prefeitura precisa ampliar o horário dos postos de saúde."
+        instruction: "Reescreva a frase começando com «É imprescindível que»."
+        answers: ["É imprescindível que a prefeitura amplie o horário dos postos de saúde."]
+        dims: {genre: oficio}
+        reviewed: true
+
+      - id: c1t4-4-sit-oficio
+        type: situation
+        scene: {title: "Ofício ao diretor", context: "20:15 · vocês revisam um pedido formal da associação de moradores", context_es: "20:15 · revisan un pedido formal de la asociación de vecinos"}
+        bubbles:
+          - {who: them, text: "Como encerramos o ofício pedindo a manutenção da praça?"}
+          - {who: me, text: "Colocamos: Diante do ___ (particípio de expor), solicitamos que a secretaria ___ (realizar, subjuntivo) o reparo ainda neste mês."}
+        gaps:
+          - tag: c1.celpe.bras
+            answers: ["exposto"]
+            dims: {genre: oficio}
+            errors:
+              - {answer: "expuesto", rule: "En portugués el participio no lleva diptongo *-ue-*."}
+          - tag: c1.celpe.bras
+            answers: ["realize"]
+            dims: {genre: oficio}
+            errors:
+              - {answer: "realiza", rule: "Después de *solicitamos que*, el verbo va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: c1t4-4-gap-levantamento
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete a citação de uma pesquisa em um texto opinativo."
+        context_es: "Completá la cita de una investigación en un texto de opinión."
+        text: "De acordo com o ___, oito em cada dez estudantes leem livros digitais."
+        answers: ["levantamento"]
+        dims: {genre: carta}
+        errors:
+          - {answer: "relevamiento", rule: "En portugués deriva de *levantar* y termina en *-mento*."}
+        reviewed: true
+
+      - id: c1t4-4-sit-resenha
+        type: situation
+        scene: {title: "Resenha cultural", context: "20:25 · a Ana pede ajuda para concluir a análise de um filme", context_es: "20:25 · la Ana pide ayuda para cerrar el análisis de una película"}
+        bubbles:
+          - {who: them, text: "Quero dar minha opinião equilibrada e destacar a trilha sonora. O que você sugere?"}
+          - {who: me, text: "Escreva assim: a meu ___ (opinião), o roteiro avança devagar no início, mas cabe ___ (destacar) que a trilha sonora sustenta toda a narrativa."}
+        gaps:
+          - tag: c1.celpe.bras
+            answers: ["ver"]
+            dims: {genre: resenha}
+            errors:
+              - {answer: "parecer", rule: "La locución fija brasileña usa un verbo monosílabo de percepción visual."}
+          - tag: c1.celpe.bras
+            answers: ["ressaltar"]
+            dims: {genre: resenha}
+            errors:
+              - {answer: "resaltar", rule: "Entre vocales, el sonido /s/ exige doble *s*."}
+        reviewed: true
+
+      - id: c1t4-4-tf-segundo
+        type: transform
+        tag: c1.celpe.bras
+        source: "A matéria afirma que o festival terá entrada gratuita."
+        instruction: "Reescreva a frase usando «Segundo a matéria,» no início."
+        answers: ["Segundo a matéria, o festival terá entrada gratuita."]
+        dims: {genre: carta}
+        reviewed: true
+
+      - id: c1t4-4-gap-cabe
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete o conector que introduz um ponto relevante no comunicado."
+        context_es: "Completá el conector que introduce un punto relevante en el comunicado."
+        text: "___ ressaltar que as inscrições se encerram na sexta-feira."
+        answers: ["Cabe"]
+        dims: {genre: comunicado}
+        errors:
+          - {answer: "Vale", rule: "La colocación formal con *ressaltar que* usa el verbo *caber* en tercera persona singular."}
+        reviewed: true
+
+      - id: c1t4-4-sit-comunicado
+        type: situation
+        scene: {title: "Comunicado da escola", context: "20:35 · o Leo redige um aviso sobre a feira de ciências", context_es: "20:35 · el Leo redacta un aviso sobre la feria de ciencias"}
+        bubbles:
+          - {who: them, text: "O comunicado já tem data e local. Como avisamos as famílias e pedimos confirmação?"}
+          - {who: me, text: "Comece com: ___ (informar, nós) aos responsáveis que a feira ocorre no sábado. É fundamental que cada estudante ___ (confirmar, subjuntivo) presença até quinta."}
+        gaps:
+          - tag: c1.celpe.bras
+            answers: ["Informamos", "Comunicamos"]
+            dims: {genre: comunicado}
+            errors:
+              - {answer: "Informam", rule: "Con sujeto *nós* hace falta la primera persona del plural."}
+          - tag: c1.celpe.bras
+            answers: ["confirme"]
+            dims: {genre: comunicado}
+            errors:
+              - {answer: "confirma", rule: "Tras *É fundamental que*, el verbo va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: c1t4-4-gap-garanta
+        type: gap
+        tag: c1.celpe.bras
+        context: "Complete com o verbo no presente do subjuntivo (garantir)."
+        context_es: "Completá con el verbo en presente del subjuntivo (garantir)."
+        text: "É imprescindível que o edital ___ igualdade de condições a todos os candidatos."
+        answers: ["garanta"]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "garante", rule: "Después de *É imprescindível que*, se usa el presente del subjuntivo."}
+        reviewed: true
+
+      - id: c1t4-4-dict-carta
+        type: dictation
+        tag: c1.celpe.bras
+        text: "Segundo a matéria, cabe ressaltar que a biblioteca ampliou o horário."
+        dims: {genre: carta}
+        reviewed: true
+
+      # Reserva
+      - id: c1t4-4-tf-diante
+        type: transform
+        tag: c1.celpe.bras
+        reserve: true
+        source: "Por tudo o que foi apresentado, pedimos a reforma do auditório."
+        instruction: "Reescreva a frase substituindo a expressão inicial por «Diante do exposto,»."
+        answers: ["Diante do exposto, pedimos a reforma do auditório."]
+        dims: {genre: oficio}
+        reviewed: true
+
+      - id: c1t4-4-gap-promova
+        type: gap
+        tag: c1.celpe.bras
+        reserve: true
+        context: "Complete com o verbo no presente do subjuntivo (promover)."
+        context_es: "Completá con el verbo en presente del subjuntivo (promover)."
+        text: "Sugerimos que a universidade ___ mais debates abertos à comunidade."
+        answers: ["promova"]
+        dims: {genre: oficio}
+        errors:
+          - {answer: "promove", rule: "Tras *Sugerimos que*, el verbo va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: c1t4-4-dict-oficio
+        type: dictation
+        tag: c1.celpe.bras
+        reserve: true
+        text: "Diante do exposto, é imprescindível que a escola amplie o acervo."
+        dims: {genre: oficio}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Prova simulada do Celpe-Bras", context: "Sexta · 18:00 · você produz textos completos respeitando gênero, interlocutor e propósito", context_es: "Viernes · 18:00 · producís textos completos respetando género, interlocutor y propósito"}
+    exercises:
+      - id: c1t4-5-wg-carta
+        type: writing-guided
+        topic: c1.t4
+        prompt: "Um jornal local publicou uma reportagem sobre a perda de áreas verdes no seu bairro. Escreva uma carta do leitor reagindo à matéria e propondo uma solução."
+        prompt_es: "Un diario local publicó una nota sobre la pérdida de áreas verdes en tu barrio. Escribí una carta de lector reaccionando a la nota y proponiendo una solución."
+        constraints:
+          - "Abrí con *Prezada redação*."
+          - "Citá la fuente usando *Segundo a matéria* o *De acordo com o levantamento*."
+          - "Expresá tu postura con *A meu ver* y proponé una medida con *É imprescindível que* + subjuntivo."
+          - "Entre 6 y 8 oraciones."
+        tips:
+          - "Usá *matéria* o *reportagem* en lugar de *nota*, y cerrá con una oración completa como *Agradeço pela atenção.*"
+          - "Mantené un registro formal moderado, sin coloquialismos ni tono burocrático excesivo."
+        checklist:
+          - "La apertura y el cierre corresponden a una carta del leitor."
+          - "Citaste la fuente y expresaste opinión propia con claridad."
+          - "El verbo después de *É imprescindível que* está en presente del subjuntivo."
+        model: "Prezada redação, escrevo a respeito da reportagem publicada ontem sobre a redução das áreas verdes no nosso bairro. Segundo a matéria, perdemos quase um terço da cobertura arbórea na última década. De acordo com o levantamento apresentado, a falta de sombra já elevou a temperatura média nas ruas principais. A meu ver, o problema exige uma resposta rápida antes do próximo verão. Cabe ressaltar que a arborização melhora a qualidade do ar e valoriza os espaços de convivência. É imprescindível que a prefeitura crie um plano de plantio em parceria com as escolas locais. Agradeço pela atenção."
+        reviewed: true
+
+      - id: c1t4-5-wg-oficio
+        type: writing-guided
+        topic: c1.t4
+        prompt: "Como representante de um grupo de estudantes, escreva um ofício ao diretor do centro cultural pedindo a abertura da sala de estudos aos domingos."
+        prompt_es: "Como representante de un grupo de estudiantes, escribí un oficio al director del centro cultural pidiendo la apertura de la sala de estudios los domingos."
+        constraints:
+          - "Abrí con *Prezado diretor*."
+          - "Incluí *Cabe ressaltar que* para justificar la demanda."
+          - "Cerrá el pedido con *Diante do exposto* y un verbo en subjuntivo o solicitud formal."
+          - "Entre 6 y 8 oraciones."
+        tips:
+          - "Evitá *Estimado* y *expuesto*: usá *Prezado* y *exposto*."
+          - "Cerrá con una oración formal completa en lugar de una exclamación."
+        checklist:
+          - "El registro es formal institucional de principio a fin."
+          - "Usaste *Prezado diretor*, *Cabe ressaltar que* y *Diante do exposto*."
+          - "El pedido concreto queda claro y bien fundamentado."
+        model: "Prezado diretor, dirijo-me a esta instituição em nome dos estudantes que frequentam a sala de estudos durante a semana. De acordo com o levantamento feito pelo nosso grupo, mais de quarenta alunos precisam de um espaço silencioso para preparar trabalhos aos domingos. Cabe ressaltar que muitos moradores da região não dispõem de internet estável em casa. A abertura dominical, mesmo em período reduzido, atenderia a uma demanda urgente da comunidade. Diante do exposto, solicitamos que a diretoria avalie o funcionamento da sala aos domingos, das 9h às 15h. Agradeço pela atenção e coloco-me à disposição para esclarecimentos."
+        reviewed: true
+
+      - id: c1t4-5-wf-resenha
+        type: writing-free
+        topic: c1.t4
+        prompt: "Escolha uma destas tarefas no formato do Celpe-Bras: escreva uma resenha crítica sobre um filme, livro ou exposição recente para uma revista cultural, ou redija um comunicado informativo divulgando uma oficina gratuita no bairro."
+        prompt_es: "Elegí una de estas tareas en formato Celpe-Bras: escribí una reseña crítica sobre una película, libro o exposición reciente para una revista cultural, o redactá un comunicado informativo difundiendo un taller gratuito en el barrio."
+        tips:
+          - "Si elegís reseña, combiná presentación breve de la obra, valoración equilibrada (*A meu ver*, *Cabe ressaltar que*) y recomendación final."
+          - "Si elegís comunicado, dejá claros fecha, horario, lugar y cómo inscribirse en lenguaje directo."
+        checklist:
+          - "El género elegido es reconocible desde la primera oración."
+          - "El registro coincide con el interlocutor imaginado."
+          - "Usaste conectores propios del portugués brasileño sin calcos del español."
+        model: "A exposição Caminhos da Cidade, em cartaz no centro cultural até o fim do mês, reúne fotografias históricas e mapas interativos sobre o crescimento urbano brasileiro. Segundo a curadoria, o acervo foi selecionado durante dois anos em arquivos públicos de cinco estados. A meu ver, o ponto alto da mostra está no contraste entre as praças antigas e os projetos recentes de mobilidade. Cabe ressaltar que as legendas são claras e acessíveis, embora algumas salas fiquem cheias nos fins de semana. A exposição oferece um olhar crítico sobre o espaço público e merece a visita de estudantes e moradores interessados na história das cidades."
+        reviewed: true

@@ -8,10 +8,12 @@ export async function check(ex, {index, text}, ctx) {
   // Si tocó una palabra correcta, la regla del ítem es la pista para encontrar el error (no revela la forma).
   if (index !== ex.wrong) {
     return [result(ex.id, ex.tag, false, {
+      given: ex.tokens?.[index] ?? '',
       rule: `Esa palabra está bien. ${rule}`,
       rule_pt: rule_pt ? `Esta palavra está certa. ${rule_pt}` : null,
     })];
   }
-  const ok = matchAnswer(text ?? '', ex.corrections, {orthographic: !!info.orthographic});
-  return [result(ex.id, ex.tag, ok.ok, {rule, rule_pt, notice: ok.notice})];
+  const given = text ?? '';
+  const ok = matchAnswer(given, ex.corrections, {orthographic: !!info.orthographic});
+  return [result(ex.id, ex.tag, ok.ok, {given, rule, rule_pt, notice: ok.notice})];
 }

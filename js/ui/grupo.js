@@ -8,7 +8,7 @@ import { renderGlossary } from './glosario.js';
 import { render as renderExercise } from '../exercises/index.js';
 import { checkExercise } from '../core/checks/index.js';
 import { EVALUATED_OK } from '../core/checks/common.js';
-import { gradeWriting, countSentences, isAcceptedWord, buildAcceptedWordsSet, SPELLER_RULE } from '../core/checks/writing.js';
+import { gradeWriting, scoreMarks, isAcceptedWord, buildAcceptedWordsSet, SPELLER_RULE } from '../core/checks/writing.js';
 import { buildGroup, commitNext, activeTagsFor } from '../core/progress.js';
 import { pickGlossary } from '../core/glossary.js';
 import { reviewCandidates, itemInfo, exampleFor, curiosityFor, correctSentence, needsFicha, applyCommit, closeSaved, recordAnswer, carryResolved, segments, stopwatch, skipExercise, applyRewrite } from '../core/runner.js';
@@ -26,11 +26,18 @@ import { appealContext, appealExpected, applyVerdict, canAppeal } from '../core/
 const WRITING = new Set(['writing-guided', 'writing-free']);
 const EMPTY_MASTERY = { tags: {}, pairs: {} };
 
-// Frases para dictar: se arman una vez por contenido cargado.
+// Frases para dictar: se arman por nivel permitido para no mezclar C1 en grupos de A1.
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const pools = new WeakMap();
-const poolOf = C => {
-  if (!pools.has(C)) pools.set(C, dictationPool(C.units, C.templates, C.lexicon, C.curriculum));
-  return pools.get(C);
+const poolOf = (C, level = 'C1') => {
+  if (!pools.has(C)) pools.set(C, new Map());
+  const byLevel = pools.get(C);
+  if (!byLevel.has(level)) {
+    const idx = LEVELS.indexOf(level);
+    const levels = idx >= 0 ? LEVELS.slice(0, idx + 1) : LEVELS;
+    byLevel.set(level, dictationPool(C.units, C.templates, C.lexicon, C.curriculum, { levels }));
+  }
+  return byLevel.get(level);
 };
 
 export default async function grupo(el, { store, content, params }) {
@@ -74,7 +81,7 @@ export default async function grupo(el, { store, content, params }) {
       // grupo (el glosario las muestra; regla 1) y vuelven desde el siguiente.
       fresh = buildExtras(fresh, {
         srs: srs ?? state.srs, now, rng: Math.random, unit, units: C.units, progress, lexicon: C.lexicon, templates: C.templates,
-        mastery, curriculum: C.curriculum, pool: poolOf(C), audio: tts.supported(), glossary: (fresh.glossary ?? []).map(w => w.lemma),
+        mastery, curriculum: C.curriculum, pool: poolOf(C, unit.level), audio: tts.supported(), glossary: (fresh.glossary ?? []).map(w => w.lemma),
       });
       return { ...(v.group ? state : {}), group: fresh, ...(srs && { srs }) };
     }));
@@ -181,7 +188,7 @@ export default async function grupo(el, { store, content, params }) {
   // Corrige, guarda la respuesta (y la escritura pendiente en la cola) en una sola transacción y muestra el feedback.
   async function grade(ex, answer, ms) {
     const now = Date.now();
-    const results = (await checkExercise(ex, answer, checkCtxFor(ex))).map(r => ({ ...r, ms, at: now }));
+    const results = (await checkExercise(ex, answer, checkCtxFor())).map(r => ({ ...r, ms, at: now }));
     const answered = recordAnswer(group, results);
     ({ group } = await store.update(['group', 'ltQueue'], v => {
       // Una vista vieja (✕ durante "Corrigiendo…" y Seguir) ya respondió este ejercicio: no se responde dos veces.
@@ -214,7 +221,7 @@ export default async function grupo(el, { store, content, params }) {
       rule: group.draft?.id === ex.id ? group.draft.rule : undefined,
       // Con la regla elegida mal, la ficha aparece antes de aplicar (§5.5).
       beforeApply: async rule => {
-        const [first] = await checkExercise(ex, { rule, apply: [] }, checkCtxFor(ex));
+        const [first] = await checkExercise(ex, { rule, apply: [] }, checkCtxFor());
         group = { ...group, draft: { id: ex.id, rule }, ...(first.showFicha ? { fichaShown: true } : {}) };
         await save();
         if (!first.showFicha) return;
@@ -228,7 +235,7 @@ export default async function grupo(el, { store, content, params }) {
     };
     const head = [
       ex.review && h('span', { class: 'pill small' }, 'Repaso'),
-      group.index === 0 && !group.glossary && h('p', { class: 'scene', lang: 'pt-BR' }, h('strong', {}, stepDef.scene.title), ' · ', rich(stepDef.scene.context)),
+      group.index === 0 && !group.glossary && h('p', { class: 'scene', lang: 'pt-BR' }, h('strong', {}, stepDef.scene.title), h('br'), rich(stepDef.scene.context)),
       group.index === 0 && !group.glossary && inSpanish(stepDef.scene.context_es),
     ];
     // Una sola vez: con el iPhone en silencio el TTS no suena y no hay forma de detectarlo.
@@ -365,8 +372,9 @@ export default async function grupo(el, { store, content, params }) {
         const at = group.results.map(x => x.key).lastIndexOf(r.key);
         group = { ...group, results: group.results.map((x, i) => (i === at ? revised : x)) };
         await save();
-        const reports = (await store.get('reports')) ?? [];
-        await store.set('reports', [...reports, { exerciseId: ex.id, key: r.key, answer: r.given, note: 'Revisión con IA', local: r.errorType ?? null, judge: v.verdict, quote: v.quote, src: v.src, at: Date.now() }]);
+        await store.update(['reports'], v => ({
+          reports: [...(v.reports ?? []), { exerciseId: ex.id, key: r.key, answer: r.given, note: 'Revisión con IA', local: r.errorType ?? null, judge: v.verdict, quote: v.quote, src: v.src, at: Date.now() }],
+        }));
         feedback(ex, answer, results.map(x => (x.key === r.key ? revised : x)));
         announcer.textContent = revised.ok ? 'Certo' : 'Errado';
       } catch {
@@ -405,12 +413,12 @@ export default async function grupo(el, { store, content, params }) {
     if (r.pending) {
       return [h('p', { class: 'notice' }, 'Sin conexión: la corregimos cuando vuelva la red.'), h('p', { class: 'muted' }, 'Tu texto quedó guardado. El grupo sigue.')];
     }
-    const verdictBox = h('div', {}, verdict(r.ok));
+    const verdictBox = h('div', {}, verdict(r.ok, r.marks));
     const markedBox = h('div', {}, marked(answer.text, r.marks));
     const listBox = h('div', {}, markList(r.marks));
     const rewrite = h('div');
     const onUpdateResult = updated => {
-      verdictBox.replaceChildren(verdict(updated.ok));
+      verdictBox.replaceChildren(verdict(updated.ok, updated.marks));
       announcer.textContent = updated.ok ? 'Sem erros' : 'Com erros';
     };
     return [
@@ -427,7 +435,9 @@ export default async function grupo(el, { store, content, params }) {
   function spellerWordActions(ex, text, r, { markedBox, listBox, onUpdateResult }) {
     if (!r.marks?.length) return null;
     const spellerEs = C.ltMap?.rules?.[SPELLER_RULE]?.es;
-    const spellingMarks = r.marks.filter(m => m.kind === 'error' && spellerEs && m.text === spellerEs);
+    const typosEs = C.ltMap?.categories?.TYPOS;
+    const isSpellingMark = m => m.kind === 'error' && ((spellerEs && m.text === spellerEs) || (typosEs && m.text === typosEs));
+    const spellingMarks = r.marks.filter(isSpellingMark);
     if (!spellingMarks.length) return null;
     const words = [...new Set(spellingMarks.map(m => text.slice(m.offset, m.offset + m.length).trim()).filter(Boolean))];
     if (!words.length) return null;
@@ -439,29 +449,26 @@ export default async function grupo(el, { store, content, params }) {
         class: 'secondary small',
         onclick: async () => {
           btn.disabled = true;
-          const s = (await store.get('settings')) ?? {};
-          const current = s.customWords ?? [];
-          if (!current.includes(w)) {
-            await store.set('settings', { ...s, customWords: [...current, w] });
-            acceptedWords = [...acceptedWords, w];
-          }
+          await store.update(['settings'], st => {
+            const s = st.settings ?? {};
+            const current = s.customWords ?? [];
+            return current.includes(w) ? {} : { settings: { ...s, customWords: [...current, w] } };
+          });
+          if (!acceptedWords.includes(w)) acceptedWords = [...acceptedWords, w];
           const acceptedSet = buildAcceptedWordsSet(acceptedWords, C.ltMap?.accepted_words ?? []);
           currentMarks = currentMarks.filter(m => {
-            if (m.kind === 'error' && spellerEs && m.text === spellerEs) {
+            if (isSpellingMark(m)) {
               const token = text.slice(m.offset, m.offset + m.length);
               if (isAcceptedWord(token, acceptedSet)) return false;
             }
             return true;
           });
-          const sentences = countSentences(text);
-          const errorCount = currentMarks.filter(m => m.kind === 'error').length;
-          const score = sentences > 0 ? Math.max(0, (sentences - errorCount) / sentences) : (errorCount === 0 ? 1 : 0);
-          const ok = errorCount === 0 || (sentences > 0 && score >= 0.8);
+          const { ok, score } = scoreMarks(currentMarks, text);
           group = applyRewrite(group, ex.id, { ok, score, marks: currentMarks, penalties: r.penalties ?? [], fullCredit: true });
           await save();
           markedBox.replaceChildren(marked(text, currentMarks));
           listBox.replaceChildren(markList(currentMarks));
-          onUpdateResult({ ok, score });
+          onUpdateResult({ ok, score, marks: currentMarks });
           btn.textContent = `✓ «${w}» aceptada`;
         },
       }, `Aceptar «${w}» en la app`);
@@ -485,7 +492,7 @@ export default async function grupo(el, { store, content, params }) {
         await save();
         const updated = group.results.find(res => res.key === ex.id);
         if (updated) onUpdateResult(updated);
-        out.replaceChildren(verdict(rwGrade.ok), marked(t, rwGrade.marks), markList(rwGrade.marks));
+        out.replaceChildren(verdict(rwGrade.ok, rwGrade.marks), marked(t, rwGrade.marks), markList(rwGrade.marks));
       } catch {
         out.replaceChildren(h('p', { class: 'muted' }, 'Sin conexión: no se pudo corregir la reescritura.'));
       }
@@ -504,11 +511,12 @@ export default async function grupo(el, { store, content, params }) {
         if (send.disabled) return;
         send.disabled = true;
         box.saving = (async () => {
-          const [reports, quarantine] = await Promise.all([store.get('reports'), store.get('quarantine')]);
-          const q = quarantine ?? [];
-          await store.setMany({
-            reports: [...(reports ?? []), { exerciseId: ex.id, answer, note: note.value.trim(), at: Date.now() }],
-            quarantine: q.includes(ex.id) ? q : [...q, ex.id],
+          await store.update(['reports', 'quarantine'], v => {
+            const q = v.quarantine ?? [];
+            return {
+              reports: [...(v.reports ?? []), { exerciseId: ex.id, answer, note: note.value.trim(), at: Date.now() }],
+              quarantine: q.includes(ex.id) ? q : [...q, ex.id],
+            };
           });
           box.replaceChildren(h('p', { class: 'muted' }, 'Gracias: quedó reportado y este ejercicio no cuenta para tu mastery hasta revisarlo.'));
         })();

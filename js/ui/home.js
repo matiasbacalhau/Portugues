@@ -28,7 +28,7 @@ export default async function home(el, { store, content }) {
   };
 
   el.append(...[
-    h('p', { class: 'greeting' }, greeting(new Date().getHours(), settings?.name)),
+    h('h1', { class: 'greeting' }, greeting(new Date().getHours(), settings?.name)),
     h('p', {}, rich(humorLine(m, C.curriculum.tags))),
     // Escrituras corregidas desde la cola: el aviso dice cómo salió y abre el resultado (verlo lo descarta).
     ...(notices ?? []).map(n => h('div', { class: 'notice' }, 'Tu escritura de ', h('em', {}, n.scene), ` ya se corrigió: ${n.ok ? 'sin errores' : 'con errores'}. `,
@@ -41,7 +41,7 @@ export default async function home(el, { store, content }) {
     h('a', { class: 'button secondary', href: '#/ajustes' }, 'Ajustes e backup'),
     !isStandalone() && h('div', { class: 'card' },
       h('h2', {}, 'Instalar en el iPhone'),
-      h('p', {}, 'En Safari: botón Compartir → "Agregar a pantalla de inicio". Así se abre a pantalla completa, funciona sin conexión y el progreso queda más protegido.'),
+      h('p', {}, 'En Safari: botón Compartir → “Agregar a pantalla de inicio”. Así se abre a pantalla completa, funciona sin conexión y el progreso queda más protegido.'),
     ),
   ].filter(Boolean));
 }

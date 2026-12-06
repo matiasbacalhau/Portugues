@@ -1,0 +1,766 @@
+# A1 · Unidade 6 · Tema 2: Gostar de, precisar de e querer.
+# Escena: gustos de comida/música y planes para el próximo mes en Río en la Pousada Maré.
+# dims.verb: gostar | precisar | querer; dims.person: eu | ele | nos | eles.
+# Trampas para hispanohablantes:
+# - *gostar de*: el sujeto es quien siente el gusto (*Eu gosto de café*, *Nós gostamos de viajar* — NUNCA *Me gosta*).
+# - *gostar de* exige siempre *de* (y contracción con artículo: *do*, *da*, *dos*, *das*).
+# - *precisar de* + sustantivo (*Preciso de ajuda*, *Precisamos do mapa*) vs. *precisar* + infinitivo (sin *de* en Brasil: *Preciso estudar*).
+# - *querer* nunca lleva *de* (*Quero um café*, *Queremos conhecer a cidade*); *eu quero* (sin *ie*), *ele quer* (sin *-e*).
+topic: a1.u6.t2
+tags: [a1.gostar.de]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "**Gostar de** funciona al revés del español *gustar*: el sujeto es la persona que siente el gusto y la preposición *de* es obligatoria (*Eu gosto de café*, *Nós gostamos de viajar* — nunca ~~Me gosta~~)."
+    - "Cuando *gostar de* va seguido de un sustantivo con artículo, *de* se contrae: *gosto do Rio* (*de + o*), *gosta da praia* (*de + a*), *gostam dos pratos* (*de + os*), *gosta das frutas* (*de + as*)."
+    - "**Precisar de** lleva *de* antes de un sustantivo (*Preciso de ajuda*, *Precisamos do mapa*, *Ela precisa de um casaco*), pero antes de un infinitivo en Brasil va sin preposición (*Preciso estudar*, *Você precisa descansar*)."
+    - "**Querer** nunca lleva *de*, ni con sustantivo ni con infinitivo: *Quero um café*, *Queremos conhecer a cidade*. En *eu* es *quero* (sin diptongo *ie*) y en *ele/ela/você* es *quer*."
+  table:
+    head: ["Verbo", "Con sustantivo", "Con infinitivo", "Trampa del español"]
+    rows:
+      - ["gostar de", "Eu gosto de café / do Rio.", "Nós gostamos de viajar.", "Sujeto = quien gusta (nunca Me gosta)"]
+      - ["precisar (de)", "Preciso de ajuda / do mapa.", "Preciso estudar hoje.", "Sin de ante infinitivo en Brasil"]
+      - ["querer", "Quero um suco de manga.", "Queremos conhecer a praia.", "Nunca lleva de; quero (no quiero)"]
+      - ["gostar (ele / eles)", "A Ana gosta da praia.", "Eles gostam de samba.", "Preposición de obligatoria siempre"]
+      - ["precisar (ele / eles)", "Ela precisa de um casaco.", "Eles precisam descansar.", "En español necesitar no lleva de"]
+  more:
+    - "Para un gusto general sin artículo, usá solo *de*: *Eu gosto de música*, *Ela gosta de pão de queijo*. Para algo específico o que lleva artículo en portugués, contraé: *Eu gosto do Brasil*, *Nós gostamos da comida baiana*."
+    - "Con *gostar de*, nunca pongas *me*, *te* o *lhe* como sujeto ni *à* antes del nombre: *A Ana gosta de café* (no ~~À Ana gosta~~ ni ~~Me gosta~~)."
+    - "Conjugación de *querer* en presente: *eu quero*, *você/ele/ela quer* (sin *-e* final), *nós queremos*, *vocês/eles/elas querem*."
+    - "En el portugués hablado de Brasil, *precisar* ante infinitivo a veces aparece con *de*, pero la forma más natural y recomendada es *precisar de + sustantivo* y *precisar + infinitivo*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Sabores e planos no Rio", context: "Sexta · 19:00 · os hóspedes conversam na varanda sobre música, comida e planos para o próximo mês", context_es: "Viernes · 19:00 · los huéspedes conversan en el balcón sobre música, comida y planes para el próximo mes"}
+    exercises:
+      - id: u6t2-1-det-gostar
+        type: detective
+        tag: a1.gostar.de
+        sentences:
+          - {pt: "Eu gosto de café forte de manhã.", highlight: "gosto de"}
+          - {pt: "A Ana gosta da praia de Ipanema.", highlight: "gosta da"}
+          - {pt: "O Leo gosta do pão de queijo da pousada.", highlight: "gosta do"}
+          - {pt: "Nós gostamos de ouvir samba na varanda.", highlight: "gostamos de"}
+          - {pt: "Eles gostam das frutas tropicais do Rio.", highlight: "gostam das"}
+        rules:
+          - {text: "Con *gostar*, el sujeto es quien siente el gusto y la preposición *de* es obligatoria (y se contrae con el artículo en *do / da / dos / das*).", correct: true}
+          - {text: "Con *gostar*, se usa *me / te / lhe* igual que en español y sin preposición."}
+          - {text: "La preposición *de* solo se usa cuando sigue un verbo en infinitivo."}
+        apply:
+          - {text: "A Lea ___ suco de maracujá. (gostar + de)", answers: ["gosta de"], dims: {verb: gostar, person: ele}}
+          - {text: "Eu ___ clima quente do Rio. (gostar + de + o)", answers: ["gosto do"], dims: {verb: gostar, person: eu}}
+          - {text: "Nós ___ caminhar na orla à tarde. (gostar + de)", answers: ["gostamos de"], dims: {verb: gostar, person: nos}}
+        curiosities: ["Nunca digas *Me gosta* en portugués: el sujeto es siempre quien siente el gusto (*Eu gosto de...*, *Eles gostam de...*)."]
+        reviewed: true
+
+      - id: u6t2-1-det-precisar-querer
+        type: detective
+        tag: a1.gostar.de
+        sentences:
+          - {pt: "Eu preciso de um mapa do metrô.", highlight: "preciso de"}
+          - {pt: "A Lea precisa descansar depois da viagem.", highlight: "precisa descansar"}
+          - {pt: "Nós precisamos da chave do quarto.", highlight: "precisamos da"}
+          - {pt: "O Tom quer um café sem açúcar.", highlight: "quer um"}
+          - {pt: "Eles querem ficar mais um mês no Rio.", highlight: "querem ficar"}
+        rules:
+          - {text: "*Precisar* lleva *de* (o contracción) ante sustantivos, pero va sin preposición ante infinitivos; *querer* nunca lleva *de*.", correct: true}
+          - {text: "Tanto *precisar* como *querer* exigen siempre la preposición *de*."}
+          - {text: "*Precisar* nunca lleva preposición, ni ante sustantivos ni ante verbos."}
+        apply:
+          - {text: "Eu ___ ajuda com a mala. (precisar + de)", answers: ["preciso de"], dims: {verb: precisar, person: eu}}
+          - {text: "O Rafa ___ um copo de água fria. (querer)", answers: ["quer"], dims: {verb: querer, person: ele}}
+          - {text: "Vocês ___ dormir cedo hoje. (precisar)", answers: ["precisam"], dims: {verb: precisar, person: eles}}
+        reviewed: true
+
+      - id: u6t2-1-ch-gostar-eu
+        type: choice
+        tag: a1.gostar.de
+        prompt: "A Ana pergunta ao Leo qual bebida ele prefere no café da manhã. Qual resposta está certa?"
+        prompt_es: "La Ana le pregunta al Leo qué bebida prefiere en el desayuno. ¿Qué respuesta está bien?"
+        options:
+          - {text: "Eu gosto de café com leite.", correct: true}
+          - {text: "Me gosta o café com leite.", rule: "En portugués el sujeto es la persona que siente el gusto, nunca un pronombre objeto como *me*."}
+          - {text: "Eu gosto café com leite.", rule: "Este verbo exige siempre la preposición obligatoria antes del complemento."}
+          - {text: "Eu goste de café com leite.", rule: "En presente del indicativo, la primera persona singular de *-ar* termina en *-o*."}
+        dims: {verb: gostar, person: eu}
+        reviewed: true
+
+      - id: u6t2-1-ch-querer-sem-de
+        type: choice
+        tag: a1.gostar.de
+        prompt: "O Martín conta seus planos para o próximo fim de semana na cidade. Qual frase está certa?"
+        prompt_es: "El Martín cuenta sus planes para el próximo fin de semana en la ciudad. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu quero conhecer o Jardim Botânico.", correct: true}
+          - {text: "Eu quero de conhecer o Jardim Botânico.", rule: "El verbo de deseo va directo con el infinitivo, sin preposición."}
+          - {text: "Eu quiero conhecer o Jardim Botânico.", rule: "En portugués la primera persona singular no lleva diptongo *ie*."}
+        dims: {verb: querer, person: eu}
+        reviewed: true
+
+      # Reserva
+      - id: u6t2-1-det-contracoes
+        type: detective
+        tag: a1.gostar.de
+        reserve: true
+        sentences:
+          - {pt: "O Tom gosta do feijão da pousada.", highlight: "gosta do"}
+          - {pt: "Nós gostamos da música ao vivo.", highlight: "gostamos da"}
+          - {pt: "Eu preciso dos documentos para o aluguel.", highlight: "preciso dos"}
+          - {pt: "Ela precisa das chaves do armário.", highlight: "precisa das"}
+        rules:
+          - {text: "Cuando el sustantivo lleva artículo definido, la preposición se funde en *do*, *da*, *dos* o *das*.", correct: true}
+          - {text: "La preposición nunca se une con el artículo después de estos verbos."}
+          - {text: "Solo *gostar* admite contracciones; *precisar* no."}
+        apply:
+          - {text: "A Ana gosta ___ praias calmas. (de + as)", answers: ["das"], dims: {verb: gostar, person: ele}}
+          - {text: "Nós precisamos ___ horários do ônibus. (de + os)", answers: ["dos"], dims: {verb: precisar, person: nos}}
+        reviewed: true
+
+      - id: u6t2-1-ch-precisar-inf
+        type: choice
+        tag: a1.gostar.de
+        reserve: true
+        prompt: "O Leo está cansado depois da trilha e avisa a Ana. Qual frase soa mais natural no Brasil?"
+        prompt_es: "El Leo está cansado después de la caminata y le avisa a la Ana. ¿Qué frase suena más natural en Brasil?"
+        options:
+          - {text: "Preciso descansar um pouco agora.", correct: true}
+          - {text: "Preciso de um descansar agora.", rule: "Ante un verbo en infinitivo no hace falta artículo ni preposición."}
+          - {text: "Precisa descansar um pouco agora.", rule: "Con sujeto *eu* se usa la primera persona del singular."}
+        dims: {verb: precisar, person: eu}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Lista para o próximo mês", context: "Sábado · 10:00 · cada hóspede anota preferências e planos para ficar no Rio", context_es: "Sábado · 10:00 · cada huésped anota preferencias y planes para quedarse en Río"}
+    exercises:
+      - id: u6t2-2-gap-eu-gostar-cafe
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *eu* (gostar + preposição)."
+        context_es: "Completá con *eu* (gostar + preposición)."
+        text: "De manhã eu ___ pão de queijo quentinho."
+        answers: ["gosto de"]
+        dims: {verb: gostar, person: eu}
+        errors:
+          - {answer: "gosto", rule: "Este verbo exige siempre una preposición fija antes del complemento."}
+          - {answer: "me gusta", rule: "En portugués el sujeto es la persona que siente el gusto, sin pronombre objeto."}
+        reviewed: true
+
+      - id: u6t2-2-gap-ela-gostar-comida
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *a Ana* (gostar + de + a)."
+        context_es: "Completá con *a Ana* (gostar + de + a)."
+        text: "A Ana ___ comida caseira do bairro."
+        answers: ["gosta da"]
+        dims: {verb: gostar, person: ele}
+        errors:
+          - {answer: "gosta de a", rule: "La preposición y el artículo femenino singular se contraen en una sola palabra."}
+          - {answer: "gosta a", rule: "Falta la preposición obligatoria contraída con el artículo."}
+        reviewed: true
+
+      - id: u6t2-2-gap-eles-gostar-clima
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *eles* (gostar + de + o)."
+        context_es: "Completá con *eles* (gostar + de + o)."
+        text: "O Leo e o Tom ___ clima ensolarado daqui."
+        answers: ["gostam do"]
+        dims: {verb: gostar, person: eles}
+        errors:
+          - {answer: "gostam de o", rule: "La preposición y el artículo masculino singular siempre se contraen."}
+          - {answer: "gostan do", rule: "En portugués la tercera persona del plural termina en *-am*."}
+        reviewed: true
+
+      - id: u6t2-2-gap-nos-gostar-inf
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *nós* (gostar + preposição)."
+        context_es: "Completá con *nós* (gostar + preposición)."
+        text: "Nós ___ cozinhar juntos aos domingos."
+        answers: ["gostamos de"]
+        dims: {verb: gostar, person: nos}
+        errors:
+          - {answer: "gostamos", rule: "Incluso delante de un infinitivo, la preposición es obligatoria."}
+        reviewed: true
+
+      - id: u6t2-2-gap-eu-precisar-ajuda
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *eu* (precisar + preposição)."
+        context_es: "Completá con *eu* (precisar + preposición)."
+        text: "Para alugar o quarto, eu ___ ajuda com o contrato."
+        answers: ["preciso de"]
+        dims: {verb: precisar, person: eu}
+        errors:
+          - {answer: "preciso", rule: "Antes de un sustantivo, este verbo exige la preposición fija."}
+        reviewed: true
+
+      - id: u6t2-2-gap-nos-precisar-tel
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *nós* (precisar + de + o)."
+        context_es: "Completá con *nós* (precisar + de + o)."
+        text: "Nós ___ telefone da escola de português."
+        answers: ["precisamos do"]
+        dims: {verb: precisar, person: nos}
+        errors:
+          - {answer: "precisamos o", rule: "Ante sustantivo con artículo masculino, la preposición se contrae con el artículo."}
+          - {answer: "precisamos de o", rule: "La preposición y el artículo masculino singular siempre se unen."}
+        reviewed: true
+
+      - id: u6t2-2-gap-ela-precisar-inf
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *a Lea* (precisar + infinitivo)."
+        context_es: "Completá con *a Lea* (precisar + infinitivo)."
+        text: "A Lea ___ renovar o visto esta semana."
+        answers: ["precisa"]
+        dims: {verb: precisar, person: ele}
+        errors:
+          - {answer: "preciso", rule: "Con tercera persona del singular (*a Lea*), el verbo termina en *-a*."}
+        reviewed: true
+
+      - id: u6t2-2-gap-eu-querer
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *eu* (querer)."
+        context_es: "Completá con *eu* (querer)."
+        text: "No mês que vem, eu ___ aprender a tocar violão."
+        answers: ["quero"]
+        dims: {verb: querer, person: eu}
+        errors:
+          - {answer: "quiero", rule: "En portugués no hay diptongo *ie* en la primera persona."}
+          - {answer: "quero de", rule: "Este verbo va directo al infinitivo, sin preposición."}
+        reviewed: true
+
+      - id: u6t2-2-se-gostar-em
+        type: spot-error
+        tag: a1.gostar.de
+        prompt: "Bilhete do Martín na geladeira. Há um erro."
+        prompt_es: "Nota del Martín en la heladera. Hay un error."
+        tokens: ["A", "Lea", "gosta", "em", "café", "gelado."]
+        wrong: 3
+        corrections: ["de"]
+        rule: "El verbo *gostar* rige siempre su preposición fija antes del complemento, nunca *em*."
+        dims: {verb: gostar, person: ele}
+        reviewed: true
+
+      - id: u6t2-2-ord-nos-gostamos
+        type: order
+        tag: a1.gostar.de
+        prompt: "Diga que vocês curtem a praia de manhã."
+        prompt_es: "Decí que a ustedes les gusta la playa a la mañana."
+        chunks: ["de manhã", "da praia", "gostamos", "nós"]
+        answers: [["nós", "gostamos", "da praia", "de manhã"]]
+        dims: {verb: gostar, person: nos}
+        reviewed: true
+
+      - id: u6t2-2-se-querer-quere
+        type: spot-error
+        tag: a1.gostar.de
+        prompt: "Frase do Leo sobre o Tom. Há um erro."
+        prompt_es: "Frase del Leo sobre el Tom. Hay un error."
+        tokens: ["O", "Tom", "quere", "alugar", "uma", "bicicleta", "amanhã."]
+        wrong: 2
+        corrections: ["quer"]
+        rule: "La tercera persona singular de *querer* pierde la *-e* final y queda monosilábica."
+        dims: {verb: querer, person: ele}
+        reviewed: true
+
+      - id: u6t2-2-ord-preciso-mapa
+        type: order
+        tag: a1.gostar.de
+        prompt: "Peça um mapa para o passeio."
+        prompt_es: "Pedí un mapa para el paseo."
+        chunks: ["do bairro", "de um mapa", "eu", "preciso"]
+        answers: [["eu", "preciso", "de um mapa", "do bairro"]]
+        dims: {verb: precisar, person: eu}
+        reviewed: true
+
+      - id: u6t2-2-ch-eles-querem
+        type: choice
+        tag: a1.gostar.de
+        prompt: "A Ana conta o que o Leo e o Tom planejam fazer no próximo mês. Qual frase está certa?"
+        prompt_es: "La Ana cuenta qué planean hacer el Leo y el Tom el próximo mes. ¿Qué frase está bien?"
+        options:
+          - {text: "Eles querem ficar na pousada mais um mês.", correct: true}
+          - {text: "Eles querem de ficar na pousada mais um mês.", rule: "El verbo de deseo nunca lleva preposición antes del infinitivo."}
+          - {text: "Eles quieren ficar na pousada mais um mês.", rule: "En portugués no existe el diptongo *ie* ni la terminación *-en* en este verbo."}
+        dims: {verb: querer, person: eles}
+        reviewed: true
+
+      - id: u6t2-2-ord-queremos-conhecer
+        type: order
+        tag: a1.gostar.de
+        prompt: "Conte o plano de vocês para o domingo."
+        prompt_es: "Contá el plan de ustedes para el domingo."
+        chunks: ["a feira", "conhecer", "nós", "queremos"]
+        answers: [["nós", "queremos", "conhecer", "a feira"]]
+        dims: {verb: querer, person: nos}
+        reviewed: true
+
+      # Reserva
+      - id: u6t2-2-se-quiero
+        type: spot-error
+        tag: a1.gostar.de
+        reserve: true
+        prompt: "Recado do Martín na recepção. Há um erro."
+        prompt_es: "Nota del Martín en la recepción. Hay un error."
+        tokens: ["Eu", "quiero", "reservar", "o", "quarto", "para", "outubro."]
+        wrong: 1
+        corrections: ["quero"]
+        rule: "Forma del español: en portugués la primera persona singular no lleva diptongo *ie*."
+        dims: {verb: querer, person: eu}
+        reviewed: true
+
+      - id: u6t2-2-ord-ela-precisa-casaco
+        type: order
+        tag: a1.gostar.de
+        reserve: true
+        prompt: "Avise que a Lea está sem roupa de frio."
+        prompt_es: "Avisá que la Lea está sin abrigo."
+        chunks: ["de um casaco", "precisa", "a Lea", "novo"]
+        answers: [["a Lea", "precisa", "de um casaco", "novo"]]
+        dims: {verb: precisar, person: ele}
+        reviewed: true
+
+      - id: u6t2-2-se-gosta-na
+        type: spot-error
+        tag: a1.gostar.de
+        reserve: true
+        prompt: "Comentário do Tom na mesa. Há um erro."
+        prompt_es: "Comentario del Tom en la mesa. Hay un error."
+        tokens: ["Nós", "gostamos", "na", "música", "do", "Nordeste."]
+        wrong: 2
+        corrections: ["da"]
+        rule: "Este verbo exige la preposición *de* contraída con el artículo femenino, no *em*."
+        dims: {verb: gostar, person: nos}
+        reviewed: true
+
+      - id: u6t2-2-ord-eles-precisam-descansar
+        type: order
+        tag: a1.gostar.de
+        reserve: true
+        prompt: "Diga que os amigos voltaram cansados do passeio."
+        prompt_es: "Decí que los amigos volvieron cansados del paseo."
+        chunks: ["hoje", "descansar", "eles", "precisam"]
+        answers: [["eles", "precisam", "descansar", "hoje"]]
+        dims: {verb: precisar, person: eles}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "E-mail para ficar mais um mês", context: "Domingo · 11:00 · a Lea escreve para a Ana sobre gostos e planos no Rio", context_es: "Domingo · 11:00 · la Lea le escribe a la Ana sobre gustos y planes en Río"}
+    exercises:
+      - id: u6t2-3-read-planos
+        type: reading
+        title: "Mais um mês na Pousada Maré"
+        text: |
+          Oi, Ana! Tudo bem?
+          Estou amando esta temporada aqui. Eu gosto muito da Pousada Maré, do café da manhã com frutas frescas e da música que toca na varanda à noite.
+          Eu e o Leo queremos ficar mais um mês no Rio para praticar português e conhecer outros bairros. O Leo gosta muito de samba e quer fazer uma aula de percussão perto da Lapa.
+          Para o mês que vem, nós precisamos de um quarto um pouco maior, com uma mesa boa para trabalhar. Eu também preciso comprar um ventilador pequeno, porque faz calor à tarde.
+          A gente conversa hoje à noite na cozinha?
+          Um abraço,
+          Lea
+        questions:
+          - tag: a1.gostar.de
+            prompt: "Do que a Lea gosta na pousada?"
+            options:
+              - {text: "Do café da manhã com frutas e da música na varanda.", correct: true}
+              - {text: "Da piscina grande e da academia.", rule: "El texto no menciona piscina ni gimnasio.", content: true}
+              - {text: "Do silêncio total à noite.", rule: "Al contrario, le agrada la música que suena en el balcón.", content: true}
+            dims: {verb: gostar, person: eu}
+          - tag: a1.gostar.de
+            prompt: "O que a Lea e o Leo querem fazer no próximo mês?"
+            options:
+              - {text: "Ficar mais um mês no Rio para praticar português.", correct: true}
+              - {text: "Voltar para casa na semana que vem.", rule: "Planean extender su estadía un mes más.", content: true}
+              - {text: "Mudar para outra cidade do Brasil.", rule: "Quieren conocer otros barrios de Río, no cambiar de ciudad.", content: true}
+            dims: {verb: querer, person: nos}
+          - tag: a1.gostar.de
+            prompt: "De que eles precisam no quarto novo?"
+            options:
+              - {text: "De mais espaço e de uma mesa boa para trabalhar.", correct: true}
+              - {text: "De uma cozinha particular dentro do quarto.", rule: "El texto habla de una mesa para trabajar, no de cocina privada.", content: true}
+              - {text: "De uma televisão grande.", rule: "No piden televisor en el mensaje.", content: true}
+            dims: {verb: precisar, person: nos}
+          - tag: a1.gostar.de
+            prompt: "Por que a frase «preciso comprar» não usa «de» no texto?"
+            options:
+              - {text: "Porque antes de um verbo no infinitivo, *precisar* dispensa a preposição no Brasil.", correct: true}
+              - {text: "Porque *precisar* nunca usa preposição em português.", rule: "Antes de un sustantivo sí exige preposición (*precisamos de um quarto*).", content: true}
+              - {text: "Porque *comprar* é um substantivo masculino.", rule: "*comprar* es un verbo en infinitivo.", content: true}
+            dims: {verb: precisar, person: eu}
+        reviewed: true
+
+      - id: u6t2-3-tr-eu-gosto-cafe
+        type: translate
+        tag: a1.gostar.de
+        from: es
+        source: "Me gusta el café brasileño."
+        answers: ["Eu gosto do café brasileiro.", "Gosto do café brasileiro.", "Eu gosto de café brasileiro.", "Gosto de café brasileiro."]
+        dims: {verb: gostar, person: eu}
+        errors:
+          - {answer: "Me gosta o café brasileiro.", rule: "El sujeto es la persona que siente el gusto, sin pronombre *me*."}
+          - {answer: "Eu gosto o café brasileiro.", rule: "Falta la preposición obligatoria contraída con el artículo."}
+        reviewed: true
+
+      - id: u6t2-3-se-me-gosta
+        type: spot-error
+        tag: a1.gostar.de
+        prompt: "Mensagem do Martín sobre o bairro. Há um erro."
+        prompt_es: "Mensaje del Martín sobre el barrio. Hay un error."
+        tokens: ["Me", "gosto", "muito", "da", "comida", "baiana."]
+        wrong: 0
+        corrections: ["Eu"]
+        rule: "Con *gostar*, el sujeto es el pronombre personal recto, nunca *me*."
+        dims: {verb: gostar, person: eu}
+        reviewed: true
+
+      - id: u6t2-3-tr-nos-precisamos-mapa
+        type: translate
+        tag: a1.gostar.de
+        from: es
+        source: "Necesitamos un mapa del centro."
+        answers: ["Precisamos de um mapa do centro.", "Nós precisamos de um mapa do centro."]
+        dims: {verb: precisar, person: nos}
+        errors:
+          - {answer: "Precisamos um mapa do centro.", rule: "Antes de un sustantivo, *precisar* exige la preposición fija."}
+        reviewed: true
+
+      - id: u6t2-3-se-preciso-em
+        type: spot-error
+        tag: a1.gostar.de
+        prompt: "Bilhete do Leo na recepção. Há um erro."
+        prompt_es: "Nota del Leo en la recepción. Hay un error."
+        tokens: ["Eu", "preciso", "em", "ajuda", "com", "a", "mala."]
+        wrong: 2
+        corrections: ["de"]
+        rule: "Antes de un sustantivo, *precisar* exige la preposición fija del portugués, nunca *em*."
+        dims: {verb: precisar, person: eu}
+        reviewed: true
+
+      - id: u6t2-3-tr-ela-gosta-viajar
+        type: translate
+        tag: a1.gostar.de
+        from: es
+        source: "A Ana le gusta viajar en tren."
+        answers: ["A Ana gosta de viajar de trem."]
+        dims: {verb: gostar, person: ele}
+        errors:
+          - {answer: "A Ana gosta viajar de trem.", rule: "Delante de un infinitivo, *gostar* también exige su preposición fija."}
+          - {answer: "À Ana gosta de viajar de trem.", rule: "La persona que siente el gusto es el sujeto, sin preposición delante."}
+        reviewed: true
+
+      - id: u6t2-3-se-nos-querem
+        type: spot-error
+        tag: a1.gostar.de
+        prompt: "Comentário do Rafa no almoço. Há um erro."
+        prompt_es: "Comentario del Rafa en el almuerzo. Hay un error."
+        tokens: ["Nós", "querem", "experimentar", "o", "açaí", "hoje."]
+        wrong: 1
+        corrections: ["queremos"]
+        rule: "Con *nós*, el verbo *querer* lleva la terminación de primera persona del plural (*-emos*)."
+        dims: {verb: querer, person: nos}
+        reviewed: true
+
+      - id: u6t2-3-tr-queremos-praia
+        type: translate
+        tag: a1.gostar.de
+        from: es
+        source: "Queremos conocer la playa hoy."
+        answers: ["Queremos conhecer a praia hoje.", "Nós queremos conhecer a praia hoje."]
+        dims: {verb: querer, person: nos}
+        errors:
+          - {answer: "Queremos de conhecer a praia hoje.", rule: "*querer* nunca lleva preposición antes del infinitivo."}
+        reviewed: true
+
+      - id: u6t2-3-se-gostam-no
+        type: spot-error
+        tag: a1.gostar.de
+        prompt: "Frase do Tom sobre os amigos. Há um erro."
+        prompt_es: "Frase del Tom sobre los amigos. Hay un error."
+        tokens: ["Eles", "gostam", "nos", "sucos", "de", "caju", "daqui."]
+        wrong: 2
+        corrections: ["dos"]
+        rule: "Con *gostar*, la preposición *de* se contrae con el artículo masculino plural, nunca con *em*."
+        dims: {verb: gostar, person: eles}
+        reviewed: true
+
+      # Reserva
+      - id: u6t2-3-tr-voce-precisa-descansar
+        type: translate
+        tag: a1.gostar.de
+        reserve: true
+        from: es
+        source: "Necesitás descansar un poco."
+        answers: ["Você precisa descansar um pouco.", "Precisa descansar um pouco."]
+        dims: {verb: precisar, person: ele}
+        errors:
+          - {answer: "Você precisa de um descansar um pouco.", rule: "Ante infinitivo no se usa artículo ni preposición."}
+        reviewed: true
+
+      - id: u6t2-3-se-ele-preciso
+        type: spot-error
+        tag: a1.gostar.de
+        reserve: true
+        prompt: "Recado da Ana sobre o Rafa. Há um erro."
+        prompt_es: "Nota de la Ana sobre el Rafa. Hay un error."
+        tokens: ["O", "Rafa", "preciso", "comprar", "um", "guarda-chuva", "novo."]
+        wrong: 2
+        corrections: ["precisa"]
+        rule: "Con tercera persona singular (*o Rafa*), el verbo en *-ar* termina en *-a*."
+        dims: {verb: precisar, person: ele}
+        reviewed: true
+
+      - id: u6t2-3-tr-eles-gostam-musica
+        type: translate
+        tag: a1.gostar.de
+        reserve: true
+        from: es
+        source: "A ellos les gusta la música brasileña."
+        answers: ["Eles gostam da música brasileira.", "Eles gostam de música brasileira."]
+        dims: {verb: gostar, person: eles}
+        errors:
+          - {answer: "Eles gostam a música brasileira.", rule: "Falta la preposición obligatoria de *gostar*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "No mercado e no café", context: "Segunda · 10:30 · você escolhe comidas e organiza compras com a Ana para a semana", context_es: "Lunes · 10:30 · elegís comidas y organizás compras con la Ana para la semana"}
+    field: comida
+    exercises:
+      - id: u6t2-4-sit-cafe
+        type: situation
+        scene: {title: "No café da esquina", context: "10:35 · o atendente pergunta o que você prefere pedir", context_es: "10:35 · el mozo pregunta qué preferís pedir"}
+        bubbles:
+          - {who: them, text: "Bom dia! Temos pão de queijo, bolo de fubá e suco natural. O que você vai pedir?"}
+          - {who: me, text: "Eu ___ (gostar + de) bolo de fubá, então hoje ___ (querer) uma fatia e um café coado."}
+        gaps:
+          - tag: a1.gostar.de
+            answers: ["gosto de"]
+            dims: {verb: gostar, person: eu}
+            errors:
+              - {answer: "gosto", rule: "Falta la preposición obligatoria después del verbo."}
+          - tag: a1.gostar.de
+            answers: ["quero"]
+            dims: {verb: querer, person: eu}
+            errors:
+              - {answer: "quiero", rule: "Sin diptongo *ie* en portugués."}
+        reviewed: true
+
+      - id: u6t2-4-tf-gostar-nos
+        type: transform
+        tag: a1.gostar.de
+        source: "Eu gosto da comida mineira."
+        instruction: "Reescreva a frase trocando o sujeito para *nós*."
+        answers: ["Nós gostamos da comida mineira.", "Gostamos da comida mineira."]
+        dims: {verb: gostar, person: nos}
+        reviewed: true
+
+      - id: u6t2-4-sit-mercado
+        type: situation
+        scene: {title: "Lista do mercado", context: "10:50 · a Ana confere o que falta na cozinha da pousada", context_es: "10:50 · la Ana revisa qué falta en la cocina de la pousada"}
+        bubbles:
+          - {who: them, text: "O que ainda falta para o almoço de hoje?"}
+          - {who: me, text: "Nós ___ (precisar + de) tomates maduros e também ___ (precisar) comprar arroz."}
+        gaps:
+          - tag: a1.gostar.de
+            answers: ["precisamos de"]
+            dims: {verb: precisar, person: nos}
+            errors:
+              - {answer: "precisamos", rule: "Antes de un sustantivo, *precisar* exige preposición."}
+          - tag: a1.gostar.de
+            answers: ["precisamos"]
+            dims: {verb: precisar, person: nos}
+            errors:
+              - {answer: "precisamos de", rule: "Antes de un infinitivo en Brasil no hace falta *de*."}
+        reviewed: true
+
+      - id: u6t2-4-gap-leo-gostar-suco
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *o Leo* (gostar + de + o)."
+        context_es: "Completá con *o Leo* (gostar + de + o)."
+        text: "O Leo ___ suco de manga bem gelado."
+        answers: ["gosta do"]
+        dims: {verb: gostar, person: ele}
+        errors:
+          - {answer: "gosta de o", rule: "La preposición y el artículo masculino singular se contraen en una sola palabra."}
+        reviewed: true
+
+      - id: u6t2-4-sit-jantar
+        type: situation
+        scene: {title: "Combinando o jantar", context: "11:05 · você fala com a Ana sobre os gostos dos amigos", context_es: "11:05 · hablás con la Ana sobre los gustos de los amigos"}
+        bubbles:
+          - {who: them, text: "O Tom e a Lea comem peixe ou preferem outra coisa?"}
+          - {who: me, text: "Eles ___ (gostar + de) peixe grelhado, mas hoje ___ (querer) provar moqueca."}
+        gaps:
+          - tag: a1.gostar.de
+            answers: ["gostam de"]
+            dims: {verb: gostar, person: eles}
+            errors:
+              - {answer: "gostam", rule: "Este verbo exige siempre la preposición fija."}
+          - tag: a1.gostar.de
+            answers: ["querem"]
+            dims: {verb: querer, person: eles}
+            errors:
+              - {answer: "quieren", rule: "En portugués termina en *-em* y no lleva diptongo *ie*."}
+        reviewed: true
+
+      - id: u6t2-4-tf-precisar-ela
+        type: transform
+        tag: a1.gostar.de
+        source: "Eu preciso de uma receita nova."
+        instruction: "Reescreva a frase trocando o sujeito para *a Ana*."
+        answers: ["A Ana precisa de uma receita nova."]
+        dims: {verb: precisar, person: ele}
+        reviewed: true
+
+      - id: u6t2-4-gap-nos-querer
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete com *nós* (querer)."
+        context_es: "Completá con *nós* (querer)."
+        text: "No sábado, nós ___ fazer um churrasco no quintal."
+        answers: ["queremos"]
+        dims: {verb: querer, person: nos}
+        errors:
+          - {answer: "queremos de", rule: "Este verbo nunca lleva preposición antes del infinitivo."}
+        reviewed: true
+
+      - id: u6t2-4-sit-padaria
+        type: situation
+        scene: {title: "Na padaria", context: "11:20 · você escolhe o pão e a sobremesa com o Rafa", context_es: "11:20 · elegís el pan y el postre con el Rafa"}
+        bubbles:
+          - {who: them, text: "Qual fruta o pessoal prefere para o café da manhã?"}
+          - {who: me, text: "Todo mundo ___ (gostar + de + a) banana com canela, e a gente ___ (precisar + de + o) pão francês fresquinho."}
+        gaps:
+          - tag: a1.gostar.de
+            answers: ["gosta da"]
+            dims: {verb: gostar, person: ele}
+            errors:
+              - {answer: "gostam da", rule: "*todo mundo* conjuga en tercera persona del singular."}
+          - tag: a1.gostar.de
+            answers: ["precisa do"]
+            dims: {verb: precisar, person: ele}
+            errors:
+              - {answer: "precisamos do", rule: "*a gente* conjuga en tercera persona del singular."}
+        reviewed: true
+
+      - id: u6t2-4-gap-voce-precisar-inf
+        type: gap
+        tag: a1.gostar.de
+        context: "Complete a pergunta com *você* (precisar)."
+        context_es: "Completá la pregunta con *você* (precisar)."
+        text: "Você ___ descansar antes do almoço?"
+        answers: ["precisa"]
+        dims: {verb: precisar, person: ele}
+        errors:
+          - {answer: "precisas", rule: "Con *você* se usa la tercera persona del singular."}
+        reviewed: true
+
+      - id: u6t2-4-dict-gostos
+        type: dictation
+        tag: a1.gostar.de
+        text: "Eu gosto de café forte e preciso comprar frutas hoje."
+        dims: {verb: gostar, person: eu}
+        reviewed: true
+
+      # Reserva
+      - id: u6t2-4-tf-querer-eles
+        type: transform
+        tag: a1.gostar.de
+        reserve: true
+        source: "Eu quero provar o feijão-tropeiro."
+        instruction: "Reescreva a frase trocando o sujeito para *eles*."
+        answers: ["Eles querem provar o feijão-tropeiro."]
+        dims: {verb: querer, person: eles}
+        reviewed: true
+
+      - id: u6t2-4-gap-eles-precisar-xicaras
+        type: gap
+        tag: a1.gostar.de
+        reserve: true
+        context: "Complete com *eles* (precisar + de + as)."
+        context_es: "Completá con *eles* (precisar + de + as)."
+        text: "O Tom e o Leo ___ xícaras limpas para o café."
+        answers: ["precisam das"]
+        dims: {verb: precisar, person: eles}
+        errors:
+          - {answer: "precisam as", rule: "Ante sustantivo con artículo, la preposición obligatoria se contrae con el artículo."}
+        reviewed: true
+
+      - id: u6t2-4-dict-planos
+        type: dictation
+        tag: a1.gostar.de
+        reserve: true
+        text: "Nós gostamos da pousada e queremos ficar mais um mês."
+        dims: {verb: gostar, person: nos}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Seus gostos e planos", context: "Segunda · 19:00 · você compartilha suas preferências e planos para o próximo mês", context_es: "Lunes · 19:00 · compartís tus preferencias y planes para el próximo mes"}
+    exercises:
+      - id: u6t2-5-wg-gostos
+        type: writing-guided
+        topic: a1.u6.t2
+        prompt: "Um novo hóspede chegou na pousada e perguntou do que você gosta em comida, música e passeios. Escreva uma resposta curta."
+        prompt_es: "Llegó un nuevo huésped a la pousada y te preguntó qué te gusta en comida, música y paseos. Escribí una respuesta corta."
+        constraints:
+          - "Usá *gostar de* al menos tres veces, incluyendo una contracción (*do*, *da*, *dos* o *das*)."
+          - "Incluí una negación (*não gosto de*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Acordate: el sujeto es quien siente el gusto (*Eu gosto de...*, nunca *Me gosta*)."
+          - "Con artículo definido, contraé: *gosto da praia*, *gosto do café brasileiro*."
+        checklist:
+          - "Usaste *gostar* siempre con la preposición *de* (o contracción)."
+          - "Incluiste al menos una contracción (*do / da / dos / das*) y una negación."
+          - "No usaste *me gosta*."
+        model: "Oi! Que bom te conhecer! Eu gosto muito de café forte e de pão de queijo no café da manhã. Também gosto da música brasileira, principalmente de samba e bossa nova. Nos fins de semana, gosto de caminhar perto da praia. Só não gosto de lugares muito barulhentos à noite. E você, do que gosta?"
+        reviewed: true
+
+      - id: u6t2-5-wg-planos
+        type: writing-guided
+        topic: a1.u6.t2
+        prompt: "Escreva uma mensagem para a Ana contando o que você quer fazer no próximo mês no Rio e do que precisa para se organizar."
+        prompt_es: "Escribí un mensaje para la Ana contando qué querés hacer el próximo mes en Río y qué necesitás para organizarte."
+        constraints:
+          - "Usá *precisar de* + sustantivo y *precisar* + infinitivo (sin *de*)."
+          - "Usá *querer* al menos dos veces (sin *de*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Contrastá *preciso de um mapa* (sustantivo) con *preciso estudar* (infinitivo)."
+          - "*Querer* nunca lleva *de*: *Quero ficar mais um mês*, *Quero um quarto tranquilo*."
+        checklist:
+          - "Usaste *precisar de* ante sustantivo y *precisar* sin preposición ante infinitivo."
+          - "Usaste *querer* sin *de* y sin diptongo *ie*."
+          - "El mensaje suena natural y claro."
+        model: "Oi, Ana! Eu quero ficar mais um mês aqui na Pousada Maré porque estou adorando a cidade. Para o mês que vem, preciso de um quarto com uma mesa boa para estudar. Também preciso organizar meus horários de aula e descansar um pouco nos fins de semana. Além disso, quero conhecer o Jardim Botânico e experimentar novos restaurantes do bairro."
+        reviewed: true
+
+      - id: u6t2-5-wf-mes-ideal
+        type: writing-free
+        topic: a1.u6.t2
+        prompt: "Imagine um mês perfeito morando em uma cidade do Brasil com seus amigos. Escreva um parágrafo contando do que vocês gostam, o que querem fazer juntos e do que precisam para essa viagem."
+        prompt_es: "Imaginá un mes perfecto viviendo en una ciudad de Brasil con tus amigos. Escribí un párrafo contando qué les gusta, qué quieren hacer juntos y qué necesitan para ese viaje."
+        tips:
+          - "Combiná *gostar de*, *precisar (de)* y *querer* con distintas personas (*eu*, *nós*, *eles*)."
+          - "Cuidá las contracciones (*do*, *da*, *dos*, *das*) y la conjugación *ele quer / eles querem*."
+        checklist:
+          - "Combinaste los tres verbos con sus preposiciones correctas."
+          - "Usaste varias personas (*eu*, *nós*, *eles*)."
+          - "No aparecieron calcos del español (*me gosta*, *quiero*, *quere*)."
+        model: "No mês que vem, eu e meus amigos queremos passar trinta dias perto do mar no Brasil. Nós gostamos muito da praia, de comida caseira e de ouvir música ao vivo à noite. O Leo gosta de surfar cedo e quer alugar uma prancha perto da pousada. Para organizar tudo bem, nós precisamos de uma casa grande, de boa internet e de um mercado perto. Também precisamos descansar bastante e aproveitar cada dia sem pressa."
+        reviewed: true

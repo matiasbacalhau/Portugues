@@ -1,0 +1,777 @@
+# B2 · Unidade 2 · Tema 4: Registro formal e informal (pra, tá, cadê).
+# Escena: alternando entre chats con amigos y correos/pedidos formales a instituciones en Río (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.reg: formal | informal; dims.feature: pronominal | existencial | verbal | lexical | saudacao.
+# Trampas para hispanohablantes:
+# - Mezclar marcas de registro en el mismo texto (ej. abrir con *Prezado* y seguir con *a gente* o *valeu*).
+# - Usar *pra / pro / tá / tô* en correos formales: en la lengua hablada de Brasil son omnipresentes, pero en la escritura culta se reemplazan por *para a / para o / está / estou*.
+# - Confundir *tem* existencial (oral) con *há* (escrito formal, siempre invariable en singular: *há duas vagas*, nunca *hão*).
+# - Usar *cadê* en textos formales (en la norma escrita corresponde *onde está / onde estão*).
+# - No adaptar el léxico (*oi / valeu / legal / achar / pedir / falar* → *prezado / agradeço / adequado / considerar / solicitar / informar*) ni el futuro (*ir + infinitivo* → futuro sintético).
+topic: b2.t4
+tags: [b2.registro]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En el portugués de Brasil la distancia entre el **habla cotidiana** y la **escritura formal** es mucho mayor que en español. Cambiar de un chat con amigos a un correo institucional exige ajustar pronombres, verbos, saludos y vocabulario de forma coherente."
+    - "En la lengua oral vas a escuchar todo el tiempo reducciones como ***pra*** (*para / para a*), ***pro*** (*para o*), ***tô*** (*estou*), ***tá*** (*está*), ***tamos*** (*estamos*) y ***tão*** (*estão*): *Tô indo pro trabalho*, *Tá tudo certo pra reunião*. Reconocelas al oír o leer mensajes relajados, pero **nunca** las lleves a textos formales: ahí siempre van *para a, para o, estou, está, estamos, estão*."
+    - "Cinco cambios gramaticales clave al pasar al registro formal: ***cadê*** → ***onde está / onde estão***, ***a gente*** → ***nós*** (con concordancia en 1.ª persona plural), ***tem*** existencial → ***há*** (siempre invariable), y ***ir + infinitivo*** (*vamos enviar*) → **futuro sintético** (*enviaremos*)."
+    - "El léxico y las fórmulas de cortesía también cambian de capa: ***oi / valeu / legal*** pasan a ***prezado(a) / agradeço / adequado(a)***, y verbos cotidianos como ***achar / pedir / falar*** pasan a ***considerar / solicitar / informar***."
+  table:
+    head: ["Registro informal", "Registro formal", "Tipo de mudança", "Exemplo formal"]
+    rows:
+      - ["cadê", "onde está / onde estão", "interrogativo", "Onde está o protocolo do pedido?"]
+      - ["a gente (+ 3.ª sg.)", "nós (+ 1.ª pl.)", "pronominal", "Nós enviaremos o documento hoje."]
+      - ["tem (existencial)", "há (invariável)", "existencial", "Há duas vagas disponíveis no curso."]
+      - ["ir + infinitivo", "futuro sintético", "verbal", "Entregaremos o relatório amanhã."]
+      - ["oi / valeu / legal", "prezado / agradeço / adequado", "saudação e léxico", "Prezado diretor, agradeço o retorno."]
+      - ["achar / pedir / falar", "considerar / solicitar / informar", "léxico verbal", "Solicito a confirmação da matrícula."]
+  more:
+    - "Sobre ***pra / pro / tá / tô***: en Brasil no son errores en una charla entre amigos ni en WhatsApp (*Tô chegando agora*, *Mandei pro Rafa*), pero un correo a una universidad, banco o consulado que incluye *tô* o *pra* suena descuidado. Mantené siempre *estou, está, para a, para o* en documentos escritos."
+    - "El error más típico de hispanohablantes en nivel B2 es **mezclar registros** en el mismo correo: saludar con *Prezado coordenador* y cerrar con *Valeu!* o escribir *A gente solicita*. Elegí un registro y sostenelo de principio a fin."
+    - "***Há*** en sentido existencial es **impersonal e invariable**, igual que *hay* en español: se dice *Há três opções* y *Há muitos candidatos* (nunca *hão*). Con *tem* en el habla cotidiana pasa lo mismo (*Tem três opções*)."
+    - "***Cadê*** ya incluye el verbo *estar*: se dice *Cadê a chave?* (no *Cadê está a chave?*). Al pasar al registro formal, recuperás el verbo y su concordancia: *Onde está a chave?* / *Onde estão as chaves?*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Do grupo de amigos ao e-mail", context: "Segunda · 10:00 · a Ana compara um recado de amigos com um correio oficial no Rio", context_es: "Lunes · 10:00 · Ana compara un mensaje de amigos con un correo oficial en Río"}
+    exercises:
+      - id: b2t4-1-det-pronomes-existencial
+        type: detective
+        tag: b2.registro
+        sentences:
+          - {pt: "No chat: A gente precisa de ajuda hoje.", highlight: "A gente precisa"}
+          - {pt: "No e-mail: nós precisamos de apoio hoje.", highlight: "nós precisamos"}
+          - {pt: "No chat: Tem três vagas abertas na turma.", highlight: "Tem"}
+          - {pt: "No e-mail: há três vagas abertas na turma.", highlight: "há"}
+          - {pt: "No e-mail: Onde está o comprovante da matrícula?", highlight: "Onde está"}
+        rules:
+          - {text: "Al pasar al registro escrito formal, *a gente* se reemplaza por la 1.ª persona plural, *tem* existencial por el verbo impersonal invariable *haver* en presente, y *cadê* por la forma completa con verbo *estar*.", correct: true}
+          - {text: "En el registro formal se mantiene *a gente* pero con el verbo conjugado en primera persona del plural."}
+          - {text: "El verbo *haver* en sentido existencial concuerda en plural con el sustantivo que le sigue."}
+        apply:
+          - {text: "Em um ofício: ___ duas salas disponíveis para o evento. (substituir *tem*)", answers: ["Há", "há"], dims: {reg: formal, feature: existencial}}
+          - {text: "Em um relatório: ___ analisamos todos os pedidos recebidos. (substituir *a gente*)", answers: ["Nós", "nós"], dims: {reg: formal, feature: pronominal}}
+          - {text: "Em um e-mail formal: ___ o formulário assinado pela diretoria? (substituir *cadê*)", answers: ["Onde está", "onde está"], dims: {reg: formal, feature: lexical}}
+        curiosities: ["En el habla cotidiana de Río también es constante usar *pra / pro* y *tô / tá*, pero en la escritura formal se restauran siempre las formas plenas."]
+        reviewed: true
+
+      - id: b2t4-1-det-lexico-futuro
+        type: detective
+        tag: b2.registro
+        sentences:
+          - {pt: "No chat: Vamos enviar o arquivo amanhã cedo.", highlight: "Vamos enviar"}
+          - {pt: "No e-mail: enviaremos o arquivo amanhã cedo.", highlight: "enviaremos"}
+          - {pt: "No chat: Eu peço uma cópia do recibo.", highlight: "peço"}
+          - {pt: "No e-mail: solicito uma cópia do recibo.", highlight: "solicito"}
+          - {pt: "No e-mail: considero a proposta adequada ao projeto.", highlight: "considero"}
+        rules:
+          - {text: "La escritura formal prefiere el futuro sintético en lugar de *ir + infinitivo*, y verbos más precisos en lugar de *pedir*, *achar* o *falar*.", correct: true}
+          - {text: "En textos formales está prohibido conjugar verbos en futuro; siempre se usa el presente."}
+          - {text: "Los verbos *achar* y *falar* son los más formales en comunicaciones institucionales."}
+        apply:
+          - {text: "Passe para o futuro sintético: Nós ___ o contrato ainda hoje. (vamos enviar)", answers: ["enviaremos"], dims: {reg: formal, feature: verbal}}
+          - {text: "Use o verbo formal equivalente a *pedir* (eu): ___ a emissão da certidão.", answers: ["Solicito", "solicito"], dims: {reg: formal, feature: lexical}}
+          - {text: "Use o verbo formal equivalente a *achar* (eu): ___ a solução muito eficiente.", answers: ["Considero", "considero"], dims: {reg: formal, feature: lexical}}
+        reviewed: true
+
+      - id: b2t4-1-ch-saudacao
+        type: choice
+        tag: b2.registro
+        prompt: "O Leo escreve um e-mail para o coordenador do curso pedindo um certificado. Qual abertura mantém o tom adequado?"
+        prompt_es: "Leo escribe un correo al coordinador del curso pidiendo un certificado. ¿Qué apertura mantiene el tono adecuado?"
+        options:
+          - {text: "Prezado coordenador, bom dia.", correct: true}
+          - {text: "Oi, coordenador! Tudo beleza?", rule: "Esa fórmula de saludo pertenece a chats informales entre conocidos."}
+          - {text: "Valeu, coordenador, tudo legal?", rule: "Mezcla expresiones coloquiales de agradecimiento y evaluación que no corresponden a una apertura formal."}
+          - {text: "Cadê você, coordenador?", rule: "Es una pregunta coloquial impropia para encabezar un correo institucional."}
+        dims: {reg: formal, feature: saudacao}
+        reviewed: true
+
+      - id: b2t4-1-ch-pedido
+        type: choice
+        tag: b2.registro
+        prompt: "A Lea precisa confirmar a data de uma entrevista com a secretaria da universidade. Qual frase é a mais formal?"
+        prompt_es: "Lea necesita confirmar la fecha de una entrevista con la secretaría de la universidad. ¿Qué frase es la más formal?"
+        options:
+          - {text: "Solicito a confirmação do horário da entrevista.", correct: true}
+          - {text: "A gente quer saber se o horário é legal.", rule: "Combina pronombre coloquial y adjetivo informal en lugar del estilo institucional."}
+          - {text: "Oi, eu peço para você falar o horário.", rule: "Usa saludo y verbos propios de la conversación cotidiana."}
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      # Reserva
+      - id: b2t4-1-det-cade-onde
+        type: detective
+        tag: b2.registro
+        reserve: true
+        sentences:
+          - {pt: "No chat: Cadê o Leo? Ele já chegou?", highlight: "Cadê"}
+          - {pt: "No e-mail: Onde está o responsável pelo setor?", highlight: "Onde está"}
+          - {pt: "No chat: Cadê os ingressos do teatro?", highlight: "Cadê"}
+          - {pt: "No e-mail: Onde estão os documentos anexos?", highlight: "Onde estão"}
+        rules:
+          - {text: "Mientras *cadê* es invariable y ya incluye el verbo, su equivalente formal exige concordar el verbo *estar* en singular o plural.", correct: true}
+          - {text: "*Cadê* debe llevar siempre el verbo *estar* a continuación."}
+          - {text: "La expresión formal es invariable y nunca cambia en plural."}
+        apply:
+          - {text: "Em um e-mail formal (plural): ___ os certificados dos alunos? (substituir *cadê*)", answers: ["Onde estão", "onde estão"], dims: {reg: formal, feature: lexical}}
+          - {text: "No encerramento formal (eu): ___ desde já pela atenção. (substituir *valeu*)", answers: ["Agradeço", "agradeço"], dims: {reg: formal, feature: saudacao}}
+        reviewed: true
+
+      - id: b2t4-1-ch-agradecimento
+        type: choice
+        tag: b2.registro
+        reserve: true
+        prompt: "O Rafa recebeu a resposta rápida de um consulado no Rio. Como encerrar o e-mail formalmente?"
+        prompt_es: "Rafa recibió una respuesta rápida de un consulado en Río. ¿Cómo cerrar el correo formalmente?"
+        options:
+          - {text: "Agradeço pela rápida resposta. Atenciosamente, Rafa.", correct: true}
+          - {text: "Valeu demais pela força! Falou!", rule: "Son despedidas muy coloquiales usadas solo entre amigos."}
+          - {text: "Legal, obrigado, a gente se fala!", rule: "Incluye expresiones de conversación informal inapropiadas para un consulado."}
+        dims: {reg: formal, feature: saudacao}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Reescrita para a secretaria", context: "Segunda · 11:30 · você adapta frases faladas ao padrão escrito para instituições do Rio", context_es: "Lunes · 11:30 · adaptás frases habladas al estándar escrito para instituciones de Río"}
+    exercises:
+      - id: b2t4-2-gap-ha-vagas
+        type: gap
+        tag: b2.registro
+        context: "Substitua o verbo existencial *tem* pela forma formal no presente."
+        context_es: "Reemplazá el verbo existencial *tem* por la forma formal en presente."
+        text: "No edital deste semestre, ___ dez bolsas integrais."
+        answers: ["há"]
+        dims: {reg: formal, feature: existencial}
+        errors:
+          - {answer: "hão", rule: "En sentido existencial, el verbo *haver* es impersonal y siempre queda en tercera persona del singular."}
+          - {answer: "tem", rule: "En un comunicado formal se evita el uso existencial coloquial de *ter*."}
+        reviewed: true
+
+      - id: b2t4-2-gap-nos-solicitamos
+        type: gap
+        tag: b2.registro
+        context: "Substitua *pedimos* pelo verbo formal equivalente na 1.ª pessoa do plural."
+        context_es: "Reemplazá *pedimos* por el verbo formal equivalente en 1.ª persona del plural."
+        text: "Nós ___ a revisão da nota até sexta-feira."
+        answers: ["solicitamos"]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "pedimos", rule: "Hace falta un verbo de registro más elevado para un pedido oficial."}
+          - {answer: "solicita", rule: "Con sujeto *nós*, el verbo debe ir en primera persona del plural."}
+        reviewed: true
+
+      - id: b2t4-2-gap-onde-esta
+        type: gap
+        tag: b2.registro
+        context: "Substitua *cadê* pela forma escrita formal (singular)."
+        context_es: "Reemplazá *cadê* por la forma escrita formal (singular)."
+        text: "Por favor, ___ o comprovante do pagamento anterior?"
+        answers: ["onde está"]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "cadê", rule: "*cadê* pertenece al registro oral e informal."}
+          - {answer: "onde esta", rule: "La tercera persona de *estar* lleva tilde en la última sílaba."}
+        reviewed: true
+
+      - id: b2t4-2-gap-enviaremos
+        type: gap
+        tag: b2.registro
+        context: "Passe *vamos enviar* para o futuro sintético (*nós*)."
+        context_es: "Pasá *vamos enviar* al futuro sintético (*nós*)."
+        text: "Nós ___ o contrato assinado ainda nesta tarde."
+        answers: ["enviaremos"]
+        dims: {reg: formal, feature: verbal}
+        errors:
+          - {answer: "vamos enviar", rule: "La consigna pide reemplazar la perífrasis por el futuro en una sola palabra."}
+          - {answer: "enviaramos", rule: "El futuro sintético de 1.ª persona plural termina en *-emos*."}
+        reviewed: true
+
+      - id: b2t4-2-gap-informo
+        type: gap
+        tag: b2.registro
+        context: "Substitua *falo* pelo verbo formal equivalente (1.ª pessoa do singular)."
+        context_es: "Reemplazá *falo* por el verbo formal equivalente (1.ª persona del singular)."
+        text: "Prezada diretora, ___ que já concluí o cadastro."
+        answers: ["informo"]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "falo", rule: "*falar* es demasiado coloquial para comunicar un dato en un correo formal."}
+          - {answer: "digo", rule: "En correos institucionales se prefiere el verbo técnico de notificación."}
+        reviewed: true
+
+      - id: b2t4-2-gap-considero
+        type: gap
+        tag: b2.registro
+        context: "Substitua *acho* pelo verbo formal equivalente (1.ª pessoa do singular)."
+        context_es: "Reemplazá *acho* por el verbo formal equivalente (1.ª persona del singular)."
+        text: "Eu ___ o prazo proposto insuficiente para a equipe."
+        answers: ["considero"]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "acho", rule: "*achar* es propio del habla cotidiana; en un parecer formal se eleva el verbo."}
+        reviewed: true
+
+      - id: b2t4-2-gap-adequado
+        type: gap
+        tag: b2.registro
+        context: "Substitua *legal* pelo adjetivo formal equivalente (masculino singular)."
+        context_es: "Reemplazá *legal* por el adjetivo formal equivalente (masculino singular)."
+        text: "O novo horário é muito mais ___ para o grupo."
+        answers: ["adequado"]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "legal", rule: "*legal* con sentido de bueno o conveniente es coloquial."}
+          - {answer: "adequada", rule: "El sustantivo *horário* es masculino singular."}
+        reviewed: true
+
+      - id: b2t4-2-gap-agradeco
+        type: gap
+        tag: b2.registro
+        context: "Substitua *valeu* pelo verbo formal de agradecimento (1.ª pessoa do singular)."
+        context_es: "Reemplazá *valeu* por el verbo formal de agradecimiento (1.ª persona del singular)."
+        text: "___ antecipadamente pela atenção e pelo retorno."
+        answers: ["Agradeço"]
+        dims: {reg: formal, feature: saudacao}
+        errors:
+          - {answer: "valeu", rule: "*valeu* es informal y solo se usa entre amigos o conocidos."}
+          - {answer: "agradesco", rule: "La primera persona de *agradecer* se escribe con cedilla (*ç*), sin *s*."}
+        reviewed: true
+
+      - id: b2t4-2-se-hao
+        type: spot-error
+        tag: b2.registro
+        prompt: "Comunicado do Tom para o condomínio. Existe um erro de concordância."
+        prompt_es: "Comunicado de Tom para el consorcio. Hay un error de concordancia."
+        tokens: ["Hão", "três", "avisos", "importantes", "no", "mural", "do", "prédio."]
+        wrong: 0
+        corrections: ["Há"]
+        rule: "En sentido existencial, *haver* es impersonal e invariable: siempre va en tercera persona del singular."
+        dims: {reg: formal, feature: existencial}
+        reviewed: true
+
+      - id: b2t4-2-ord-enviaremos
+        type: order
+        tag: b2.registro
+        prompt: "Monte a frase formal prometendo o envio do documento."
+        prompt_es: "Armá la frase formal prometiendo el envío del documento."
+        chunks: ["amanhã", "o relatório", "enviaremos", "nós"]
+        answers: [["nós", "enviaremos", "o relatório", "amanhã"]]
+        dims: {reg: formal, feature: verbal}
+        reviewed: true
+
+      - id: b2t4-2-se-prezado-valeu
+        type: spot-error
+        tag: b2.registro
+        prompt: "E-mail do Martín para uma biblioteca do Rio. Uma palavra destoa do tom."
+        prompt_es: "Correo de Martín a una biblioteca de Río. Una palabra desentona con el tono."
+        tokens: ["Prezada", "coordenadora,", "valeu", "pelo", "envio", "do", "certificado."]
+        wrong: 2
+        corrections: ["agradeço"]
+        rule: "No mezcles un saludo institucional con una expresión coloquial: usá el verbo formal en primera persona."
+        dims: {reg: formal, feature: saudacao}
+        reviewed: true
+
+      - id: b2t4-2-ord-solicito
+        type: order
+        tag: b2.registro
+        prompt: "Monte o pedido formal para garantir o quarto."
+        prompt_es: "Armá el pedido formal para garantizar la habitación."
+        chunks: ["da reserva", "hoje", "a confirmação", "solicito"]
+        answers: [["solicito", "a confirmação", "da reserva", "hoje"]]
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      - id: b2t4-2-ch-fechamento
+        type: choice
+        tag: b2.registro
+        prompt: "A Ana terminou de redigir um pedido formal para a secretaria da faculdade. Qual fechamento combina com o texto?"
+        prompt_es: "Ana terminó de redactar un pedido formal para la secretaría de la facultad. ¿Qué cierre combina con el texto?"
+        options:
+          - {text: "Agradeço desde já. Atenciosamente, Ana Silva.", correct: true}
+          - {text: "Valeu, pessoal! Um abraço forte!", rule: "Es un cierre afectuoso e informal, propio de grupos de amigos."}
+          - {text: "Beleza então, a gente se vê lá!", rule: "Usa expresiones coloquiales incompatibles con un correo administrativo."}
+        dims: {reg: formal, feature: saudacao}
+        reviewed: true
+
+      - id: b2t4-2-ord-onde-esta
+        type: order
+        tag: b2.registro
+        prompt: "Monte a pergunta formal sobre a localização do registro."
+        prompt_es: "Armá la pregunta formal sobre la ubicación del número de trámite."
+        chunks: ["do pedido?", "o protocolo", "está", "onde"]
+        answers: [["onde", "está", "o protocolo", "do pedido?"]]
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      # Reserva
+      - id: b2t4-2-se-a-gente-conc
+        type: spot-error
+        tag: b2.registro
+        reserve: true
+        prompt: "Mensagem do Leo no chat da turma. Há um erro de concordância."
+        prompt_es: "Mensaje de Leo en el chat del curso. Hay un error de concordancia."
+        tokens: ["A", "gente", "precisamos", "chegar", "mais", "cedo", "hoje."]
+        wrong: 2
+        corrections: ["precisa"]
+        rule: "La locución *a gente* concuerda siempre en tercera persona del singular."
+        dims: {reg: informal, feature: pronominal}
+        reviewed: true
+
+      - id: b2t4-2-ord-informo
+        type: order
+        tag: b2.registro
+        reserve: true
+        prompt: "Monte a notificação formal avisando que o valor foi recebido."
+        prompt_es: "Armá la notificación formal avisando que el monto fue recibido."
+        chunks: ["chegou", "o pagamento", "que", "informo"]
+        answers: [["informo", "que", "o pagamento", "chegou"]]
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      - id: b2t4-2-se-legal-oficio
+        type: spot-error
+        tag: b2.registro
+        reserve: true
+        prompt: "Trecho de um ofício da Lea. Uma palavra é informal demais para o contexto."
+        prompt_es: "Fragmento de una nota oficial de Lea. Una palabra es demasiado informal para el contexto."
+        tokens: ["O", "espaço", "oferecido", "parece", "muito", "legal", "para", "o", "seminário."]
+        wrong: 5
+        corrections: ["adequado"]
+        rule: "En un documento institucional, reemplazá el adjetivo coloquial por uno de registro culto."
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      - id: b2t4-2-ord-consideramos
+        type: order
+        tag: b2.registro
+        reserve: true
+        prompt: "Monte a avaliação formal da equipe sobre a oferta."
+        prompt_es: "Armá la evaluación formal del equipo sobre la oferta."
+        chunks: ["adequada", "a proposta", "consideramos", "nós"]
+        answers: [["nós", "consideramos", "a proposta", "adequada"]]
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Mesma situação, dois tons", context: "Terça · 15:00 · o Leo resolve um imprevisto de agenda falando com amigos e com uma clínica", context_es: "Martes · 15:00 · Leo resuelve un imprevisto de agenda hablando con amigos y con una clínica"}
+    exercises:
+      - id: b2t4-3-read-duas-mensagens
+        type: reading
+        title: "Um imprevisto em dois registros"
+        text: |
+          Mensagem no chat para a Ana:
+          Oi, Ana! A gente vai precisar mudar a hora da consulta de amanhã, porque tem uma reunião de trabalho bem naquele horário. Cadê o número da clínica? Eu acho que o horário da tarde fica mais legal. Valeu pela ajuda!
+
+          E-mail para a clínica:
+          Prezada equipe de atendimento,
+          Informo que precisaremos alterar o horário da consulta marcada para amanhã, pois há um compromisso profissional no mesmo período. Solicito a verificação de disponibilidade para o turno da tarde, que consideramos mais adequado. Enviaremos a confirmação assim que recebermos o retorno.
+          Agradeço desde já pela atenção.
+          Atenciosamente,
+          Leo Mendes
+        questions:
+          - tag: b2.registro
+            prompt: "Como o Leo substituiu «a gente vai precisar» ao escrever o e-mail formal?"
+            options:
+              - {text: "Usou o futuro sintético na primeira pessoa do plural (*precisaremos*).", correct: true}
+              - {text: "Manteve *a gente* e trocou apenas o verbo *ir*.", rule: "En el correo desapareció *a gente* y también la perífrasis con *ir*.", content: true}
+              - {text: "Usou o verbo *haver* no futuro.", rule: "*Há* reemplazó al *tem* existencial, no a la frase sobre cambiar la hora.", content: true}
+            dims: {reg: formal, feature: verbal}
+          - tag: b2.registro
+            prompt: "Qual palavra do e-mail corresponde ao «tem» existencial do chat?"
+            options:
+              - {text: "A forma «há» em «há um compromisso profissional».", correct: true}
+              - {text: "«solicito» em «solicito a verificação».", rule: "*Solicito* corresponde a un pedido, no al verbo existencial.", content: true}
+              - {text: "«informo» em «informo que precisaremos».", rule: "*Informo* introduce la notificación principal del correo.", content: true}
+            dims: {reg: formal, feature: existencial}
+          - tag: b2.registro
+            prompt: "No e-mail, como o Leo reformulou «acho que o horário da tarde fica mais legal»?"
+            options:
+              - {text: "A expressão «consideramos mais adequado».", correct: true}
+              - {text: "«valeu pela ajuda».", rule: "*Valeu* aparece únicamente en el chat con Ana.", content: true}
+              - {text: "«agradeço desde já».", rule: "Esa frase corresponde al cierre cortés del correo.", content: true}
+            dims: {reg: formal, feature: lexical}
+          - tag: b2.registro
+            prompt: "Por que o e-mail evita «oi» e «valeu»?"
+            options:
+              - {text: "Porque um pedido institucional exige saudação e fechamento formais coerentes do início ao fim.", correct: true}
+              - {text: "Porque essas palavras não existem nos dicionários de português.", rule: "Ambas son palabras válidas del portugués brasileño, pero de registro informal.", content: true}
+              - {text: "Porque o Leo não gosta da clínica.", rule: "La elección responde al registro comunicativo, no a un conflicto personal.", content: true}
+            dims: {reg: formal, feature: saudacao}
+        reviewed: true
+
+      - id: b2t4-3-tr-ha-duvidas
+        type: translate
+        tag: b2.registro
+        from: es
+        source: "Hay dos dudas sobre el contrato. (registro formal)"
+        answers: ["Há duas dúvidas sobre o contrato."]
+        dims: {reg: formal, feature: existencial}
+        errors:
+          - {answer: "Tem duas dúvidas sobre o contrato.", rule: "En registro formal, el verbo existencial debe expresarse con *haver*, no con *ter*."}
+          - {answer: "Hão duas dúvidas sobre o contrato.", rule: "*Haver* existencial es siempre invariable en singular."}
+        reviewed: true
+
+      - id: b2t4-3-se-tem-oficio
+        type: spot-error
+        tag: b2.registro
+        prompt: "Nota oficial enviada pela secretaria. Troque o verbo informal pelo equivalente culto."
+        prompt_es: "Nota oficial enviada por la secretaría. Cambiá el verbo informal por el equivalente culto."
+        tokens: ["Tem", "muitas", "inscrições", "pendentes", "nesta", "semana."]
+        wrong: 0
+        corrections: ["Há"]
+        rule: "En comunicaciones oficiales, reemplazá *ter* existencial por la forma invariable de *haver*."
+        dims: {reg: formal, feature: existencial}
+        reviewed: true
+
+      - id: b2t4-3-tr-solicito
+        type: translate
+        tag: b2.registro
+        from: es
+        source: "Solicito el comprobante de pago."
+        answers: ["Solicito o comprovante de pagamento."]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "Peço o comprovante de pagamento.", rule: "En un pedido formal mantené el verbo más elevado del enunciado."}
+        reviewed: true
+
+      - id: b2t4-3-se-legal-parecer
+        type: spot-error
+        tag: b2.registro
+        prompt: "Parecer formal escrito pelo Rafa. Há uma palavra coloquial demais."
+        prompt_es: "Dictamen formal escrito por Rafa. Hay una palabra demasiado coloquial."
+        tokens: ["O", "orçamento", "apresentado", "é", "muito", "legal", "para", "o", "projeto."]
+        wrong: 5
+        corrections: ["adequado"]
+        rule: "Evitá adjetivos de charla informal en informes técnicos."
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      - id: b2t4-3-tr-enviaremos
+        type: translate
+        tag: b2.registro
+        from: es
+        source: "Enviaremos los documentos mañana. (futuro sintético)"
+        answers: ["Enviaremos os documentos amanhã.", "Nós enviaremos os documentos amanhã."]
+        dims: {reg: formal, feature: verbal}
+        errors:
+          - {answer: "Vamos enviar os documentos amanhã.", rule: "La consigna pide el futuro sintético en una sola palabra."}
+        reviewed: true
+
+      - id: b2t4-3-se-oi-reitoria
+        type: spot-error
+        tag: b2.registro
+        prompt: "Início de e-mail para o coordenador do curso. Ajuste a saudação."
+        prompt_es: "Inicio de correo para el coordinador del curso. Ajustá el saludo."
+        tokens: ["Oi", "coordenador,", "encaminho", "em", "anexo", "o", "meu", "relatório."]
+        wrong: 0
+        corrections: ["Prezado"]
+        rule: "Para abrir un correo institucional, reemplazá el saludo de chat por una fórmula cortés."
+        dims: {reg: formal, feature: saudacao}
+        reviewed: true
+
+      - id: b2t4-3-tr-cade
+        type: translate
+        tag: b2.registro
+        from: es
+        source: "¿Dónde está la llave de la sala? (chat informal com amigos)"
+        answers: ["Cadê a chave da sala?", "Onde está a chave da sala?"]
+        dims: {reg: informal, feature: lexical}
+        errors:
+          - {answer: "Cadê está a chave da sala?", rule: "Esa expresión coloquial ya incluye el verbo de ubicación; nunca se ponen juntos."}
+        reviewed: true
+
+      - id: b2t4-3-se-acho-comite
+        type: spot-error
+        tag: b2.registro
+        prompt: "Resposta formal da Ana a um comitê. Troque o verbo coloquial."
+        prompt_es: "Respuesta formal de Ana a un comité. Cambiá el verbo coloquial."
+        tokens: ["Eu", "acho", "esta", "alternativa", "muito", "segura", "para", "todos."]
+        wrong: 1
+        corrections: ["considero"]
+        rule: "En textos formales, sustituí *achar* por un verbo de opinión más preciso."
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      # Reserva
+      - id: b2t4-3-tr-informo
+        type: translate
+        tag: b2.registro
+        reserve: true
+        from: es
+        source: "Informo que la reunión cambió de horario."
+        answers: ["Informo que a reunião mudou de horário."]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "Falo que a reunião mudou de horário.", rule: "En correos formales se usa el verbo técnico de notificación, no *falar*."}
+        reviewed: true
+
+      - id: b2t4-3-se-falo-formal
+        type: spot-error
+        tag: b2.registro
+        reserve: true
+        prompt: "E-mail do Tom para um cliente. Ajuste o verbo de comunicação."
+        prompt_es: "Correo de Tom a un cliente. Ajustá el verbo de comunicación."
+        tokens: ["Prezado", "cliente,", "falo", "que", "o", "pedido", "já", "saiu."]
+        wrong: 2
+        corrections: ["informo"]
+        rule: "Con encabezado institucional, usá un verbo de comunicación formal en lugar de *falar*."
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      - id: b2t4-3-tr-agradeco
+        type: translate
+        tag: b2.registro
+        reserve: true
+        from: es
+        source: "Agradezco la rápida respuesta."
+        answers: ["Agradeço a rápida resposta.", "Agradeço pela rápida resposta."]
+        dims: {reg: formal, feature: saudacao}
+        errors:
+          - {answer: "Valeu pela rápida resposta.", rule: "En un cierre formal corresponde el verbo en primera persona, no una interjección coloquial."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Entre o chat e o e-mail", context: "Quarta · 14:00 · o pessoal alterna entre conversas rápidas e correios oficiais no Rio", context_es: "Miércoles · 14:00 · el grupo alterna entre charlas rápidas y correos oficiales en Río"}
+    field: midia
+    exercises:
+      - id: b2t4-4-sit-secretaria
+        type: situation
+        scene: {title: "Pedido à secretaria", context: "14:05 · a Lea escreve para a coordenadora do curso", context_es: "14:05 · Lea le escribe a la coordinadora del curso"}
+        bubbles:
+          - {who: them, text: "Assunto: Declaração de matrícula — Curso de Extensão"}
+          - {who: me, text: "___ (saudação formal feminina) coordenadora, ___ (verbo formal para *pedir*, eu) a emissão da minha declaração de matrícula ainda nesta semana."}
+        gaps:
+          - tag: b2.registro
+            answers: ["Prezada"]
+            dims: {reg: formal, feature: saudacao}
+            errors:
+              - {answer: "Oi", rule: "Un correo institucional requiere una fórmula de tratamiento formal femenina."}
+              - {answer: "Prezado", rule: "*coordenadora* es femenino singular."}
+          - tag: b2.registro
+            answers: ["solicito"]
+            dims: {reg: formal, feature: lexical}
+            errors:
+              - {answer: "peço", rule: "Usá el verbo formal correspondiente en primera persona."}
+        reviewed: true
+
+      - id: b2t4-4-tf-a-gente-ir
+        type: transform
+        tag: b2.registro
+        source: "A gente vai enviar o formulário hoje."
+        instruction: "Reescreva em registro formal usando o pronome da 1.ª pessoa do plural e o futuro sintético."
+        answers: ["Nós enviaremos o formulário hoje.", "Enviaremos o formulário hoje."]
+        dims: {reg: formal, feature: verbal}
+        reviewed: true
+
+      - id: b2t4-4-sit-banco
+        type: situation
+        scene: {title: "Retorno ao gerente", context: "14:15 · o Martín responde ao gerente do banco", context_es: "14:15 · Martín le responde al gerente del banco"}
+        bubbles:
+          - {who: them, text: "Prezado Martín, aguardamos o comprovante de residência atualizado."}
+          - {who: me, text: "Prezado gerente, ___ (verbo formal para *falar*, eu) que já recebi a conta e ___ (futuro sintético de *enviar*, eu) o arquivo ainda hoje."}
+        gaps:
+          - tag: b2.registro
+            answers: ["informo"]
+            dims: {reg: formal, feature: lexical}
+            errors:
+              - {answer: "falo", rule: "En un correo bancario evitá *falar* y usá el verbo formal de notificación."}
+          - tag: b2.registro
+            answers: ["enviarei"]
+            dims: {reg: formal, feature: verbal}
+            errors:
+              - {answer: "vou enviar", rule: "Usá el futuro sintético en primera persona del singular."}
+        reviewed: true
+
+      - id: b2t4-4-gap-chegara
+        type: gap
+        tag: b2.registro
+        context: "Passe *vai chegar* para o futuro sintético."
+        context_es: "Pasá *vai chegar* al futuro sintético."
+        text: "O resultado oficial ___ por e-mail até sexta-feira."
+        answers: ["chegará"]
+        dims: {reg: formal, feature: verbal}
+        errors:
+          - {answer: "vai chegar", rule: "La consigna pide el futuro sintético en una sola palabra."}
+          - {answer: "chegara", rule: "El futuro sintético en 3.ª persona singular lleva tilde en la última sílaba."}
+        reviewed: true
+
+      - id: b2t4-4-sit-condominio
+        type: situation
+        scene: {title: "Aviso do prédio", context: "14:25 · a Ana redige uma resposta para a administração do prédio", context_es: "14:25 · Ana redacta una respuesta para la administración del edificio"}
+        bubbles:
+          - {who: them, text: "Os moradores têm alguma observação sobre a nova regra da garagem?"}
+          - {who: me, text: "___ (verbo formal para *tem* existencial) duas questões pendentes, mas a proposta geral parece muito ___ (adjetivo formal para *legal*, feminino)."}
+        gaps:
+          - tag: b2.registro
+            answers: ["Há"]
+            dims: {reg: formal, feature: existencial}
+            errors:
+              - {answer: "Tem", rule: "En escritos formales sustituí *ter* existencial por *haver*."}
+              - {answer: "Hão", rule: "*Haver* existencial es siempre invariable en singular."}
+          - tag: b2.registro
+            answers: ["adequada"]
+            dims: {reg: formal, feature: lexical}
+            errors:
+              - {answer: "legal", rule: "Usá el adjetivo formal femenino en lugar de *legal*."}
+              - {answer: "adequado", rule: "*proposta* es femenino singular."}
+        reviewed: true
+
+      - id: b2t4-4-tf-cade-onde
+        type: transform
+        tag: b2.registro
+        source: "Cadê o relatório da reunião?"
+        instruction: "Reescreva a pergunta em registro escrito formal."
+        answers: ["Onde está o relatório da reunião?"]
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+      - id: b2t4-4-gap-consideramos
+        type: gap
+        tag: b2.registro
+        context: "Substitua *achamos* pelo verbo formal equivalente (*nós*)."
+        context_es: "Reemplazá *achamos* por el verbo formal equivalente (*nós*)."
+        text: "Nós ___ a mudança necessária para melhorar o serviço."
+        answers: ["consideramos"]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "achamos", rule: "En un informe formal se prefiere el verbo de valoración más elevado."}
+        reviewed: true
+
+      - id: b2t4-4-sit-amigos
+        type: situation
+        scene: {title: "De volta ao grupo", context: "14:35 · o Leo volta ao chat relaxado com o Rafa", context_es: "14:35 · Leo vuelve al chat relajado con Rafa"}
+        bubbles:
+          - {who: them, text: "Oi, Leo! Deixei o livro lá na recepção da pousada."}
+          - {who: me, text: "___ (forma informal para *onde está*) o bilhete com o endereço? E ___ (agradecimento informal) por deixar o livro lá!"}
+        gaps:
+          - tag: b2.registro
+            answers: ["Cadê"]
+            dims: {reg: informal, feature: lexical}
+            errors:
+              - {answer: "Onde está", rule: "En este diálogo entre amigos se pide la forma coloquial brasileña."}
+          - tag: b2.registro
+            answers: ["valeu"]
+            dims: {reg: informal, feature: saudacao}
+            errors:
+              - {answer: "agradeço", rule: "Acá estás en un chat informal con un amigo; usá el agradecimiento coloquial."}
+        reviewed: true
+
+      - id: b2t4-4-gap-onde-estao
+        type: gap
+        tag: b2.registro
+        context: "Substitua *cadê* pela forma escrita formal (plural)."
+        context_es: "Reemplazá *cadê* por la forma escrita formal (plural)."
+        text: "Gostaria de saber ___ os anexos mencionados na ata."
+        answers: ["onde estão"]
+        dims: {reg: formal, feature: lexical}
+        errors:
+          - {answer: "cadê", rule: "*cadê* es coloquial y no encaja en una consulta formal."}
+          - {answer: "onde está", rule: "*os anexos* es plural; el verbo debe concordar."}
+        reviewed: true
+
+      - id: b2t4-4-dict-email
+        type: dictation
+        tag: b2.registro
+        text: "Prezada Ana, informo que enviaremos os documentos ainda hoje."
+        dims: {reg: formal, feature: verbal}
+        reviewed: true
+
+      # Reserva
+      - id: b2t4-4-tf-tem-ha
+        type: transform
+        tag: b2.registro
+        reserve: true
+        source: "Tem três vagas abertas para o curso."
+        instruction: "Reescreva em registro escrito formal."
+        answers: ["Há três vagas abertas para o curso."]
+        dims: {reg: formal, feature: existencial}
+        reviewed: true
+
+      - id: b2t4-4-gap-responderao
+        type: gap
+        tag: b2.registro
+        reserve: true
+        context: "Passe *vão responder* para o futuro sintético (*eles*)."
+        context_es: "Pasá *vão responder* al futuro sintético (*eles*)."
+        text: "Os coordenadores ___ ao pedido até segunda-feira."
+        answers: ["responderão"]
+        dims: {reg: formal, feature: verbal}
+        errors:
+          - {answer: "vão responder", rule: "Usá el futuro sintético en tercera persona del plural."}
+          - {answer: "responderam", rule: "*-aram* es pasado; el futuro sintético lleva tilde nasal (*-arão*)."}
+        reviewed: true
+
+      - id: b2t4-4-dict-reuniao
+        type: dictation
+        tag: b2.registro
+        reserve: true
+        text: "Nós consideramos a proposta adequada e agradecemos a rápida resposta."
+        dims: {reg: formal, feature: lexical}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Do chat ao e-mail oficial", context: "Quinta · 16:00 · você redige mensagens completas ajustando o tom a cada destinatário", context_es: "Jueves · 16:00 · redactás mensajes completos ajustando el tono a cada destinatario"}
+    exercises:
+      - id: b2t4-5-wg-email-formal
+        type: writing-guided
+        topic: b2.t4
+        prompt: "Escreva um e-mail formal à secretaria de um curso no Rio pedindo uma declaração de matrícula e confirmando a data de entrega de um documento."
+        prompt_es: "Escribí un correo formal a la secretaría de un curso en Río pidiendo un certificado de matrícula y confirmando la fecha de entrega de un documento."
+        constraints:
+          - "Abrí con *Prezado(a)* y cerrá con *Agradeço* y *Atenciosamente*."
+          - "Usá al menos dos verbos formales (*solicito*, *informo*, *considero*) y un futuro sintético (*enviarei* / *entregarei*)."
+          - "Incluí *há* en sentido existencial y evitá *a gente*, *cadê*, *valeu* o *pra/tô*."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Revisá la coherencia de registro de principio a fin: un saludo formal pierde efecto si cerrás de manera coloquial."
+          - "Acordate de que *há* existencial es siempre invariable (*há dois documentos*)."
+        checklist:
+          - "Mantuvo saludo y cierre formales coherentes."
+          - "Usó verbos formales y futuro sintético sin mezclar marcas orales."
+          - "Incluyó *há* en sentido existencial en singular."
+        model: "Prezada coordenação do curso, bom dia. Informo que concluí a inscrição no módulo de inverno e requeiro a emissão da minha declaração de matrícula. Há dois comprovantes pendentes no sistema, mas enviarei ambos os arquivos digitalizados ainda hoje. Considero o novo calendário muito adequado à minha rotina de trabalho. Caso haja qualquer dúvida, permanecerei à disposição por este e-mail. Agradeço desde já pela atenção. Atenciosamente, Leo Mendes."
+        reviewed: true
+
+      - id: b2t4-5-wg-duas-versoes
+        type: writing-guided
+        topic: b2.t4
+        prompt: "Uma aula no centro cultural do Rio mudou de sala e de horário. Escreva duas mensagens curtas sobre o mesmo fato: primeiro um recado informal para o Tom e, em seguida, um e-mail formal para a coordenação."
+        prompt_es: "Una clase en el centro cultural de Río cambió de aula y de horario. Escribí dos mensajes cortos sobre el mismo hecho: primero un mensaje informal para Tom y después un correo formal para la coordinación."
+        constraints:
+          - "En el mensaje informal usá al menos dos marcas habladas válidas (*oi*, *a gente*, *cadê*, *tem*, *legal*, *valeu*)."
+          - "En el correo formal transformá esas marcas a *Prezado(a)*, *nós*, *onde está*, *há*, *adequado*, *agradeço* y futuro sintético."
+          - "3 a 4 oraciones por cada versión."
+        tips:
+          - "No mezcles las dos versiones: el contraste entre el chat con Tom y el correo a la coordinación tiene que notarse en pronombres, verbos y léxico."
+        checklist:
+          - "La versión informal suena natural para un chat entre amigos."
+          - "La versión formal mantiene tono institucional de principio a fin."
+          - "Ambas versiones comunican exactamente la misma información."
+        model: "Mensagem para o Tom. Oi, Tom! A gente vai ter aula na sala nova amanhã às dezenove horas, porque tem um evento no auditório. Cadê o material impresso que o Rafa deixou? Acho que esse horário ficou bem legal. Valeu! E-mail para a coordenação. Prezada coordenação, informo que nós participaremos da aula na nova sala amanhã às dezenove horas, já que há um evento no auditório. Gostaria de saber onde está o material impresso do curso. Consideramos o novo horário muito adequado. Agradeço pela confirmação. Atenciosamente, Ana Costa."
+        reviewed: true
+
+      - id: b2t4-5-wf-reclamacao
+        type: writing-free
+        topic: b2.t4
+        prompt: "Você percebeu um erro no valor cobrado na matrícula de uma oficina cultural no Rio. Redija um e-mail formal completo relatando o problema, solicitando a correção e informando seus próximos passos."
+        prompt_es: "Notaste un error en el monto cobrado en la matrícula de un taller cultural en Río. Redactá un correo formal completo relatando el problema, solicitando la corrección e informando tus próximos pasos."
+        tips:
+          - "Usá verbos de registro culto (*informo*, *solicito*, *considero*, *agradeço*) y futuro sintético (*enviarei*, *aguardarei*)."
+          - "Evitá *a gente*, *tem* existencial, *cadê*, *legal* y abreviaturas orales."
+        checklist:
+          - "El correo tiene saludo, exposición clara del problema, pedido concreto y cierre formal."
+          - "No aparece ninguna mezcla de registro informal."
+          - "El vocabulario y los tiempos verbales corresponden al portugués escrito culto."
+        model: "Prezada equipe administrativa, bom dia. Informo que identifiquei uma divergência no valor cobrado na minha matrícula para a oficina de fotografia. No comprovante emitido ontem, há uma taxa adicional que não constava no regulamento divulgado pelo centro cultural. Solicito a revisão do lançamento e o envio do boleto corrigido para que eu efetue o pagamento dentro do prazo. Enviarei em anexo a cópia do recibo original para facilitar a conferência. Considero importante regularizar a situação antes do início das aulas. Agradeço desde já pela compreensão e aguardo retorno. Atenciosamente, Rafa Oliveira."
+        reviewed: true

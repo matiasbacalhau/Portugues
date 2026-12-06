@@ -1,0 +1,6 @@
+id: a2.u01
+level: A2
+title: "Memórias e histórias"
+topics:
+  - {id: a2.t1, file: t1-perfeito-irregular.yaml}
+  - {id: a2.t2, file: t2-imperfeito.yaml}

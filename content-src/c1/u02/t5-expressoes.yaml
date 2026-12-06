@@ -1,0 +1,773 @@
+# C1 · Unidade 2 · Tema 5: Expressões idiomáticas.
+# Escena: encerramento da temporada de trabalho e convivência na Pousada Maré, no Rio de Janeiro (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.familia: dar | fazer | corpo | tempo; dims.registro: coloquial | neutro.
+# Trampas para hispanohablantes:
+# - *fazer sentido* (nunca *ter sentido*, calco del español "tener sentido").
+# - *ficar à vontade* lleva crase (*à*) y *levar a sério* va con *a* (no *em sério*).
+# - *em cima da hora* (no *em cima do tempo*) y *dar certo / dar errado* (adverbial invariable, no *deu errada*).
+# - *dar conta de* y *abrir mão de* rigen siempre la preposición *de*.
+# - *pôr a mão na massa* lleva circunflejo en el infinitivo (*pôr*) para distinguirlo de la preposición *por*.
+topic: c1.t5
+tags: [c1.expressoes]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El verbo *dar* arma varias de las expresiones más frecuentes del Brasil cotidiano: *dar um jeito* ('encontrar una solución'), *dar certo / dar errado* ('salir bien / mal'), *dar conta de* ('poder con / abarcar') y *dar bola* ('prestar atención / hacer caso')."
+    - "Cuidado con los calcos del español: en portugués algo **faz sentido** (nunca ~~tem sentido~~), alguien o algo **faz falta** ('hace falta / se extraña'), una experiencia **vale a pena** y uno **leva a sério** un compromiso."
+    - "Muchas expresiones usan metáforas corporales o cotidianas con preposición fija: *abrir mão de* ('renunciar a'), *pôr a mão na massa* ('ponerse manos a la obra'), *pisar na bola* ('meter la pata / fallar'), *quebrar um galho* ('sacar de un apuro') y *tirar de letra* ('hacerlo sin esfuerzo')."
+    - "Para situarse en el tiempo, el trato o la información se usan *em cima da hora* ('sobre la hora / a último momento'), *ficar à vontade* ('sentirse cómodo', con crase) y *estar por dentro / por fora* ('estar al tanto / desactualizado')."
+  table:
+    head: ["Expressão", "Sentido em espanhol", "Regência / detalhe", "Exemplo"]
+    rows:
+      - ["dar um jeito", "encontrar una solución", "verbo *dar* conjugado", "A gente vai dar um jeito antes do jantar."]
+      - ["dar conta de", "poder con / dar abasto", "sempre com *de*", "O Leo não deu conta de responder a tudo."]
+      - ["fazer sentido", "tener sentido", "nunca *ter sentido*", "Essa proposta faz muito sentido."]
+      - ["abrir mão de", "renunciar a", "sempre com *de*", "Ela não abre mão do descanso."]
+      - ["ficar à vontade", "ponerse cómodo", "com crase (*à*)", "Entrem e fiquem à vontade na sala."]
+      - ["tirar de letra", "hacerlo con facilidad", "sempre com *de*", "A Ana tirou a apresentação de letra."]
+      - ["em cima da hora", "a último momento", "locução fixa", "Ele reservou o táxi em cima da hora."]
+      - ["estar por dentro", "estar al tanto", "oposto: *por fora*", "O Rafa está por dentro das novidades."]
+  more:
+    - "En *dar certo* y *dar errado*, *certo* y *errado* funcionan como adverbios invariables: se dice *A tentativa deu errado* (y no ~~deu errada~~)."
+    - "En *dar bola*, la expresión suele aparecer negada (*Não dê bola para isso*, 'No le hagas caso') o en contextos afectivos (*Ela nem deu bola para ele*)."
+    - "El verbo *pôr* en *pôr a mão na massa* lleva acento circunflejo en el infinitivo (*pôr*) y se conjuga de forma irregular (*ponho, põe, pomos, põem; pus, pôs, pusemos, puseram*)."
+    - "En registros formales conviene reservar *quebrar um galho*, *pisar na bola* y *tirar de letra* para el habla coloquial o de confianza; en cambio, *fazer sentido*, *valer a pena*, *abrir mão de*, *levar a sério* y *dar conta de* funcionan tanto en lo informal como en lo profesional."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Despedida na varanda", context: "Quinta · 18:00 · o grupo conversa no terraço da Pousada Maré sobre os últimos dias no Rio", context_es: "Jueves · 18:00 · el grupo charla en la terraza de la Pousada Maré sobre los últimos días en Río"}
+    exercises:
+      - id: c1t5-1-det-dar
+        type: detective
+        tag: c1.expressoes
+        sentences:
+          - {pt: "Calma, nós vamos dar um jeito antes da reunião.", highlight: "dar um jeito"}
+          - {pt: "O plano da Ana deu certo logo na primeira tentativa.", highlight: "deu certo"}
+          - {pt: "A reserva no restaurante deu errado por causa da chuva.", highlight: "deu errado"}
+          - {pt: "O Tom deu conta de entregar o relatório no prazo.", highlight: "deu conta de"}
+          - {pt: "Não dê bola para aquele comentário apressado.", highlight: "dê bola"}
+        rules:
+          - {text: "El verbo *dar* se conjuga normalmente y el resto de la locución se mantiene fijo (*certo/errado* invariables; *de* tras *conta*).", correct: true}
+          - {text: "En *dar errado*, el adjetivo cambia a femenino cuando el sujeto es femenino."}
+          - {text: "El verbo *dar* queda siempre en infinitivo y solo cambia el sustantivo que lo acompaña."}
+        apply:
+          - {text: "Se o transporte atrasar, a gente dá um ___ rápido. (encontrar solução)", answers: ["jeito"], dims: {familia: dar, registro: coloquial}}
+          - {text: "A Lea deu ___ de organizar toda a mudança sozinha. (conseguiu abarcar)", answers: ["conta"], dims: {familia: dar, registro: neutro}}
+          - {text: "O Rafa nem deu ___ para o boato no escritório. (não prestou atenção)", answers: ["bola"], dims: {familia: dar, registro: coloquial}}
+        curiosities: ["*Dar um jeito* (y el famoso *jeitinho*) es una de las expresiones más emblemáticas de la cultura brasileña."]
+        reviewed: true
+
+      - id: c1t5-1-det-calcos
+        type: detective
+        tag: c1.expressoes
+        sentences:
+          - {pt: "A explicação do Martín faz muito sentido para a equipe.", highlight: "faz muito sentido"}
+          - {pt: "Essas conversas na pousada vão fazer falta no mês que vem.", highlight: "fazer falta"}
+          - {pt: "O esforço das últimas semanas valeu a pena.", highlight: "valeu a pena"}
+          - {pt: "Podem entrar e ficar à vontade na sala.", highlight: "ficar à vontade"}
+          - {pt: "A Ana leva a sério cada detalhe do projeto.", highlight: "leva a sério"}
+        rules:
+          - {text: "En portugués se usa *fazer* (no *ter*) con *sentido*, crase en *à vontade* y la preposición *a* antes de *sério*.", correct: true}
+          - {text: "Igual que en español, se dice *ter sentido* y *levar em sério*."}
+          - {text: "En *ficar à vontade* nunca se usa acento grave porque *vontade* es masculino."}
+        apply:
+          - {text: "O argumento dela ___ sentido para todos nós. (fazer, presente)", answers: ["faz"], dims: {familia: fazer, registro: neutro}}
+          - {text: "A viagem ao Rio ___ muito a pena. (valer, presente)", answers: ["vale"], dims: {familia: fazer, registro: neutro}}
+          - {text: "Por favor, ___ à vontade enquanto o café fica pronto. (ficar, vocês)", answers: ["fiquem"], dims: {familia: tempo, registro: neutro}}
+        reviewed: true
+
+      - id: c1t5-1-ch-sentido
+        type: choice
+        tag: c1.expressoes
+        prompt: "O Leo concorda com a ideia da Lea. Qual frase está natural e correta em português?"
+        prompt_es: "El Leo coincide con la idea de la Lea. ¿Qué frase es natural y correcta en portugués?"
+        options:
+          - {text: "O que você propôs faz todo sentido.", correct: true}
+          - {text: "O que você propôs tem todo sentido.", rule: "Es un calco del español: en portugués esa expresión se construye con el verbo *fazer*."}
+          - {text: "O que você propôs dá todo sentido.", rule: "Con *sentido* en esta acepción se emplea *fazer*, no *dar*."}
+          - {text: "O que você propôs leva todo sentido.", rule: "*levar* se combina con *a sério*, no con *sentido*."}
+        dims: {familia: fazer, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-1-ch-cima-hora
+        type: choice
+        tag: c1.expressoes
+        prompt: "O Martín comprou a passagem de volta no último minuto. Qual frase usa a expressão certa?"
+        prompt_es: "El Martín compró el pasaje de vuelta a último momento. ¿Qué frase usa la expresión correcta?"
+        options:
+          - {text: "Ele comprou a passagem em cima da hora.", correct: true}
+          - {text: "Ele comprou a passagem em cima do tempo.", rule: "La locución fija en Brasil usa el sustantivo femenino referido al reloj, no *tempo*."}
+          - {text: "Ele comprou a passagem na hora de cima.", rule: "El orden de la locución es fijo y empieza con *em cima*."}
+        dims: {familia: tempo, registro: coloquial}
+        reviewed: true
+
+      # Reserva
+      - id: c1t5-1-det-acao
+        type: detective
+        tag: c1.expressoes
+        reserve: true
+        sentences:
+          - {pt: "A Lea não abre mão do café da manhã tranquilo.", highlight: "abre mão"}
+          - {pt: "Ontem o Leo pisou na bola e esqueceu o arquivo.", highlight: "pisou na bola"}
+          - {pt: "O Tom quebrou um galho e imprimiu os convites.", highlight: "quebrou um galho"}
+          - {pt: "A Ana tirou a entrevista de letra.", highlight: "tirou a entrevista de letra"}
+          - {pt: "Vamos pôr a mão na massa ainda hoje.", highlight: "pôr a mão na massa"}
+        rules:
+          - {text: "Son locuciones metafóricas con sustantivo y preposición fijos: solo se conjuga el verbo principal.", correct: true}
+          - {text: "En estas expresiones se puede cambiar libremente la preposición sin perder el sentido idiomático."}
+          - {text: "Todas estas expresiones exigen el verbo auxiliar *ter* en pasado."}
+        apply:
+          - {text: "Eu não abro ___ de viajar com calma. (renunciar)", answers: ["mão"], dims: {familia: corpo, registro: neutro}}
+          - {text: "O Rafa tirou o exame de ___. (sem esforço)", answers: ["letra"], dims: {familia: corpo, registro: coloquial}}
+        reviewed: true
+
+      - id: c1t5-1-ch-por-dentro
+        type: choice
+        tag: c1.expressoes
+        reserve: true
+        prompt: "A Ana acompanha todas as notícias culturais da cidade. Como ela diz isso em português?"
+        prompt_es: "La Ana sigue todas las noticias culturales de la ciudad. ¿Cómo lo dice en portugués?"
+        options:
+          - {text: "Estou por dentro de toda a programação cultural.", correct: true}
+          - {text: "Estou por fora de toda a programação cultural.", rule: "*estar por fora* expresa exactamente lo contrario: quedar desactualizado."}
+          - {text: "Estou no dentro de toda a programação cultural.", rule: "La locución fija lleva la preposición *por*, nunca *no*."}
+        dims: {familia: tempo, registro: coloquial}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Fechando o projeto", context: "Sexta · 10:00 · os colegas resolvem os últimos detalhes antes de encerrar a temporada na pousada", context_es: "Viernes · 10:00 · los colegas resuelven los últimos detalles antes de cerrar la temporada en la pousada"}
+    exercises:
+      - id: c1t5-2-gap-dar-jeito
+        type: gap
+        tag: c1.expressoes
+        context: "Complete com a expressão que significa encontrar uma solução."
+        context_es: "Completá con la expresión que significa encontrar una solución."
+        text: "O projetor travou, mas nós vamos ___ antes de a reunião começar."
+        answers: ["dar um jeito"]
+        dims: {familia: dar, registro: coloquial}
+        errors:
+          - {answer: "fazer um jeito", rule: "Esta locución se construye con el verbo *dar*, no con *fazer*."}
+          - {answer: "dar jeito", rule: "En el uso habitual en Brasil lleva el artículo indefinido masculino en el medio."}
+        reviewed: true
+
+      - id: c1t5-2-gap-dar-conta
+        type: gap
+        tag: c1.expressoes
+        context: "Complete com a expressão que significa conseguir abarcar uma tarefa."
+        context_es: "Completá con la expresión que significa poder con una tarea."
+        text: "Mesmo com o prazo curto, a Lea conseguiu ___ revisar todo o texto."
+        answers: ["dar conta de"]
+        dims: {familia: dar, registro: neutro}
+        errors:
+          - {answer: "dar conta em", rule: "Esta locución rige siempre la preposición *de*, nunca *em*."}
+          - {answer: "dar conta a", rule: "La preposición fija tras el sustantivo es *de*, no *a*."}
+        reviewed: true
+
+      - id: c1t5-2-gap-valer-pena
+        type: gap
+        tag: c1.expressoes
+        context: "Complete no pretérito perfeito indicando que o esforço compensou."
+        context_es: "Completá en pasado indicando que el esfuerzo compensó."
+        text: "Trabalhar até mais tarde ontem realmente ___."
+        answers: ["valeu a pena"]
+        dims: {familia: fazer, registro: neutro}
+        errors:
+          - {answer: "valeu pena", rule: "La expresión conserva siempre el artículo definido femenino antes del sustantivo."}
+          - {answer: "teve a pena", rule: "El verbo de esta expresión es *valer*, no *ter*."}
+        reviewed: true
+
+      - id: c1t5-2-gap-ficar-vontade
+        type: gap
+        tag: c1.expressoes
+        context: "Complete convidando o colega a se sentir confortável (imperativo para *você*)."
+        context_es: "Completá invitando al colega a sentirse cómodo (imperativo para *você*)."
+        text: "Pode usar a minha mesa, Martín, ___."
+        answers: ["fique à vontade"]
+        dims: {familia: tempo, registro: neutro}
+        errors:
+          - {answer: "fique a vontade", rule: "Esta locución adverbial femenina lleva acento grave (crase) obligatorio."}
+          - {answer: "fica à vontade", rule: "En imperativo con *você* la forma verbal termina en *-e*."}
+        reviewed: true
+
+      - id: c1t5-2-gap-cima-hora
+        type: gap
+        tag: c1.expressoes
+        context: "Complete com a locução que significa no último minuto."
+        context_es: "Completá con la locución que significa a último momento."
+        text: "Não gosto de deixar as malas para fazer ___."
+        answers: ["em cima da hora"]
+        dims: {familia: tempo, registro: coloquial}
+        errors:
+          - {answer: "em cima do tempo", rule: "La expresión brasileña usa el sustantivo femenino referido al reloj, no *tempo*."}
+          - {answer: "sobre a hora", rule: "Es un calco del español: en portugués empieza con *em cima*."}
+        reviewed: true
+
+      - id: c1t5-2-gap-abrir-mao
+        type: gap
+        tag: c1.expressoes
+        context: "Complete com a expressão que significa renunciar a algo."
+        context_es: "Completá con la expresión que significa renunciar a algo."
+        text: "Para manter a qualidade, eles preferiram não ___ uma boa revisão."
+        answers: ["abrir mão de"]
+        dims: {familia: corpo, registro: neutro}
+        errors:
+          - {answer: "abrir a mão de", rule: "La locución fija va sin artículo definido antes del sustantivo."}
+          - {answer: "abrir mão a", rule: "Esta expresión rige siempre la preposición *de*, no *a*."}
+        reviewed: true
+
+      - id: c1t5-2-gap-quebrar-galho
+        type: gap
+        tag: c1.expressoes
+        context: "Complete no pretérito perfeito dizendo que o Tom resolveu um apuro."
+        context_es: "Completá en pasado diciendo que el Tom sacó de un apuro."
+        text: "O Tom ___ enorme quando emprestou o adaptador dele."
+        answers: ["quebrou um galho"]
+        dims: {familia: corpo, registro: coloquial}
+        errors:
+          - {answer: "rompeu um galho", rule: "En portugués esta expresión usa siempre el verbo *quebrar*."}
+          - {answer: "quebrou o galho", rule: "Con el adjetivo *enorme* pospuesto se usa el artículo indefinido masculino."}
+        reviewed: true
+
+      - id: c1t5-2-gap-fazer-falta
+        type: gap
+        tag: c1.expressoes
+        context: "Complete no futuro próximo dizendo que o convívio deixará saudade."
+        context_es: "Completá en futuro próximo diciendo que la convivencia se va a extrañar."
+        text: "Esse café da manhã na varanda ___ quando eu voltar para casa."
+        answers: ["vai fazer falta", "fará falta"]
+        dims: {familia: fazer, registro: neutro}
+        errors:
+          - {answer: "vai dar falta", rule: "La expresión equivalente a 'hacer falta / extrañar' se forma con *fazer*."}
+        reviewed: true
+
+      - id: c1t5-2-se-ter-sentido
+        type: spot-error
+        tag: c1.expressoes
+        prompt: "Comentário do Martín durante a reunião. Há um erro."
+        prompt_es: "Comentario del Martín durante la reunión. Hay un error."
+        tokens: ["Essa", "proposta", "tem", "muito", "sentido", "para", "o", "grupo."]
+        wrong: 2
+        corrections: ["faz"]
+        rule: "Calco del español: con *sentido* se usa el verbo *fazer* en tercera persona del singular."
+        dims: {familia: fazer, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-2-ord-pisar-bola
+        type: order
+        tag: c1.expressoes
+        prompt: "Conte que o Leo falhou com os colegas no dia anterior."
+        prompt_es: "Contás que el Leo metió la pata con los colegas el día anterior."
+        chunks: ["com a equipe", "ontem", "pisou", "o Leo", "na bola"]
+        answers: [["ontem", "o Leo", "pisou", "na bola", "com a equipe"], ["o Leo", "pisou", "na bola", "com a equipe", "ontem"]]
+        dims: {familia: corpo, registro: coloquial}
+        reviewed: true
+
+      - id: c1t5-2-se-a-vontade
+        type: spot-error
+        tag: c1.expressoes
+        prompt: "Mensagem da Ana recebendo os colegas na sala. Há um erro."
+        prompt_es: "Mensaje de la Ana recibiendo a los colegas en la sala. Hay un error."
+        tokens: ["Entrem", "e", "fiquem", "a", "vontade", "na", "varanda."]
+        wrong: 3
+        corrections: ["à"]
+        rule: "La locución adverbial femenina exige acento grave (crase)."
+        dims: {familia: tempo, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-2-ord-tirar-letra
+        type: order
+        tag: c1.expressoes
+        prompt: "Diga que a Ana fez a apresentação com muita facilidade."
+        prompt_es: "Decís que la Ana hizo la presentación sin ningún esfuerzo."
+        chunks: ["a apresentação", "tirou", "a Ana", "de letra"]
+        answers: [["a Ana", "tirou", "a apresentação", "de letra"]]
+        dims: {familia: corpo, registro: coloquial}
+        reviewed: true
+
+      - id: c1t5-2-ch-dar-bola
+        type: choice
+        tag: c1.expressoes
+        prompt: "Um desconhecido criticou o projeto sem ler o relatório. Como o Rafa aconselha o Leo a ignorar o comentário?"
+        prompt_es: "Un desconocido criticó el proyecto sin leer el informe. ¿Cómo aconseja el Rafa al Leo que ignore el comentario?"
+        options:
+          - {text: "Não dê bola para isso, o trabalho está excelente.", correct: true}
+          - {text: "Não pise na bola para isso, o trabalho está excelente.", rule: "*pisar na bola* significa cometer un error o fallarle a alguien, no ignorar un comentario."}
+          - {text: "Não abra mão disso, o trabalho está excelente.", rule: "*abrir mão de* significa renunciar a algo, no restar importancia a una crítica."}
+        dims: {familia: dar, registro: coloquial}
+        reviewed: true
+
+      - id: c1t5-2-ord-mao-massa
+        type: order
+        tag: c1.expressoes
+        prompt: "Avise que o grupo precisa começar a trabalhar agora."
+        prompt_es: "Avisás que el grupo tiene que ponerse manos a la obra hoy."
+        chunks: ["a mão na massa", "precisamos", "hoje", "pôr"]
+        answers: [["hoje", "precisamos", "pôr", "a mão na massa"], ["precisamos", "pôr", "a mão na massa", "hoje"]]
+        dims: {familia: corpo, registro: coloquial}
+        reviewed: true
+
+      # Reserva
+      - id: c1t5-2-se-abrir-mao-a
+        type: spot-error
+        tag: c1.expressoes
+        reserve: true
+        prompt: "Frase da Ana sobre a rotina da Lea. Há um erro."
+        prompt_es: "Frase de la Ana sobre la rutina de la Lea. Hay un error."
+        tokens: ["Ela", "não", "quis", "abrir", "mão", "ao", "descanso."]
+        wrong: 5
+        corrections: ["do"]
+        rule: "*abrir mão* rige siempre la preposición *de*, que se contrae con el artículo masculino."
+        dims: {familia: corpo, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-2-ord-dar-certo
+        type: order
+        tag: c1.expressoes
+        reserve: true
+        prompt: "Conte que a estratégia da Ana funcionou bem."
+        prompt_es: "Contás que la estrategia de la Ana salió bien al final."
+        chunks: ["no final", "o plano", "deu certo", "da Ana"]
+        answers: [["o plano", "da Ana", "deu certo", "no final"], ["no final", "o plano", "da Ana", "deu certo"]]
+        dims: {familia: dar, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-2-se-levar-serio
+        type: spot-error
+        tag: c1.expressoes
+        reserve: true
+        prompt: "Conselho da Ana antes da entrega final. Há um erro."
+        prompt_es: "Consejo de la Ana antes de la entrega final. Hay un error."
+        tokens: ["Você", "precisa", "levar", "esse", "prazo", "em", "sério."]
+        wrong: 5
+        corrections: ["a"]
+        rule: "Calco del español (*en serio*): en portugués esta locución no usa *em*, sino la preposición de dirección."
+        dims: {familia: fazer, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-2-ord-por-dentro
+        type: order
+        tag: c1.expressoes
+        reserve: true
+        prompt: "Diga que o Rafa acompanha tudo o que acontece."
+        prompt_es: "Decís que el Rafa está al tanto de las novedades."
+        chunks: ["das novidades", "está", "o Rafa", "por dentro"]
+        answers: [["o Rafa", "está", "por dentro", "das novidades"]]
+        dims: {familia: tempo, registro: coloquial}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Balanço da temporada", context: "Sexta · 16:00 · a Lea escreve uma mensagem longa no grupo avaliando o mês de trabalho no Rio", context_es: "Viernes · 16:00 · la Lea escribe un mensaje largo en el grupo evaluando el mes de trabajo en Río"}
+    exercises:
+      - id: c1t5-3-read-balanco
+        type: reading
+        title: "Fechando nosso mês no Rio"
+        text: |
+          Pessoal, antes do jantar de despedida, queria dizer que esse mês na Pousada Maré valeu muito a pena.
+          No começo, quando o primeiro cronograma deu errado, achei que não daríamos conta de terminar tudo antes de voltar. Mas todo mundo pôs a mão na massa e conseguimos dar um jeito sem abrir mão da qualidade.
+          Ontem eu pisei na bola e esqueci de atualizar os gráficos em cima da hora, mas o Tom me quebrou um galho gigante revisando as tabelas enquanto eu preparava os slides. Na apresentação de hoje de manhã, a Ana tirou as perguntas difíceis de letra, porque está sempre por dentro dos dados do projeto.
+          Obrigada por levarem tudo a sério sem perder o bom humor. As nossas conversas na varanda vão fazer muita falta!
+          Lea
+        questions:
+          - tag: c1.expressoes
+            prompt: "O que a Lea quer dizer quando afirma que o grupo conseguiu terminar sem abrir mão da qualidade?"
+            options:
+              - {text: "Que o grupo entregou o projeto sem renunciar ao nível de exigência.", correct: true}
+              - {text: "Que o grupo decidiu entregar o trabalho com menos revisão.", rule: "*não abrir mão de* significa justamente manter algo, sem renunciar a ello.", content: true}
+              - {text: "Que o grupo adiou a apresentação para o mês seguinte.", rule: "Eles terminaram antes de voltar.", content: true}
+            dims: {familia: corpo, registro: neutro}
+          - tag: c1.expressoes
+            prompt: "Como o Tom ajudou a Lea ontem?"
+            options:
+              - {text: "Ele a tirou de um apuro revisando as tabelas de última hora.", correct: true}
+              - {text: "Ele apresentou os slides no lugar dela hoje de manhã.", rule: "Quem lidou com as perguntas difíceis hoje de manhã foi a Ana.", content: true}
+              - {text: "Ele ignorou o esquecimento dela porque já era tarde.", rule: "*quebrar um galho* significa ajudar a resolver um problema.", content: true}
+            dims: {familia: corpo, registro: coloquial}
+          - tag: c1.expressoes
+            prompt: "Por que a Ana tirou as perguntas difíceis de letra?"
+            options:
+              - {text: "Porque ela acompanhou os dados de perto e respondeu sem dificuldade.", correct: true}
+              - {text: "Porque ela evitou responder às perguntas mais técnicas.", rule: "*tirar de letra* significa resolver algo com facilidade, não evitar.", content: true}
+              - {text: "Porque ela decorou o discurso em cima da hora.", rule: "O texto explica que ela está sempre atualizada sobre os dados.", content: true}
+            dims: {familia: corpo, registro: coloquial}
+          - tag: c1.expressoes
+            prompt: "Qual é o tom geral da mensagem da Lea ao encerrar o mês?"
+            options:
+              - {text: "De gratidão e saudade, destacando que o esforço compensou.", correct: true}
+              - {text: "De frustração, porque o primeiro cronograma não funcionou.", rule: "Ela diz que superaram o imprevisto e que a experiência compensou muito.", content: true}
+              - {text: "De indiferença em relação à volta para casa.", rule: "Ela encerra dizendo que as conversas vão deixar muita saudade.", content: true}
+            dims: {familia: fazer, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-3-tr-dar-jeito
+        type: translate
+        tag: c1.expressoes
+        from: es
+        source: "No te preocupes, vamos a encontrar una solución antes de la cena."
+        answers: ["Não se preocupe, vamos dar um jeito antes do jantar.", "Não se preocupe, nós vamos dar um jeito antes do jantar.", "Não se preocupe, a gente vai dar um jeito antes do jantar."]
+        dims: {familia: dar, registro: coloquial}
+        errors:
+          - {answer: "Não se preocupe, vamos fazer um jeito antes do jantar.", rule: "En portugués se usa el verbo *dar* en esta expresión, no *fazer*."}
+          - {answer: "Não se preocupe, vamos a dar um jeito antes do jantar.", rule: "En el futuro próximo portugués nunca va *a* entre *ir* y el infinitivo."}
+        reviewed: true
+
+      - id: c1t5-3-se-dar-conta-a
+        type: spot-error
+        tag: c1.expressoes
+        prompt: "Recado do Rafa sobre o ritmo da semana. Há um erro."
+        prompt_es: "Nota del Rafa sobre el ritmo de la semana. Hay un error."
+        tokens: ["O", "Tom", "não", "deu", "conta", "em", "terminar", "o", "relatório."]
+        wrong: 5
+        corrections: ["de"]
+        rule: "La locución *dar conta* no usa *em* antes del infinitivo, sino su preposición fija habitual."
+        dims: {familia: dar, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-3-tr-fazer-sentido
+        type: translate
+        tag: c1.expressoes
+        from: es
+        source: "Tu explicación tiene mucho sentido para el equipo."
+        answers: ["Sua explicação faz muito sentido para a equipe.", "A sua explicação faz muito sentido para a equipe."]
+        dims: {familia: fazer, registro: neutro}
+        errors:
+          - {answer: "Sua explicação tem muito sentido para a equipe.", rule: "Evitá el calco del español: en portugués se usa *fazer* con *sentido*."}
+          - {answer: "A sua explicação tem muito sentido para a equipe.", rule: "Evitá el calco del español: en portugués se usa *fazer* con *sentido*."}
+        reviewed: true
+
+      - id: c1t5-3-se-cima-hora
+        type: spot-error
+        tag: c1.expressoes
+        prompt: "Comentário do Leo sobre a entrega dos arquivos. Há um erro."
+        prompt_es: "Comentario del Leo sobre la entrega de los archivos. Hay un error."
+        tokens: ["O", "Martín", "entregou", "tudo", "em", "baixo", "da", "hora."]
+        wrong: 5
+        corrections: ["cima"]
+        rule: "La locución que significa 'a último momento' usa la palabra opuesta a *baixo*."
+        dims: {familia: tempo, registro: coloquial}
+        reviewed: true
+
+      - id: c1t5-3-tr-valer-pena
+        type: translate
+        tag: c1.expressoes
+        from: es
+        source: "Realmente valió la pena pasar este mes en Río."
+        answers: ["Realmente valeu a pena passar este mês no Rio.", "Realmente valeu a pena passar esse mês no Rio.", "Valeu muito a pena passar este mês no Rio."]
+        dims: {familia: fazer, registro: neutro}
+        errors:
+          - {answer: "Realmente valeu pena passar este mês no Rio.", rule: "La locución lleva siempre el artículo definido femenino antes de *pena*."}
+        reviewed: true
+
+      - id: c1t5-3-se-tirar-letra
+        type: spot-error
+        tag: c1.expressoes
+        prompt: "Elogio da Ana após a entrevista. Há um erro."
+        prompt_es: "Elogio de la Ana tras la entrevista. Hay un error."
+        tokens: ["A", "Lea", "tirou", "a", "entrevista", "por", "letra."]
+        wrong: 5
+        corrections: ["de"]
+        rule: "Esta locución fija no usa *por*: lleva la misma preposición que *dar conta* y *abrir mão*."
+        dims: {familia: corpo, registro: coloquial}
+        reviewed: true
+
+      - id: c1t5-3-tr-fazer-falta
+        type: translate
+        tag: c1.expressoes
+        from: es
+        source: "Nuestras charlas en la terraza van a hacer mucha falta."
+        answers: ["Nossas conversas na varanda vão fazer muita falta.", "As nossas conversas na varanda vão fazer muita falta.", "Nossas conversas no terraço vão fazer muita falta.", "As nossas conversas no terraço vão fazer muita falta."]
+        dims: {familia: fazer, registro: neutro}
+        errors:
+          - {answer: "Nossas conversas na varanda vão a fazer muita falta.", rule: "En portugués no se escribe *a* entre *ir* y el infinitivo."}
+        reviewed: true
+
+      - id: c1t5-3-se-dar-errado
+        type: spot-error
+        tag: c1.expressoes
+        prompt: "Resumo do Tom sobre os testes do sistema. Há um erro."
+        prompt_es: "Resumen del Tom sobre las pruebas del sistema. Hay un error."
+        tokens: ["A", "primeira", "tentativa", "deu", "errada", "ontem", "à", "noite."]
+        wrong: 4
+        corrections: ["errado"]
+        rule: "Con *dar*, el adverbio que indica si algo funcionó o falló es invariable en masculino singular."
+        dims: {familia: dar, registro: neutro}
+        reviewed: true
+
+      # Reserva
+      - id: c1t5-3-tr-abrir-mao
+        type: translate
+        tag: c1.expressoes
+        reserve: true
+        from: es
+        source: "No voy a renunciar a este proyecto por un imprevisto."
+        answers: ["Não vou abrir mão deste projeto por um imprevisto.", "Eu não vou abrir mão deste projeto por um imprevisto.", "Não vou abrir mão desse projeto por um imprevisto.", "Eu não vou abrir mão desse projeto por um imprevisto."]
+        dims: {familia: corpo, registro: neutro}
+        errors:
+          - {answer: "Não vou abrir a mão deste projeto por um imprevisto.", rule: "*abrir mão de* no lleva artículo definido antes de *mão*."}
+        reviewed: true
+
+      - id: c1t5-3-se-mao-massa
+        type: spot-error
+        tag: c1.expressoes
+        reserve: true
+        prompt: "Convite do Rafa para começar o trabalho. Há um erro."
+        prompt_es: "Invitación del Rafa para empezar el trabajo. Hay un error."
+        tokens: ["Chegou", "a", "hora", "de", "pôr", "a", "mão", "no", "massa."]
+        wrong: 7
+        corrections: ["na"]
+        rule: "*massa* es sustantivo femenino: la contracción de *em + a* debe concordar en femenino."
+        dims: {familia: corpo, registro: coloquial}
+        reviewed: true
+
+      - id: c1t5-3-tr-por-fora
+        type: translate
+        tag: c1.expressoes
+        reserve: true
+        from: es
+        source: "Estuve sin internet y quedé desactualizado de las novedades."
+        answers: ["Fiquei sem internet e fiquei por fora das novidades.", "Estive sem internet e fiquei por fora das novidades.", "Estive sem internet e estou por fora das novidades.", "Fiquei sem internet e estou por fora das novidades."]
+        dims: {familia: tempo, registro: coloquial}
+        errors:
+          - {answer: "Fiquei sem internet e fiquei fora das novidades.", rule: "La locución idiomática lleva siempre la preposición *por* antes de *fora*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Jantar de despedida", context: "Sexta · 20:30 · amigos e colegas se reúnem na sala da Pousada Maré para celebrar o encerramento da viagem", context_es: "Viernes · 20:30 · amigos y colegas se reúnen en la sala de la Pousada Maré para celebrar el cierre del viaje"}
+    field: cultura
+    exercises:
+      - id: c1t5-4-sit-imprevisto
+        type: situation
+        scene: {title: "Antes do jantar", context: "20:35 · o fornecedor atrasou e você tranquiliza a Ana", context_es: "20:35 · el proveedor se atrasó y tranquilizás a la Ana"}
+        bubbles:
+          - {who: them, text: "O restaurante avisou que o pedido vai atrasar meia hora. O que a gente faz?"}
+          - {who: me, text: "Fique tranquila: nós vamos ___ (encontrar uma solução) com os petiscos da cozinha, e tudo vai ___ (funcionar bem)."}
+        gaps:
+          - tag: c1.expressoes
+            answers: ["dar um jeito"]
+            dims: {familia: dar, registro: coloquial}
+            errors:
+              - {answer: "fazer um jeito", rule: "Esta locución se forma con el verbo *dar*, no con *fazer*."}
+          - tag: c1.expressoes
+            answers: ["dar certo"]
+            dims: {familia: dar, registro: neutro}
+            errors:
+              - {answer: "sair certo", rule: "En portugués se dice *dar* + adverbio invariable, no *sair*."}
+        reviewed: true
+
+      - id: c1t5-4-tf-sentido
+        type: transform
+        tag: c1.expressoes
+        source: "Essa mudança é lógica para o projeto."
+        instruction: "Reescreva trocando *é lógica* pela expressão idiomática equivalente com *fazer*."
+        answers: ["Essa mudança faz sentido para o projeto."]
+        dims: {familia: fazer, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-4-sit-ajuda
+        type: situation
+        scene: {title: "Na cozinha da pousada", context: "21:00 · o Rafa agradece a ajuda do Tom e comenta o esquecimento do Leo", context_es: "21:00 · el Rafa agradece la ayuda del Tom y comenta el olvido del Leo"}
+        bubbles:
+          - {who: them, text: "Você conseguiu as bebidas a tempo para o brinde?"}
+          - {who: me, text: "Sim! O Leo ___ (cometeu uma falha) e esqueceu o gelo, mas o Tom ___ (ajudou num apuro) indo até o mercado da esquina."}
+        gaps:
+          - tag: c1.expressoes
+            answers: ["pisou na bola"]
+            dims: {familia: corpo, registro: coloquial}
+            errors:
+              - {answer: "pisou a bola", rule: "Esta expresión exige la contracción *na* (*em + a*)."}
+          - tag: c1.expressoes
+            answers: ["quebrou um galho", "me quebrou um galho"]
+            dims: {familia: corpo, registro: coloquial}
+            errors:
+              - {answer: "rompeu um galho", rule: "En portugués el verbo fijo es *quebrar*."}
+        reviewed: true
+
+      - id: c1t5-4-gap-dar-bola
+        type: gap
+        tag: c1.expressoes
+        context: "Complete no imperativo negativo aconselhando o colega a ignorar a crítica."
+        context_es: "Completá en imperativo negativo aconsejando al colega que ignore la crítica."
+        text: "Não ___ para aquele comentário grosseiro; você fez um ótimo trabalho."
+        answers: ["dê bola"]
+        dims: {familia: dar, registro: coloquial}
+        errors:
+          - {answer: "dá bola", rule: "En imperativo negativo el verbo *dar* usa la forma del presente de subjuntivo con acento circunflejo."}
+        reviewed: true
+
+      - id: c1t5-4-sit-apresentacao
+        type: situation
+        scene: {title: "Brinde na varanda", context: "21:40 · a Lea elogia o desempenho do grupo na apresentação final", context_es: "21:40 · la Lea elogia el desempeño del grupo en la presentación final"}
+        bubbles:
+          - {who: them, text: "Você ficou nervoso na hora das perguntas do cliente?"}
+          - {who: me, text: "Só no início, mas a Ana ___ (resolveu sem esforço) e todo o preparo ___ (compensou muito)."}
+        gaps:
+          - tag: c1.expressoes
+            answers: ["tirou de letra"]
+            dims: {familia: corpo, registro: coloquial}
+            errors:
+              - {answer: "tirou por letra", rule: "La preposición fija en esta locución es *de*."}
+          - tag: c1.expressoes
+            answers: ["valeu a pena"]
+            dims: {familia: fazer, registro: neutro}
+            errors:
+              - {answer: "valeu pena", rule: "No omitas el artículo definido femenino antes de *pena*."}
+        reviewed: true
+
+      - id: c1t5-4-tf-cima-hora
+        type: transform
+        tag: c1.expressoes
+        source: "O Martín reservou o táxi no último minuto."
+        instruction: "Reescreva trocando *no último minuto* pela expressão idiomática equivalente."
+        answers: ["O Martín reservou o táxi em cima da hora."]
+        dims: {familia: tempo, registro: coloquial}
+        reviewed: true
+
+      - id: c1t5-4-gap-por-dentro
+        type: gap
+        tag: c1.expressoes
+        context: "Complete com a locução que indica estar atualizado."
+        context_es: "Completá con la locución que indica estar al tanto."
+        text: "A Ana lê as notícias locais todo dia, então está sempre ___ do que acontece no Rio."
+        answers: ["por dentro"]
+        dims: {familia: tempo, registro: coloquial}
+        errors:
+          - {answer: "por fora", rule: "*por fora* expresa lo contrario: no estar enterado."}
+          - {answer: "no dentro", rule: "La locución se forma con la preposición *por*."}
+        reviewed: true
+
+      - id: c1t5-4-sit-despedida
+        type: situation
+        scene: {title: "Despedida na sala", context: "22:30 · você acolhe os convidados e fala da saudade que o grupo vai sentir", context_es: "22:30 · recibís a los invitados y hablás de lo mucho que se van a extrañar"}
+        bubbles:
+          - {who: them, text: "Obrigado por organizarem esse jantar tão acolhedor na pousada!"}
+          - {who: me, text: "Imagina, ___ (sintam-se confortáveis)! A companhia de vocês vai ___ (deixar saudade) quando voltarmos para a rotina."}
+        gaps:
+          - tag: c1.expressoes
+            answers: ["fiquem à vontade"]
+            dims: {familia: tempo, registro: neutro}
+            errors:
+              - {answer: "fiquem a vontade", rule: "Falta el acento grave (crase) en la locución adverbial femenina."}
+          - tag: c1.expressoes
+            answers: ["fazer falta"]
+            dims: {familia: fazer, registro: neutro}
+            errors:
+              - {answer: "dar falta", rule: "En portugués esta expresión se construye con el verbo *fazer*."}
+        reviewed: true
+
+      - id: c1t5-4-gap-levar-serio
+        type: gap
+        tag: c1.expressoes
+        context: "Complete indicando que a equipe trata cada prazo com compromisso."
+        context_es: "Completá indicando que el equipo se toma cada plazo con compromiso."
+        text: "Apesar das brincadeiras, a equipe ___ cada prazo combinado."
+        answers: ["leva a sério", "levou a sério"]
+        dims: {familia: fazer, registro: neutro}
+        errors:
+          - {answer: "leva em sério", rule: "En portugués se usa la preposición *a*, nunca *em*."}
+          - {answer: "toma a sério", rule: "La expresión idiomática brasileña usa el verbo *levar*."}
+        reviewed: true
+
+      - id: c1t5-4-dict-mao-massa
+        type: dictation
+        tag: c1.expressoes
+        text: "Quando o plano deu errado, nós pusemos a mão na massa e demos um jeito."
+        dims: {familia: corpo, registro: coloquial}
+        reviewed: true
+
+      # Reserva
+      - id: c1t5-4-tf-abrir-mao
+        type: transform
+        tag: c1.expressoes
+        reserve: true
+        source: "Nós não renunciamos à qualidade do trabalho."
+        instruction: "Reescreva trocando *renunciamos à* pela expressão idiomática equivalente com *mão*."
+        answers: ["Nós não abrimos mão da qualidade do trabalho."]
+        dims: {familia: corpo, registro: neutro}
+        reviewed: true
+
+      - id: c1t5-4-gap-dar-conta
+        type: gap
+        tag: c1.expressoes
+        reserve: true
+        context: "Complete no pretérito perfeito indicando que o Leo não conseguiu abarcar tudo."
+        context_es: "Completá en pasado indicando que el Leo no dio abasto."
+        text: "Com tanta tarefa acumulada, o Leo não ___ responder a todos os e-mails hoje."
+        answers: ["deu conta de"]
+        dims: {familia: dar, registro: neutro}
+        errors:
+          - {answer: "deu conta em", rule: "La preposición fija que sigue a *conta* es *de*."}
+        reviewed: true
+
+      - id: c1t5-4-dict-despedida
+        type: dictation
+        tag: c1.expressoes
+        reserve: true
+        text: "Vocês tiraram o projeto de letra e essas conversas vão fazer muita falta."
+        dims: {familia: corpo, registro: coloquial}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Mensagem de encerramento", context: "Sábado · 09:00 · antes do check-out na Pousada Maré, você escreve recados de despedida", context_es: "Sábado · 09:00 · antes del check-out en la Pousada Maré, escribís mensajes de despedida"}
+    exercises:
+      - id: c1t5-5-wg-despedida
+        type: writing-guided
+        topic: c1.t5
+        prompt: "Escreva uma mensagem de despedida para o grupo da Pousada Maré fazendo um balanço do mês no Rio e agradecendo aos colegas."
+        prompt_es: "Escribí un mensaje de despedida para el grupo de la Pousada Maré haciendo un balance del mes en Río y agradeciendo a los colegas."
+        constraints:
+          - "Usá al menos cuatro expresiones idiomáticas vistas en el tema (por ejemplo: *valer a pena*, *dar um jeito*, *quebrar um galho*, *tirar de letra*, *fazer falta*, *ficar à vontade*)."
+          - "Combiná un momento de dificultad superada con un agradecimiento y un cierre cálido."
+          - "Entre 5 y 8 oraciones."
+        tips:
+          - "Cuidá las preposiciones fijas (*dar conta de*, *abrir mão de*, *tirar de letra*) y la crase en *ficar à vontade*."
+          - "Integrá cada expresión de forma natural en la anécdota, sin amontonarlas en la misma oración."
+        checklist:
+          - "Incluiste al menos cuatro expresiones idiomáticas bien conjugadas."
+          - "Evitaste calcos del español como *ter sentido* o *levar em sério*."
+          - "El tono suena natural para un grupo de amigos y colegas en Brasil."
+        model: "Pessoal, já estou fechando a mala aqui na Pousada Maré e queria dizer que esse mês no Rio valeu muito a pena. Mesmo quando o cronograma apertou e parecia que nada ia dar certo, todo mundo pôs a mão na massa e demos um jeito juntos. Obrigado especial ao Tom, que me quebrou um galho enorme na revisão final, e à Ana, que tirou a apresentação de letra. Quando vocês passarem pela minha cidade, fiquem à vontade para avisar. Essas conversas na varanda vão fazer muita falta!"
+        reviewed: true
+
+      - id: c1t5-5-wg-imprevisto
+        type: writing-guided
+        topic: c1.t5
+        prompt: "Um colega ficou sem internet nos últimos dias e pediu notícias. Escreva um recado colocando-o a par de um imprevisto de última hora e de como a equipe resolveu a situação."
+        prompt_es: "Un colega estuvo sin internet los últimos días y pidió novedades. Escribí un mensaje poniéndolo al tanto de un imprevisto de último momento y de cómo el equipo resolvió la situación."
+        constraints:
+          - "Usá *estar por dentro* o *estar por fora*, *em cima da hora* y al menos dos expresiones más (*dar errado*, *pisar na bola*, *dar conta de*, *fazer sentido*, *levar a sério*)."
+          - "Explicá claramente qué falló, cómo reaccionó el equipo y cuál fue el resultado."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Recordá que en *dar errado*, *errado* no cambia a femenino."
+          - "Usá *fazer sentido* si comentás una decisión que tomó el equipo."
+        checklist:
+          - "Usaste correctamente *por fora / por dentro* y *em cima da hora*."
+          - "Respetaste la regencia de cada expresión (*dar conta de*, *levar a sério*)."
+          - "El relato es claro y coherente de principio a fin."
+        model: "Oi, Rafa! Sei que você ficou por fora das novidades nesses últimos dias, então vou te atualizar rapidinho. Na quinta-feira, a gráfica avisou em cima da hora que a entrega tinha dado errado e quase não demos conta de reorganizar o material. Confesso que eu também pisei na bola porque não tinha conferido o endereço antes. Ainda bem que a Lea levou a situação a sério, propôs um plano alternativo que fez todo sentido e conseguimos resolver tudo a tempo. Agora você já está por dentro do que rolou!"
+        reviewed: true
+
+      - id: c1t5-5-wf-balanco
+        type: writing-free
+        topic: c1.t5
+        prompt: "Escreva um texto curto contando uma experiência real ou imaginária (uma viagem, um projeto ou uma mudança) em que algo saiu do planejado, mas o resultado compensou. Incorpore expressões idiomáticas brasileiras com naturalidade."
+        prompt_es: "Escribí un texto corto contando una experiencia real o imaginaria (un viaje, un proyecto o una mudanza) en la que algo se salió de lo planeado, pero el resultado compensó. Incorporá expresiones idiomáticas brasileñas con naturalidad."
+        tips:
+          - "Elegí entre 4 y 6 expresiones que encajen con el tono de tu relato (*dar um jeito*, *abrir mão de*, *não dar bola*, *valer a pena*, *pôr a mão na massa*)."
+          - "Revisá las formas irregulares (*pôr / pus / pusemos*, *dar / dei / deu / demos*) antes de terminar."
+        checklist:
+          - "Las expresiones idiomáticas encajan con el registro del texto."
+          - "Todas las preposiciones, crases y concordancias están correctas."
+          - "El texto tiene inicio, desarrollo del imprevisto y cierre."
+        model: "No ano passado, aceitei coordenar um curso rápido em outra cidade e decidi tudo em cima da hora. Na primeira semana, a sala reservada deu errado e alguns participantes reclamaram, mas eu procurei não dar bola para o desânimo inicial. Chamei dois colegas, pusemos a mão na massa e conseguimos dar um jeito em menos de dois dias, sem abrir mão da qualidade das aulas. No fim, a turma tirou o desafio de letra e o projeto fez tanto sentido que repetimos a experiência neste ano. Olhando para trás, cada obstáculo valeu a pena."
+        reviewed: true

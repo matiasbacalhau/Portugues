@@ -1,0 +1,770 @@
+# C1 · Unidade 1 · Tema 1: Colocação pronominal formal e mesóclise.
+# Escena: comunicados oficiales, dictámenes jurídicos/académicos y correspondencia formal en una institución de Río (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.pos: proclise | enclise | mesoclise; dims.tense: pres | pret | fut_pres | fut_pret | imp.
+# Trampas para hispanohablantes:
+# - En español se abre oración con clítico (*Se informa que*, *Se hará*); en portugués formal normativo eso es incorrecto: se exige ênclise (*Informa-se que*) o mesóclise (*Far-se-á*).
+# - El futuro del presente y el futuro del pretérito rechazan la ênclise: sin atractor piden mesóclise (*Realizar-se-ão*, *Dir-se-ia*).
+# - Cualquier palabra atractora (*não, nunca, sempre, já, quem, que, todos, embora, quando, se*) impone próclise y desplaza a la mesóclise (*Não se fará*, *Nunca lhe diria*).
+# - Después de una pausa marcada por coma sin atractor, la norma culta exige ênclise (*Contudo, trata-se de...*).
+topic: c1.t1
+tags: [c1.mesoclise]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En el portugués brasileño formal (edictos, oficios, dictámenes jurídicos y textos académicos), el pronombre átono (*se, lhe, nos, o/a*) adopta tres posiciones normativas: **próclise** (antes del verbo), **ênclise** (detrás con guion) y **mesóclise** (en el medio del futuro, entre dos guiones)."
+    - "**Próclise obligatoria**: si hay una palabra atractora antes del verbo —negación (*não, nunca, jamais*), adverbio sin pausa (*sempre, já*), relativo/indefinido/interrogativo (*que, quem, todos, ninguém*) o conjunción subordinada (*embora, quando, se*)—, el pronombre va **siempre antes** (*Não se aceita*, *Quem lhe enviou*)."
+    - "**Ênclise obligatoria**: no se inicia oración ni se escribe tras coma sin atractor con pronombre átono; el pronombre va detrás del verbo con guion (*Informa-se que*, *Trata-se de*, *Envie-nos*, *Apresentou-lhe*)."
+    - "**Mesóclise**: exclusiva del *futuro do presente* y del *futuro do pretérito* **sin palabra atractora** delante (*Far-se-á*, *Dir-se-ia*, *Entregar-lhe-emos*, *Realizar-se-ão*). Si aparece cualquier atractor, **gana la próclise** (*Não se fará*, *Nunca lhe diria*)."
+  table:
+    head: ["Contexto formal", "Posición", "Regla clave", "Ejemplo"]
+    rows:
+      - ["Inicio de oración o tras pausa", "Ênclise", "Verbo + guion + pronombre", "Informa-se que o prazo encerra hoje."]
+      - ["Con atractor (não, que, sempre...)", "Próclise", "Atractor + pronombre + verbo", "Não se admite recurso fora do prazo."]
+      - ["Futuro (pres./pret.) sin atractor", "Mesóclise", "Raíz + pronombre + desinencia", "Realizar-se-ão novas audiências."]
+      - ["Futuro con atractor (não, nunca...)", "Próclise", "La próclise vence a la mesóclise", "Nunca lhe diria algo infundado."]
+  more:
+    - "Para formar la mesóclise se toma el infinitivo —o la raíz reducida en *fazer → far-*, *dizer → dir-*, *trazer → trar-*—, se intercala el pronombre entre guiones y se cierra con la desinencia de futuro: *entregar + lhe + emos → Entregar-lhe-emos*; *fazer + se + á → Far-se-á*."
+    - "Diferencia clave con el español: mientras en español es normal decir *Se informa que* o *Se realizará*, la norma culta brasileña prohíbe abrir oración con pronombre átono y exige *Informa-se que* y *Realizar-se-á*."
+    - "En el portugués oral cotidiano predomina la próclise en casi cualquier posición, pero en exámenes C1, escritos jurídicos, oficios y artículos académicos la norma exige dominar ênclise, próclise con atractores y mesóclise."
+    - "Con los pronombres *o/a/os/as* en mesóclise, cae la *-r* final del verbo y el pronombre toma *-l-* (*entregá-lo-emos*, *fá-lo-ia*), igual que en la ênclise tras infinitivo (*entregá-lo*)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Edital da reitoria", context: "Segunda · 9:00 · a Ana e o Leo revisam o comunicado oficial da universidade no Rio", context_es: "Lunes · 9:00 · Ana y Leo revisan el comunicado oficial de la universidad en Río"}
+    exercises:
+      - id: c1t1-1-det-enclise-proclise
+        type: detective
+        tag: c1.mesoclise
+        sentences:
+          - {pt: "Informa-se que as inscrições começam amanhã.", highlight: "Informa-se"}
+          - {pt: "Trata-se de uma norma obrigatória para todos.", highlight: "Trata-se"}
+          - {pt: "Não se aceitam documentos sem assinatura.", highlight: "Não se aceitam"}
+          - {pt: "Todos se comprometeram com o novo regulamento.", highlight: "Todos se comprometeram"}
+          - {pt: "Envie-nos o relatório até sexta-feira.", highlight: "Envie-nos"}
+        rules:
+          - {text: "En el registro formal, el pronombre va detrás del verbo al inicio de oración, pero pasa delante cuando aparece una palabra atractora como *não* o *todos*.", correct: true}
+          - {text: "En portugués formal el pronombre átono va siempre antes del verbo, igual que en español."}
+          - {text: "El pronombre solo va detrás del verbo cuando el sujeto está en plural."}
+        apply:
+          - {text: "___ aos candidatos que a prova foi adiada. (comunicar + se, presente)", answers: ["Comunica-se"], dims: {pos: enclise, tense: pres}}
+          - {text: "Aqui ninguém ___ sobre o novo edital. (pronunciar + se, pretérito perfeito)", answers: ["se pronunciou"], dims: {pos: proclise, tense: pret}}
+          - {text: "___ o parecer assinado pela comissão. (remeter + nos, imperativo formal)", answers: ["Remeta-nos"], dims: {pos: enclise, tense: imp}}
+        curiosities: ["En español es natural abrir una frase con 'Se informa que', pero la norma culta brasileña exige posponer el clítico al inicio de oración."]
+        reviewed: true
+
+      - id: c1t1-1-det-mesoclise
+        type: detective
+        tag: c1.mesoclise
+        sentences:
+          - {pt: "Far-se-á a conferência de todos os anexos.", highlight: "Far-se-á"}
+          - {pt: "Realizar-se-ão duas audiências públicas no auditório.", highlight: "Realizar-se-ão"}
+          - {pt: "Dir-se-ia que o parecer encerra a disputa.", highlight: "Dir-se-ia"}
+          - {pt: "Não se fará nenhuma exceção ao cronograma.", highlight: "Não se fará"}
+          - {pt: "Nunca lhe diria uma informação sem provas.", highlight: "Nunca lhe diria"}
+        rules:
+          - {text: "En el futuro del presente y del pretérito sin atractor, el pronombre se inserta en el medio del verbo; si aparece un atractor (*não, nunca*), prevalece la próclise.", correct: true}
+          - {text: "La mesóclise se usa en cualquier tiempo verbal siempre que el texto sea formal."}
+          - {text: "Con *não* o *nunca* delante del futuro, se mantiene la mesóclise por ser más elegante."}
+        apply:
+          - {text: "___ os resultados finais no portal oficial. (publicar + se, futuro do presente)", answers: ["Publicar-se-ão"], dims: {pos: mesoclise, tense: fut_pres}}
+          - {text: "___ o certificado na cerimônia de sexta. (entregar + lhe, futuro do presente, nós)", answers: ["Entregar-lhe-emos"], dims: {pos: mesoclise, tense: fut_pres}}
+          - {text: "Jamais ___ tal medida sem consulta prévia. (aprovar + se, futuro do pretérito)", answers: ["se aprovaria"], dims: {pos: proclise, tense: fut_pret}}
+        reviewed: true
+
+      - id: c1t1-1-ch-inicio-frase
+        type: choice
+        tag: c1.mesoclise
+        prompt: "A Ana precisa abrir um ofício para a diretoria. Qual frase segue a norma culta?"
+        prompt_es: "Ana necesita abrir un oficio para la dirección. ¿Qué frase sigue la norma culta?"
+        options:
+          - {text: "Informa-se que o prazo foi prorrogado.", correct: true}
+          - {text: "Se informa que o prazo foi prorrogado.", rule: "La norma culta prohíbe iniciar oración con pronombre átono."}
+          - {text: "Informa que se o prazo foi prorrogado.", rule: "El pronombre átono debe unirse al verbo al que complementa."}
+          - {text: "Informar-se-á que o prazo foi prorrogado ontem.", rule: "Un comunicado actual sobre un hecho ya ocurrido no combina futuro con una referencia al pasado."}
+        dims: {pos: enclise, tense: pres}
+        reviewed: true
+
+      - id: c1t1-1-ch-atrator-futuro
+        type: choice
+        tag: c1.mesoclise
+        prompt: "O Leo redige uma cláusula negativa no futuro. Qual opção está correta segundo a norma?"
+        prompt_es: "Leo redacta una cláusula negativa en futuro. ¿Qué opción es correcta según la norma?"
+        options:
+          - {text: "Não se fará qualquer alteração sem ata.", correct: true}
+          - {text: "Não far-se-á qualquer alteração sem ata.", rule: "Cuando hay un adverbio negativo antes del futuro, la próclise vence a la mesóclise."}
+          - {text: "Não fará-se qualquer alteração sem ata.", rule: "Nunca se usa ênclise con verbos en futuro ni después de un atractor negativo."}
+          - {text: "Far-se-á não qualquer alteração sem ata.", rule: "La negación precede al verbo y atrae al pronombre antes de este."}
+        dims: {pos: proclise, tense: fut_pres}
+        reviewed: true
+
+      # Reserva
+      - id: c1t1-1-det-pausa
+        type: detective
+        tag: c1.mesoclise
+        reserve: true
+        sentences:
+          - {pt: "No entanto, trata-se de uma exigência legal.", highlight: "trata-se"}
+          - {pt: "Após a leitura, entregou-lhe a cópia autenticada.", highlight: "entregou-lhe"}
+          - {pt: "Embora se reconheça o esforço, o prazo expirou.", highlight: "se reconheça"}
+          - {pt: "Quando nos enviarem a ata, responderemos.", highlight: "nos enviarem"}
+        rules:
+          - {text: "Una pausa marcada por coma bloquea la atracción y pide ênclise; en cambio, conjunciones subordinadas como *embora* y *quando* exigen próclise.", correct: true}
+          - {text: "Después de una coma siempre se exige próclise en portugués formal."}
+          - {text: "Las conjunciones subordinadas piden ênclise detrás del verbo."}
+        apply:
+          - {text: "Contudo, ___ ao conselho todas as provas. (apresentar + se, pretérito perfeito, plural)", answers: ["apresentaram-se"], dims: {pos: enclise, tense: pret}}
+          - {text: "Embora ___ o pedido, faltam anexos. (analisar + se, presente do subjuntivo)", answers: ["se analise"], dims: {pos: proclise, tense: pres}}
+        reviewed: true
+
+      - id: c1t1-1-ch-dir-se-ia
+        type: choice
+        tag: c1.mesoclise
+        reserve: true
+        prompt: "A Lea revisa um parecer acadêmico no futuro do pretérito sem atrator. Qual frase está correta?"
+        prompt_es: "Lea revisa un dictamen académico en condicional sin atractor. ¿Qué frase es correcta?"
+        options:
+          - {text: "Dir-se-ia que os dados confirmam a hipótese.", correct: true}
+          - {text: "Se diria que os dados confirmam a hipótese.", rule: "Sin palabra atractora al inicio de la oración, no se usa próclise."}
+          - {text: "Diria-se que os dados confirmam a hipótese.", rule: "En el futuro del pretérito nunca se usa ênclise; sin atractor corresponde mesóclise."}
+        dims: {pos: mesoclise, tense: fut_pret}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Minuta do regulamento", context: "Terça · 11:00 · o departamento prepara as cláusulas do edital e da correspondência", context_es: "Martes · 11:00 · el departamento prepara las cláusulas del edicto y de la correspondencia"}
+    exercises:
+      - id: c1t1-2-gap-far-se-a
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete no início da frase (fazer + se, futuro do presente)."
+        context_es: "Completá al inicio de la oración (fazer + se, futuro do presente)."
+        text: "___ o pagamento na conta indicada no contrato."
+        answers: ["Far-se-á"]
+        dims: {pos: mesoclise, tense: fut_pres}
+        errors:
+          - {answer: "Se fará", rule: "Sin atractor al inicio de oración no se usa próclise; el futuro exige mesóclise."}
+          - {answer: "Fará-se", rule: "Los tiempos de futuro rechazan la ênclise en la norma culta."}
+        reviewed: true
+
+      - id: c1t1-2-gap-nao-se-fara
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete com atrator negativo (fazer + se, futuro do presente)."
+        context_es: "Completá con atractor negativo (fazer + se, futuro do presente)."
+        text: "Não ___ a devolução da taxa após o vencimento."
+        answers: ["se fará"]
+        dims: {pos: proclise, tense: fut_pres}
+        errors:
+          - {answer: "far-se-á", rule: "La negación delante del verbo obliga a usar próclise, nunca mesóclise."}
+          - {answer: "fará-se", rule: "Con negación previa y verbo en futuro corresponde próclise."}
+        reviewed: true
+
+      - id: c1t1-2-gap-dir-se-ia
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete no início da frase (dizer + se, futuro do pretérito)."
+        context_es: "Completá al inicio de la oración (dizer + se, futuro do pretérito)."
+        text: "___ que o parecer jurídico é definitivo."
+        answers: ["Dir-se-ia"]
+        dims: {pos: mesoclise, tense: fut_pret}
+        errors:
+          - {answer: "Se diria", rule: "En registro formal no se abre oración con pronombre átono."}
+          - {answer: "Diria-se", rule: "El futuro del pretérito no admite ênclise."}
+        reviewed: true
+
+      - id: c1t1-2-gap-entregar-lhe-emos
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete no início da frase, sujeito *nós* (entregar + lhe, futuro do presente)."
+        context_es: "Completá al inicio de la oración, sujeto *nós* (entregar + lhe, futuro do presente)."
+        text: "___ o relatório completo na reunião de quinta."
+        answers: ["Entregar-lhe-emos"]
+        dims: {pos: mesoclise, tense: fut_pres}
+        errors:
+          - {answer: "Lhe entregaremos", rule: "Sin atractor al inicio de oración se evita la próclise."}
+          - {answer: "Entregaremos-lhe", rule: "En futuro del presente sin atractor corresponde mesóclise, no ênclise."}
+        reviewed: true
+
+      - id: c1t1-2-gap-realizar-se-ao
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete no início da frase, sujeito plural (realizar + se, futuro do presente)."
+        context_es: "Completá al inicio de la oración, sujeto plural (realizar + se, futuro do presente)."
+        text: "___ as entrevistas na sala principal do instituto."
+        answers: ["Realizar-se-ão"]
+        dims: {pos: mesoclise, tense: fut_pres}
+        errors:
+          - {answer: "Se realizarão", rule: "Al inicio de oración no se usa próclise en la norma culta."}
+          - {answer: "Realizarão-se", rule: "El futuro no acepta ênclise; sin atractor se forma mesóclise."}
+        reviewed: true
+
+      - id: c1t1-2-gap-nunca-lhe-diria
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete com atrator negativo (dizer + lhe, futuro do pretérito)."
+        context_es: "Completá con atractor negativo (dizer + lhe, futuro do pretérito)."
+        text: "Nunca ___ uma informação sem verificação documental."
+        answers: ["lhe diria"]
+        dims: {pos: proclise, tense: fut_pret}
+        errors:
+          - {answer: "dir-lhe-ia", rule: "El adverbio negativo atrae el pronombre antes del verbo y desplaza la mesóclise."}
+          - {answer: "diria-lhe", rule: "Después de un adverbio negativo la próclise es obligatoria."}
+        reviewed: true
+
+      - id: c1t1-2-gap-trata-se
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete após pausa marcada por vírgula (tratar + se, presente)."
+        context_es: "Completá después de pausa marcada por coma (tratar + se, presente)."
+        text: "Na verdade, ___ de um requisito previsto em lei."
+        answers: ["trata-se"]
+        dims: {pos: enclise, tense: pres}
+        errors:
+          - {answer: "se trata", rule: "Después de una pausa marcada por coma sin atractor se exige ênclise."}
+        reviewed: true
+
+      - id: c1t1-2-gap-sempre-nos-enviam
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete com advérbio atrator sem pausa (enviar + nos, presente, sujeito *eles*)."
+        context_es: "Completá con adverbio atractor sin pausa (enviar + nos, presente, sujeto *eles*)."
+        text: "Eles sempre ___ a cópia autenticada no mesmo dia."
+        answers: ["nos enviam"]
+        dims: {pos: proclise, tense: pres}
+        errors:
+          - {answer: "enviam-nos", rule: "Un adverbio sin pausa antes del verbo exige próclise obligatoria."}
+        reviewed: true
+
+      - id: c1t1-2-se-publicara-se
+        type: spot-error
+        tag: c1.mesoclise
+        prompt: "Trecho de um edital revisado pelo Tom. Há um erro de colocação pronominal."
+        prompt_es: "Fragmento de un edicto revisado por Tom. Hay un error de colocación pronominal."
+        tokens: ["Publicará-se", "o", "resultado", "no", "Diário", "Oficial."]
+        wrong: 0
+        corrections: ["Publicar-se-á"]
+        rule: "En el futuro del presente sin palabra atractora nunca se usa ênclise; corresponde mesóclise."
+        dims: {pos: mesoclise, tense: fut_pres}
+        reviewed: true
+
+      - id: c1t1-2-ord-informa-se
+        type: order
+        tag: c1.mesoclise
+        prompt: "Monte a abertura formal do comunicado."
+        prompt_es: "Armá la apertura formal del comunicado."
+        chunks: ["foi", "o prazo", "que", "Informa-se", "prorrogado."]
+        answers: [["Informa-se", "que", "o prazo", "foi", "prorrogado."]]
+        dims: {pos: enclise, tense: pres}
+        reviewed: true
+
+      - id: c1t1-2-se-nao-dir-se-ia
+        type: spot-error
+        tag: c1.mesoclise
+        prompt: "Frase do Rafa em uma nota técnica. Há um erro."
+        prompt_es: "Frase de Rafa en una nota técnica. Hay un error."
+        tokens: ["Não", "dir-se-ia", "que", "o", "caso", "está", "encerrado."]
+        wrong: 1
+        corrections: ["se diria"]
+        rule: "La negación delante del futuro atrae el pronombre antes del verbo y bloquea la mesóclise."
+        dims: {pos: proclise, tense: fut_pret}
+        reviewed: true
+
+      - id: c1t1-2-ord-envie-nos
+        type: order
+        tag: c1.mesoclise
+        prompt: "Peça formalmente o envio do parecer."
+        prompt_es: "Pedí formalmente el envío del dictamen."
+        chunks: ["até", "o parecer", "Envie-nos", "sexta-feira."]
+        answers: [["Envie-nos", "o parecer", "até", "sexta-feira."]]
+        dims: {pos: enclise, tense: imp}
+        reviewed: true
+
+      - id: c1t1-2-ch-embora
+        type: choice
+        tag: c1.mesoclise
+        prompt: "O Martín escreve uma frase concessiva em um relatório. Qual opção respeita a norma?"
+        prompt_es: "Martín escribe una frase concesiva en un informe. ¿Qué opción respeta la norma?"
+        options:
+          - {text: "Embora se reconheçam os avanços, há pendências.", correct: true}
+          - {text: "Embora reconheçam-se os avanços, há pendências.", rule: "Las conjunciones subordinadas atraen obligatoriamente el pronombre antes del verbo."}
+          - {text: "Embora reconhecer-se-ão os avanços, há pendências.", rule: "Además de exigir subjuntivo, la conjunción subordinada impone próclise."}
+        dims: {pos: proclise, tense: pres}
+        reviewed: true
+
+      - id: c1t1-2-ord-todos-se-comprometeram
+        type: order
+        tag: c1.mesoclise
+        prompt: "Ordene a cláusula com pronome indefinido atrator."
+        prompt_es: "Ordená la cláusula con pronombre indefinido atractor."
+        chunks: ["com a", "Todos", "se", "norma.", "comprometeram"]
+        answers: [["Todos", "se", "comprometeram", "com a", "norma."]]
+        dims: {pos: proclise, tense: pret}
+        reviewed: true
+
+      # Reserva
+      - id: c1t1-2-se-enviaremos-lhe
+        type: spot-error
+        tag: c1.mesoclise
+        reserve: true
+        prompt: "Encerramento de um ofício da Ana. Há um erro."
+        prompt_es: "Cierre de un oficio de Ana. Hay un error."
+        tokens: ["Enviaremos-lhe", "o", "protocolo", "ainda", "hoje."]
+        wrong: 0
+        corrections: ["Enviar-lhe-emos"]
+        rule: "El futuro del presente sin atractor exige mesóclise y rechaza la ênclise."
+        dims: {pos: mesoclise, tense: fut_pres}
+        reviewed: true
+
+      - id: c1t1-2-ord-dir-se-ia
+        type: order
+        tag: c1.mesoclise
+        reserve: true
+        prompt: "Ordene a avaliação formal no futuro do pretérito."
+        prompt_es: "Ordená la evaluación formal en condicional."
+        chunks: ["o parecer", "Dir-se-ia", "definitivo.", "que", "é"]
+        answers: [["Dir-se-ia", "que", "o parecer", "é", "definitivo."]]
+        dims: {pos: mesoclise, tense: fut_pret}
+        reviewed: true
+
+      - id: c1t1-2-se-quem-entregou-lhe
+        type: spot-error
+        tag: c1.mesoclise
+        reserve: true
+        prompt: "Pergunta do Leo na ata da reunião. Há um erro."
+        prompt_es: "Pregunta de Leo en el acta de la reunión. Hay un error."
+        tokens: ["Quem", "entregou-lhe", "os", "documentos", "originais?"]
+        wrong: 1
+        corrections: ["lhe entregou"]
+        rule: "Los pronombres interrogativos atraen el pronombre átono antes del verbo."
+        dims: {pos: proclise, tense: pret}
+        reviewed: true
+
+      - id: c1t1-2-ord-nunca-se-admitiu
+        type: order
+        tag: c1.mesoclise
+        reserve: true
+        prompt: "Monte a frase negativa do parecer."
+        prompt_es: "Armá la frase negativa del dictamen."
+        chunks: ["sem", "se", "Nunca", "recurso", "assinatura.", "admitiu"]
+        answers: [["Nunca", "se", "admitiu", "recurso", "sem", "assinatura."]]
+        dims: {pos: proclise, tense: pret}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Circular da coordenação", context: "Quarta · 14:30 · a coordenação da faculdade divulga uma nota oficial sobre as bancas", context_es: "Miércoles · 14:30 · la coordinación de la facultad publica una nota oficial sobre los tribunales"}
+    exercises:
+      - id: c1t1-3-read-circular
+        type: reading
+        title: "Nota oficial n.º 14/2026"
+        text: |
+          Comunicado à comunidade acadêmica:
+          Informa-se que as defesas de dissertação do semestre ocorrerão entre os dias 10 e 20 de novembro. Realizar-se-ão todas as sessões no auditório central, com acesso aberto ao público.
+          Trata-se de um calendário definitivo: não se fará qualquer mudança de horário sem justificativa protocolada pela orientadora. Embora se reconheça a complexidade da etapa final, a secretaria não aceitará pedidos enviados por mensagem informal.
+          Entregar-lhe-emos o certificado provisório logo após a assinatura da ata. Quem já se inscreveu na plataforma receberá a confirmação por correio eletrônico. Em caso de dúvida, envie-nos um ofício até segunda-feira.
+          Coordenação de Pós-Graduação
+        questions:
+          - tag: c1.mesoclise
+            prompt: "Segundo o comunicado, onde ocorrerão as defesas?"
+            options:
+              - {text: "No auditório central, com acesso aberto ao público.", correct: true}
+              - {text: "Na sala da coordenação, apenas para a banca.", rule: "El texto indica que todas las sesiones serán en el auditorio central y abiertas al público.", content: true}
+              - {text: "Por plataforma virtual, sem presença física.", rule: "La plataforma solo se menciona para la inscripción.", content: true}
+            dims: {pos: mesoclise, tense: fut_pres}
+          - tag: c1.mesoclise
+            prompt: "Em que condição pode haver mudança de horário?"
+            options:
+              - {text: "Com justificativa protocolada pela orientadora.", correct: true}
+              - {text: "Por mensagem informal enviada à secretaria.", rule: "La secretaría aclara que no aceptará pedidos por mensaje informal.", content: true}
+              - {text: "Sem nenhuma condição prévia.", rule: "El comunicado exige una justificación protocolizada.", content: true}
+            dims: {pos: proclise, tense: fut_pres}
+          - tag: c1.mesoclise
+            prompt: "Quando será entregue o certificado provisório?"
+            options:
+              - {text: "Logo após a assinatura da ata.", correct: true}
+              - {text: "Antes da inscrição na plataforma.", rule: "El certificado se entrega al finalizar la defensa, tras firmar el acta.", content: true}
+              - {text: "Apenas na segunda-feira seguinte.", rule: "El lunes es el plazo para enviar oficios con dudas.", content: true}
+            dims: {pos: mesoclise, tense: fut_pres}
+          - tag: c1.mesoclise
+            prompt: "Como deve proceder quem tiver dúvidas?"
+            options:
+              - {text: "Enviando um ofício até segunda-feira.", correct: true}
+              - {text: "Ligando para a orientadora no dia da defesa.", rule: "El cierre de la nota indica el canal formal para consultas.", content: true}
+              - {text: "Fazendo uma nova inscrição na plataforma.", rule: "Quien ya se inscribió recibe confirmación por correo electrónico.", content: true}
+            dims: {pos: enclise, tense: imp}
+        reviewed: true
+
+      - id: c1t1-3-tr-informa-se
+        type: translate
+        tag: c1.mesoclise
+        from: es
+        source: "Se informa que el plazo termina hoy."
+        answers: ["Informa-se que o prazo termina hoje.", "Informa-se que o prazo encerra hoje."]
+        dims: {pos: enclise, tense: pres}
+        errors:
+          - {answer: "Se informa que o prazo termina hoje.", rule: "En portugués formal no se inicia oración con pronombre átono; se usa ênclise."}
+          - {answer: "Se informa que o prazo encerra hoje.", rule: "En portugués formal no se inicia oración con pronombre átono; se usa ênclise."}
+        reviewed: true
+
+      - id: c1t1-3-se-tratara-se
+        type: spot-error
+        tag: c1.mesoclise
+        prompt: "Cláusula de pauta redigida pela Ana. Há um erro de colocação."
+        prompt_es: "Cláusula de orden del día redactada por Ana. Hay un error de colocación."
+        tokens: ["Tratará-se", "do", "assunto", "na", "próxima", "assembleia."]
+        wrong: 0
+        corrections: ["Tratar-se-á"]
+        rule: "El futuro del presente sin palabra atractora exige mesóclise y rechaza la ênclise."
+        dims: {pos: mesoclise, tense: fut_pres}
+        reviewed: true
+
+      - id: c1t1-3-tr-far-se-a
+        type: translate
+        tag: c1.mesoclise
+        from: es
+        source: "Se hará una nueva evaluación el lunes. (futuro sintético formal)"
+        answers: ["Far-se-á uma nova avaliação na segunda-feira.", "Far-se-á uma nova avaliação na segunda."]
+        dims: {pos: mesoclise, tense: fut_pres}
+        errors:
+          - {answer: "Se fará uma nova avaliação na segunda-feira.", rule: "Al inicio de oración en futuro sin atractor, la norma exige mesóclise."}
+          - {answer: "Fará-se uma nova avaliação na segunda-feira.", rule: "El futuro no admite ênclise en la norma culta."}
+        reviewed: true
+
+      - id: c1t1-3-se-nunca-entregar
+        type: spot-error
+        tag: c1.mesoclise
+        prompt: "Nota de confidencialidade revisada pelo Tom. Há um erro."
+        prompt_es: "Nota de confidencialidad revisada por Tom. Hay un error."
+        tokens: ["Nunca", "entregar-lhe-emos", "dados", "sem", "autorização."]
+        wrong: 1
+        corrections: ["lhe entregaremos"]
+        rule: "El adverbio negativo atrae el pronombre antes del verbo y desplaza la mesóclise."
+        dims: {pos: proclise, tense: fut_pres}
+        reviewed: true
+
+      - id: c1t1-3-tr-nao-se-fara
+        type: translate
+        tag: c1.mesoclise
+        from: es
+        source: "No se hará ninguna excepción al reglamento. (futuro sintético formal)"
+        answers: ["Não se fará nenhuma exceção ao regulamento.", "Não se fará qualquer exceção ao regulamento."]
+        dims: {pos: proclise, tense: fut_pres}
+        errors:
+          - {answer: "Não far-se-á nenhuma exceção ao regulamento.", rule: "La negación atrae el pronombre antes del verbo y bloquea la mesóclise."}
+          - {answer: "Não fará-se nenhuma exceção ao regulamento.", rule: "Con negación previa corresponde próclise obligatoria."}
+        reviewed: true
+
+      - id: c1t1-3-se-que-enviou
+        type: spot-error
+        tag: c1.mesoclise
+        prompt: "Trecho do relatório do Leo. Há um erro de colocação."
+        prompt_es: "Fragmento del informe de Leo. Hay un error de colocación."
+        tokens: ["O", "ofício", "que", "enviou-nos", "o", "diretor", "já", "foi", "arquivado."]
+        wrong: 3
+        corrections: ["nos enviou"]
+        rule: "El pronombre relativo *que* atrae obligatoriamente el pronombre átono antes del verbo."
+        dims: {pos: proclise, tense: pret}
+        reviewed: true
+
+      - id: c1t1-3-tr-apresentou-lhe
+        type: translate
+        tag: c1.mesoclise
+        from: es
+        source: "Tras la reunión, le presentó el informe. (comenzá con *Após a reunião,*)"
+        answers: ["Após a reunião, apresentou-lhe o relatório."]
+        dims: {pos: enclise, tense: pret}
+        errors:
+          - {answer: "Após a reunião, lhe apresentou o relatório.", rule: "Después de una pausa marcada por coma sin atractor se exige ênclise."}
+        reviewed: true
+
+      - id: c1t1-3-se-sempre-apresenta
+        type: spot-error
+        tag: c1.mesoclise
+        prompt: "Anotação da Lea sobre o contador. Há um erro."
+        prompt_es: "Anotación de Lea sobre el contador. Hay un error."
+        tokens: ["Ele", "sempre", "apresenta-lhe", "os", "balanços", "no", "prazo."]
+        wrong: 2
+        corrections: ["lhe apresenta"]
+        rule: "El adverbio *sempre* sin pausa delante del verbo exige próclise obligatoria."
+        dims: {pos: proclise, tense: pres}
+        reviewed: true
+
+      # Reserva
+      - id: c1t1-3-tr-realizar-se-ao
+        type: translate
+        tag: c1.mesoclise
+        reserve: true
+        from: es
+        source: "Se realizarán dos reuniones en noviembre. (futuro sintético formal)"
+        answers: ["Realizar-se-ão duas reuniões em novembro."]
+        dims: {pos: mesoclise, tense: fut_pres}
+        errors:
+          - {answer: "Se realizarão duas reuniões em novembro.", rule: "Al inicio de oración en futuro sin atractor corresponde mesóclise."}
+          - {answer: "Realizarão-se duas reuniões em novembro.", rule: "El futuro no admite ênclise."}
+        reviewed: true
+
+      - id: c1t1-3-se-ja-entregou
+        type: spot-error
+        tag: c1.mesoclise
+        reserve: true
+        prompt: "Registro do Rafa no processo. Há um erro."
+        prompt_es: "Registro de Rafa en el expediente. Hay un error."
+        tokens: ["A", "comissão", "já", "entregou-lhe", "a", "declaração", "assinada."]
+        wrong: 3
+        corrections: ["lhe entregou"]
+        rule: "El adverbio *já* sin pausa delante del verbo exige próclise obligatoria."
+        dims: {pos: proclise, tense: pret}
+        reviewed: true
+
+      - id: c1t1-3-tr-nunca-lhe-diria
+        type: translate
+        tag: c1.mesoclise
+        reserve: true
+        from: es
+        source: "Nunca le diría algo sin pruebas."
+        answers: ["Nunca lhe diria algo sem provas.", "Nunca lhe diria nada sem provas."]
+        dims: {pos: proclise, tense: fut_pret}
+        errors:
+          - {answer: "Nunca dir-lhe-ia algo sem provas.", rule: "El adverbio negativo impide la mesóclise y exige próclise."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Mesa da comissão acadêmica", context: "Quinta · 16:00 · você redige respostas oficiais e atas com a equipe no Rio", context_es: "Jueves · 16:00 · redactás respuestas oficiales y actas con el equipo en Río"}
+    field: academico
+    exercises:
+      - id: c1t1-4-sit-edital
+        type: situation
+        scene: {title: "Publicação do edital", context: "16:05 · o Leo pede para você revisar a abertura do comunicado", context_es: "16:05 · Leo te pide revisar la apertura del comunicado"}
+        bubbles:
+          - {who: them, text: "Precisamos abrir a nota explicando o calendário e avisando que não haverá exceções. Como ficaria na norma culta?"}
+          - {who: me, text: "___ (informar + se, presente) que o calendário foi aprovado. Além disso, não ___ (fazer + se, futuro do presente) qualquer prorrogação após sexta-feira."}
+        gaps:
+          - tag: c1.mesoclise
+            answers: ["Informa-se"]
+            dims: {pos: enclise, tense: pres}
+            errors:
+              - {answer: "Se informa", rule: "La norma culta prohíbe abrir oración con pronombre átono."}
+          - tag: c1.mesoclise
+            answers: ["se fará"]
+            dims: {pos: proclise, tense: fut_pres}
+            errors:
+              - {answer: "far-se-á", rule: "La negación delante del futuro obliga a usar próclise."}
+        reviewed: true
+
+      - id: c1t1-4-tf-mesoclise-proclise
+        type: transform
+        tag: c1.mesoclise
+        source: "Far-se-á a revisão do contrato amanhã."
+        instruction: "Negue a frase começando com *Não* e ajuste a colocação pronominal."
+        answers: ["Não se fará a revisão do contrato amanhã."]
+        dims: {pos: proclise, tense: fut_pres}
+        reviewed: true
+
+      - id: c1t1-4-sit-auditoria
+        type: situation
+        scene: {title: "Relatório de auditoria", context: "16:20 · a Ana pergunta como anunciar as próximas etapas no futuro formal", context_es: "16:20 · Ana pregunta cómo anunciar las próximas etapas en futuro formal"}
+        bubbles:
+          - {who: them, text: "No parecer final, queremos anunciar as novas vistorias e confirmar o envio da cópia ao reitor."}
+          - {who: me, text: "___ (realizar + se, futuro do presente, plural) as vistorias em março. Em seguida, ___ (entregar + lhe, futuro do presente, nós) o relatório completo."}
+        gaps:
+          - tag: c1.mesoclise
+            answers: ["Realizar-se-ão"]
+            dims: {pos: mesoclise, tense: fut_pres}
+            errors:
+              - {answer: "Se realizarão", rule: "Al inicio de oración en futuro sin atractor corresponde mesóclise."}
+          - tag: c1.mesoclise
+            answers: ["entregar-lhe-emos"]
+            dims: {pos: mesoclise, tense: fut_pres}
+            errors:
+              - {answer: "lhe entregaremos", rule: "Tras una pausa marcada por coma sin atractor, el futuro exige mesóclise."}
+              - {answer: "entregaremos-lhe", rule: "El futuro del presente rechaza la ênclise."}
+        reviewed: true
+
+      - id: c1t1-4-gap-conceder-se-a
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete no início da frase (conceder + se, futuro do presente)."
+        context_es: "Completá al inicio de la oración (conceder + se, futuro do presente)."
+        text: "___ prazo suplementar de cinco dias úteis aos candidatos."
+        answers: ["Conceder-se-á"]
+        dims: {pos: mesoclise, tense: fut_pres}
+        errors:
+          - {answer: "Se concederá", rule: "Sin atractor al inicio de oración, el futuro requiere mesóclise."}
+          - {answer: "Concederá-se", rule: "Los tiempos de futuro no admiten ênclise."}
+        reviewed: true
+
+      - id: c1t1-4-sit-parecer
+        type: situation
+        scene: {title: "Parecer jurídico", context: "16:40 · a Lea revisa duas frases com futuro do pretérito e pausa", context_es: "16:40 · Lea revisa dos frases con condicional y pausa"}
+        bubbles:
+          - {who: them, text: "Você acha que este parecer encerra a questão? E como devemos citar o artigo no segundo parágrafo?"}
+          - {who: me, text: "___ (dizer + se, futuro do pretérito) que o parecer encerra a dúvida. Contudo, ___ (tratar + se, presente) de uma regra que exige aprovação do conselho."}
+        gaps:
+          - tag: c1.mesoclise
+            answers: ["Dir-se-ia"]
+            dims: {pos: mesoclise, tense: fut_pret}
+            errors:
+              - {answer: "Se diria", rule: "Sin atractor al inicio de oración no se usa próclise."}
+          - tag: c1.mesoclise
+            answers: ["trata-se"]
+            dims: {pos: enclise, tense: pres}
+            errors:
+              - {answer: "se trata", rule: "Después de una coma sin palabra atractora corresponde ênclise."}
+        reviewed: true
+
+      - id: c1t1-4-tf-enclise-mesoclise
+        type: transform
+        tag: c1.mesoclise
+        source: "Entregamos-lhe o parecer hoje."
+        instruction: "Passe a frase para o futuro do presente formal (mesóclise), trocando *hoje* por *amanhã*."
+        answers: ["Entregar-lhe-emos o parecer amanhã."]
+        dims: {pos: mesoclise, tense: fut_pres}
+        reviewed: true
+
+      - id: c1t1-4-gap-quando-se-publicar
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete com conjunção subordinada atratora (publicar + se, futuro do subjuntivo)."
+        context_es: "Completá con conjunción subordinada atractora (publicar + se, futuro do subjuntivo)."
+        text: "Quando ___ o edital definitivo, abriremos o sistema."
+        answers: ["se publicar"]
+        dims: {pos: proclise, tense: fut_pres}
+        errors:
+          - {answer: "publicar-se", rule: "Las conjunciones subordinadas exigen próclise obligatoria."}
+        reviewed: true
+
+      - id: c1t1-4-sit-oficio
+        type: situation
+        scene: {title: "Resposta a um ofício", context: "17:00 · o Rafa redige a resposta formal ao pedido de um pesquisador", context_es: "17:00 · Rafa redacta la respuesta formal al pedido de un investigador"}
+        bubbles:
+          - {who: them, text: "O pesquisador perguntou se o departamento já respondeu e como deve mandar os anexos."}
+          - {who: me, text: "O departamento já ___ (enviar + lhe, pretérito perfeito) o protocolo. Portanto, ___ (enviar + nos, imperativo formal) os anexos autenticados até amanhã."}
+        gaps:
+          - tag: c1.mesoclise
+            answers: ["lhe enviou"]
+            dims: {pos: proclise, tense: pret}
+            errors:
+              - {answer: "enviou-lhe", rule: "El adverbio *já* sin pausa delante del verbo impone próclise."}
+          - tag: c1.mesoclise
+            answers: ["envie-nos"]
+            dims: {pos: enclise, tense: imp}
+            errors:
+              - {answer: "nos envie", rule: "Después de una coma sin atractor se exige ênclise."}
+        reviewed: true
+
+      - id: c1t1-4-gap-apresentou-lhe
+        type: gap
+        tag: c1.mesoclise
+        context: "Complete após pausa marcada por vírgula (apresentar + lhe, pretérito perfeito)."
+        context_es: "Completá después de pausa marcada por coma (apresentar + lhe, pretérito perfeito)."
+        text: "Na abertura da sessão, ___ o relatório anual da faculdade."
+        answers: ["apresentou-lhe"]
+        dims: {pos: enclise, tense: pret}
+        errors:
+          - {answer: "lhe apresentou", rule: "Después de una coma sin palabra atractora se usa ênclise."}
+        reviewed: true
+
+      - id: c1t1-4-dict-far-se-a
+        type: dictation
+        tag: c1.mesoclise
+        text: "Far-se-á a conferência dos documentos, mas não se aceitará atraso."
+        dims: {pos: mesoclise, tense: fut_pres}
+        reviewed: true
+
+      # Reserva
+      - id: c1t1-4-tf-dir-se-ia-nunca
+        type: transform
+        tag: c1.mesoclise
+        reserve: true
+        source: "Dir-lhe-ia toda a verdade sobre o parecer."
+        instruction: "Reescreva a frase começando com *Nunca* e ajuste a posição do pronome."
+        answers: ["Nunca lhe diria toda a verdade sobre o parecer."]
+        dims: {pos: proclise, tense: fut_pret}
+        reviewed: true
+
+      - id: c1t1-4-gap-manter-se-ao
+        type: gap
+        tag: c1.mesoclise
+        reserve: true
+        context: "Complete no início da frase, sujeito plural (manter + se, futuro do presente)."
+        context_es: "Completá al inicio de la oración, sujeto plural (manter + se, futuro do presente)."
+        text: "___ inalteradas todas as cláusulas do convênio."
+        answers: ["Manter-se-ão"]
+        dims: {pos: mesoclise, tense: fut_pres}
+        errors:
+          - {answer: "Se manterão", rule: "Al inicio de oración en futuro sin atractor corresponde mesóclise."}
+          - {answer: "Manterão-se", rule: "El futuro no admite ênclise."}
+        reviewed: true
+
+      - id: c1t1-4-dict-envie-nos
+        type: dictation
+        tag: c1.mesoclise
+        reserve: true
+        text: "Trata-se de uma norma urgente; envie-nos o documento assinado."
+        dims: {pos: enclise, tense: pres}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Correspondência oficial", context: "Sexta · 10:00 · você redige comunicados e pareceres em registro formal para a instituição", context_es: "Viernes · 10:00 · redactás comunicados y dictámenes en registro formal para la institución"}
+    exercises:
+      - id: c1t1-5-wg-edital
+        type: writing-guided
+        topic: c1.t1
+        prompt: "Redija uma nota oficial da secretaria anunciando o cronograma das provas finais e as regras para pedidos de revisão."
+        prompt_es: "Redactá una nota oficial de la secretaría anunciando el cronograma de los exámenes finales y las reglas para pedidos de revisión."
+        constraints:
+          - "Abrí al menos una oración con ênclise (*Informa-se que*, *Trata-se de* o *Envie-nos*)."
+          - "Usá al menos una mesóclise sin atractor (*Realizar-se-ão*, *Far-se-á* o *Publicar-se-ão*)."
+          - "Incluí una próclise obligatoria con atractor (*não, nunca, embora, quando*) en futuro o presente. Entre 4 y 6 oraciones."
+        tips:
+          - "Revisá que ninguna oración comience con *Se*, *Lhe* o *Nos*."
+          - "Si ponés *não* o *nunca* antes del futuro, cambiá la mesóclise por próclise (*Não se fará*)."
+        checklist:
+          - "Respetaste la ênclise al inicio de oración y tras pausas sin atractor."
+          - "Formaste correctamente la mesóclise con dos guiones."
+          - "Aplicaste próclise obligatoria después de cada palabra atractora."
+        model: "Informa-se à comunidade acadêmica que as provas finais ocorrerão na primeira semana de dezembro. Realizar-se-ão todas as avaliações no prédio principal, conforme a lista divulgada no portal. Trata-se de um cronograma definitivo, portanto não se fará qualquer alteração de data sem atestado protocolado. Caso haja pedido de revisão, envie-nos o formulário assinado em até quarenta e oito horas. Publicar-se-ão as notas finais na sexta-feira seguinte."
+        reviewed: true
+
+      - id: c1t1-5-wg-oficio
+        type: writing-guided
+        topic: c1.t1
+        prompt: "Escreva um ofício formal ao coordenador confirmando o recebimento de um relatório e informando as próximas providências da comissão."
+        prompt_es: "Escribí un oficio formal al coordinador confirmando la recepción de un informe y detallando las próximas medidas de la comisión."
+        constraints:
+          - "Usá al menos una mesóclise con *lhe* o *se* (*Entregar-lhe-emos*, *Far-se-á*, *Dir-se-ia*)."
+          - "Incluí una ênclise tras pausa o al inicio de oración."
+          - "Incluí al menos una próclise con *já*, *sempre*, *embora* o *não*. Entre 4 y 6 oraciones."
+        tips:
+          - "Podés abrir con *Prezado Coordenador,* y cerrar con *Atenciosamente,*."
+          - "Recordá que después de una coma sin atractor corresponde ênclise (*Contudo, apresentou-lhe...*)."
+        checklist:
+          - "Usaste tono institucional coherente de principio a fin."
+          - "No combinaste ênclise con futuro ni mesóclise con atractor."
+          - "Todas las posiciones pronominales siguen la norma culta."
+        model: "Prezado Coordenador, acusa-se o recebimento do relatório anual enviado ontem pela secretaria. A comissão já se reuniu para examinar os anexos e verificou a regularidade dos dados. Far-se-á a conferência contábil ainda nesta semana, mas não se divulgará o parecer antes da aprovação da diretoria. Entregar-lhe-emos a versão definitiva na próxima terça-feira. Atenciosamente, Comissão de Avaliação."
+        reviewed: true
+
+      - id: c1t1-5-wf-parecer
+        type: writing-free
+        topic: c1.t1
+        prompt: "Redija um breve parecer institucional sobre a criação de um novo regulamento de bolsas de pesquisa: apresente o objetivo, as etapas previstas e os limites que não serão flexibilizados."
+        prompt_es: "Redactá un breve dictamen institucional sobre la creación de un nuevo reglamento de becas de investigación: presentá el objetivo, las etapas previstas y los límites que no se flexibilizarán."
+        tips:
+          - "Alterná estructuras formales: *Trata-se de*, *Dir-se-ia que*, *Realizar-se-ão*, *Não se admitirá*."
+          - "Controlá la colocación después de *que*, *embora*, *quando*, *não* y *nunca*."
+        checklist:
+          - "Alternaste próclise, ênclise y mesóclise según el contexto sintáctico."
+          - "Ninguna oración empieza con pronombre átono."
+          - "El texto tiene estructura clara de parecer institucional."
+        model: "Trata-se de uma proposta destinada a modernizar os critérios de concessão de bolsas de pesquisa na instituição. Dir-se-ia que o texto atual já não responde às demandas dos novos laboratórios. Realizar-se-ão duas audiências públicas em outubro para recolher sugestões da comunidade acadêmica. Embora se reconheça a importância de ampliar o acesso, não se admitirá qualquer candidatura sem projeto previamente aprovado. Encerrada a consulta, apresentar-se-á a redação final ao conselho universitário para votação."
+        reviewed: true

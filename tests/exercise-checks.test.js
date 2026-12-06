@@ -162,6 +162,8 @@ test('spot-error: palabra correcta tocada, corrección mal escrita, ok', async (
   assert.equal((await run({...ex, rule: undefined}, {index: 1, text: 'x'}))[0].rule_pt, `Esta palavra está certa. ${RULE_DE}`);
   const wrongCorr = await run(ex, {index: 2, text: 'eine'});
   assert.equal(wrongCorr[0].ok, false);
+  assert.equal(wrongCorr[0].given, 'eine');
+  assert.equal(touched[0].given, 'habe');
   assert.equal(wrongCorr[0].rule_pt, RULE_DE);
   noLeak(wrongCorr, ex.corrections);
   assert.equal((await run(ex, {index: 2, text: 'einen'}))[0].ok, true);

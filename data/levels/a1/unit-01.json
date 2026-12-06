@@ -232,7 +232,8 @@
         "quarto",
         "recepção",
         "cozinha",
-        "varanda"
+        "varanda",
+        "fome"
        ]
       },
       {
@@ -299,7 +300,9 @@
         "En Brasil se *está con* hambre, sed, sueño, frío o apuro: *estou com sono* es 'tengo sueño'."
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "fome"
+       ]
       },
       {
        "id": "t1-1-ch-senhora",
@@ -629,7 +632,9 @@
        "reviewed": true,
        "words": [
         "café da manhã",
-        "café"
+        "café",
+        "hora",
+        "manhã"
        ]
       },
       {
@@ -1029,7 +1034,8 @@
         "casa",
         "varanda",
         "café",
-        "cachorro"
+        "cachorro",
+        "manhã"
        ]
       },
       {
@@ -1097,7 +1103,9 @@
         "*Tenho fome* también es correcto, pero en Brasil lo natural es *estou com fome*."
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "fome"
+       ]
       },
       {
        "id": "t1-3-se-a-gente-somos",
@@ -1188,7 +1196,9 @@
        },
        "reviewed": true,
        "words": [
-        "varanda"
+        "varanda",
+        "dia",
+        "fome"
        ]
       },
       {
@@ -1348,7 +1358,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "sede"
+       ]
       },
       {
        "id": "t1-3-tr-somos",
@@ -1608,7 +1620,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "bar"
+       ]
       },
       {
        "id": "t1-4-sit-chave",
@@ -1679,7 +1693,8 @@
        ],
        "reviewed": true,
        "words": [
-        "chave"
+        "chave",
+        "bar"
        ]
       },
       {
@@ -1842,7 +1857,8 @@
        },
        "reviewed": true,
        "words": [
-        "praia"
+        "praia",
+        "minuto"
        ]
       },
       {
@@ -1911,7 +1927,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "dia"
+       ]
       },
       {
        "id": "t1-4-sit-porta",
@@ -2505,7 +2523,8 @@
         "viagem",
         "ônibus",
         "garagem",
-        "real"
+        "real",
+        "passagem"
        ]
       }
      ]
@@ -3164,7 +3183,11 @@
         "lista",
         "dinheiro",
         "feira",
-        "jantar"
+        "jantar",
+        "rua",
+        "dia",
+        "tarde",
+        "fim"
        ]
       },
       {
@@ -3293,7 +3316,8 @@
        },
        "reviewed": true,
        "words": [
-        "cor"
+        "cor",
+        "camiseta"
        ]
       },
       {
@@ -3418,7 +3442,8 @@
        },
        "reviewed": true,
        "words": [
-        "legume"
+        "legume",
+        "semana"
        ]
       },
       {
@@ -3664,7 +3689,8 @@
        },
        "reviewed": true,
        "words": [
-        "viagem"
+        "viagem",
+        "passeio"
        ]
       },
       {
@@ -3803,7 +3829,8 @@
        "reviewed": true,
        "words": [
         "pousada",
-        "Brasil"
+        "Brasil",
+        "tempo"
        ]
       },
       {
@@ -3868,7 +3895,8 @@
        "reviewed": true,
        "words": [
         "caixa",
-        "ser"
+        "ser",
+        "dia"
        ]
       },
       {
@@ -4150,7 +4178,9 @@
        "words": [
         "morar",
         "trabalhar",
-        "estudar"
+        "estudar",
+        "aula",
+        "língua"
        ]
       },
       {
@@ -4527,9 +4557,9 @@
        "prompt": "Conte o horário do jantar na pousada.",
        "prompt_es": "Contás a qué hora cenan en la pousada.",
        "chunks": [
+        "janta",
         "às oito",
-        "a gente",
-        "janta"
+        "a gente"
        ],
        "answers": [
         [
@@ -4717,7 +4747,9 @@
         "person": "eles"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "tarde"
+       ]
       },
       {
        "id": "t3-2-ord-estuda",
@@ -4749,7 +4781,9 @@
         "person": "ele"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "tarde"
+       ]
       },
       {
        "id": "t3-2-pr-so",
@@ -4823,9 +4857,9 @@
        "prompt": "Conte o que o Tom toma no café da manhã.",
        "prompt_es": "Contás qué toma el Tom en el desayuno.",
        "chunks": [
-        "o Tom",
+        "suco de laranja",
         "bebe",
-        "suco de laranja"
+        "o Tom"
        ],
        "answers": [
         [
@@ -4958,7 +4992,11 @@
         "casa",
         "varanda",
         "café",
-        "Chile"
+        "Chile",
+        "semana",
+        "manhã",
+        "tarde",
+        "língua"
        ]
       },
       {
@@ -5071,7 +5109,8 @@
        },
        "reviewed": true,
        "words": [
-        "pousada"
+        "pousada",
+        "hora"
        ]
       },
       {
@@ -5189,7 +5228,8 @@
        "reviewed": true,
        "words": [
         "varanda",
-        "café"
+        "café",
+        "dia"
        ]
       }
      ]
@@ -5272,7 +5312,10 @@
        "reviewed": true,
        "words": [
         "professor",
-        "Argentina"
+        "Argentina",
+        "trabalho",
+        "aula",
+        "música"
        ]
       },
       {
@@ -5360,7 +5403,8 @@
         "noite",
         "pão",
         "salada",
-        "Argentina"
+        "Argentina",
+        "tarde"
        ]
       },
       {
@@ -5472,7 +5516,9 @@
        "reviewed": true,
        "words": [
         "café da manhã",
-        "café"
+        "café",
+        "manhã",
+        "tarde"
        ]
       },
       {
@@ -5579,7 +5625,8 @@
        ],
        "reviewed": true,
        "words": [
-        "café"
+        "café",
+        "dia"
        ]
       },
       {

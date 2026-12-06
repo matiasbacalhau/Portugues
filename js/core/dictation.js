@@ -6,7 +6,7 @@ import { itemInfo, containsAnswer } from './runner.js';
 import { present, PERSONS } from './morph.js';
 
 const MAX_WORDS = 8;
-const words = (s) => String(s).toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+const words = (s) => String(s).normalize('NFC').toLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
 
 // Las formas de una palabra en las frases: lema y plural en sustantivos; presente en verbos (salvo los que tienen `tag`
 // propio, *ser* y *estar*, cuyas formas aparecen en casi toda frase y no muestran la raíz del infinitivo).
@@ -45,17 +45,26 @@ export function lemmasIn(text, lexicon) {
 // `transform`/`translate`, frases del detective, burbujas, ejemplos del currículo (si se pasa) e instancias de los
 // generadores rellenadas. `cardOnly`: la frase sale solo de una plantilla `card_only` (sirve para el dictado de
 // nivel 3 de su palabra, no para el dictado suelto).
-export function dictationPool(units, templates, lexicon, curriculum) {
+export function dictationPool(units, templates, lexicon, curriculum, {levels = null} = {}) {
+  const allowed = levels ? new Set(levels) : null;
   const texts = [];
   for (const unit of Object.values(units)) {
+    if (allowed && !allowed.has(unit.level)) continue;
     for (const t of unit.topics) {
       if (t.draft) continue;
       for (const s of t.steps ?? []) for (const ex of s.exercises) texts.push(...sentencesOf(ex));
     }
   }
-  for (const tag of Object.values(curriculum?.tags ?? {})) texts.push(...(tag.examples ?? []).map((e) => e.pt));
-  for (const tpl of templates.filter((t) => !t.card_only)) texts.push(...instancesOf(tpl, lexicon).map(filled));
-  const cardOnly = templates.filter((t) => t.card_only).flatMap((tpl) => instancesOf(tpl, lexicon).map(filled));
+  const activeTags = allowed
+    ? new Set(Object.values(units).filter((u) => allowed.has(u.level)).flatMap((u) => u.topics).flatMap((t) => t.tags ?? []))
+    : null;
+  for (const [id, tag] of Object.entries(curriculum?.tags ?? {})) {
+    if (activeTags && !activeTags.has(id)) continue;
+    texts.push(...(tag.examples ?? []).map((e) => e.pt));
+  }
+  const activeLexicon = allowed ? lexicon.filter((w) => !w.level || allowed.has(w.level)) : lexicon;
+  for (const tpl of templates.filter((t) => !t.card_only)) texts.push(...instancesOf(tpl, activeLexicon).map(filled));
+  const cardOnly = templates.filter((t) => t.card_only).flatMap((tpl) => instancesOf(tpl, activeLexicon).map(filled));
   const out = [];
   const seen = new Set();
   const add = (text, extra) => {

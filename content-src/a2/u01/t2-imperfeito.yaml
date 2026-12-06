@@ -1,0 +1,747 @@
+# A2 · Unidade 1 · Tema 2: Pretérito imperfeito.
+# Escena: tarde de recuerdos en Santa Teresa — infancia, hábitos pasados y cómo era el barrio antiguamente.
+# dims.person: eu | ele | nos | eles; dims.conj: ar | er | ir | irreg.
+# Trampas para hispanohablantes:
+# - Los verbos en *-ar* llevan *v* (NUNCA *b*): *-ava, -ava, -ávamos, -avam* (*falava*, *morávamos*, *brincavam*).
+# - Los verbos en *-er* e *-ir* comparten *-ia, -ia, -íamos, -iam* (sin tilde en singular: *comia*, *dormia*; con tilde en *nós*: *comíamos*, *dormíamos*).
+# - Solo 4 verbos son irregulares: *ser* (*era*), *ter* (*tinha*), *vir* (*vinha*), *pôr* (*punha*).
+# - *ir* es 100% REGULAR (*ia, ia, íamos, iam*, NUNCA *iba*).
+# - La 3ª persona plural termina en *-m* (*falavam*, *comiam*, *eram*, *tinham*), nunca en *-n*.
+topic: a2.t2
+tags: [a2.imperfeito]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Para hablar de hábitos del pasado, recuerdos de infancia, descripciones antiguas y pedidos amables (*Eu queria um café*), el portugués usa el **pretérito imperfeito**."
+    - "Regulares en **-ar**: llevan siempre **v** (nunca *b*): *-ava, -ava, -ávamos, -avam* (*morava, falávamos, brincavam*)."
+    - "Regulares en **-er** e **-ir**: comparten *-ia, -ia, -íamos, -iam* (*comia, dormíamos, viviam*). Atención: **ir** es 100% regular (*ia, ia, íamos, iam*, nunca ~~iba~~)."
+    - "Solo hay **4 verbos irregulares** en todo el imperfecto portugués: **ser** (*era*), **ter** (*tinha*), **vir** (*vinha*) y **pôr** (*punha*). Además, *nós* siempre lleva tilde (*falávamos, comíamos, éramos, tínhamos*)."
+  table:
+    head: ["Verbo / Tipo", "eu / ele / você", "nós", "eles / vocês"]
+    rows:
+      - ["falar (-ar)", "falava", "falávamos", "falavam"]
+      - ["comer (-er)", "comia", "comíamos", "comiam"]
+      - ["dormir (-ir)", "dormia", "dormíamos", "dormiam"]
+      - ["ir (regular!)", "ia", "íamos", "iam"]
+      - ["ser (irregular)", "era", "éramos", "eram"]
+      - ["ter (irregular)", "tinha", "tínhamos", "tinham"]
+      - ["vir (irregular)", "vinha", "vínhamos", "vinham"]
+      - ["pôr (irregular)", "punha", "púnhamos", "punham"]
+  more:
+    - "Dos trampas ortográficas del español: el singular *-ia* no lleva tilde (*comia*, *queria*, nunca ~~comía~~), y *eles/vocês* termina en **-m** (*falavam*, *tinham*, nunca ~~falavan~~)."
+    - "Uso de cortesía: igual que en español, *queria* y *podia* suavizan pedidos en cafés y tiendas (*Eu queria um pão de queijo, por favor*)."
+    - "Marcadores típicos del imperfecto: *antigamente*, *quando eu era criança*, *sempre*, *todo domingo*, *naquela época*, *todos os dias*."
+    - "No confundas *ir*, *ver* y *vir* en el imperfecto: *eu ia* (iba), *eu via* (veía) y *eu vinha* (venía)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Lembranças na varanda", context: "Sábado · 17:00 · na varanda em Santa Teresa, o grupo conversa sobre a infância e o bairro antigo", context_es: "Sábado · 17:00 · en la terraza de Santa Teresa, el grupo charla sobre la infancia y el barrio antiguo"}
+    exercises:
+      - id: a2t2-1-det-regulares
+        type: detective
+        tag: a2.imperfeito
+        sentences:
+          - {pt: "Antigamente eu morava perto da praça.", highlight: "morava"}
+          - {pt: "Todo domingo o Leo jogava futebol na rua.", highlight: "jogava"}
+          - {pt: "Nós falávamos com os vizinhos na calçada.", highlight: "falávamos"}
+          - {pt: "A Ana comia bolo de milho na casa da avó.", highlight: "comia"}
+          - {pt: "Os meus amigos dormiam cedo nos dias de escola.", highlight: "dormiam"}
+        rules:
+          - {text: "Los verbos en *-ar* llevan *v* (*-ava, -ávamos, -avam*) y los de *-er/-ir* llevan *-ia, -íamos, -iam*; *nós* siempre lleva tilde y *eles* termina en *-m*.", correct: true}
+          - {text: "Los verbos en *-ar* llevan *b* igual que en español (*-aba, -ábamos, -aban*)."}
+          - {text: "Los verbos en *-er* y los verbos en *-ir* tienen terminaciones distintas en el imperfecto."}
+        apply:
+          - {text: "Quando eu era criança, eu ___ de bicicleta no parque. (andar)", answers: ["andava"], dims: {person: eu, conj: ar}}
+          - {text: "Na infância, nós ___ suco de caju toda tarde. (beber)", answers: ["bebíamos"], dims: {person: nos, conj: er}}
+          - {text: "A Lea sempre ___ as janelas bem cedo. (abrir)", answers: ["abria"], dims: {person: ele, conj: ir}}
+        curiosities: ["En portugués nunca existe *-aba* en el imperfecto: siempre se escribe con *v* (*morava*, *jogava*, *falávamos*)."]
+        reviewed: true
+
+      - id: a2t2-1-det-irregulares
+        type: detective
+        tag: a2.imperfeito
+        sentences:
+          - {pt: "Santa Teresa era um bairro muito silencioso.", highlight: "era"}
+          - {pt: "A pousada tinha um jardim enorme nos fundos.", highlight: "tinha"}
+          - {pt: "O meu avô sempre vinha de bonde até o centro.", highlight: "vinha"}
+          - {pt: "A minha avó punha flores frescas na mesa.", highlight: "punha"}
+          - {pt: "Todo sábado eu ia à feira com a minha mãe.", highlight: "ia"}
+        rules:
+          - {text: "Solo cuatro verbos son irregulares en el imperfecto (*ser*, *ter*, *vir*, *pôr*); el verbo *ir* es completamente regular y nunca lleva *b*.", correct: true}
+          - {text: "El verbo *ir* es irregular y se conjuga con *b*, igual que en español."}
+          - {text: "Todos los verbos terminados en *-er* e *-ir* son irregulares en el imperfecto."}
+        apply:
+          - {text: "Antigamente nós ___ muito felizes naquela escola. (ser)", answers: ["éramos"], dims: {person: nos, conj: irreg}}
+          - {text: "Os vizinhos ___ um cachorro bem grande. (ter)", answers: ["tinham"], dims: {person: eles, conj: irreg}}
+          - {text: "Todo verão nós ___ para a praia de trem. (ir)", answers: ["íamos"], dims: {person: nos, conj: ir}}
+        reviewed: true
+
+      - id: a2t2-1-ch-ar-v
+        type: choice
+        tag: a2.imperfeito
+        prompt: "O Leo lembra da escola primária em Santa Teresa. Qual frase está certa?"
+        prompt_es: "El Leo recuerda la escuela primaria en Santa Teresa. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu estudava numa escola pequena perto da praça.", correct: true}
+          - {text: "Eu estudiaba numa escola pequena perto da praça.", rule: "En portugués los verbos en *-ar* llevan *v* (nunca *b*) en el imperfecto."}
+          - {text: "Eu estudei todo dia naquela escola pequena.", rule: "Para hábitos repetidos en el pasado se usa el imperfecto, no el pretérito perfecto."}
+          - {text: "Eu estudavam numa escola pequena perto da praça.", rule: "La terminación *-m* corresponde al plural (*eles/vocês*), no a la primera persona singular."}
+        dims: {person: eu, conj: ar}
+        reviewed: true
+
+      - id: a2t2-1-ch-ir-regular
+        type: choice
+        tag: a2.imperfeito
+        prompt: "A Ana conta o caminho diário até o colégio na infância. Qual frase está certa?"
+        prompt_es: "La Ana cuenta el camino diario al colegio en la infancia. ¿Qué frase está bien?"
+        options:
+          - {text: "A gente ia de bonde toda manhã.", correct: true}
+          - {text: "A gente iba de bonde toda manhã.", rule: "En portugués el verbo *ir* es regular en el imperfecto y nunca lleva *b*."}
+          - {text: "A gente iam de bonde toda manhã.", rule: "*a gente* conjuga en tercera persona del singular."}
+        dims: {person: ele, conj: ir}
+        reviewed: true
+
+      # Reserva
+      - id: a2t2-1-det-cortesia
+        type: detective
+        tag: a2.imperfeito
+        reserve: true
+        sentences:
+          - {pt: "Bom dia! Ela queria um suco de maracujá, por favor.", highlight: "queria"}
+          - {pt: "Você podia passar o sal?", highlight: "podia"}
+          - {pt: "Nós queríamos uma mesa perto da janela.", highlight: "queríamos"}
+          - {pt: "A Ana adorava ouvir samba no rádio.", highlight: "adorava"}
+        rules:
+          - {text: "El imperfecto también sirve para pedidos amables y para describir gustos o costumbres del pasado.", correct: true}
+          - {text: "El imperfecto solo sirve para acciones que ocurrieron una sola vez ayer."}
+          - {text: "Para pedidos amables en portugués nunca se usa el imperfecto."}
+        apply:
+          - {text: "Desculpe, vocês ___ falar um pouco mais devagar? (poder)", answers: ["podiam"], dims: {person: eles, conj: er}}
+          - {text: "Naquela época, o Tom ___ muito de desenhar. (gostar)", answers: ["gostava"], dims: {person: ele, conj: ar}}
+        reviewed: true
+
+      - id: a2t2-1-ch-ter
+        type: choice
+        tag: a2.imperfeito
+        reserve: true
+        prompt: "O Rafa descreve a casa antiga dos avós no bairro. Qual frase está certa?"
+        prompt_es: "El Rafa describe la casa antigua de los abuelos en el barrio. ¿Qué frase está bien?"
+        options:
+          - {text: "A casa dos meus avós tinha uma varanda azul.", correct: true}
+          - {text: "A casa dos meus avós tenia uma varanda azul.", rule: "*ter* es uno de los cuatro verbos irregulares del imperfecto y lleva *nh*."}
+          - {text: "A casa dos meus avós tinham uma varanda azul.", rule: "El sujeto es singular, así que el verbo va en singular."}
+        dims: {person: ele, conj: irreg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Álbum de fotos antigas", context: "Sábado · 17:30 · vocês folheiam fotos antigas de Santa Teresa e praticam as formas do passado", context_es: "Sábado · 17:30 · hojean fotos antiguas de Santa Teresa y practican las formas del pasado"}
+    exercises:
+      - id: a2t2-2-gap-eu-morar
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (morar)."
+        context_es: "Completá en pretérito imperfecto (morar)."
+        text: "Quando eu era pequeno, eu ___ numa rua de pedra."
+        answers: ["morava"]
+        dims: {person: eu, conj: ar}
+        errors:
+          - {answer: "moraba", rule: "En portugués los verbos en *-ar* llevan *v*, nunca *b*."}
+        reviewed: true
+
+      - id: a2t2-2-gap-nos-brincar
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (brincar)."
+        context_es: "Completá en pretérito imperfecto (brincar)."
+        text: "Depois da escola, nós ___ na praça até escurecer."
+        answers: ["brincávamos"]
+        dims: {person: nos, conj: ar}
+        errors:
+          - {answer: "brincábamos", rule: "En portugués los verbos en *-ar* llevan *v*, nunca *b*."}
+        reviewed: true
+
+      - id: a2t2-2-gap-ele-comer
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (comer)."
+        context_es: "Completá en pretérito imperfecto (comer)."
+        text: "Todo sábado o Leo ___ pão de queijo na padaria da esquina."
+        answers: ["comia"]
+        dims: {person: ele, conj: er}
+        reviewed: true
+
+      - id: a2t2-2-gap-nos-dormir
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (dormir)."
+        context_es: "Completá en pretérito imperfecto (dormir)."
+        text: "Nas férias de julho, nós ___ até tarde."
+        answers: ["dormíamos"]
+        dims: {person: nos, conj: ir}
+        reviewed: true
+
+      - id: a2t2-2-gap-eles-ir
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (ir)."
+        context_es: "Completá en pretérito imperfecto (ir)."
+        text: "Antigamente os moradores ___ ao centro de bonde."
+        answers: ["iam"]
+        dims: {person: eles, conj: ir}
+        errors:
+          - {answer: "iban", rule: "*ir* es regular en portugués (sin *b*) y el plural termina en *-m*."}
+          - {answer: "ian", rule: "En portugués la tercera persona plural termina en *-m*, nunca en *-n*."}
+        reviewed: true
+
+      - id: a2t2-2-gap-ela-ter
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (ter)."
+        context_es: "Completá en pretérito imperfecto (ter)."
+        text: "A avó da Ana ___ um jardim cheio de árvores frutíferas."
+        answers: ["tinha"]
+        dims: {person: ele, conj: irreg}
+        errors:
+          - {answer: "tenia", rule: "*ter* es uno de los cuatro verbos irregulares del imperfecto y lleva *nh*."}
+          - {answer: "tenía", rule: "*ter* es irregular en el imperfecto portugués y usa *nh*."}
+        reviewed: true
+
+      - id: a2t2-2-gap-nos-ser
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (ser)."
+        context_es: "Completá en pretérito imperfecto (ser)."
+        text: "Naquela época, nós ___ vizinhos na mesma ladeira."
+        answers: ["éramos"]
+        dims: {person: nos, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-2-gap-ele-vir
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (vir)."
+        context_es: "Completá en pretérito imperfecto (vir)."
+        text: "Todo mês o tio do Rafa ___ visitar a família no Rio."
+        answers: ["vinha"]
+        dims: {person: ele, conj: irreg}
+        errors:
+          - {answer: "venia", rule: "*vir* es irregular en el imperfecto portugués y lleva *nh*."}
+          - {answer: "venía", rule: "*vir* es uno de los cuatro verbos irregulares y se escribe con *nh*."}
+        reviewed: true
+
+      - id: a2t2-2-se-falaba
+        type: spot-error
+        tag: a2.imperfeito
+        prompt: "Lembrança do Martín sobre a escola. Há um erro."
+        prompt_es: "Recuerdo del Martín sobre la escuela. Hay un error."
+        tokens: ["O", "professor", "sempre", "falaba", "devagar", "na", "aula."]
+        wrong: 3
+        corrections: ["falava"]
+        rule: "En portugués, los verbos en *-ar* llevan *v* en el imperfecto, nunca *b*."
+        dims: {person: ele, conj: ar}
+        reviewed: true
+
+      - id: a2t2-2-ord-nos-moravamos
+        type: order
+        tag: a2.imperfeito
+        prompt: "Conte onde o grupo passava a infância."
+        prompt_es: "Contá dónde vivían hace años."
+        chunks: ["em Santa Teresa", "morávamos", "nós", "antigamente"]
+        answers: [["antigamente", "nós", "morávamos", "em Santa Teresa"], ["nós", "morávamos", "em Santa Teresa", "antigamente"]]
+        dims: {person: nos, conj: ar}
+        reviewed: true
+
+      - id: a2t2-2-se-iba
+        type: spot-error
+        tag: a2.imperfeito
+        prompt: "Comentário do Leo sobre o caminho da praia. Há um erro."
+        prompt_es: "Comentario del Leo sobre el camino a la playa. Hay un error."
+        tokens: ["Todo", "domingo", "eu", "iba", "à", "praia", "cedo."]
+        wrong: 3
+        corrections: ["ia"]
+        rule: "El verbo *ir* es completamente regular en el imperfecto portugués y nunca lleva *b*."
+        dims: {person: eu, conj: ir}
+        reviewed: true
+
+      - id: a2t2-2-ord-ela-punha
+        type: order
+        tag: a2.imperfeito
+        prompt: "Descreva um costume diário da avó na sala."
+        prompt_es: "Describí una costumbre diaria de la abuela en el living."
+        chunks: ["na mesa", "flores", "ela", "punha"]
+        answers: [["ela", "punha", "flores", "na mesa"]]
+        dims: {person: ele, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-2-ch-por
+        type: choice
+        tag: a2.imperfeito
+        prompt: "A Lea conta o costume do pai com os discos antigos. Qual frase está certa?"
+        prompt_es: "La Lea cuenta la costumbre del padre con los discos antiguos. ¿Qué frase está bien?"
+        options:
+          - {text: "Ele sempre punha música no toca-discos.", correct: true}
+          - {text: "Ele sempre ponia música no toca-discos.", rule: "*pôr* es uno de los cuatro verbos irregulares del imperfecto y lleva *nh*."}
+          - {text: "Ele sempre punham música no toca-discos.", rule: "Con *ele* el verbo va en singular, sin *-m* final."}
+        dims: {person: ele, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-2-ord-queria-cafe
+        type: order
+        tag: a2.imperfeito
+        prompt: "Faça um pedido educado no balcão da padaria."
+        prompt_es: "Hacé un pedido amable en el mostrador de la panadería."
+        chunks: ["por favor", "um café", "queria", "eu"]
+        answers: [["eu", "queria", "um café", "por favor"]]
+        dims: {person: eu, conj: er}
+        reviewed: true
+
+      # Reserva
+      - id: a2t2-2-se-conversavan
+        type: spot-error
+        tag: a2.imperfeito
+        reserve: true
+        prompt: "Frase do Tom sobre os vizinhos antigos. Há um erro."
+        prompt_es: "Frase del Tom sobre los vecinos antiguos. Hay un error."
+        tokens: ["Os", "vizinhos", "conversavan", "na", "calçada", "toda", "noite."]
+        wrong: 2
+        corrections: ["conversavam"]
+        rule: "La tercera persona plural en portugués termina siempre en *-m*, nunca en *-n*."
+        dims: {person: eles, conj: ar}
+        reviewed: true
+
+      - id: a2t2-2-ord-eles-vinham
+        type: order
+        tag: a2.imperfeito
+        reserve: true
+        prompt: "Conte como os amigos chegavam ao bairro no fim de semana."
+        prompt_es: "Contá cómo llegaban los amigos al barrio el fin de semana."
+        chunks: ["de bonde", "eles", "sempre", "vinham"]
+        answers: [["eles", "sempre", "vinham", "de bonde"], ["eles", "vinham", "sempre", "de bonde"]]
+        dims: {person: eles, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-2-se-tinhamos-acento
+        type: spot-error
+        tag: a2.imperfeito
+        reserve: true
+        prompt: "Comentário da Ana sobre a infância. Há um erro."
+        prompt_es: "Comentario de la Ana sobre la infancia. Hay un error."
+        tokens: ["Nós", "tinhamos", "uma", "bicicleta", "vermelha", "naquela", "época."]
+        wrong: 1
+        corrections: ["tínhamos"]
+        rule: "La forma de *nós* en el imperfecto es siempre esdrújula y lleva tilde."
+        dims: {person: nos, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-2-ord-a-gente-comia
+        type: order
+        tag: a2.imperfeito
+        reserve: true
+        prompt: "Conte o costume do grupo depois da praia."
+        prompt_es: "Contá la costumbre del grupo después de la playa."
+        chunks: ["sorvete", "comia", "sempre", "a gente"]
+        answers: [["a gente", "sempre", "comia", "sorvete"], ["a gente", "comia", "sorvete", "sempre"]]
+        dims: {person: ele, conj: er}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Histórias de Santa Teresa", context: "Sábado · 18:00 · o Rafa lê uma crônica curta sobre o bairro antigo e o grupo comenta", context_es: "Sábado · 18:00 · el Rafa lee una crónica corta sobre el barrio antiguo y el grupo comenta"}
+    exercises:
+      - id: a2t2-3-read-santa-teresa
+        type: reading
+        title: "Santa Teresa antigamente"
+        text: |
+          Quando eu era criança, Santa Teresa era um bairro muito mais tranquilo. Quase não havia trânsito nas ladeiras, e as crianças brincavam na rua até o fim da tarde.
+          A minha família morava numa casa amarela perto do Largo dos Guimarães. Nós tínhamos um quintal grande com uma mangueira, onde eu e minha irmã comíamos fruta fresca todo verão.
+          Todo domingo, meu avô vinha almoçar conosco. Ele sempre ia de bonde, punha o chapéu no cabide da entrada e contava histórias antigas do Rio. À noite, os vizinhos colocavam cadeiras na calçada e conversavam por horas.
+          Hoje o bairro está mais movimentado, mas ainda guarda muito daquele charme.
+        questions:
+          - tag: a2.imperfeito
+            prompt: "Como o narrador descreve Santa Teresa na sua infância?"
+            options:
+              - {text: "Um bairro muito mais tranquilo, com pouco trânsito.", correct: true}
+              - {text: "Um bairro barulhento e cheio de carros.", rule: "El texto dice que casi no había tránsito en las laderas.", content: true}
+              - {text: "Um lugar onde ninguém saía para a rua.", rule: "Los niños jugaban en la calle y los vecinos charlaban en la vereda.", content: true}
+            dims: {person: ele, conj: irreg}
+          - tag: a2.imperfeito
+            prompt: "Como o avô chegava à casa da família todo domingo?"
+            options:
+              - {text: "Ele vinha de bonde.", correct: true}
+              - {text: "Ele vinha de metrô.", rule: "El texto menciona el tranvía tradicional del barrio.", content: true}
+              - {text: "Ele morava na mesma casa.", rule: "El abuelo llegaba de visita todos los domingos.", content: true}
+            dims: {person: ele, conj: irreg}
+          - tag: a2.imperfeito
+            prompt: "O que os vizinhos faziam à noite?"
+            options:
+              - {text: "Colocavam cadeiras na calçada e conversavam por horas.", correct: true}
+              - {text: "Dormiam cedo porque havia muito barulho.", rule: "El texto cuenta que salían a la vereda a charlar.", content: true}
+              - {text: "Comiam fruta na mangueira da família.", rule: "Quienes comían fruta en el patio eran el narrador y su hermana.", content: true}
+            dims: {person: eles, conj: ar}
+          - tag: a2.imperfeito
+            prompt: "Na frase «Ele sempre ia de bonde, punha o chapéu no cabide», qual verbo é irregular no imperfeito?"
+            options:
+              - {text: "Apenas «punha» (do verbo *pôr*); «ia» é regular.", correct: true}
+              - {text: "Os dois verbos são irregulares em português.", rule: "Solo *ser*, *ter*, *vir* y *pôr* son irregulares en el imperfecto; *ir* es regular.", content: true}
+              - {text: "Apenas «ia» (do verbo *ir*); «punha» é regular.", rule: "Es al revés: *ir* sigue la regla regular sin *b*, y *pôr* es irregular.", content: true}
+            dims: {person: ele, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-3-tr-eu-jogava
+        type: translate
+        tag: a2.imperfeito
+        from: es
+        source: "Cuando era niño, jugaba al fútbol en la calle."
+        answers: ["Quando eu era criança, jogava futebol na rua.", "Quando era criança, eu jogava futebol na rua.", "Quando era criança, jogava futebol na rua.", "Quando eu era criança, eu jogava futebol na rua."]
+        dims: {person: eu, conj: ar}
+        errors:
+          - {answer: "Quando eu era criança, jogaba futebol na rua.", rule: "En portugués los verbos en *-ar* llevan *v*, nunca *b*."}
+        reviewed: true
+
+      - id: a2t2-3-se-comiamos-acento
+        type: spot-error
+        tag: a2.imperfeito
+        prompt: "Anotação da Lea no caderno. Há um erro."
+        prompt_es: "Anotación de la Lea en el cuaderno. Hay un error."
+        tokens: ["Todo", "domingo", "nós", "comiamos", "bolo", "de", "fubá."]
+        wrong: 3
+        corrections: ["comíamos"]
+        rule: "La forma de *nós* en el imperfecto siempre es esdrújula y lleva tilde aguda."
+        dims: {person: nos, conj: er}
+        reviewed: true
+
+      - id: a2t2-3-tr-nos-iamos
+        type: translate
+        tag: a2.imperfeito
+        from: es
+        source: "Todos los domingos íbamos a la playa."
+        answers: ["Todos os domingos íamos à praia.", "Todos os domingos nós íamos à praia.", "Todo domingo íamos à praia.", "Todo domingo nós íamos à praia."]
+        dims: {person: nos, conj: ir}
+        errors:
+          - {answer: "Todos os domingos íbamos à praia.", rule: "El verbo *ir* es regular en portugués y nunca lleva *b*."}
+          - {answer: "Todo domingo íbamos à praia.", rule: "El verbo *ir* es regular en portugués y nunca lleva *b*."}
+        reviewed: true
+
+      - id: a2t2-3-se-tenia
+        type: spot-error
+        tag: a2.imperfeito
+        prompt: "Mensagem do Martín sobre a casa antiga. Há um erro."
+        prompt_es: "Mensaje del Martín sobre la casa antigua. Hay un error."
+        tokens: ["A", "pousada", "tenia", "um", "gato", "preto", "no", "jardim."]
+        wrong: 2
+        corrections: ["tinha"]
+        rule: "*ter* es uno de los cuatro verbos irregulares del imperfecto portugués y lleva *nh*."
+        dims: {person: ele, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-3-tr-queria-cafe
+        type: translate
+        tag: a2.imperfeito
+        from: es
+        source: "Buenos días, quería un café con leche, por favor."
+        answers: ["Bom dia, queria um café com leite, por favor.", "Bom dia, eu queria um café com leite, por favor."]
+        dims: {person: eu, conj: er}
+        reviewed: true
+
+      - id: a2t2-3-se-veniam
+        type: spot-error
+        tag: a2.imperfeito
+        prompt: "Comentário do Tom sobre os tios. Há um erro."
+        prompt_es: "Comentario del Tom sobre los tíos. Hay un error."
+        tokens: ["Os", "meus", "tios", "veniam", "de", "trem", "todo", "ano."]
+        wrong: 3
+        corrections: ["vinham"]
+        rule: "*vir* es uno de los cuatro verbos irregulares del imperfecto portugués y usa *nh*."
+        dims: {person: eles, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-3-tr-eles-tinham
+        type: translate
+        tag: a2.imperfeito
+        from: es
+        source: "Antiguamente ellos tenían una casa pequeña."
+        answers: ["Antigamente eles tinham uma casa pequena.", "Antigamente, eles tinham uma casa pequena."]
+        dims: {person: eles, conj: irreg}
+        errors:
+          - {answer: "Antigamente eles teniam uma casa pequena.", rule: "*ter* es irregular en el imperfecto portugués y lleva *nh*."}
+          - {answer: "Antigamente eles tinhan uma casa pequena.", rule: "La tercera persona plural termina siempre en *-m*, nunca en *-n*."}
+        reviewed: true
+
+      - id: a2t2-3-se-estudabamos
+        type: spot-error
+        tag: a2.imperfeito
+        prompt: "Frase do Leo sobre a faculdade. Há um erro."
+        prompt_es: "Frase del Leo sobre la facultad. Hay un error."
+        tokens: ["Nós", "estudábamos", "na", "biblioteca", "toda", "sexta."]
+        wrong: 1
+        corrections: ["estudávamos"]
+        rule: "Los verbos en *-ar* llevan *v* en el imperfecto portugués, nunca *b*."
+        dims: {person: nos, conj: ar}
+        reviewed: true
+
+      # Reserva
+      - id: a2t2-3-tr-ela-punha
+        type: translate
+        tag: a2.imperfeito
+        reserve: true
+        from: es
+        source: "Ella siempre ponía música por la mañana."
+        answers: ["Ela sempre punha música de manhã.", "Ela sempre punha música pela manhã."]
+        dims: {person: ele, conj: irreg}
+        errors:
+          - {answer: "Ela sempre ponia música de manhã.", rule: "*pôr* es irregular en el imperfecto portugués y lleva *nh*."}
+        reviewed: true
+
+      - id: a2t2-3-se-vivian
+        type: spot-error
+        tag: a2.imperfeito
+        reserve: true
+        prompt: "Nota da Ana sobre os avós. Há um erro."
+        prompt_es: "Nota de la Ana sobre los abuelos. Hay un error."
+        tokens: ["Meus", "avós", "vivian", "numa", "cidade", "pequena."]
+        wrong: 2
+        corrections: ["viviam"]
+        rule: "En portugués la tercera persona plural termina en *-m*, nunca en *-n*."
+        dims: {person: eles, conj: ir}
+        reviewed: true
+
+      - id: a2t2-3-tr-nos-eramos
+        type: translate
+        tag: a2.imperfeito
+        reserve: true
+        from: es
+        source: "Nosotros éramos vecinos en Santa Teresa."
+        answers: ["Nós éramos vizinhos em Santa Teresa.", "Éramos vizinhos em Santa Teresa."]
+        dims: {person: nos, conj: irreg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Conversa no café do bairro", context: "Sábado · 18:30 · vocês tomam café na esquina e trocam memórias de infância", context_es: "Sábado · 18:30 · toman café en la esquina e intercambian recuerdos de infancia"}
+    field: lazer
+    exercises:
+      - id: a2t2-4-sit-cafe
+        type: situation
+        scene: {title: "Pedido no balcão", context: "18:35 · você faz um pedido educado para o atendente", context_es: "18:35 · hacés un pedido amable al empleado"}
+        bubbles:
+          - {who: them, text: "Boa tarde! O que vai ser hoje?"}
+          - {who: me, text: "Boa tarde! Eu ___ (querer) um café filtrado e um pão de queijo. Você ___ (poder) trazer um copo de água também?"}
+        gaps:
+          - tag: a2.imperfeito
+            answers: ["queria"]
+            dims: {person: eu, conj: er}
+          - tag: a2.imperfeito
+            answers: ["podia"]
+            dims: {person: ele, conj: er}
+        reviewed: true
+
+      - id: a2t2-4-tf-morar
+        type: transform
+        tag: a2.imperfeito
+        source: "Eu moro perto da praça e vou a pé para a escola."
+        instruction: "Reescreva a frase no passado habitual (pretérito imperfeito)."
+        answers: ["Eu morava perto da praça e ia a pé para a escola."]
+        dims: {person: eu, conj: ar}
+        reviewed: true
+
+      - id: a2t2-4-sit-infancia
+        type: situation
+        scene: {title: "Infância no bairro", context: "18:45 · a Ana pergunta sobre os seus fins de semana de criança", context_es: "18:45 · la Ana pregunta sobre tus fines de semana de niño"}
+        bubbles:
+          - {who: them, text: "O que você e seus amigos faziam nos fins de semana quando eram crianças?"}
+          - {who: me, text: "Todo sábado nós ___ (andar) de bicicleta no parque e depois ___ (comer) sorvete na esquina."}
+        gaps:
+          - tag: a2.imperfeito
+            answers: ["andávamos"]
+            dims: {person: nos, conj: ar}
+            errors:
+              - {answer: "andábamos", rule: "En portugués los verbos en *-ar* llevan *v*, nunca *b*."}
+          - tag: a2.imperfeito
+            answers: ["comíamos"]
+            dims: {person: nos, conj: er}
+        reviewed: true
+
+      - id: a2t2-4-gap-familia-vir
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (vir)."
+        context_es: "Completá en pretérito imperfecto (vir)."
+        text: "Nas festas de fim de ano, toda a família ___ para a casa dos meus avós."
+        answers: ["vinha"]
+        dims: {person: ele, conj: irreg}
+        errors:
+          - {answer: "venia", rule: "*vir* es irregular en el imperfecto portugués y lleva *nh*."}
+        reviewed: true
+
+      - id: a2t2-4-sit-avos
+        type: situation
+        scene: {title: "A casa dos avós", context: "18:55 · o Leo pergunta sobre a casa dos seus avós", context_es: "18:55 · el Leo pregunta sobre la casa de tus abuelos"}
+        bubbles:
+          - {who: them, text: "Como era a casa dos seus avós antigamente?"}
+          - {who: me, text: "A casa ___ (ter) uma cozinha enorme. Minha avó sempre ___ (pôr) o rádio ligado enquanto fazia o almoço."}
+        gaps:
+          - tag: a2.imperfeito
+            answers: ["tinha"]
+            dims: {person: ele, conj: irreg}
+            errors:
+              - {answer: "tenia", rule: "*ter* es irregular en el imperfecto portugués y usa *nh*."}
+          - tag: a2.imperfeito
+            answers: ["punha"]
+            dims: {person: ele, conj: irreg}
+            errors:
+              - {answer: "ponia", rule: "*pôr* es irregular en el imperfecto portugués y usa *nh*."}
+        reviewed: true
+
+      - id: a2t2-4-tf-nos-ir
+        type: transform
+        tag: a2.imperfeito
+        source: "Nós vamos de bonde e temos tempo para passear."
+        instruction: "Reescreva a frase no passado habitual (pretérito imperfeito)."
+        answers: ["Nós íamos de bonde e tínhamos tempo para passear."]
+        dims: {person: nos, conj: ir}
+        reviewed: true
+
+      - id: a2t2-4-gap-eles-ouvir
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (ouvir)."
+        context_es: "Completá en pretérito imperfecto (ouvir)."
+        text: "Antigamente meus pais ___ música no rádio toda noite."
+        answers: ["ouviam"]
+        dims: {person: eles, conj: ir}
+        errors:
+          - {answer: "ouvian", rule: "La tercera persona plural termina siempre en *-m*, nunca en *-n*."}
+        reviewed: true
+
+      - id: a2t2-4-sit-ferias
+        type: situation
+        scene: {title: "Férias de verão", context: "19:05 · a Lea quer saber sobre as suas férias de infância", context_es: "19:05 · la Lea quiere saber sobre tus vacaciones de infancia"}
+        bubbles:
+          - {who: them, text: "Onde você passava as férias de verão quando era criança?"}
+          - {who: me, text: "A gente sempre ___ (ir) para a casa da minha tia no litoral. Os dias ___ (ser) longos e muito divertidos."}
+        gaps:
+          - tag: a2.imperfeito
+            answers: ["ia"]
+            dims: {person: ele, conj: ir}
+            errors:
+              - {answer: "iba", rule: "En portugués el verbo *ir* es regular en el imperfecto y nunca lleva *b*."}
+          - tag: a2.imperfeito
+            answers: ["eram"]
+            dims: {person: eles, conj: irreg}
+            errors:
+              - {answer: "eran", rule: "La tercera persona plural termina en *-m*, nunca en *-n*."}
+        reviewed: true
+
+      - id: a2t2-4-gap-nos-sair
+        type: gap
+        tag: a2.imperfeito
+        context: "Complete no pretérito imperfeito (sair)."
+        context_es: "Completá en pretérito imperfecto (sair)."
+        text: "Naquela época, nós ___ da escola ao meio-dia."
+        answers: ["saíamos"]
+        dims: {person: nos, conj: ir}
+        errors:
+          - {answer: "saiamos", rule: "La forma de *nós* en el imperfecto lleva tilde aguda en la *i*."}
+        reviewed: true
+
+      - id: a2t2-4-dict-santa-teresa
+        type: dictation
+        tag: a2.imperfeito
+        text: "Antigamente nós morávamos em Santa Teresa e íamos de bonde para o centro."
+        dims: {person: nos, conj: ar}
+        reviewed: true
+
+      # Reserva
+      - id: a2t2-4-tf-eles-vir
+        type: transform
+        tag: a2.imperfeito
+        reserve: true
+        source: "Eles vêm todo domingo e põem a mesa no quintal."
+        instruction: "Reescreva a frase no passado habitual (pretérito imperfeito)."
+        answers: ["Eles vinham todo domingo e punham a mesa no quintal."]
+        dims: {person: eles, conj: irreg}
+        reviewed: true
+
+      - id: a2t2-4-gap-eu-ler
+        type: gap
+        tag: a2.imperfeito
+        reserve: true
+        context: "Complete no pretérito imperfeito (ler)."
+        context_es: "Completá en pretérito imperfecto (ler)."
+        text: "Antes de dormir, eu sempre ___ histórias em quadrinhos."
+        answers: ["lia"]
+        dims: {person: eu, conj: er}
+        reviewed: true
+
+      - id: a2t2-4-dict-avo
+        type: dictation
+        tag: a2.imperfeito
+        reserve: true
+        text: "A minha avó tinha um quintal grande e sempre fazia bolo de milho."
+        dims: {person: ele, conj: irreg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Caderno de memórias", context: "Sábado · 19:30 · você escreve sobre a sua infância e sobre hábitos antigos", context_es: "Sábado · 19:30 · escribís sobre tu infancia y sobre hábitos antiguos"}
+    exercises:
+      - id: a2t2-5-wg-infancia
+        type: writing-guided
+        topic: a2.t2
+        prompt: "Conte para a Ana como era a sua rotina quando você era criança: onde morava, como ia para a escola e o que fazia depois da aula."
+        prompt_es: "Contale a la Ana cómo era tu rutina cuando eras chico: dónde vivías, cómo ibas a la escuela y qué hacías después de clase."
+        constraints:
+          - "Usá al menos dos verbos regulares en *-ar* (con *v*) y dos en *-er/-ir*."
+          - "Incluí al menos dos de los cuatro irregulares (*ser*, *ter*, *vir*, *pôr*) o el verbo *ir*."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Recordá: *-ava* siempre con *v*, nunca con *b*; *nós* siempre con tilde (*brincávamos*, *comíamos*)."
+          - "Usá marcadores de hábito: *antigamente*, *quando eu era criança*, *sempre*, *todo domingo*."
+        checklist:
+          - "Todos los verbos en *-ar* llevan *v* (ningún *-aba*)."
+          - "Usaste *ia/íamos/iam* sin *b* si conjugaste *ir*."
+          - "Pusiste tilde en las formas de *nós* y *-m* en las de *eles*."
+        model: "Quando eu era criança, morava numa casa pequena perto da escola. Toda manhã eu ia a pé com a minha irmã e nós conversávamos o caminho inteiro. À tarde, eu fazia a lição de casa e depois brincava de bicicleta na rua com os vizinhos. A minha família tinha um cachorro muito agitado que corria atrás da gente. Todo domingo nós comíamos massa na casa dos meus avós."
+        reviewed: true
+
+      - id: a2t2-5-wg-bairro
+        type: writing-guided
+        topic: a2.t2
+        prompt: "Descreva para o Rafa como era o seu bairro ou a sua cidade antigamente e compare com hoje."
+        prompt_es: "Describile al Rafa cómo era tu barrio o tu ciudad antiguamente y comparalo con hoy."
+        constraints:
+          - "Usá al menos una forma de *nós* con tilde y una de *eles* terminada en *-m*."
+          - "Incluí una comparación final en presente con *hoje*."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Combiná descripciones (*era tranquilo*, *tinha muitas árvores*) con costumbres (*as pessoas conversavam*, *os amigos vinham*)."
+          - "Acordate de cerrar en presente para marcar el contraste con hoy."
+        checklist:
+          - "Describiste el lugar y las costumbres con el pretérito imperfeito."
+          - "Cuidaste la tilde en *nós* y la *-m* final en *eles*."
+          - "Cerraste comparando con el presente."
+        model: "Antigamente o meu bairro era muito mais silencioso e tinha poucas lojas. Quase não passavam carros na minha rua, então nós jogávamos bola no meio do asfalto. Os vizinhos punham cadeiras na calçada no fim da tarde e falavam sobre a semana. Os meus primos sempre vinham nos visitar aos sábados. Hoje o bairro está muito mais movimentado, mas ainda tem a mesma padaria da esquina."
+        reviewed: true
+
+      - id: a2t2-5-wf-memorias
+        type: writing-free
+        topic: a2.t2
+        prompt: "Escreva um parágrafo sobre umas férias inesquecíveis da sua infância ou sobre um lugar que você frequentava muito. Conte quem estava lá, o que vocês faziam todo dia e por que aquele tempo ficou na memória."
+        prompt_es: "Escribí un párrafo sobre unas vacaciones inolvidables de tu infancia o sobre un lugar que frecuentabas mucho. Contá quiénes estaban ahí, qué hacían todos los días y por qué ese tiempo te quedó en la memoria."
+        tips:
+          - "Mezclá descripciones del lugar (*era*, *tinha*) con acciones repetidas (*íamos*, *comíamos*, *brincávamos*)."
+          - "Probá incluir también un diálogo breve o un pedido amable con *queria* si encaja en tu historia."
+        checklist:
+          - "Ningún verbo en *-ar* tiene *b* del español."
+          - "Usaste correctamente los irregulares (*era*, *tinha*, *vinha*, *punha*) y *ia* sin *b*."
+          - "El párrafo tiene ritmo natural en portugués brasileño."
+        model: "Todo verão eu passava duas semanas na casa dos meus avós no interior. A cidade era pequena, tinha uma praça cheia de árvores e todo mundo se conhecia. De manhã, nós acordávamos cedo e íamos à padaria comprar pão quente. À tarde, meu avô punha música antiga na sala enquanto minha avó preparava café com bolo de cenoura. Às vezes os meus amigos da rua vinham brincar no quintal até escurecer. Eram dias simples, mas muito felizes."
+        reviewed: true

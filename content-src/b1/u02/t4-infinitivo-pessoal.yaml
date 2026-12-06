@@ -1,0 +1,765 @@
+# B1 · Unidade 2 · Tema 4: Infinitivo pessoal.
+# Escena: organização de oficinas, projetos em grupo e regras da casa no Rio (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.person: sg | nos | eles; dims.use: prep | impessoal | contraste | futuro_subj.
+# Trampas para hispanohablantes:
+# - ¡Rasgo único del portugués! No existe en español: donde el español usa *para que + subjuntivo*, el portugués usa *para + sujeito + infinitivo pessoal* (*para nós irmos*, *para eles verem*).
+# - 100% REGULAR para TODOS los verbos, incluso *ser*, *ir*, *fazer*, *ter*, *ver*, *vir*, *pôr*:
+#   eu/você/ele/ela/a gente = infinitivo (*fazer*, *ir*); nós = infinitivo + *-mos* (*fazermos*, *irmos*); vocês/eles/elas = infinitivo + *-em* (*fazerem*, *irem*).
+# - No confundir con el Futuro do Subjuntivo en verbos irregulares: *para eles fazerem* (infinitivo pessoal) vs *quando eles fizerem* (futuro do subjuntivo).
+# - Cuando el sujeto es el mismo que el del verbo principal o es genérico, se mantiene el infinitivo impessoal (*Nós queremos viajar*, *É importante descansar*).
+topic: b1.t4
+tags: [b1.infinitivo.pessoal]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "¡Rasgo único del portugués que no existe en español! El **infinitivo pessoal** se flexiona en persona y número cuando el infinitivo tiene un sujeto explícito o distinto del verbo principal: *para nós irmos*, *antes de vocês saírem*, *É importante estudarmos*."
+    - "La formación es **100% regular para todos los verbos** (incluso *ser*, *ir*, *fazer*, *ter*, *ver*, *vir*): con *eu / você / ele / ela / a gente* queda igual al infinitivo; con *nós* se suma **-mos**; con *vocês / eles / elas* se suma **-em**."
+    - "Donde el español necesita *para que / antes de que / sin que + subjuntivo* (*para que ellos vean*, *sin que sepan*), el portugués prefiere *preposição + sujeito + infinitivo pessoal*: *para eles verem*, *sem eles saberem*."
+    - "Cuidá el contraste con el **infinitivo impessoal** (si el sujeto es el mismo o genérico, no se flexiona: *Nós queremos viajar*, *É bom descansar*) y con el **futuro do subjuntivo** en irregulares: *para eles fazerem* (infinitivo pessoal) vs *quando eles fizerem* (futuro do subjuntivo)."
+  table:
+    head: ["Pessoa", "Terminação", "falar / fazer / ir", "Exemplo"]
+    rows:
+      - ["eu / você / ele / ela / a gente", "Ø (infinitivo)", "falar / fazer / ir", "Trouxe o roteiro para a Ana ler."]
+      - ["nós", "+ -mos", "falarmos / fazermos / irmos", "É importante chegarmos cedo."]
+      - ["vocês / eles / elas", "+ -em", "falarem / fazerem / irem", "Antes de vocês saírem, fechem a sala."]
+      - ["Contraste: mesmo sujeito", "impessoal", "queremos viajar / podem entrar", "Nós queremos apresentar hoje."]
+      - ["Contraste: futuro do subjuntivo", "raiz irregular", "fazerem ≠ fizerem · irmos ≠ formos", "Para eles fazerem (inf.) vs Quando eles fizerem (fut. subj.)."]
+  more:
+    - "Con expresiones impersonales (*É importante*, *É melhor*, *É bom*, *É necessário*, *Convém*), si querés señalar quién hace la acción, flexionás el infinitivo: *É importante chegarmos na hora* ('Es importante que lleguemos a tiempo'), *É melhor vocês esperarem aqui*."
+    - "Después de preposiciones (*para*, *antes de*, *depois de*, *sem*, *por*, *apesar de*, *ao*), el infinitivo pessoal evita el subjuntivo del español: *por estarmos cansados* ('por estar / porque estábamos cansados'), *depois de eles terminarem* ('después de que terminen')."
+    - "Nunca uses la raíz irregular del futuro do subjuntivo después de preposiciones: se dice *para eles fazerem* (no ~~para eles fizerem~~), *antes de nós irmos* (no ~~antes de nós formos~~), *sem vocês terem* (no ~~sem vocês tiverem~~)."
+    - "Si el verbo principal ya comparte exactamente el mismo sujeto y va pegado al infinitivo (*Nós precisamos estudar*, *Eles decidiram ficar*), dejá el infinitivo sin flexión."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Reunião do projeto cultural", context: "Segunda · 10:00 · a equipe planeja uma oficina comunitária no centro do Rio", context_es: "Lunes · 10:00 · el equipo planifica un taller comunitario en el centro de Río"}
+    exercises:
+      - id: b1t4-1-det-formas
+        type: detective
+        tag: b1.infinitivo.pessoal
+        sentences:
+          - {pt: "Eu reservei a sala para nós começarmos na hora.", highlight: "começarmos"}
+          - {pt: "A Ana mandou os arquivos para vocês revisarem hoje.", highlight: "revisarem"}
+          - {pt: "O Rafa preparou o café para eles beberem na pausa.", highlight: "beberem"}
+          - {pt: "É importante chegarmos antes das nove.", highlight: "chegarmos"}
+          - {pt: "Trouxe o caderno para a Lea anotar as ideias.", highlight: "anotar"}
+        rules:
+          - {text: "El infinitivo pessoal es siempre regular: queda igual en singular, suma *-mos* con *nós* y suma *-em* con *vocês / eles / elas*.", correct: true}
+          - {text: "El infinitivo pessoal cambia la vocal de la raíz según la conjugación."}
+          - {text: "El infinitivo pessoal solo existe para verbos terminados en *-ar*."}
+        apply:
+          - {text: "A Ana abriu o documento para nós ___ o roteiro. (editar)", answers: ["editarmos"], dims: {person: nos, use: prep}}
+          - {text: "O Leo imprimiu o mapa para eles ___ o endereço. (encontrar)", answers: ["encontrarem"], dims: {person: eles, use: prep}}
+          - {text: "É bom vocês ___ o microfone antes da oficina. (testar)", answers: ["testarem"], dims: {person: eles, use: impessoal}}
+        curiosities: ["En español esto no existe: *para nós começarmos* equivale a 'para que empecemos' y *para vocês revisarem* a 'para que revisen'."]
+        reviewed: true
+
+      - id: b1t4-1-det-irregulares
+        type: detective
+        tag: b1.infinitivo.pessoal
+        sentences:
+          - {pt: "Reservei duas vans para nós irmos todos juntos ao centro.", highlight: "irmos"}
+          - {pt: "Mandei as fotos para eles verem o espaço da oficina.", highlight: "verem"}
+          - {pt: "Antes de vocês fazerem o cadastro, leiam o regulamento.", highlight: "fazerem"}
+          - {pt: "Por estarmos sem internet, adiamos a reunião.", highlight: "estarmos"}
+          - {pt: "Eles saíram cedo sem nós sabermos o motivo.", highlight: "sabermos"}
+        rules:
+          - {text: "Incluso verbos muy irregulares (*ir*, *ver*, *fazer*, *estar*, *saber*) forman el infinitivo pessoal directo sobre el infinitivo, agregando *-mos* o *-em*.", correct: true}
+          - {text: "Los verbos irregulares usan la raíz del futuro do subjuntivo (*formos*, *virem*, *fizerem*) después de preposiciones."}
+          - {text: "Los verbos irregulares nunca se flexionan en infinitivo."}
+        apply:
+          - {text: "A Ana ligou a tela para eles ___ o vídeo completo. (ver)", answers: ["verem"], dims: {person: eles, use: prep}}
+          - {text: "É melhor nós ___ de metrô por causa do trânsito. (ir)", answers: ["irmos"], dims: {person: nos, use: impessoal}}
+          - {text: "Comprei tintas novas para vocês ___ os cartazes. (fazer)", answers: ["fazerem"], dims: {person: eles, use: prep}}
+        curiosities: ["Recordá la regla de oro: el infinitivo pessoal es 100% regular en TODO el idioma portugués (*fazerem*, *irmos*, *terem*, *virem* de *vir*, *porem* de *pôr*)."]
+        reviewed: true
+
+      - id: b1t4-1-ch-para-eles
+        type: choice
+        tag: b1.infinitivo.pessoal
+        prompt: "O Tom preparou o resumo do projeto para o grupo de voluntários ler. Qual frase está certa?"
+        prompt_es: "El Tom preparó el resumen del proyecto para que lo lea el grupo de voluntarios. ¿Qué frase está bien?"
+        options:
+          - {text: "O Tom enviou o resumo para eles lerem antes da reunião.", correct: true}
+          - {text: "O Tom enviou o resumo para eles leram antes da reunião.", rule: "Después de *para* hace falta el infinitivo flexionado en *-em*, no el pretérito perfeito."}
+          - {text: "O Tom enviou o resumo para eles leem antes da reunião.", rule: "Después de *para* no va el presente de indicativo, sino el infinitivo flexionado."}
+          - {text: "O Tom enviou o resumo para eles lermos antes da reunião.", rule: "Con sujeto *eles*, la terminación del infinitivo pessoal es *-em*, no *-mos*."}
+        dims: {person: eles, use: prep}
+        reviewed: true
+
+      - id: b1t4-1-ch-impessoal
+        type: choice
+        tag: b1.infinitivo.pessoal
+        prompt: "A Ana fala sobre uma regra geral de convivência na casa, sem apontar um sujeito específico. Qual frase está mais natural?"
+        prompt_es: "La Ana habla sobre una regla general de convivencia en la casa, sin señalar un sujeto específico. ¿Qué frase es más natural?"
+        options:
+          - {text: "É importante respeitar o silêncio depois das dez.", correct: true}
+          - {text: "É importante respeitarem o silêncio depois das dez, sem sujeito nenhum.", rule: "Cuando la afirmación es general y no apunta a un grupo concreto, se usa el infinitivo sin flexión."}
+          - {text: "É importante respeitamos o silêncio depois das dez.", rule: "Después de *É importante* sin *que*, el verbo va en infinitivo, no en presente."}
+        dims: {person: sg, use: contraste}
+        reviewed: true
+
+      # Reserva
+      - id: b1t4-1-det-contraste
+        type: detective
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        sentences:
+          - {pt: "Nós queremos terminar o relatório hoje.", highlight: "terminar"}
+          - {pt: "Eles decidiram organizar a sala cedo.", highlight: "organizar"}
+          - {pt: "É melhor vocês esperarem na recepção.", highlight: "esperarem"}
+          - {pt: "É necessário trazermos o documento original.", highlight: "trazermos"}
+        rules:
+          - {text: "Cuando el infinitivo depende de un verbo con el mismo sujeto (*queremos*, *decidiram*), queda sin flexión; con expresiones impersonales y sujeto definido, se flexiona.", correct: true}
+          - {text: "Siempre que el sujeto está en plural, todos los infinitivos de la oración llevan *-mos* o *-em*."}
+          - {text: "Con expresiones impersonales nunca se puede flexionar el infinitivo."}
+        apply:
+          - {text: "Nós precisamos ___ o horário da oficina hoje. (confirmar)", answers: ["confirmar"], dims: {person: nos, use: contraste}}
+          - {text: "É bom nós ___ as cadeiras antes do público chegar. (arrumar)", answers: ["arrumarmos"], dims: {person: nos, use: impessoal}}
+        reviewed: true
+
+      - id: b1t4-1-ch-fazerem
+        type: choice
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        prompt: "A Lea deixou os materiais prontos na mesa para o Rafa e o Martín montarem o painel. Qual frase está certa?"
+        prompt_es: "La Lea dejó los materiales listos en la mesa para que el Rafa y el Martín armen el panel. ¿Qué frase está bien?"
+        options:
+          - {text: "Deixei os materiais na mesa para eles fazerem o painel.", correct: true}
+          - {text: "Deixei os materiais na mesa para eles fizerem o painel.", rule: "*fizerem* es futuro do subjuntivo (para *quando / se*); después de *para* va el infinitivo pessoal regular."}
+          - {text: "Deixei os materiais na mesa para eles fazemos o painel.", rule: "Con *eles* corresponde la terminación de tercera persona del plural, no la de *nós*."}
+        dims: {person: eles, use: futuro_subj}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Preparando a oficina", context: "Terça · 14:00 · você ajusta recados e avisos do grupo de trabalho", context_es: "Martes · 14:00 · ajustás recados y avisos del grupo de trabajo"}
+    exercises:
+      - id: b1t4-2-gap-nos-chegar
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *nós* (chegar)."
+        context_es: "Completá con el infinitivo pessoal de *nós* (chegar)."
+        text: "É importante ___ antes das nove para abrir o auditório."
+        answers: ["chegarmos"]
+        dims: {person: nos, use: impessoal}
+        errors:
+          - {answer: "chegamos", rule: "Falta la *-r* del infinitivo antes de *-mos* (*chegamos* es presente/pretérito)."}
+          - {answer: "cheguemos", rule: "Sin *que*, el portugués usa el infinitivo pessoal, no el presente de subjuntivo."}
+        reviewed: true
+
+      - id: b1t4-2-gap-eles-ver
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *eles* (ver)."
+        context_es: "Completá con el infinitivo pessoal de *eles* (ver)."
+        text: "Eu mandei a planilha para eles ___ o cronograma."
+        answers: ["verem"]
+        dims: {person: eles, use: prep}
+        errors:
+          - {answer: "virem", rule: "*virem* es futuro do subjuntivo de *ver* (o infinitivo pessoal de *vir*); después de *para* va la forma regular de *ver*."}
+          - {answer: "vejam", rule: "Después de *para* sin *que*, se usa el infinitivo pessoal, no el subjuntivo."}
+        reviewed: true
+
+      - id: b1t4-2-gap-voces-sair
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *vocês* (sair)."
+        context_es: "Completá con el infinitivo pessoal de *vocês* (sair)."
+        text: "Antes de vocês ___ da sala, desliguem o projetor."
+        answers: ["saírem"]
+        dims: {person: eles, use: prep}
+        errors:
+          - {answer: "saiam", rule: "Después de *antes de*, el portugués usa el infinitivo pessoal, no el subjuntivo."}
+        reviewed: true
+
+      - id: b1t4-2-gap-nos-ir
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *nós* (ir)."
+        context_es: "Completá con el infinitivo pessoal de *nós* (ir)."
+        text: "O Rafa chamou um carro maior para nós ___ juntos ao evento."
+        answers: ["irmos"]
+        dims: {person: nos, use: prep}
+        errors:
+          - {answer: "formos", rule: "*formos* es futuro do subjuntivo (para *quando / se*); después de *para* va el infinitivo pessoal regular."}
+          - {answer: "vamos", rule: "Después de *para* sin *que*, va el infinitivo flexionado."}
+        reviewed: true
+
+      - id: b1t4-2-gap-eles-fazer
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *eles* (fazer)."
+        context_es: "Completá con el infinitivo pessoal de *eles* (fazer)."
+        text: "A Ana explicou as regras para eles ___ o exercício sem dúvidas."
+        answers: ["fazerem"]
+        dims: {person: eles, use: futuro_subj}
+        errors:
+          - {answer: "fizerem", rule: "*fizerem* es futuro do subjuntivo; el infinitivo pessoal se forma siempre directo sobre el infinitivo."}
+          - {answer: "façam", rule: "Después de *para* sin *que*, se usa el infinitivo flexionado."}
+        reviewed: true
+
+      - id: b1t4-2-gap-nos-estar
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *nós* (estar)."
+        context_es: "Completá con el infinitivo pessoal de *nós* (estar)."
+        text: "Por ___ cansados da viagem, adiamos o ensaio para amanhã."
+        answers: ["estarmos"]
+        dims: {person: nos, use: prep}
+        errors:
+          - {answer: "estamos", rule: "Falta la *-r* del infinitivo antes de *-mos*."}
+          - {answer: "estivermos", rule: "*estivermos* es futuro do subjuntivo; después de *por* va el infinitivo pessoal regular."}
+        reviewed: true
+
+      - id: b1t4-2-gap-eles-saber
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *eles* (saber)."
+        context_es: "Completá con el infinitivo pessoal de *eles* (saber)."
+        text: "O Leo mudou o horário sem eles ___ de nada."
+        answers: ["saberem"]
+        dims: {person: eles, use: prep}
+        errors:
+          - {answer: "souberem", rule: "*souberem* es futuro do subjuntivo; después de *sem* se usa el infinitivo pessoal regular."}
+          - {answer: "saibam", rule: "Sin *que*, después de *sem* va el infinitivo flexionado."}
+        reviewed: true
+
+      - id: b1t4-2-gap-impessoal-viajar
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo adequado (mesmo sujeito do verbo principal)."
+        context_es: "Completá con el infinitivo adecuado (mismo sujeto que el verbo principal)."
+        text: "Nós queremos ___ (viajar) para Salvador depois do projeto."
+        answers: ["viajar"]
+        dims: {person: nos, use: contraste}
+        errors:
+          - {answer: "viajarmos", rule: "Cuando el sujeto es el mismo que el del verbo principal pegado (*queremos*), el infinitivo queda sin flexión."}
+        reviewed: true
+
+      - id: b1t4-2-se-fizerem
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        prompt: "Recado do Martín no grupo do projeto. Há um erro."
+        prompt_es: "Recado del Martín en el grupo del proyecto. Hay un error."
+        tokens: ["Deixei", "a", "lista", "na", "mesa", "para", "eles", "fizerem", "as", "compras."]
+        wrong: 7
+        corrections: ["fazerem"]
+        rule: "Después de *para* se usa el infinitivo pessoal (100% regular sobre el infinitivo), no el futuro do subjuntivo."
+        dims: {person: eles, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-2-ord-para-nos-irmos
+        type: order
+        tag: b1.infinitivo.pessoal
+        prompt: "Diga que a Ana reservou ingressos visando a ida do grupo ao teatro."
+        prompt_es: "Decí que la Ana reservó entradas para que vayamos al teatro."
+        chunks: ["ao teatro.", "para nós", "reservou ingressos", "irmos", "A Ana"]
+        answers: [["A Ana", "reservou ingressos", "para nós", "irmos", "ao teatro."]]
+        dims: {person: nos, use: prep}
+        reviewed: true
+
+      - id: b1t4-2-se-chegamos
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        prompt: "Aviso do Leo sobre o horário da oficina. Há um erro."
+        prompt_es: "Aviso del Leo sobre el horario del taller. Hay un error."
+        tokens: ["É", "melhor", "chegamos", "mais", "cedo", "para", "arrumar", "a", "sala."]
+        wrong: 2
+        corrections: ["chegarmos"]
+        rule: "Después de *É melhor* sin *que* va el infinitivo pessoal: infinitivo completo + *-mos*."
+        dims: {person: nos, use: impessoal}
+        reviewed: true
+
+      - id: b1t4-2-ord-antes-voces
+        type: order
+        tag: b1.infinitivo.pessoal
+        prompt: "Peça que o pessoal apague as luzes antes da partida."
+        prompt_es: "Pedí que apaguen las luces antes de irse."
+        chunks: ["apaguem as luzes.", "vocês", "saírem,", "Antes de"]
+        answers: [["Antes de", "vocês", "saírem,", "apaguem as luzes."]]
+        dims: {person: eles, use: prep}
+        reviewed: true
+
+      - id: b1t4-2-ch-contraste-futuro
+        type: choice
+        tag: b1.infinitivo.pessoal
+        prompt: "A Ana compara dois momentos no cronograma: a entrega dos textos e a publicação. Qual frase usa as duas formas corretamente?"
+        prompt_es: "La Ana compara dos momentos en el cronograma: la entrega de los textos y la publicación. ¿Qué frase usa bien las dos formas?"
+        options:
+          - {text: "Separei os textos para eles fazerem a revisão; quando eles fizerem tudo, publicamos.", correct: true}
+          - {text: "Separei os textos para eles fizerem a revisão; quando eles fazerem tudo, publicamos.", rule: "Están invertidos: *para* pide infinitivo pessoal regular y *quando* pide futuro do subjuntivo."}
+          - {text: "Separei os textos para eles fazerem a revisão; quando eles fazerem tudo, publicamos.", rule: "Con *quando* referido al futuro hace falta el futuro do subjuntivo (raíz irregular), no el infinitivo."}
+        dims: {person: eles, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-2-ord-bom-saberem
+        type: order
+        tag: b1.infinitivo.pessoal
+        prompt: "Diga que convém que eles fiquem cientes do novo horário."
+        prompt_es: "Decí que es bueno que ellos sepan el nuevo horario."
+        chunks: ["o novo horário.", "eles", "saberem", "É bom"]
+        answers: [["É bom", "eles", "saberem", "o novo horário."]]
+        dims: {person: eles, use: impessoal}
+        reviewed: true
+
+      # Reserva
+      - id: b1t4-2-se-formos
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        prompt: "Mensagem da Lea sobre o transporte. Há um erro."
+        prompt_es: "Mensaje de la Lea sobre el transporte. Hay un error."
+        tokens: ["O", "Rafa", "alugou", "uma", "van", "para", "nós", "formos", "à", "feira."]
+        wrong: 7
+        corrections: ["irmos"]
+        rule: "*formos* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular de *ir*."
+        dims: {person: nos, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-2-ord-sem-saberem
+        type: order
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        prompt: "Conte que o Tom trocou a senha sem avisar o pessoal."
+        prompt_es: "Contá que el Tom cambió la clave sin que ellos lo supieran."
+        chunks: ["sem eles", "a senha", "O Tom", "saberem.", "trocou"]
+        answers: [["O Tom", "trocou", "a senha", "sem eles", "saberem."]]
+        dims: {person: eles, use: prep}
+        reviewed: true
+
+      - id: b1t4-2-se-tiverem
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        prompt: "Nota da Ana no quadro de avisos. Há um erro."
+        prompt_es: "Nota de la Ana en el pizarrón de avisos. Hay un error."
+        tokens: ["Organizamos", "a", "pasta", "para", "vocês", "tiverem", "acesso", "rápido."]
+        wrong: 5
+        corrections: ["terem"]
+        rule: "*tiverem* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular de *ter*."
+        dims: {person: eles, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-2-ord-melhor-esperarem
+        type: order
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        prompt: "Aconselhe que o grupo aguarde na recepção."
+        prompt_es: "Aconsejá que es mejor que esperen en la recepción."
+        chunks: ["na recepção.", "vocês", "esperarem", "É melhor"]
+        answers: [["É melhor", "vocês", "esperarem", "na recepção."]]
+        dims: {person: eles, use: impessoal}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Regras da casa e da oficina", context: "Quarta · 19:00 · a Ana manda o guia prático da semana para todos os participantes", context_es: "Miércoles · 19:00 · la Ana manda la guía práctica de la semana para todos los participantes"}
+    exercises:
+      - id: b1t4-3-read-guia
+        type: reading
+        title: "Guia rápido para a semana da oficina"
+        text: |
+          Pessoal, tudo pronto para a nossa oficina de fotografia no centro!
+          Para começarmos sem atraso na quinta-feira, é importante chegarmos à sala até as 8h30. O Rafa já deixou as câmeras separadas para vocês testarem tudo antes da abertura.
+          Na casa compartilhada, combinamos algumas regras simples para todos viverem bem: antes de vocês saírem pela manhã, confiram se a janela da cozinha está fechada. Também é importante lavar a louça logo após usar, sem deixar acumular na pia.
+          O Leo e a Lea prepararam um mapa dos cafés da região para nós irmos almoçar perto do centro cultural. Se vocês tiverem qualquer dúvida, mandem mensagem no grupo — é melhor conversarmos antes do evento do que resolver tudo em cima da hora.
+          Até quinta!
+          Ana
+        questions:
+          - tag: b1.infinitivo.pessoal
+            prompt: "Por que a Ana pede para o grupo chegar até as 8h30?"
+            options:
+              - {text: "Para começarem a oficina sem atraso na quinta-feira.", correct: true}
+              - {text: "Porque o Rafa ainda precisa comprar as câmeras.", rule: "El texto dice que el Rafa ya dejó las cámaras separadas.", content: true}
+              - {text: "Porque os cafés do centro fecham às nove.", rule: "El mapa de cafés es para el almuerzo.", content: true}
+            dims: {person: nos, use: prep}
+          - tag: b1.infinitivo.pessoal
+            prompt: "O que o pessoal precisa conferir antes de sair da casa pela manhã?"
+            options:
+              - {text: "Se a janela da cozinha está fechada.", correct: true}
+              - {text: "Se as câmeras estão carregadas no quarto.", rule: "Las cámaras ya están separadas en la sala del taller.", content: true}
+              - {text: "Se o Leo preparou o café da manhã.", rule: "El Leo y la Lea prepararon un mapa de cafés de la zona.", content: true}
+            dims: {person: eles, use: prep}
+          - tag: b1.infinitivo.pessoal
+            prompt: "Por que a Ana escreve «é importante lavar a louça» sem flexionar o verbo?"
+            options:
+              - {text: "Porque é uma regra geral para qualquer pessoa, sem sujeito específico.", correct: true}
+              - {text: "Porque o verbo *lavar* não tem infinitivo pessoal.", rule: "Todos los verbos en portugués tienen infinitivo pessoal regular.", content: true}
+              - {text: "Porque só a Ana lava a louça na casa.", rule: "Es una regla general de convivencia para toda la casa.", content: true}
+            dims: {person: sg, use: contraste}
+          - tag: b1.infinitivo.pessoal
+            prompt: "No texto, por que aparece «Se vocês tiverem» em vez de «Se vocês terem»?"
+            options:
+              - {text: "Porque depois de *se* em condição futura usa-se o futuro do subjuntivo, e não o infinitivo pessoal.", correct: true}
+              - {text: "Porque *ter* é irregular no infinitivo pessoal.", rule: "El infinitivo pessoal de *ter* es 100% regular (*terem*).", content: true}
+              - {text: "Porque *vocês* nunca aceita infinitivo pessoal.", rule: "*vocês* usa infinitivo pessoal con *-em* después de preposiciones (*para vocês testarem*).", content: true}
+            dims: {person: eles, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-3-tr-importante-estudarmos
+        type: translate
+        tag: b1.infinitivo.pessoal
+        from: es
+        source: "Es importante que estudiemos juntos hoy."
+        answers: ["É importante estudarmos juntos hoje.", "É importante nós estudarmos juntos hoje."]
+        dims: {person: nos, use: impessoal}
+        errors:
+          - {answer: "É importante que estudamos juntos hoje.", rule: "Sin *que*, el portugués prefiere el infinitivo pessoal en *-mos*."}
+          - {answer: "É importante estudamos juntos hoje.", rule: "Falta la *-r* del infinitivo antes de *-mos*."}
+        reviewed: true
+
+      - id: b1t4-3-se-virem-ver
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        prompt: "Mensagem do Rafa sobre a exposição de fotos. Há um erro."
+        prompt_es: "Mensaje del Rafa sobre la exposición de fotos. Hay un error."
+        tokens: ["Montamos", "o", "painel", "na", "entrada", "para", "eles", "virem", "as", "fotos."]
+        wrong: 7
+        corrections: ["verem"]
+        rule: "*virem* aquí se confunde con *vir* o con el futuro do subjuntivo de *ver*: después de *para* va el infinitivo pessoal regular de *ver*."
+        dims: {person: eles, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-3-tr-antes-sairem
+        type: translate
+        tag: b1.infinitivo.pessoal
+        from: es
+        source: "Antes de que salgan, cierren la puerta."
+        answers: ["Antes de vocês saírem, fechem a porta.", "Antes de saírem, fechem a porta."]
+        dims: {person: eles, use: prep}
+        errors:
+          - {answer: "Antes de que vocês saiam, fechem a porta.", rule: "En portugués es mucho más natural usar *Antes de + infinitivo pessoal*."}
+        reviewed: true
+
+      - id: b1t4-3-se-queremos-flex
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        prompt: "Frase do Tom no planejamento da equipe. Há um erro de uso."
+        prompt_es: "Frase del Tom en la planificación del equipo. Hay un error de uso."
+        tokens: ["Nós", "precisamos", "revisarmos", "o", "orçamento", "ainda", "hoje."]
+        wrong: 2
+        corrections: ["revisar"]
+        rule: "Cuando el infinitivo sigue directo a un verbo con el mismo sujeto (*precisamos*), queda sin flexión."
+        dims: {person: nos, use: contraste}
+        reviewed: true
+
+      - id: b1t4-3-tr-para-eles-verem
+        type: translate
+        tag: b1.infinitivo.pessoal
+        from: es
+        source: "Traje los planos para que ellos vean el proyecto."
+        answers: ["Trouxe as plantas para eles verem o projeto.", "Eu trouxe as plantas para eles verem o projeto.", "Trouxe os planos para eles verem o projeto.", "Eu trouxe os planos para eles verem o projeto."]
+        dims: {person: eles, use: prep}
+        errors:
+          - {answer: "Trouxe os planos para eles virem o projeto.", rule: "Después de *para* va el infinitivo pessoal regular de *ver*, no el futuro do subjuntivo."}
+        reviewed: true
+
+      - id: b1t4-3-se-estivermos
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        prompt: "Explicação do Leo sobre o atraso. Há um erro."
+        prompt_es: "Explicación del Leo sobre el atraso. Hay un error."
+        tokens: ["Por", "estivermos", "sem", "sinal,", "não", "lemos", "o", "aviso."]
+        wrong: 1
+        corrections: ["estarmos"]
+        rule: "*estivermos* es futuro do subjuntivo; después de la preposición *por* va el infinitivo pessoal regular de *estar*."
+        dims: {person: nos, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-3-tr-depois-chegarmos
+        type: translate
+        tag: b1.infinitivo.pessoal
+        from: es
+        source: "Tras llegar nosotros, hacemos una pausa."
+        answers: ["Após chegarmos, fazemos uma pausa.", "Após nós chegarmos, fazemos uma pausa."]
+        dims: {person: nos, use: prep}
+        errors:
+          - {answer: "Após chegamos, fazemos uma pausa.", rule: "Falta la *-r* del infinitivo antes de *-mos*."}
+        reviewed: true
+
+      - id: b1t4-3-se-sabem
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        prompt: "Comentário da Lea sobre uma surpresa para o grupo. Há um erro."
+        prompt_es: "Comentario de la Lea sobre una sorpresa para el grupo. Hay un error."
+        tokens: ["A", "Ana", "organizou", "o", "lanche", "sem", "eles", "sabem", "de", "nada."]
+        wrong: 7
+        corrections: ["saberem"]
+        rule: "Después de *sem* hace falta el infinitivo pessoal (infinitivo + *-em*), no el presente de indicativo."
+        dims: {person: eles, use: prep}
+        reviewed: true
+
+      # Reserva
+      - id: b1t4-3-tr-melhor-esperarem
+        type: translate
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        from: es
+        source: "Es mejor que ustedes esperen aquí."
+        answers: ["É melhor vocês esperarem aqui."]
+        dims: {person: eles, use: impessoal}
+        errors:
+          - {answer: "É melhor vocês esperam aqui.", rule: "Después de *É melhor* sin *que*, va el infinitivo pessoal en *-em*."}
+        reviewed: true
+
+      - id: b1t4-3-se-puderem
+        type: spot-error
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        prompt: "Aviso do Rafa sobre o horário da sala. Há um erro."
+        prompt_es: "Aviso del Rafa sobre el horario de la sala. Hay un error."
+        tokens: ["Abrimos", "mais", "cedo", "para", "vocês", "puderem", "ensaiar", "com", "calma."]
+        wrong: 5
+        corrections: ["poderem"]
+        rule: "*puderem* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular de *poder*."
+        dims: {person: eles, use: futuro_subj}
+        reviewed: true
+
+      - id: b1t4-3-tr-sem-saberem
+        type: translate
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        from: es
+        source: "Salimos sin que ellos supieran."
+        answers: ["Saímos sem eles saberem.", "Nós saímos sem eles saberem."]
+        dims: {person: eles, use: prep}
+        errors:
+          - {answer: "Saímos sem eles souberem.", rule: "Después de *sem* va el infinitivo pessoal regular de *saber*, no el futuro do subjuntivo."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Bastidores da oficina no Rio", context: "Quinta · 08:30 · você coordena os últimos detalhes com a equipe no centro cultural", context_es: "Jueves · 08:30 · coordinás los últimos detalles con el equipo en el centro cultural"}
+    field: cultura
+    exercises:
+      - id: b1t4-4-sit-abertura
+        type: situation
+        scene: {title: "Na entrada do auditório", context: "08:35 · a Ana pergunta sobre o cronograma da manhã", context_es: "08:35 · la Ana pregunta por el cronograma de la mañana"}
+        bubbles:
+          - {who: them, text: "O pessoal já recebeu o roteiro da oficina?"}
+          - {who: me, text: "Sim! Eu imprimi cópias para eles ___ (ler) na entrada, e é importante nós ___ (começar) pontualmente às nove."}
+        gaps:
+          - tag: b1.infinitivo.pessoal
+            answers: ["lerem"]
+            dims: {person: eles, use: prep}
+            errors:
+              - {answer: "leem", rule: "Después de *para* va el infinitivo flexionado (infinitivo + *-em*)."}
+          - tag: b1.infinitivo.pessoal
+            answers: ["começarmos"]
+            dims: {person: nos, use: impessoal}
+            errors:
+              - {answer: "começamos", rule: "Falta la *-r* del infinitivo antes de *-mos*."}
+        reviewed: true
+
+      - id: b1t4-4-tf-para-que-vejam
+        type: transform
+        tag: b1.infinitivo.pessoal
+        source: "Enviei o mapa para que eles vejam o caminho."
+        instruction: "Reescreva a frase trocando *para que + subjuntivo* por *para + infinitivo pessoal*."
+        answers: ["Enviei o mapa para eles verem o caminho."]
+        dims: {person: eles, use: prep}
+        reviewed: true
+
+      - id: b1t4-4-sit-equipamento
+        type: situation
+        scene: {title: "Na mesa de som", context: "08:45 · o Rafa confere as câmeras com o Leo e o Tom", context_es: "08:45 · el Rafa revisa las cámaras con el Leo y el Tom"}
+        bubbles:
+          - {who: them, text: "Deixo os tripés montados perto do palco?"}
+          - {who: me, text: "Deixa, sim! Antes de vocês ___ (sair) da mesa de som, testem o áudio para eles ___ (fazer) a gravação sem ruído."}
+        gaps:
+          - tag: b1.infinitivo.pessoal
+            answers: ["saírem"]
+            dims: {person: eles, use: prep}
+          - tag: b1.infinitivo.pessoal
+            answers: ["fazerem"]
+            dims: {person: eles, use: futuro_subj}
+            errors:
+              - {answer: "fizerem", rule: "Después de *para* va el infinitivo pessoal regular, no el futuro do subjuntivo."}
+        reviewed: true
+
+      - id: b1t4-4-gap-nos-ter
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *nós* (ter)."
+        context_es: "Completá con el infinitivo pessoal de *nós* (ter)."
+        text: "A Lea reservou a sala maior para nós ___ espaço suficiente."
+        answers: ["termos"]
+        dims: {person: nos, use: futuro_subj}
+        errors:
+          - {answer: "tivermos", rule: "*tivermos* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular."}
+        reviewed: true
+
+      - id: b1t4-4-sit-casa
+        type: situation
+        scene: {title: "Regras da casa", context: "12:30 · na pausa do almoço, a Lea fala sobre a convivência", context_es: "12:30 · en la pausa del almuerzo, la Lea habla sobre la convivencia"}
+        bubbles:
+          - {who: them, text: "O pessoal novo já sabe como funciona a cozinha da casa?"}
+          - {who: me, text: "Já expliquei: é bom eles ___ (saber) onde ficam as chaves, e nós precisamos ___ (combinar) a escala de limpeza hoje."}
+        gaps:
+          - tag: b1.infinitivo.pessoal
+            answers: ["saberem"]
+            dims: {person: eles, use: impessoal}
+            errors:
+              - {answer: "souberem", rule: "Después de *é bom* va el infinitivo pessoal regular, no el futuro do subjuntivo."}
+          - tag: b1.infinitivo.pessoal
+            answers: ["combinar"]
+            dims: {person: nos, use: contraste}
+            errors:
+              - {answer: "combinarmos", rule: "Con el mismo sujeto pegado a *precisamos*, se mantiene el infinitivo sin flexión."}
+        reviewed: true
+
+      - id: b1t4-4-tf-importante-que
+        type: transform
+        tag: b1.infinitivo.pessoal
+        source: "É importante que nós cheguemos cedo."
+        instruction: "Reescreva a frase sem *que*, usando o infinitivo pessoal."
+        answers: ["É importante nós chegarmos cedo.", "É importante chegarmos cedo."]
+        dims: {person: nos, use: impessoal}
+        reviewed: true
+
+      - id: b1t4-4-gap-eles-trazer
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo pessoal de *eles* (trazer)."
+        context_es: "Completá con el infinitivo pessoal de *eles* (trazer)."
+        text: "Avisei no grupo para eles ___ os cadernos de anotações."
+        answers: ["trazerem"]
+        dims: {person: eles, use: futuro_subj}
+        errors:
+          - {answer: "trouxerem", rule: "*trouxerem* es futuro do subjuntivo; después de *para* se usa el infinitivo pessoal regular."}
+        reviewed: true
+
+      - id: b1t4-4-sit-encerramento
+        type: situation
+        scene: {title: "Fechando o dia", context: "17:30 · o Martín organiza o encerramento da oficina", context_es: "17:30 · el Martín organiza el cierre del taller"}
+        bubbles:
+          - {who: them, text: "Vamos jantar perto do centro cultural depois da oficina?"}
+          - {who: me, text: "Ótima ideia! Após nós ___ (arrumar) a sala, é melhor vocês ___ (esperar) na portaria para irmos juntos."}
+        gaps:
+          - tag: b1.infinitivo.pessoal
+            answers: ["arrumarmos"]
+            dims: {person: nos, use: prep}
+            errors:
+              - {answer: "arrumamos", rule: "Falta la *-r* del infinitivo antes de *-mos*."}
+          - tag: b1.infinitivo.pessoal
+            answers: ["esperarem"]
+            dims: {person: eles, use: impessoal}
+            errors:
+              - {answer: "esperam", rule: "Después de *é melhor* sin *que*, va el infinitivo pessoal en *-em*."}
+        reviewed: true
+
+      - id: b1t4-4-gap-impessoal-descansar
+        type: gap
+        tag: b1.infinitivo.pessoal
+        context: "Complete com o infinitivo adequado para uma frase genérica."
+        context_es: "Completá con el infinitivo adecuado para una frase genérica."
+        text: "Após um dia intenso de trabalho, é fundamental ___ (descansar) bem."
+        answers: ["descansar"]
+        dims: {person: sg, use: contraste}
+        errors:
+          - {answer: "descansarmos", rule: "Como es una afirmación general sin sujeto definido, se usa el infinitivo sin flexión."}
+        reviewed: true
+
+      - id: b1t4-4-dict-oficina
+        type: dictation
+        tag: b1.infinitivo.pessoal
+        text: "É importante chegarmos cedo para eles verem tudo pronto."
+        dims: {person: nos, use: prep}
+        reviewed: true
+
+      # Reserva
+      - id: b1t4-4-tf-antes-que
+        type: transform
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        source: "Antes que vocês saiam, fechem as janelas."
+        instruction: "Reescreva a frase usando *Antes de + infinitivo pessoal*."
+        answers: ["Antes de vocês saírem, fechem as janelas."]
+        dims: {person: eles, use: prep}
+        reviewed: true
+
+      - id: b1t4-4-gap-eles-poder
+        type: gap
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        context: "Complete com o infinitivo pessoal de *eles* (poder)."
+        context_es: "Completá con el infinitivo pessoal de *eles* (poder)."
+        text: "Deixamos o resumo gravado para eles ___ revisar em casa."
+        answers: ["poderem"]
+        dims: {person: eles, use: futuro_subj}
+        errors:
+          - {answer: "puderem", rule: "*puderem* es futuro do subjuntivo; después de *para* va el infinitivo pessoal regular."}
+        reviewed: true
+
+      - id: b1t4-4-dict-regras
+        type: dictation
+        tag: b1.infinitivo.pessoal
+        reserve: true
+        text: "Antes de vocês saírem, é melhor fecharmos todas as janelas."
+        dims: {person: eles, use: prep}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Organizando a próxima atividade", context: "Sexta · 11:00 · você redige instruções para a equipe e para os novos moradores da casa", context_es: "Viernes · 11:00 · redactás instrucciones para el equipo y para los nuevos moradores de la casa"}
+    exercises:
+      - id: b1t4-5-wg-oficina
+        type: writing-guided
+        topic: b1.t4
+        prompt: "Escreva uma mensagem no grupo do projeto organizando uma oficina ou apresentação em equipe no fim de semana."
+        prompt_es: "Escribí un mensaje en el grupo del proyecto organizando un taller o presentación en equipo el fin de semana."
+        constraints:
+          - "Usá al menos dos formas de *infinitivo pessoal* con *nós* (*-mos*) y dos con *vocês / eles* (*-em*)."
+          - "Incluí al menos un verbo que sea irregular en futuro do subjuntivo (*fazerem*, *irmos*, *verem*, *terem*) usado correctamente como infinitivo pessoal."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Combiná preposiciones (*para*, *antes de*, *depois de*) y expresiones impersonales (*É importante*, *É melhor*)."
+          - "Acordate: después de preposición nunca va *fizerem* ni *formos*, siempre *fazerem* e *irmos*."
+        checklist:
+          - "Usaste *-mos* con *nós* y *-em* con *vocês / eles*."
+          - "Ningún infinitivo pessoal tomó raíz del futuro do subjuntivo."
+          - "Mantuviste el infinitivo sin flexión cuando el sujeto coincidía con el verbo principal."
+        model: "Oi, pessoal! Reservei a sala do centro cultural para nós fazermos o ensaio geral no sábado de manhã. É importante chegarmos às nove para organizar o projetor sem pressa. Também enviei o roteiro atualizado para vocês verem a ordem das falas antes do encontro. Antes de vocês saírem de casa, confiram se os arquivos estão na pasta compartilhada. Após terminarmos o ensaio, podemos almoçar perto da praça."
+        reviewed: true
+
+      - id: b1t4-5-wg-regras
+        type: writing-guided
+        topic: b1.t4
+        prompt: "Escreva um breve guia de convivência para novos hóspedes ou colegas de casa compartilhada no Rio."
+        prompt_es: "Escribí una breve guía de convivencia para nuevos huéspedes o compañeros de casa compartida en Río."
+        constraints:
+          - "Incluí al menos una regla general con infinitivo impessoal (*É importante + infinitivo*) y tres frases con infinitivo pessoal."
+          - "Usá al menos una preposición como *antes de*, *sem* o *por*."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Para reglas generales sin sujeto definido, dejá el infinitivo sin flexión (*É importante manter a cozinha limpa*)."
+          - "Cuando te dirigís a *vocês* o *nós*, flexioná el infinitivo (*antes de vocês saírem*, *para nós vivermos bem*)."
+        checklist:
+          - "Contrastaste bien el infinitivo impessoal (regla general) con el infinitivo pessoal."
+          - "Todas las formas flexionadas terminan en *-rmos* o *-rem*."
+          - "El tono es claro, amable y natural en portugués de Brasil."
+        model: "Sejam muito bem-vindos à nossa casa! Combinamos algumas regras simples para todos viverem com conforto aqui. É importante manter a cozinha organizada depois das refeições. Antes de vocês saírem pela manhã, confiram se a porta da varanda está trancada. Também é melhor conversarmos no grupo antes de convidar visitas para jantar, para ninguém ficar sem saber. Assim nós conseguimos aproveitar bem a convivência durante toda a semana."
+        reviewed: true
+
+      - id: b1t4-5-wf-projeto
+        type: writing-free
+        topic: b1.t4
+        prompt: "Imagine que você coordena uma viagem em grupo ou um evento cultural no Brasil. Escreva um texto explicando a preparação, os combinados com a equipe e o que fazer caso surja algum imprevisto."
+        prompt_es: "Imaginá que coordinás un viaje en grupo o un evento cultural en Brasil. Escribí un texto explicando la preparación, los acuerdos con el equipo y qué hacer si surge algún imprevisto."
+        tips:
+          - "Mezclá infinitivo pessoal (*para nós irmos*, *antes de eles chegarem*) con futuro do subjuntivo cuando corresponda (*quando eles chegarem*, *se vocês tiverem dúvidas*)."
+          - "Variá las preposiciones: *para*, *antes de*, *depois de*, *sem*, *por*."
+        checklist:
+          - "Usaste el infinitivo pessoal con naturalidad después de preposiciones y expresiones impersonales."
+          - "Diferenciaste correctamente el infinitivo pessoal del futuro do subjuntivo en verbos irregulares."
+          - "El texto tiene buena cohesión y refleja portugués brasileño natural."
+        model: "Estamos nos últimos preparativos para a nossa mostra de cinema no Rio, e cada detalhe conta para tudo dar certo. O Rafa já montou a tabela de horários para nós termos controle de cada sessão. É fundamental chegarmos uma hora antes para os técnicos testarem o som e a imagem com calma. Pedi aos voluntários para eles fazerem o credenciamento na entrada, sem os convidados precisarem esperar na fila. Se vocês tiverem qualquer imprevisto no caminho, avisem logo no grupo: é muito melhor resolvermos juntos antes da abertura do que improvisar na última hora."
+        reviewed: true

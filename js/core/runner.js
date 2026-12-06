@@ -8,6 +8,7 @@ import {reviewWord, reviewDue} from './srs.js';
 import {stepKey, recordAttempt, scoreGroup, commitNext} from './progress.js';
 
 const WRITING = new Set(['writing-guided', 'writing-free']);
+const AUDIO_ONLY = new Set(['dictation', 'pares']);
 const idOf = key => String(key).split('#')[0];
 const nOf = key => Number(String(key).split('#')[1] ?? 0);
 const correctTexts = options => (options ?? []).filter(o => o.correct).map(o => o.text);
@@ -19,7 +20,7 @@ export function reviewCandidates(units, topicId) {
     for (const t of unit.topics) {
       if (t.draft || t.topic === topicId) continue;
       for (const s of t.steps ?? []) {
-        for (const e of s.exercises) if (!WRITING.has(e.type) && countItems(e) === 1) out.push({...e, topic: t.topic});
+        for (const e of s.exercises) if (!WRITING.has(e.type) && !AUDIO_ONLY.has(e.type) && countItems(e) === 1) out.push({...e, topic: t.topic});
       }
     }
   }
@@ -72,7 +73,7 @@ export function itemInfo(ex, key) {
   }
 }
 
-const tokens = s => String(s).toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+const tokens = s => String(s).normalize('NFC').toLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
 
 // ¿`text` contiene `answer` como secuencia de palabras enteras? (sin mayúsculas ni puntuación)
 export function containsAnswer(text, answer) {
@@ -218,7 +219,7 @@ export function applyRewrite(group, exerciseId, rewriteGrade) {
     if (idOf(r.key) !== exerciseId) return r;
     const prevScore = r.score ?? (r.ok ? 1 : 0);
     const nextScore = rewriteGrade.score ?? (rewriteGrade.ok ? 1 : 0);
-    if (nextScore <= prevScore && !rewriteGrade.ok) return r;
+    if (nextScore <= prevScore) return r;
     const score = rewriteGrade.fullCredit ? nextScore : (prevScore + nextScore) / 2;
     const ok = rewriteGrade.ok || score >= 0.8;
     return {

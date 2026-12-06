@@ -139,3 +139,11 @@ test('pickReview: par sin datos usa el mastery del tag', () => {
   for (let i = 0; i < 300; i++) if (pickReview(c, s, {now: NOW, rng, count: 1})[0].tag === 'a1.sein') sein++;
   assert.ok(sein > 240, `sein ${sein}/300`); // pesos 1 vs 0.1
 });
+
+test('interleave: ítems sin tag no se bloquean mutuamente por undefined === undefined', () => {
+  const noTag = Array.from({length: 4}, (_, i) => ({id: `u${i}`, type: 'writing-guided'}));
+  const rev = [{id: 'r0', tag: 'a1.nom', type: 'gap'}];
+  const out = interleave(noTag, rev, lcg(1));
+  assert.equal(out.length, 5);
+  assert.deepEqual(out.filter(e => !e.tag).map(e => e.id), ['u0', 'u1', 'u2', 'u3']);
+});

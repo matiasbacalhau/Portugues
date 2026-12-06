@@ -1,0 +1,3814 @@
+{
+ "id": "b2.u02",
+ "level": "B2",
+ "title": "Registro e uso real",
+ "topics": [
+  {
+   "topic": "b2.t4",
+   "tags": [
+    "b2.registro"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "En el portugués de Brasil la distancia entre el **habla cotidiana** y la **escritura formal** es mucho mayor que en español. Cambiar de un chat con amigos a un correo institucional exige ajustar pronombres, verbos, saludos y vocabulario de forma coherente.",
+     "En la lengua oral vas a escuchar todo el tiempo reducciones como ***pra*** (*para / para a*), ***pro*** (*para o*), ***tô*** (*estou*), ***tá*** (*está*), ***tamos*** (*estamos*) y ***tão*** (*estão*): *Tô indo pro trabalho*, *Tá tudo certo pra reunião*. Reconocelas al oír o leer mensajes relajados, pero **nunca** las lleves a textos formales: ahí siempre van *para a, para o, estou, está, estamos, estão*.",
+     "Cinco cambios gramaticales clave al pasar al registro formal: ***cadê*** → ***onde está / onde estão***, ***a gente*** → ***nós*** (con concordancia en 1.ª persona plural), ***tem*** existencial → ***há*** (siempre invariable), y ***ir + infinitivo*** (*vamos enviar*) → **futuro sintético** (*enviaremos*).",
+     "El léxico y las fórmulas de cortesía también cambian de capa: ***oi / valeu / legal*** pasan a ***prezado(a) / agradeço / adequado(a)***, y verbos cotidianos como ***achar / pedir / falar*** pasan a ***considerar / solicitar / informar***."
+    ],
+    "table": {
+     "head": [
+      "Registro informal",
+      "Registro formal",
+      "Tipo de mudança",
+      "Exemplo formal"
+     ],
+     "rows": [
+      [
+       "cadê",
+       "onde está / onde estão",
+       "interrogativo",
+       "Onde está o protocolo do pedido?"
+      ],
+      [
+       "a gente (+ 3.ª sg.)",
+       "nós (+ 1.ª pl.)",
+       "pronominal",
+       "Nós enviaremos o documento hoje."
+      ],
+      [
+       "tem (existencial)",
+       "há (invariável)",
+       "existencial",
+       "Há duas vagas disponíveis no curso."
+      ],
+      [
+       "ir + infinitivo",
+       "futuro sintético",
+       "verbal",
+       "Entregaremos o relatório amanhã."
+      ],
+      [
+       "oi / valeu / legal",
+       "prezado / agradeço / adequado",
+       "saudação e léxico",
+       "Prezado diretor, agradeço o retorno."
+      ],
+      [
+       "achar / pedir / falar",
+       "considerar / solicitar / informar",
+       "léxico verbal",
+       "Solicito a confirmação da matrícula."
+      ]
+     ]
+    },
+    "more": [
+     "Sobre ***pra / pro / tá / tô***: en Brasil no son errores en una charla entre amigos ni en WhatsApp (*Tô chegando agora*, *Mandei pro Rafa*), pero un correo a una universidad, banco o consulado que incluye *tô* o *pra* suena descuidado. Mantené siempre *estou, está, para a, para o* en documentos escritos.",
+     "El error más típico de hispanohablantes en nivel B2 es **mezclar registros** en el mismo correo: saludar con *Prezado coordenador* y cerrar con *Valeu!* o escribir *A gente solicita*. Elegí un registro y sostenelo de principio a fin.",
+     "***Há*** en sentido existencial es **impersonal e invariable**, igual que *hay* en español: se dice *Há três opções* y *Há muitos candidatos* (nunca *hão*). Con *tem* en el habla cotidiana pasa lo mismo (*Tem três opções*).",
+     "***Cadê*** ya incluye el verbo *estar*: se dice *Cadê a chave?* (no *Cadê está a chave?*). Al pasar al registro formal, recuperás el verbo y su concordancia: *Onde está a chave?* / *Onde estão as chaves?*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Do grupo de amigos ao e-mail",
+      "context": "Segunda · 10:00 · a Ana compara um recado de amigos com um correio oficial no Rio",
+      "context_es": "Lunes · 10:00 · Ana compara un mensaje de amigos con un correo oficial en Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t4-1-det-pronomes-existencial",
+       "type": "detective",
+       "tag": "b2.registro",
+       "sentences": [
+        {
+         "pt": "No chat: A gente precisa de ajuda hoje.",
+         "highlight": "A gente precisa"
+        },
+        {
+         "pt": "No e-mail: nós precisamos de apoio hoje.",
+         "highlight": "nós precisamos"
+        },
+        {
+         "pt": "No chat: Tem três vagas abertas na turma.",
+         "highlight": "Tem"
+        },
+        {
+         "pt": "No e-mail: há três vagas abertas na turma.",
+         "highlight": "há"
+        },
+        {
+         "pt": "No e-mail: Onde está o comprovante da matrícula?",
+         "highlight": "Onde está"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Al pasar al registro escrito formal, *a gente* se reemplaza por la 1.ª persona plural, *tem* existencial por el verbo impersonal invariable *haver* en presente, y *cadê* por la forma completa con verbo *estar*.",
+         "correct": true
+        },
+        {
+         "text": "En el registro formal se mantiene *a gente* pero con el verbo conjugado en primera persona del plural."
+        },
+        {
+         "text": "El verbo *haver* en sentido existencial concuerda en plural con el sustantivo que le sigue."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Em um ofício: ___ duas salas disponíveis para o evento. (substituir *tem*)",
+         "answers": [
+          "Há",
+          "há"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "existencial"
+         }
+        },
+        {
+         "text": "Em um relatório: ___ analisamos todos os pedidos recebidos. (substituir *a gente*)",
+         "answers": [
+          "Nós",
+          "nós"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "pronominal"
+         }
+        },
+        {
+         "text": "Em um e-mail formal: ___ o formulário assinado pela diretoria? (substituir *cadê*)",
+         "answers": [
+          "Onde está",
+          "onde está"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         }
+        }
+       ],
+       "curiosities": [
+        "En el habla cotidiana de Río también es constante usar *pra / pro* y *tô / tá*, pero en la escritura formal se restauran siempre las formas plenas."
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "evento",
+        "relatório",
+        "ofício"
+       ]
+      },
+      {
+       "id": "b2t4-1-det-lexico-futuro",
+       "type": "detective",
+       "tag": "b2.registro",
+       "sentences": [
+        {
+         "pt": "No chat: Vamos enviar o arquivo amanhã cedo.",
+         "highlight": "Vamos enviar"
+        },
+        {
+         "pt": "No e-mail: enviaremos o arquivo amanhã cedo.",
+         "highlight": "enviaremos"
+        },
+        {
+         "pt": "No chat: Eu peço uma cópia do recibo.",
+         "highlight": "peço"
+        },
+        {
+         "pt": "No e-mail: solicito uma cópia do recibo.",
+         "highlight": "solicito"
+        },
+        {
+         "pt": "No e-mail: considero a proposta adequada ao projeto.",
+         "highlight": "considero"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La escritura formal prefiere el futuro sintético en lugar de *ir + infinitivo*, y verbos más precisos en lugar de *pedir*, *achar* o *falar*.",
+         "correct": true
+        },
+        {
+         "text": "En textos formales está prohibido conjugar verbos en futuro; siempre se usa el presente."
+        },
+        {
+         "text": "Los verbos *achar* y *falar* son los más formales en comunicaciones institucionales."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Passe para o futuro sintético: Nós ___ o contrato ainda hoje. (vamos enviar)",
+         "answers": [
+          "enviaremos"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "verbal"
+         }
+        },
+        {
+         "text": "Use o verbo formal equivalente a *pedir* (eu): ___ a emissão da certidão.",
+         "answers": [
+          "Solicito",
+          "solicito"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         }
+        },
+        {
+         "text": "Use o verbo formal equivalente a *achar* (eu): ___ a solução muito eficiente.",
+         "answers": [
+          "Considero",
+          "considero"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pedir",
+        "projeto",
+        "solução",
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t4-1-ch-saudacao",
+       "type": "choice",
+       "tag": "b2.registro",
+       "prompt": "O Leo escreve um e-mail para o coordenador do curso pedindo um certificado. Qual abertura mantém o tom adequado?",
+       "prompt_es": "Leo escribe un correo al coordinador del curso pidiendo un certificado. ¿Qué apertura mantiene el tono adecuado?",
+       "options": [
+        {
+         "text": "Prezado coordenador, bom dia.",
+         "correct": true
+        },
+        {
+         "text": "Oi, coordenador! Tudo beleza?",
+         "rule": "Esa fórmula de saludo pertenece a chats informales entre conocidos."
+        },
+        {
+         "text": "Valeu, coordenador, tudo legal?",
+         "rule": "Mezcla expresiones coloquiales de agradecimiento y evaluación que no corresponden a una apertura formal."
+        },
+        {
+         "text": "Cadê você, coordenador?",
+         "rule": "Es una pregunta coloquial impropia para encabezar un correo institucional."
+        }
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "saudacao"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b2t4-1-ch-pedido",
+       "type": "choice",
+       "tag": "b2.registro",
+       "prompt": "A Lea precisa confirmar a data de uma entrevista com a secretaria da universidade. Qual frase é a mais formal?",
+       "prompt_es": "Lea necesita confirmar la fecha de una entrevista con la secretaría de la universidad. ¿Qué frase es la más formal?",
+       "options": [
+        {
+         "text": "Solicito a confirmação do horário da entrevista.",
+         "correct": true
+        },
+        {
+         "text": "A gente quer saber se o horário é legal.",
+         "rule": "Combina pronombre coloquial y adjetivo informal en lugar del estilo institucional."
+        },
+        {
+         "text": "Oi, eu peço para você falar o horário.",
+         "rule": "Usa saludo y verbos propios de la conversación cotidiana."
+        }
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": [
+        "falar",
+        "saber",
+        "horário",
+        "entrevista"
+       ]
+      },
+      {
+       "id": "b2t4-1-det-cade-onde",
+       "type": "detective",
+       "tag": "b2.registro",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "No chat: Cadê o Leo? Ele já chegou?",
+         "highlight": "Cadê"
+        },
+        {
+         "pt": "No e-mail: Onde está o responsável pelo setor?",
+         "highlight": "Onde está"
+        },
+        {
+         "pt": "No chat: Cadê os ingressos do teatro?",
+         "highlight": "Cadê"
+        },
+        {
+         "pt": "No e-mail: Onde estão os documentos anexos?",
+         "highlight": "Onde estão"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Mientras *cadê* es invariable y ya incluye el verbo, su equivalente formal exige concordar el verbo *estar* en singular o plural.",
+         "correct": true
+        },
+        {
+         "text": "*Cadê* debe llevar siempre el verbo *estar* a continuación."
+        },
+        {
+         "text": "La expresión formal es invariable y nunca cambia en plural."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Em um e-mail formal (plural): ___ os certificados dos alunos? (substituir *cadê*)",
+         "answers": [
+          "Onde estão",
+          "onde estão"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         }
+        },
+        {
+         "text": "No encerramento formal (eu): ___ desde já pela atenção. (substituir *valeu*)",
+         "answers": [
+          "Agradeço",
+          "agradeço"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "saudacao"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento",
+        "ingresso",
+        "teatro"
+       ]
+      },
+      {
+       "id": "b2t4-1-ch-agradecimento",
+       "type": "choice",
+       "tag": "b2.registro",
+       "reserve": true,
+       "prompt": "O Rafa recebeu a resposta rápida de um consulado no Rio. Como encerrar o e-mail formalmente?",
+       "prompt_es": "Rafa recibió una respuesta rápida de un consulado en Río. ¿Cómo cerrar el correo formalmente?",
+       "options": [
+        {
+         "text": "Agradeço pela rápida resposta. Atenciosamente, Rafa.",
+         "correct": true
+        },
+        {
+         "text": "Valeu demais pela força! Falou!",
+         "rule": "Son despedidas muy coloquiales usadas solo entre amigos."
+        },
+        {
+         "text": "Legal, obrigado, a gente se fala!",
+         "rule": "Incluye expresiones de conversación informal inapropiadas para un consulado."
+        }
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "saudacao"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Reescrita para a secretaria",
+      "context": "Segunda · 11:30 · você adapta frases faladas ao padrão escrito para instituições do Rio",
+      "context_es": "Lunes · 11:30 · adaptás frases habladas al estándar escrito para instituciones de Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t4-2-gap-ha-vagas",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua o verbo existencial *tem* pela forma formal no presente.",
+       "context_es": "Reemplazá el verbo existencial *tem* por la forma formal en presente.",
+       "text": "No edital deste semestre, ___ dez bolsas integrais.",
+       "answers": [
+        "há"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "existencial"
+       },
+       "errors": [
+        {
+         "answer": "hão",
+         "rule": "En sentido existencial, el verbo *haver* es impersonal y siempre queda en tercera persona del singular."
+        },
+        {
+         "answer": "tem",
+         "rule": "En un comunicado formal se evita el uso existencial coloquial de *ter*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "bolsa",
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t4-2-gap-nos-solicitamos",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *pedimos* pelo verbo formal equivalente na 1.ª pessoa do plural.",
+       "context_es": "Reemplazá *pedimos* por el verbo formal equivalente en 1.ª persona del plural.",
+       "text": "Nós ___ a revisão da nota até sexta-feira.",
+       "answers": [
+        "solicitamos"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "pedimos",
+         "rule": "Hace falta un verbo de registro más elevado para un pedido oficial."
+        },
+        {
+         "answer": "solicita",
+         "rule": "Con sujeto *nós*, el verbo debe ir en primera persona del plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira"
+       ]
+      },
+      {
+       "id": "b2t4-2-gap-onde-esta",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *cadê* pela forma escrita formal (singular).",
+       "context_es": "Reemplazá *cadê* por la forma escrita formal (singular).",
+       "text": "Por favor, ___ o comprovante do pagamento anterior?",
+       "answers": [
+        "onde está"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "cadê",
+         "rule": "*cadê* pertenece al registro oral e informal."
+        },
+        {
+         "answer": "onde esta",
+         "rule": "La tercera persona de *estar* lleva tilde en la última sílaba."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-gap-enviaremos",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Passe *vamos enviar* para o futuro sintético (*nós*).",
+       "context_es": "Pasá *vamos enviar* al futuro sintético (*nós*).",
+       "text": "Nós ___ o contrato assinado ainda nesta tarde.",
+       "answers": [
+        "enviaremos"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "verbal"
+       },
+       "errors": [
+        {
+         "answer": "vamos enviar",
+         "rule": "La consigna pide reemplazar la perífrasis por el futuro en una sola palabra."
+        },
+        {
+         "answer": "enviaramos",
+         "rule": "El futuro sintético de 1.ª persona plural termina en *-emos*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tarde"
+       ]
+      },
+      {
+       "id": "b2t4-2-gap-informo",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *falo* pelo verbo formal equivalente (1.ª pessoa do singular).",
+       "context_es": "Reemplazá *falo* por el verbo formal equivalente (1.ª persona del singular).",
+       "text": "Prezada diretora, ___ que já concluí o cadastro.",
+       "answers": [
+        "informo"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "falo",
+         "rule": "*falar* es demasiado coloquial para comunicar un dato en un correo formal."
+        },
+        {
+         "answer": "digo",
+         "rule": "En correos institucionales se prefiere el verbo técnico de notificación."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-gap-considero",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *acho* pelo verbo formal equivalente (1.ª pessoa do singular).",
+       "context_es": "Reemplazá *acho* por el verbo formal equivalente (1.ª persona del singular).",
+       "text": "Eu ___ o prazo proposto insuficiente para a equipe.",
+       "answers": [
+        "considero"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "acho",
+         "rule": "*achar* es propio del habla cotidiana; en un parecer formal se eleva el verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "prazo"
+       ]
+      },
+      {
+       "id": "b2t4-2-gap-adequado",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *legal* pelo adjetivo formal equivalente (masculino singular).",
+       "context_es": "Reemplazá *legal* por el adjetivo formal equivalente (masculino singular).",
+       "text": "O novo horário é muito mais ___ para o grupo.",
+       "answers": [
+        "adequado"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "legal",
+         "rule": "*legal* con sentido de bueno o conveniente es coloquial."
+        },
+        {
+         "answer": "adequada",
+         "rule": "El sustantivo *horário* es masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "horário"
+       ]
+      },
+      {
+       "id": "b2t4-2-gap-agradeco",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *valeu* pelo verbo formal de agradecimento (1.ª pessoa do singular).",
+       "context_es": "Reemplazá *valeu* por el verbo formal de agradecimiento (1.ª persona del singular).",
+       "text": "___ antecipadamente pela atenção e pelo retorno.",
+       "answers": [
+        "Agradeço"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "saudacao"
+       },
+       "errors": [
+        {
+         "answer": "valeu",
+         "rule": "*valeu* es informal y solo se usa entre amigos o conocidos."
+        },
+        {
+         "answer": "agradesco",
+         "rule": "La primera persona de *agradecer* se escribe con cedilla (*ç*), sin *s*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-se-hao",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "prompt": "Comunicado do Tom para o condomínio. Existe um erro de concordância.",
+       "prompt_es": "Comunicado de Tom para el consorcio. Hay un error de concordancia.",
+       "tokens": [
+        "Hão",
+        "três",
+        "avisos",
+        "importantes",
+        "no",
+        "mural",
+        "do",
+        "prédio."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Há"
+       ],
+       "rule": "En sentido existencial, *haver* es impersonal e invariable: siempre va en tercera persona del singular.",
+       "dims": {
+        "reg": "formal",
+        "feature": "existencial"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-ord-enviaremos",
+       "type": "order",
+       "tag": "b2.registro",
+       "prompt": "Monte a frase formal prometendo o envio do documento.",
+       "prompt_es": "Armá la frase formal prometiendo el envío del documento.",
+       "chunks": [
+        "amanhã",
+        "o relatório",
+        "enviaremos",
+        "nós"
+       ],
+       "answers": [
+        [
+         "nós",
+         "enviaremos",
+         "o relatório",
+         "amanhã"
+        ]
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "verbal"
+       },
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t4-2-se-prezado-valeu",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "prompt": "E-mail do Martín para uma biblioteca do Rio. Uma palavra destoa do tom.",
+       "prompt_es": "Correo de Martín a una biblioteca de Río. Una palabra desentona con el tono.",
+       "tokens": [
+        "Prezada",
+        "coordenadora,",
+        "valeu",
+        "pelo",
+        "envio",
+        "do",
+        "certificado."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "agradeço"
+       ],
+       "rule": "No mezcles un saludo institucional con una expresión coloquial: usá el verbo formal en primera persona.",
+       "dims": {
+        "reg": "formal",
+        "feature": "saudacao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-ord-solicito",
+       "type": "order",
+       "tag": "b2.registro",
+       "prompt": "Monte o pedido formal para garantir o quarto.",
+       "prompt_es": "Armá el pedido formal para garantizar la habitación.",
+       "chunks": [
+        "da reserva",
+        "hoje",
+        "a confirmação",
+        "solicito"
+       ],
+       "answers": [
+        [
+         "solicito",
+         "a confirmação",
+         "da reserva",
+         "hoje"
+        ]
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": [
+        "reserva"
+       ]
+      },
+      {
+       "id": "b2t4-2-ch-fechamento",
+       "type": "choice",
+       "tag": "b2.registro",
+       "prompt": "A Ana terminou de redigir um pedido formal para a secretaria da faculdade. Qual fechamento combina com o texto?",
+       "prompt_es": "Ana terminó de redactar un pedido formal para la secretaría de la facultad. ¿Qué cierre combina con el texto?",
+       "options": [
+        {
+         "text": "Agradeço desde já. Atenciosamente, Ana Silva.",
+         "correct": true
+        },
+        {
+         "text": "Valeu, pessoal! Um abraço forte!",
+         "rule": "Es un cierre afectuoso e informal, propio de grupos de amigos."
+        },
+        {
+         "text": "Beleza então, a gente se vê lá!",
+         "rule": "Usa expresiones coloquiales incompatibles con un correo administrativo."
+        }
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "saudacao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-ord-onde-esta",
+       "type": "order",
+       "tag": "b2.registro",
+       "prompt": "Monte a pergunta formal sobre a localização do registro.",
+       "prompt_es": "Armá la pregunta formal sobre la ubicación del número de trámite.",
+       "chunks": [
+        "do pedido?",
+        "o protocolo",
+        "está",
+        "onde"
+       ],
+       "answers": [
+        [
+         "onde",
+         "está",
+         "o protocolo",
+         "do pedido?"
+        ]
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-se-a-gente-conc",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "reserve": true,
+       "prompt": "Mensagem do Leo no chat da turma. Há um erro de concordância.",
+       "prompt_es": "Mensaje de Leo en el chat del curso. Hay un error de concordancia.",
+       "tokens": [
+        "A",
+        "gente",
+        "precisamos",
+        "chegar",
+        "mais",
+        "cedo",
+        "hoje."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "precisa"
+       ],
+       "rule": "La locución *a gente* concuerda siempre en tercera persona del singular.",
+       "dims": {
+        "reg": "informal",
+        "feature": "pronominal"
+       },
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      },
+      {
+       "id": "b2t4-2-ord-informo",
+       "type": "order",
+       "tag": "b2.registro",
+       "reserve": true,
+       "prompt": "Monte a notificação formal avisando que o valor foi recebido.",
+       "prompt_es": "Armá la notificación formal avisando que el monto fue recibido.",
+       "chunks": [
+        "chegou",
+        "o pagamento",
+        "que",
+        "informo"
+       ],
+       "answers": [
+        [
+         "informo",
+         "que",
+         "o pagamento",
+         "chegou"
+        ]
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-se-legal-oficio",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "reserve": true,
+       "prompt": "Trecho de um ofício da Lea. Uma palavra é informal demais para o contexto.",
+       "prompt_es": "Fragmento de una nota oficial de Lea. Una palabra es demasiado informal para el contexto.",
+       "tokens": [
+        "O",
+        "espaço",
+        "oferecido",
+        "parece",
+        "muito",
+        "legal",
+        "para",
+        "o",
+        "seminário."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "adequado"
+       ],
+       "rule": "En un documento institucional, reemplazá el adjetivo coloquial por uno de registro culto.",
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-2-ord-consideramos",
+       "type": "order",
+       "tag": "b2.registro",
+       "reserve": true,
+       "prompt": "Monte a avaliação formal da equipe sobre a oferta.",
+       "prompt_es": "Armá la evaluación formal del equipo sobre la oferta.",
+       "chunks": [
+        "adequada",
+        "a proposta",
+        "consideramos",
+        "nós"
+       ],
+       "answers": [
+        [
+         "nós",
+         "consideramos",
+         "a proposta",
+         "adequada"
+        ]
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Mesma situação, dois tons",
+      "context": "Terça · 15:00 · o Leo resolve um imprevisto de agenda falando com amigos e com uma clínica",
+      "context_es": "Martes · 15:00 · Leo resuelve un imprevisto de agenda hablando con amigos y con una clínica"
+     },
+     "exercises": [
+      {
+       "id": "b2t4-3-read-duas-mensagens",
+       "type": "reading",
+       "title": "Um imprevisto em dois registros",
+       "text": "Mensagem no chat para a Ana:\nOi, Ana! A gente vai precisar mudar a hora da consulta de amanhã, porque tem uma reunião de trabalho bem naquele horário. Cadê o número da clínica? Eu acho que o horário da tarde fica mais legal. Valeu pela ajuda!\n\nE-mail para a clínica:\nPrezada equipe de atendimento,\nInformo que precisaremos alterar o horário da consulta marcada para amanhã, pois há um compromisso profissional no mesmo período. Solicito a verificação de disponibilidade para o turno da tarde, que consideramos mais adequado. Enviaremos a confirmação assim que recebermos o retorno.\nAgradeço desde já pela atenção.\nAtenciosamente,\nLeo Mendes\n",
+       "questions": [
+        {
+         "tag": "b2.registro",
+         "prompt": "Como o Leo substituiu «a gente vai precisar» ao escrever o e-mail formal?",
+         "options": [
+          {
+           "text": "Usou o futuro sintético na primeira pessoa do plural (*precisaremos*).",
+           "correct": true
+          },
+          {
+           "text": "Manteve *a gente* e trocou apenas o verbo *ir*.",
+           "rule": "En el correo desapareció *a gente* y también la perífrasis con *ir*.",
+           "content": true
+          },
+          {
+           "text": "Usou o verbo *haver* no futuro.",
+           "rule": "*Há* reemplazó al *tem* existencial, no a la frase sobre cambiar la hora.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "verbal"
+         }
+        },
+        {
+         "tag": "b2.registro",
+         "prompt": "Qual palavra do e-mail corresponde ao «tem» existencial do chat?",
+         "options": [
+          {
+           "text": "A forma «há» em «há um compromisso profissional».",
+           "correct": true
+          },
+          {
+           "text": "«solicito» em «solicito a verificação».",
+           "rule": "*Solicito* corresponde a un pedido, no al verbo existencial.",
+           "content": true
+          },
+          {
+           "text": "«informo» em «informo que precisaremos».",
+           "rule": "*Informo* introduce la notificación principal del correo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "existencial"
+         }
+        },
+        {
+         "tag": "b2.registro",
+         "prompt": "No e-mail, como o Leo reformulou «acho que o horário da tarde fica mais legal»?",
+         "options": [
+          {
+           "text": "A expressão «consideramos mais adequado».",
+           "correct": true
+          },
+          {
+           "text": "«valeu pela ajuda».",
+           "rule": "*Valeu* aparece únicamente en el chat con Ana.",
+           "content": true
+          },
+          {
+           "text": "«agradeço desde já».",
+           "rule": "Esa frase corresponde al cierre cortés del correo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         }
+        },
+        {
+         "tag": "b2.registro",
+         "prompt": "Por que o e-mail evita «oi» e «valeu»?",
+         "options": [
+          {
+           "text": "Porque um pedido institucional exige saudação e fechamento formais coerentes do início ao fim.",
+           "correct": true
+          },
+          {
+           "text": "Porque essas palavras não existem nos dicionários de português.",
+           "rule": "Ambas son palabras válidas del portugués brasileño, pero de registro informal.",
+           "content": true
+          },
+          {
+           "text": "Porque o Leo não gosta da clínica.",
+           "rule": "La elección responde al registro comunicativo, no a un conflicto personal.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "saudacao"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mensagem",
+        "precisar",
+        "ir",
+        "horário",
+        "hora",
+        "trabalho",
+        "tarde",
+        "fim",
+        "consulta",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b2t4-3-tr-ha-duvidas",
+       "type": "translate",
+       "tag": "b2.registro",
+       "from": "es",
+       "source": "Hay dos dudas sobre el contrato. (registro formal)",
+       "answers": [
+        "Há duas dúvidas sobre o contrato."
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "existencial"
+       },
+       "errors": [
+        {
+         "answer": "Tem duas dúvidas sobre o contrato.",
+         "rule": "En registro formal, el verbo existencial debe expresarse con *haver*, no con *ter*."
+        },
+        {
+         "answer": "Hão duas dúvidas sobre o contrato.",
+         "rule": "*Haver* existencial es siempre invariable en singular."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-3-se-tem-oficio",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "prompt": "Nota oficial enviada pela secretaria. Troque o verbo informal pelo equivalente culto.",
+       "prompt_es": "Nota oficial enviada por la secretaría. Cambiá el verbo informal por el equivalente culto.",
+       "tokens": [
+        "Tem",
+        "muitas",
+        "inscrições",
+        "pendentes",
+        "nesta",
+        "semana."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Há"
+       ],
+       "rule": "En comunicaciones oficiales, reemplazá *ter* existencial por la forma invariable de *haver*.",
+       "dims": {
+        "reg": "formal",
+        "feature": "existencial"
+       },
+       "reviewed": true,
+       "words": [
+        "semana"
+       ]
+      },
+      {
+       "id": "b2t4-3-tr-solicito",
+       "type": "translate",
+       "tag": "b2.registro",
+       "from": "es",
+       "source": "Solicito el comprobante de pago.",
+       "answers": [
+        "Solicito o comprovante de pagamento."
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "Peço o comprovante de pagamento.",
+         "rule": "En un pedido formal mantené el verbo más elevado del enunciado."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-3-se-legal-parecer",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "prompt": "Parecer formal escrito pelo Rafa. Há uma palavra coloquial demais.",
+       "prompt_es": "Dictamen formal escrito por Rafa. Hay una palabra demasiado coloquial.",
+       "tokens": [
+        "O",
+        "orçamento",
+        "apresentado",
+        "é",
+        "muito",
+        "legal",
+        "para",
+        "o",
+        "projeto."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "adequado"
+       ],
+       "rule": "Evitá adjetivos de charla informal en informes técnicos.",
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": [
+        "projeto"
+       ]
+      },
+      {
+       "id": "b2t4-3-tr-enviaremos",
+       "type": "translate",
+       "tag": "b2.registro",
+       "from": "es",
+       "source": "Enviaremos los documentos mañana. (futuro sintético)",
+       "answers": [
+        "Enviaremos os documentos amanhã.",
+        "Nós enviaremos os documentos amanhã."
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "verbal"
+       },
+       "errors": [
+        {
+         "answer": "Vamos enviar os documentos amanhã.",
+         "rule": "La consigna pide el futuro sintético en una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento"
+       ]
+      },
+      {
+       "id": "b2t4-3-se-oi-reitoria",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "prompt": "Início de e-mail para o coordenador do curso. Ajuste a saudação.",
+       "prompt_es": "Inicio de correo para el coordinador del curso. Ajustá el saludo.",
+       "tokens": [
+        "Oi",
+        "coordenador,",
+        "encaminho",
+        "em",
+        "anexo",
+        "o",
+        "meu",
+        "relatório."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Prezado"
+       ],
+       "rule": "Para abrir un correo institucional, reemplazá el saludo de chat por una fórmula cortés.",
+       "dims": {
+        "reg": "formal",
+        "feature": "saudacao"
+       },
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t4-3-tr-cade",
+       "type": "translate",
+       "tag": "b2.registro",
+       "from": "es",
+       "source": "¿Dónde está la llave de la sala? (chat informal com amigos)",
+       "answers": [
+        "Cadê a chave da sala?",
+        "Onde está a chave da sala?"
+       ],
+       "dims": {
+        "reg": "informal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "Cadê está a chave da sala?",
+         "rule": "Esa expresión coloquial ya incluye el verbo de ubicación; nunca se ponen juntos."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chave",
+        "sala"
+       ]
+      },
+      {
+       "id": "b2t4-3-se-acho-comite",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "prompt": "Resposta formal da Ana a um comitê. Troque o verbo coloquial.",
+       "prompt_es": "Respuesta formal de Ana a un comité. Cambiá el verbo coloquial.",
+       "tokens": [
+        "Eu",
+        "acho",
+        "esta",
+        "alternativa",
+        "muito",
+        "segura",
+        "para",
+        "todos."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "considero"
+       ],
+       "rule": "En textos formales, sustituí *achar* por un verbo de opinión más preciso.",
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-3-tr-informo",
+       "type": "translate",
+       "tag": "b2.registro",
+       "reserve": true,
+       "from": "es",
+       "source": "Informo que la reunión cambió de horario.",
+       "answers": [
+        "Informo que a reunião mudou de horário."
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "Falo que a reunião mudou de horário.",
+         "rule": "En correos formales se usa el verbo técnico de notificación, no *falar*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "horário",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b2t4-3-se-falo-formal",
+       "type": "spot-error",
+       "tag": "b2.registro",
+       "reserve": true,
+       "prompt": "E-mail do Tom para um cliente. Ajuste o verbo de comunicação.",
+       "prompt_es": "Correo de Tom a un cliente. Ajustá el verbo de comunicación.",
+       "tokens": [
+        "Prezado",
+        "cliente,",
+        "falo",
+        "que",
+        "o",
+        "pedido",
+        "já",
+        "saiu."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "informo"
+       ],
+       "rule": "Con encabezado institucional, usá un verbo de comunicación formal en lugar de *falar*.",
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-3-tr-agradeco",
+       "type": "translate",
+       "tag": "b2.registro",
+       "reserve": true,
+       "from": "es",
+       "source": "Agradezco la rápida respuesta.",
+       "answers": [
+        "Agradeço a rápida resposta.",
+        "Agradeço pela rápida resposta."
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "saudacao"
+       },
+       "errors": [
+        {
+         "answer": "Valeu pela rápida resposta.",
+         "rule": "En un cierre formal corresponde el verbo en primera persona, no una interjección coloquial."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Entre o chat e o e-mail",
+      "context": "Quarta · 14:00 · o pessoal alterna entre conversas rápidas e correios oficiais no Rio",
+      "context_es": "Miércoles · 14:00 · el grupo alterna entre charlas rápidas y correos oficiales en Río"
+     },
+     "field": "midia",
+     "exercises": [
+      {
+       "id": "b2t4-4-sit-secretaria",
+       "type": "situation",
+       "scene": {
+        "title": "Pedido à secretaria",
+        "context": "14:05 · a Lea escreve para a coordenadora do curso",
+        "context_es": "14:05 · Lea le escribe a la coordinadora del curso"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Assunto: Declaração de matrícula — Curso de Extensão"
+        },
+        {
+         "who": "me",
+         "text": "___ (saudação formal feminina) coordenadora, ___ (verbo formal para *pedir*, eu) a emissão da minha declaração de matrícula ainda nesta semana."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "Prezada"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "saudacao"
+         },
+         "errors": [
+          {
+           "answer": "Oi",
+           "rule": "Un correo institucional requiere una fórmula de tratamiento formal femenina."
+          },
+          {
+           "answer": "Prezado",
+           "rule": "*coordenadora* es femenino singular."
+          }
+         ]
+        },
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "solicito"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         },
+         "errors": [
+          {
+           "answer": "peço",
+           "rule": "Usá el verbo formal correspondiente en primera persona."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pedir",
+        "semana",
+        "curso"
+       ]
+      },
+      {
+       "id": "b2t4-4-tf-a-gente-ir",
+       "type": "transform",
+       "tag": "b2.registro",
+       "source": "A gente vai enviar o formulário hoje.",
+       "instruction": "Reescreva em registro formal usando o pronome da 1.ª pessoa do plural e o futuro sintético.",
+       "answers": [
+        "Nós enviaremos o formulário hoje.",
+        "Enviaremos o formulário hoje."
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "verbal"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-4-sit-banco",
+       "type": "situation",
+       "scene": {
+        "title": "Retorno ao gerente",
+        "context": "14:15 · o Martín responde ao gerente do banco",
+        "context_es": "14:15 · Martín le responde al gerente del banco"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Prezado Martín, aguardamos o comprovante de residência atualizado."
+        },
+        {
+         "who": "me",
+         "text": "Prezado gerente, ___ (verbo formal para *falar*, eu) que já recebi a conta e ___ (futuro sintético de *enviar*, eu) o arquivo ainda hoje."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "informo"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         },
+         "errors": [
+          {
+           "answer": "falo",
+           "rule": "En un correo bancario evitá *falar* y usá el verbo formal de notificación."
+          }
+         ]
+        },
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "enviarei"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "verbal"
+         },
+         "errors": [
+          {
+           "answer": "vou enviar",
+           "rule": "Usá el futuro sintético en primera persona del singular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "falar"
+       ]
+      },
+      {
+       "id": "b2t4-4-gap-chegara",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Passe *vai chegar* para o futuro sintético.",
+       "context_es": "Pasá *vai chegar* al futuro sintético.",
+       "text": "O resultado oficial ___ por e-mail até sexta-feira.",
+       "answers": [
+        "chegará"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "verbal"
+       },
+       "errors": [
+        {
+         "answer": "vai chegar",
+         "rule": "La consigna pide el futuro sintético en una sola palabra."
+        },
+        {
+         "answer": "chegara",
+         "rule": "El futuro sintético en 3.ª persona singular lleva tilde en la última sílaba."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "chegar",
+        "resultado"
+       ]
+      },
+      {
+       "id": "b2t4-4-sit-condominio",
+       "type": "situation",
+       "scene": {
+        "title": "Aviso do prédio",
+        "context": "14:25 · a Ana redige uma resposta para a administração do prédio",
+        "context_es": "14:25 · Ana redacta una respuesta para la administración del edificio"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Os moradores têm alguma observação sobre a nova regra da garagem?"
+        },
+        {
+         "who": "me",
+         "text": "___ (verbo formal para *tem* existencial) duas questões pendentes, mas a proposta geral parece muito ___ (adjetivo formal para *legal*, feminino)."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "Há"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "existencial"
+         },
+         "errors": [
+          {
+           "answer": "Tem",
+           "rule": "En escritos formales sustituí *ter* existencial por *haver*."
+          },
+          {
+           "answer": "Hão",
+           "rule": "*Haver* existencial es siempre invariable en singular."
+          }
+         ]
+        },
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "adequada"
+         ],
+         "dims": {
+          "reg": "formal",
+          "feature": "lexical"
+         },
+         "errors": [
+          {
+           "answer": "legal",
+           "rule": "Usá el adjetivo formal femenino en lugar de *legal*."
+          },
+          {
+           "answer": "adequado",
+           "rule": "*proposta* es femenino singular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "garagem",
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t4-4-tf-cade-onde",
+       "type": "transform",
+       "tag": "b2.registro",
+       "source": "Cadê o relatório da reunião?",
+       "instruction": "Reescreva a pergunta em registro escrito formal.",
+       "answers": [
+        "Onde está o relatório da reunião?"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": [
+        "reunião",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t4-4-gap-consideramos",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *achamos* pelo verbo formal equivalente (*nós*).",
+       "context_es": "Reemplazá *achamos* por el verbo formal equivalente (*nós*).",
+       "text": "Nós ___ a mudança necessária para melhorar o serviço.",
+       "answers": [
+        "consideramos"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "achamos",
+         "rule": "En un informe formal se prefiere el verbo de valoración más elevado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mudança",
+        "serviço"
+       ]
+      },
+      {
+       "id": "b2t4-4-sit-amigos",
+       "type": "situation",
+       "scene": {
+        "title": "De volta ao grupo",
+        "context": "14:35 · o Leo volta ao chat relaxado com o Rafa",
+        "context_es": "14:35 · Leo vuelve al chat relajado con Rafa"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Oi, Leo! Deixei o livro lá na recepção da pousada."
+        },
+        {
+         "who": "me",
+         "text": "___ (forma informal para *onde está*) o bilhete com o endereço? E ___ (agradecimento informal) por deixar o livro lá!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "Cadê"
+         ],
+         "dims": {
+          "reg": "informal",
+          "feature": "lexical"
+         },
+         "errors": [
+          {
+           "answer": "Onde está",
+           "rule": "En este diálogo entre amigos se pide la forma coloquial brasileña."
+          }
+         ]
+        },
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "valeu"
+         ],
+         "dims": {
+          "reg": "informal",
+          "feature": "saudacao"
+         },
+         "errors": [
+          {
+           "answer": "agradeço",
+           "rule": "Acá estás en un chat informal con un amigo; usá el agradecimiento coloquial."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "recepção",
+        "endereço",
+        "livro"
+       ]
+      },
+      {
+       "id": "b2t4-4-gap-onde-estao",
+       "type": "gap",
+       "tag": "b2.registro",
+       "context": "Substitua *cadê* pela forma escrita formal (plural).",
+       "context_es": "Reemplazá *cadê* por la forma escrita formal (plural).",
+       "text": "Gostaria de saber ___ os anexos mencionados na ata.",
+       "answers": [
+        "onde estão"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "errors": [
+        {
+         "answer": "cadê",
+         "rule": "*cadê* es coloquial y no encaja en una consulta formal."
+        },
+        {
+         "answer": "onde está",
+         "rule": "*os anexos* es plural; el verbo debe concordar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "saber"
+       ]
+      },
+      {
+       "id": "b2t4-4-dict-email",
+       "type": "dictation",
+       "tag": "b2.registro",
+       "text": "Prezada Ana, informo que enviaremos os documentos ainda hoje.",
+       "dims": {
+        "reg": "formal",
+        "feature": "verbal"
+       },
+       "reviewed": true,
+       "words": [
+        "documento"
+       ]
+      },
+      {
+       "id": "b2t4-4-tf-tem-ha",
+       "type": "transform",
+       "tag": "b2.registro",
+       "reserve": true,
+       "source": "Tem três vagas abertas para o curso.",
+       "instruction": "Reescreva em registro escrito formal.",
+       "answers": [
+        "Há três vagas abertas para o curso."
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "existencial"
+       },
+       "reviewed": true,
+       "words": [
+        "curso"
+       ]
+      },
+      {
+       "id": "b2t4-4-gap-responderao",
+       "type": "gap",
+       "tag": "b2.registro",
+       "reserve": true,
+       "context": "Passe *vão responder* para o futuro sintético (*eles*).",
+       "context_es": "Pasá *vão responder* al futuro sintético (*eles*).",
+       "text": "Os coordenadores ___ ao pedido até segunda-feira.",
+       "answers": [
+        "responderão"
+       ],
+       "dims": {
+        "reg": "formal",
+        "feature": "verbal"
+       },
+       "errors": [
+        {
+         "answer": "vão responder",
+         "rule": "Usá el futuro sintético en tercera persona del plural."
+        },
+        {
+         "answer": "responderam",
+         "rule": "*-aram* es pasado; el futuro sintético lleva tilde nasal (*-arão*)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira"
+       ]
+      },
+      {
+       "id": "b2t4-4-dict-reuniao",
+       "type": "dictation",
+       "tag": "b2.registro",
+       "reserve": true,
+       "text": "Nós consideramos a proposta adequada e agradecemos a rápida resposta.",
+       "dims": {
+        "reg": "formal",
+        "feature": "lexical"
+       },
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Do chat ao e-mail oficial",
+      "context": "Quinta · 16:00 · você redige mensagens completas ajustando o tom a cada destinatário",
+      "context_es": "Jueves · 16:00 · redactás mensajes completos ajustando el tono a cada destinatario"
+     },
+     "exercises": [
+      {
+       "id": "b2t4-5-wg-email-formal",
+       "type": "writing-guided",
+       "topic": "b2.t4",
+       "prompt": "Escreva um e-mail formal à secretaria de um curso no Rio pedindo uma declaração de matrícula e confirmando a data de entrega de um documento.",
+       "prompt_es": "Escribí un correo formal a la secretaría de un curso en Río pidiendo un certificado de matrícula y confirmando la fecha de entrega de un documento.",
+       "constraints": [
+        "Abrí con *Prezado(a)* y cerrá con *Agradeço* y *Atenciosamente*.",
+        "Usá al menos dos verbos formales (*solicito*, *informo*, *considero*) y un futuro sintético (*enviarei* / *entregarei*).",
+        "Incluí *há* en sentido existencial y evitá *a gente*, *cadê*, *valeu* o *pra/tô*.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Revisá la coherencia de registro de principio a fin: un saludo formal pierde efecto si cerrás de manera coloquial.",
+        "Acordate de que *há* existencial es siempre invariable (*há dois documentos*)."
+       ],
+       "checklist": [
+        "Mantuvo saludo y cierre formales coherentes.",
+        "Usó verbos formales y futuro sintético sin mezclar marcas orales.",
+        "Incluyó *há* en sentido existencial en singular."
+       ],
+       "model": "Prezada coordenação do curso, bom dia. Informo que concluí a inscrição no módulo de inverno e requeiro a emissão da minha declaração de matrícula. Há dois comprovantes pendentes no sistema, mas enviarei ambos os arquivos digitalizados ainda hoje. Considero o novo calendário muito adequado à minha rotina de trabalho. Caso haja qualquer dúvida, permanecerei à disposição por este e-mail. Agradeço desde já pela atenção. Atenciosamente, Leo Mendes.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-5-wg-duas-versoes",
+       "type": "writing-guided",
+       "topic": "b2.t4",
+       "prompt": "Uma aula no centro cultural do Rio mudou de sala e de horário. Escreva duas mensagens curtas sobre o mesmo fato: primeiro um recado informal para o Tom e, em seguida, um e-mail formal para a coordenação.",
+       "prompt_es": "Una clase en el centro cultural de Río cambió de aula y de horario. Escribí dos mensajes cortos sobre el mismo hecho: primero un mensaje informal para Tom y después un correo formal para la coordinación.",
+       "constraints": [
+        "En el mensaje informal usá al menos dos marcas habladas válidas (*oi*, *a gente*, *cadê*, *tem*, *legal*, *valeu*).",
+        "En el correo formal transformá esas marcas a *Prezado(a)*, *nós*, *onde está*, *há*, *adequado*, *agradeço* y futuro sintético.",
+        "3 a 4 oraciones por cada versión."
+       ],
+       "tips": [
+        "No mezcles las dos versiones: el contraste entre el chat con Tom y el correo a la coordinación tiene que notarse en pronombres, verbos y léxico."
+       ],
+       "checklist": [
+        "La versión informal suena natural para un chat entre amigos.",
+        "La versión formal mantiene tono institucional de principio a fin.",
+        "Ambas versiones comunican exactamente la misma información."
+       ],
+       "model": "Mensagem para o Tom. Oi, Tom! A gente vai ter aula na sala nova amanhã às dezenove horas, porque tem um evento no auditório. Cadê o material impresso que o Rafa deixou? Acho que esse horário ficou bem legal. Valeu! E-mail para a coordenação. Prezada coordenação, informo que nós participaremos da aula na nova sala amanhã às dezenove horas, já que há um evento no auditório. Gostaria de saber onde está o material impresso do curso. Consideramos o novo horário muito adequado. Agradeço pela confirmação. Atenciosamente, Ana Costa.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-5-wf-reclamacao",
+       "type": "writing-free",
+       "topic": "b2.t4",
+       "prompt": "Você percebeu um erro no valor cobrado na matrícula de uma oficina cultural no Rio. Redija um e-mail formal completo relatando o problema, solicitando a correção e informando seus próximos passos.",
+       "prompt_es": "Notaste un error en el monto cobrado en la matrícula de un taller cultural en Río. Redactá un correo formal completo relatando el problema, solicitando la corrección e informando tus próximos pasos.",
+       "tips": [
+        "Usá verbos de registro culto (*informo*, *solicito*, *considero*, *agradeço*) y futuro sintético (*enviarei*, *aguardarei*).",
+        "Evitá *a gente*, *tem* existencial, *cadê*, *legal* y abreviaturas orales."
+       ],
+       "checklist": [
+        "El correo tiene saludo, exposición clara del problema, pedido concreto y cierre formal.",
+        "No aparece ninguna mezcla de registro informal.",
+        "El vocabulario y los tiempos verbales corresponden al portugués escrito culto."
+       ],
+       "model": "Prezada equipe administrativa, bom dia. Informo que identifiquei uma divergência no valor cobrado na minha matrícula para a oficina de fotografia. No comprovante emitido ontem, há uma taxa adicional que não constava no regulamento divulgado pelo centro cultural. Solicito a revisão do lançamento e o envio do boleto corrigido para que eu efetue o pagamento dentro do prazo. Enviarei em anexo a cópia do recibo original para facilitar a conferência. Considero importante regularizar a situação antes do início das aulas. Agradeço desde já pela compreensão e aguardo retorno. Atenciosamente, Rafa Oliveira.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "b2.t5",
+   "tags": [
+    "b2.participios.duplos"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "En portugués, muchos verbos (*verbos abundantes*) tienen **dos participios**: uno **regular** (*-ado / -ido*) y uno **corto o irregular** (*aceito, entregue, pago, aceso, impresso, eleito, salvo, gasto, ganho, solto, limpo, seco*).",
+     "Con los auxiliares ***ter*** y ***haver*** (voz activa), la norma culta usa el **participio regular**, siempre **invariable**: *O cliente tinha aceitado a proposta*, *A equipe havia entregado o relatório*.",
+     "Con ***ser***, ***estar*** y ***ficar*** (voz pasiva o estado), se usa el **participio corto**, que **concuerda en género y número** con el sujeto: *A proposta foi aceita*, *As luzes estão acesas*, *A sala ficou limpa*.",
+     "Ojo con el uso oral en Brasil: en el habla diaria es muy común escuchar *tinha pago*, *tinha entregue* o *tinha ganho* con *ter*, pero en la escritura formal y exámenes la norma culta reserva el participio regular para *ter/haver* y el corto para *ser/estar/ficar*."
+    ],
+    "table": {
+     "head": [
+      "Infinitivo",
+      "Regular (ter / haver)",
+      "Curto (ser / estar / ficar)",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "aceitar",
+       "tinha aceitado",
+       "foi aceito / aceita",
+       "A proposta foi aceita."
+      ],
+      [
+       "entregar",
+       "tinha entregado",
+       "foi entregue / entregues",
+       "As caixas foram entregues."
+      ],
+      [
+       "pagar",
+       "tinha pagado",
+       "foi pago / paga",
+       "A fatura já foi paga."
+      ],
+      [
+       "acender",
+       "tinha acendido",
+       "está aceso / acesa",
+       "A luz está acesa."
+      ],
+      [
+       "imprimir",
+       "tinha imprimido",
+       "foi impresso / impressa",
+       "O contrato foi impresso."
+      ],
+      [
+       "eleger",
+       "tinha elegido",
+       "foi eleito / eleita",
+       "A Ana foi eleita síndica."
+      ],
+      [
+       "salvar",
+       "tinha salvado",
+       "foi salvo / salva",
+       "A planilha foi salva."
+      ],
+      [
+       "gastar",
+       "tinha gastado",
+       "foi gasto / gasta",
+       "Toda a verba foi gasta."
+      ],
+      [
+       "ganhar",
+       "tinha ganhado",
+       "foi ganho / ganha",
+       "O prêmio foi ganho ontem."
+      ],
+      [
+       "soltar",
+       "tinha soltado",
+       "está solto / solta",
+       "O cabo está solto."
+      ],
+      [
+       "limpar",
+       "tinha limpado",
+       "está limpo / limpa",
+       "A sala ficou limpa."
+      ],
+      [
+       "secar",
+       "tinha secado",
+       "está seco / seca",
+       "A roupa já está seca."
+      ]
+     ]
+    },
+    "more": [
+     "El participio corto funciona como adjetivo y concuerda siempre con el sujeto: *o contrato foi impresso* / *as folhas foram impressas*; *o piso está seco* / *as toalhas estão secas*.",
+     "El participio regular con *ter/haver* es siempre masculino singular e invariable, aunque el sujeto o el objeto sean femeninos o plurales: *Ela tinha limpado as janelas*.",
+     "*entregue* tiene una sola forma para masculino y femenino (*o pacote foi entregue* / *a carta foi entregue*), pero varía en número (*os pacotes foram entregues*).",
+     "En Brasil, *aceito / aceita* es la forma corta estándar (*aceite* pertenece al portugués europeo). Y aunque en el habla cotidiana oirás *tinha pago / entregue / ganho*, en textos formales seguí la distinción *ter/haver* + regular vs. *ser/estar/ficar* + corto."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Segunda-feira no escritório",
+      "context": "Segunda · 9:00 · a equipe confere contratos, contas e encomendas no Rio",
+      "context_es": "Lunes · 9:00 · el equipo revisa contratos, cuentas y envíos en Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t5-1-det-ter-ser",
+       "type": "detective",
+       "tag": "b2.participios.duplos",
+       "sentences": [
+        {
+         "pt": "O diretor já tinha aceitado o orçamento na sexta.",
+         "highlight": "tinha aceitado"
+        },
+        {
+         "pt": "O orçamento foi aceito pela diretoria hoje.",
+         "highlight": "foi aceito"
+        },
+        {
+         "pt": "O financeiro havia pagado o boleto no prazo.",
+         "highlight": "havia pagado"
+        },
+        {
+         "pt": "A fatura do aluguel foi paga ontem à tarde.",
+         "highlight": "foi paga"
+        },
+        {
+         "pt": "A Lea tinha entregado o pacote na portaria.",
+         "highlight": "tinha entregado"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Con *ter* y *haver* se usa el participio regular (invariable), mientras que con *ser* se usa la forma corta concordando con el sujeto.",
+         "correct": true
+        },
+        {
+         "text": "El participio corto se usa únicamente con *ter* y *haver*, y nunca cambia de género."
+        },
+        {
+         "text": "Los dos participios son intercambiables con *ser*, sin cambiar de terminación según el género."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O cliente já tinha ___ a proposta ontem. (aceitar)",
+         "answers": [
+          "aceitado"
+         ],
+         "dims": {
+          "aux": "ter",
+          "form": "regular"
+         }
+        },
+        {
+         "text": "O contrato novo foi ___ pela diretoria. (aceitar)",
+         "answers": [
+          "aceito"
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         }
+        },
+        {
+         "text": "A conta de energia já foi ___ hoje cedo. (pagar)",
+         "answers": [
+          "paga"
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         }
+        }
+       ],
+       "curiosities": [
+        "En el habla cotidiana de Brasil también se escucha *tinha pago* o *tinha entregue*, pero en la norma culta *ter/haver* pide la forma regular."
+       ],
+       "reviewed": true,
+       "words": [
+        "tarde",
+        "prazo",
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t5-1-det-estar-concordancia",
+       "type": "detective",
+       "tag": "b2.participios.duplos",
+       "sentences": [
+        {
+         "pt": "O Rafa tinha acendido o abajur da sala.",
+         "highlight": "tinha acendido"
+        },
+        {
+         "pt": "As luzes do corredor estão acesas desde cedo.",
+         "highlight": "estão acesas"
+        },
+        {
+         "pt": "A equipe tinha limpado o salão principal.",
+         "highlight": "tinha limpado"
+        },
+        {
+         "pt": "A recepção ficou limpa antes da reunião.",
+         "highlight": "ficou limpa"
+        },
+        {
+         "pt": "O sol já tinha secado as toalhas da varanda.",
+         "highlight": "tinha secado"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Con *estar* y *ficar* se usa el participio corto para indicar estado o resultado, concordando en género y número con el sujeto.",
+         "correct": true
+        },
+        {
+         "text": "Con *estar* y *ficar* se usa el participio regular terminado en *-ado* o *-ido*."
+        },
+        {
+         "text": "Con *ter*, el participio regular cambia a femenino o plural según el objeto directo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O Martín tinha ___ todas as lâmpadas do andar. (acender)",
+         "answers": [
+          "acendido"
+         ],
+         "dims": {
+          "aux": "ter",
+          "form": "regular"
+         }
+        },
+        {
+         "text": "As luminárias da entrada ainda estão ___. (acender)",
+         "answers": [
+          "acesas"
+         ],
+         "dims": {
+          "aux": "estar",
+          "form": "curto"
+         }
+        },
+        {
+         "text": "A copa do escritório ficou ___ antes da visita. (limpar)",
+         "answers": [
+          "limpa"
+         ],
+         "dims": {
+          "aux": "ficar",
+          "form": "curto"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "toalha",
+        "sala",
+        "varanda",
+        "luz",
+        "sol",
+        "escritório",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b2t5-1-ch-norma-ter",
+       "type": "choice",
+       "tag": "b2.participios.duplos",
+       "prompt": "O Leo escreve um relatório formal sobre a quitação do boleto. Qual frase segue a norma culta?",
+       "prompt_es": "El Leo escribe un informe formal sobre la cancelación de la boleta. ¿Qué frase sigue la norma culta?",
+       "options": [
+        {
+         "text": "O financeiro já tinha pagado o boleto ontem.",
+         "correct": true
+        },
+        {
+         "text": "O financeiro já tinha paga o boleto ontem.",
+         "rule": "La forma corta concuerda en pasiva, no se combina con *ter* en norma culta."
+        },
+        {
+         "text": "O financeiro já foi pagado o boleto ontem.",
+         "rule": "En voz activa con complemento directo corresponde *ter*, no *ser*."
+        },
+        {
+         "text": "O financeiro já estava pagado o boleto ontem.",
+         "rule": "Con *estar* se expresa estado con la forma corta, no una acción activa."
+        }
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-1-ch-passiva-ser",
+       "type": "choice",
+       "tag": "b2.participios.duplos",
+       "prompt": "A Ana confirma que os relatórios já saíram da máquina. Qual frase está correta?",
+       "prompt_es": "La Ana confirma que los informes ya salieron de la máquina. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Os relatórios foram impressos antes da reunião.",
+         "correct": true
+        },
+        {
+         "text": "Os relatórios foram imprimidos antes da reunião.",
+         "rule": "Con *ser* en voz pasiva se utiliza la forma corta en plural."
+        },
+        {
+         "text": "Os relatórios foram impresso antes da reunião.",
+         "rule": "La forma corta con *ser* debe concordar en plural con el sujeto."
+        },
+        {
+         "text": "Os relatórios tinham impresso antes da reunião.",
+         "rule": "Cuando el sujeto recibe la acción se usa *ser*, no *ter*."
+        }
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "reunião",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t5-1-det-eleicao",
+       "type": "detective",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Os sócios tinham elegido um novo representante.",
+         "highlight": "tinham elegido"
+        },
+        {
+         "pt": "A Ana foi eleita síndica por unanimidade.",
+         "highlight": "foi eleita"
+        },
+        {
+         "pt": "O Tom havia salvado a planilha no servidor.",
+         "highlight": "havia salvado"
+        },
+        {
+         "pt": "Todos os arquivos foram salvos a tempo.",
+         "highlight": "foram salvos"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Incluso con verbos de la segunda y primera conjugación, *ter/haver* mantiene el participio regular y *ser* adopta la forma corta con concordancia.",
+         "correct": true
+        },
+        {
+         "text": "Los verbos terminados en *-er* solo tienen participio corto."
+        },
+        {
+         "text": "Con *haver* siempre se usa la forma corta en singular."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Os moradores tinham ___ a chapa dois no domingo. (eleger)",
+         "answers": [
+          "elegido"
+         ],
+         "dims": {
+          "aux": "ter",
+          "form": "regular"
+         }
+        },
+        {
+         "text": "A Lea foi ___ coordenadora da comissão. (eleger)",
+         "answers": [
+          "eleita"
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      },
+      {
+       "id": "b2t5-1-ch-estado-ficar",
+       "type": "choice",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "prompt": "A Lea olha para o chão da sala após a faxina. Qual frase está certa?",
+       "prompt_es": "La Lea mira el piso de la sala tras la limpieza. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O piso já está seco e pronto para uso.",
+         "correct": true
+        },
+        {
+         "text": "O piso já está secado e pronto para uso.",
+         "rule": "Con *estar* se emplea la forma corta para describir el estado resultante."
+        },
+        {
+         "text": "O piso já está seca e pronto para uso.",
+         "rule": "La forma corta debe concordar en género masculino con el sustantivo."
+        }
+       ],
+       "dims": {
+        "aux": "estar",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Organização da manhã",
+      "context": "Segunda · 10:30 · cada colega confere pendências no escritório e no prédio",
+      "context_es": "Lunes · 10:30 · cada colega revisa pendientes en la oficina y en el edificio"
+     },
+     "exercises": [
+      {
+       "id": "b2t5-2-gap-tinha-entregado",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete na norma culta com o particípio adequado (entregar).",
+       "context_es": "Completá en norma culta con el participio adecuado (entregar).",
+       "text": "O motoboy já tinha ___ a caixa na portaria.",
+       "answers": [
+        "entregado"
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "errors": [
+        {
+         "answer": "entregue",
+         "rule": "Aunque se oye en el habla informal, en norma culta *ter* pide el participio regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "caixa"
+       ]
+      },
+      {
+       "id": "b2t5-2-gap-foram-entregues",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete a voz passiva com concordância (entregar).",
+       "context_es": "Completá la voz pasiva con concordancia (entregar).",
+       "text": "As encomendas do cliente foram ___ no prazo.",
+       "answers": [
+        "entregues"
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "entregue",
+         "rule": "El sujeto es plural: la forma corta lleva concordancia de número."
+        },
+        {
+         "answer": "entregadas",
+         "rule": "Con *ser* se usa la forma corta del verbo abundante, no la regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "prazo"
+       ]
+      },
+      {
+       "id": "b2t5-2-gap-havia-imprimido",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete na norma culta com *haver* (imprimir).",
+       "context_es": "Completá en norma culta con *haver* (imprimir).",
+       "text": "A Lea havia ___ todas as folhas do contrato.",
+       "answers": [
+        "imprimido"
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "errors": [
+        {
+         "answer": "impresso",
+         "rule": "Con *haver* en voz activa corresponde el participio regular invariable."
+        },
+        {
+         "answer": "imprimidas",
+         "rule": "El participio regular con *haver* es siempre invariable."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-2-gap-foi-eleito",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete a voz passiva com *ser* (eleger).",
+       "context_es": "Completá la voz pasiva con *ser* (eleger).",
+       "text": "O Tom foi ___ coordenador do projeto ontem.",
+       "answers": [
+        "eleito"
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "elegido",
+         "rule": "Con el auxiliar *ser* se emplea la forma corta."
+        },
+        {
+         "answer": "eleita",
+         "rule": "El sujeto es masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ser",
+        "projeto"
+       ]
+      },
+      {
+       "id": "b2t5-2-gap-tinha-salvado",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete na norma culta com *ter* (salvar).",
+       "context_es": "Completá en norma culta con *ter* (salvar).",
+       "text": "O Martín tinha ___ a planilha na nuvem antes da queda de luz.",
+       "answers": [
+        "salvado"
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "errors": [
+        {
+         "answer": "salvo",
+         "rule": "Con el auxiliar *ter* corresponde el participio regular."
+        },
+        {
+         "answer": "salva",
+         "rule": "Con *ter*, el participio regular es invariable."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "luz",
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t5-2-gap-foi-gasta",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete a voz passiva concordando com o sujeito (gastar).",
+       "context_es": "Completá la voz pasiva concordando con el sujeto (gastar).",
+       "text": "Quase toda a verba do trimestre foi ___ em equipamentos.",
+       "answers": [
+        "gasta"
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "gasto",
+         "rule": "*a verba* es femenino singular: la forma corta debe concordar."
+        },
+        {
+         "answer": "gastada",
+         "rule": "Con *ser* se usa la forma corta del verbo abundante."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-2-gap-tinha-ganhado",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete na norma culta com *ter* (ganhar).",
+       "context_es": "Completá en norma culta con *ter* (ganhar).",
+       "text": "Nossa equipe tinha ___ dois prêmios no ano passado.",
+       "answers": [
+        "ganhado"
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "errors": [
+        {
+         "answer": "ganho",
+         "rule": "Aunque es frecuente en el habla coloquial, en norma culta *ter* lleva el participio regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "ano"
+       ]
+      },
+      {
+       "id": "b2t5-2-gap-esta-solto",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete indicando o estado atual (soltar).",
+       "context_es": "Completá indicando el estado actual (soltar).",
+       "text": "O cabo do monitor está ___ atrás da mesa.",
+       "answers": [
+        "solto"
+       ],
+       "dims": {
+        "aux": "estar",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "soltado",
+         "rule": "Con *estar* se utiliza la forma corta para describir un estado."
+        },
+        {
+         "answer": "solta",
+         "rule": "*o cabo* es masculino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa"
+       ]
+      },
+      {
+       "id": "b2t5-2-se-foi-aceitado",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "prompt": "Mensagem do Leo sobre a negociação com o cliente. Há um erro.",
+       "prompt_es": "Mensaje del Leo sobre la negociación con el cliente. Hay un error.",
+       "tokens": [
+        "A",
+        "proposta",
+        "comercial",
+        "foi",
+        "aceitada",
+        "pela",
+        "diretoria."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "aceita"
+       ],
+       "rule": "Con *ser* en voz pasiva se usa la forma corta concordando en femenino singular.",
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t5-2-ord-luz-acesa",
+       "type": "order",
+       "tag": "b2.participios.duplos",
+       "prompt": "Avise que a iluminação interna continua ligada.",
+       "prompt_es": "Avisás que la iluminación interna sigue prendida.",
+       "chunks": [
+        "do corredor",
+        "acesa",
+        "a luz",
+        "está"
+       ],
+       "answers": [
+        [
+         "a luz",
+         "do corredor",
+         "está",
+         "acesa"
+        ]
+       ],
+       "dims": {
+        "aux": "estar",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "luz"
+       ]
+      },
+      {
+       "id": "b2t5-2-se-tinha-limpo",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "prompt": "Anotação formal no quadro de tarefas do escritório. Há um erro na norma culta.",
+       "prompt_es": "Anotación formal en el tablero de tareas de la oficina. Hay un error según la norma culta.",
+       "tokens": [
+        "O",
+        "Rafa",
+        "já",
+        "tinha",
+        "limpo",
+        "a",
+        "copa",
+        "ontem."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "limpado"
+       ],
+       "rule": "Con el auxiliar *ter*, la norma culta exige el participio regular invariable.",
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-2-ord-boletos-pagos",
+       "type": "order",
+       "tag": "b2.participios.duplos",
+       "prompt": "Confirme que as contas do mês já estão quitadas.",
+       "prompt_es": "Confirmás que las cuentas del mes ya están saldadas.",
+       "chunks": [
+        "foram",
+        "os boletos",
+        "pagos",
+        "ontem"
+       ],
+       "answers": [
+        [
+         "os boletos",
+         "foram",
+         "pagos",
+         "ontem"
+        ],
+        [
+         "ontem",
+         "os boletos",
+         "foram",
+         "pagos"
+        ]
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-2-ch-roupa-seca",
+       "type": "choice",
+       "tag": "b2.participios.duplos",
+       "prompt": "A Ana confere a área de serviço do apartamento no fim da tarde. Qual frase está correta?",
+       "prompt_es": "La Ana revisa el lavadero del departamento al final de la tarde. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "As toalhas já ficaram secas com o vento.",
+         "correct": true
+        },
+        {
+         "text": "As toalhas já ficaram secadas com o vento.",
+         "rule": "Con *ficar* se emplea la forma corta, no el participio regular."
+        },
+        {
+         "text": "As toalhas já ficaram seco com o vento.",
+         "rule": "La forma corta debe concordar en femenino plural con el sujeto."
+        }
+       ],
+       "dims": {
+        "aux": "ficar",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "toalha"
+       ]
+      },
+      {
+       "id": "b2t5-2-ord-arquivo-salvo",
+       "type": "order",
+       "tag": "b2.participios.duplos",
+       "prompt": "Diga que o documento digital ficou protegido na nuvem.",
+       "prompt_es": "Decís que el documento digital quedó protegido en la nube.",
+       "chunks": [
+        "o arquivo",
+        "no servidor",
+        "salvo",
+        "foi"
+       ],
+       "answers": [
+        [
+         "o arquivo",
+         "foi",
+         "salvo",
+         "no servidor"
+        ]
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-2-se-foram-imprimidos",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "prompt": "Aviso da Lea sobre o material da apresentação. Há um erro.",
+       "prompt_es": "Aviso de la Lea sobre el material de la presentación. Hay un error.",
+       "tokens": [
+        "Os",
+        "relatórios",
+        "anuais",
+        "foram",
+        "imprimidos",
+        "na",
+        "gráfica."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "impressos"
+       ],
+       "rule": "En voz pasiva con *ser*, este verbo usa la forma corta en masculino plural.",
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t5-2-ord-tinha-gastado",
+       "type": "order",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "prompt": "Conte que o grupo usou quase nada da verba na compra.",
+       "prompt_es": "Contás que el grupo usó casi nada del presupuesto en la compra.",
+       "chunks": [
+        "pouco",
+        "gastado",
+        "a equipe",
+        "tinha"
+       ],
+       "answers": [
+        [
+         "a equipe",
+         "tinha",
+         "gastado",
+         "pouco"
+        ]
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-2-se-estao-soltados",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "prompt": "Recado do porteiro no aplicativo do condomínio. Há um erro.",
+       "prompt_es": "Mensaje del portero en la app del consorcio. Hay un error.",
+       "tokens": [
+        "Os",
+        "cachorros",
+        "do",
+        "vizinho",
+        "estão",
+        "soltados",
+        "no",
+        "quintal."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "soltos"
+       ],
+       "rule": "Con *estar* para describir un estado corresponde la forma corta concordando en plural.",
+       "dims": {
+        "aux": "estar",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "vizinho",
+        "cachorro"
+       ]
+      },
+      {
+       "id": "b2t5-2-ord-foi-ganho",
+       "type": "order",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "prompt": "Anuncie que o troféu ficou com o time do Rio.",
+       "prompt_es": "Anunciás que el trofeo quedó en manos del equipo de Río.",
+       "chunks": [
+        "foi",
+        "pela equipe",
+        "ganho",
+        "o prêmio"
+       ],
+       "answers": [
+        [
+         "o prêmio",
+         "foi",
+         "ganho",
+         "pela equipe"
+        ]
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Ata da assembleia e relatórios",
+      "context": "Terça · 14:00 · a Ana manda o resumo das atividades do condomínio e do escritório",
+      "context_es": "Martes · 14:00 · la Ana manda el resumen de las actividades del consorcio y la oficina"
+     },
+     "exercises": [
+      {
+       "id": "b2t5-3-read-assembleia",
+       "type": "reading",
+       "title": "Resumo da assembleia e da administração",
+       "text": "Oi, pessoal! Segue o balanço das pendências de ontem no prédio e no escritório.\nNa reunião da noite, os moradores tinham elegido o Rafa como novo síndico, e a proposta de reforma da portaria foi aceita por maioria. A Lea havia imprimido todas as atas antes da votação, e os exemplares já foram entregues na recepção hoje cedo.\nNa parte financeira, o Leo já tinha pagado a taxa de manutenção na sexta-feira, e os boletos atrasados de dois fornecedores finalmente foram pagos ontem. Quase toda a verba de reserva foi gasta na troca do elevador, mas a planilha do orçamento foi salva na pasta compartilhada.\nPor último, a equipe da limpeza tinha limpado o salão cedo, então o espaço ficou limpo para a assembleia. Só peço atenção à garagem: duas luzes ficaram acesas a noite inteira.\nAbraços, Ana\n",
+       "questions": [
+        {
+         "tag": "b2.participios.duplos",
+         "prompt": "O que aconteceu na votação da assembleia?",
+         "options": [
+          {
+           "text": "O Rafa foi escolhido síndico e a reforma da portaria recebeu aprovação.",
+           "correct": true
+          },
+          {
+           "text": "A reforma da portaria foi rejeitada pelos moradores.",
+           "rule": "Releé el segundo párrafo: la propuesta tuvo apoyo mayoritario.",
+           "content": true
+          },
+          {
+           "text": "A Lea assumiu o cargo de síndica do prédio.",
+           "rule": "La Lea se encargó de las actas, no de la sindicatura.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         }
+        },
+        {
+         "tag": "b2.participios.duplos",
+         "prompt": "Onde estão os exemplares das atas agora?",
+         "options": [
+          {
+           "text": "Já estão na recepção desde hoje cedo.",
+           "correct": true
+          },
+          {
+           "text": "Ainda não saíram da impressora.",
+           "rule": "La Lea ya las había preparado antes de la votación.",
+           "content": true
+          },
+          {
+           "text": "Ficaram guardados na garagem.",
+           "rule": "El garaje aparece al final por otro motivo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         }
+        },
+        {
+         "tag": "b2.participios.duplos",
+         "prompt": "Em que se utilizou quase toda a verba de reserva?",
+         "options": [
+          {
+           "text": "Na troca do elevador.",
+           "correct": true
+          },
+          {
+           "text": "Na reforma da portaria.",
+           "rule": "La reforma recién se votó; el gasto de la reserva fue para otra obra.",
+           "content": true
+          },
+          {
+           "text": "Na contratação de fornecedores novos.",
+           "rule": "A los proveedores se les abonaron boletas atrasadas.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         }
+        },
+        {
+         "tag": "b2.participios.duplos",
+         "prompt": "Qual problema a Ana destaca no final da mensagem?",
+         "options": [
+          {
+           "text": "Duas luzes da garagem continuaram ligadas durante a noite.",
+           "correct": true
+          },
+          {
+           "text": "O salão não ficou pronto a tempo da reunião.",
+           "rule": "El salón sí estuvo listo antes de la reunión.",
+           "content": true
+          },
+          {
+           "text": "A planilha do orçamento se perdeu no sistema.",
+           "rule": "La planilla quedó resguardada en la carpeta compartida.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "aux": "ficar",
+          "form": "curto"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "reserva",
+        "noite",
+        "elevador",
+        "garagem",
+        "luz",
+        "feira",
+        "tempo",
+        "escritório",
+        "reunião",
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t5-3-tr-proposta-aceita",
+       "type": "translate",
+       "tag": "b2.participios.duplos",
+       "from": "es",
+       "source": "La propuesta fue aceptada por el equipo.",
+       "answers": [
+        "A proposta foi aceita pela equipe."
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "A proposta foi aceitada pela equipe.",
+         "rule": "Con *ser* en voz pasiva corresponde la forma corta con concordancia femenina."
+        },
+        {
+         "answer": "A proposta foi aceito pela equipe.",
+         "rule": "La forma corta debe concordar en género femenino con el sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t5-3-se-havia-pago",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "prompt": "Registro formal no sistema financeiro do escritório. Há um erro na norma culta.",
+       "prompt_es": "Registro formal en el sistema financiero de la oficina. Hay un error según la norma culta.",
+       "tokens": [
+        "O",
+        "Tom",
+        "havia",
+        "pago",
+        "a",
+        "conta",
+        "na",
+        "segunda."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "pagado"
+       ],
+       "rule": "En la norma culta, con el auxiliar *haver* se utiliza el participio regular.",
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-3-tr-tinha-imprimido",
+       "type": "translate",
+       "tag": "b2.participios.duplos",
+       "from": "es",
+       "source": "Ella había impreso el contrato ayer. (norma culta)",
+       "answers": [
+        "Ela tinha imprimido o contrato ontem.",
+        "Ela havia imprimido o contrato ontem."
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "errors": [
+        {
+         "answer": "Ela tinha impresso o contrato ontem.",
+         "rule": "Con *ter/haver* en norma culta se usa el participio regular."
+        },
+        {
+         "answer": "Ela havia impresso o contrato ontem.",
+         "rule": "Con *ter/haver* en norma culta se usa el participio regular."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-3-se-foi-elegida",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "prompt": "Nota interna sobre a nova liderança da área. Há um erro.",
+       "prompt_es": "Nota interna sobre el nuevo liderazgo del área. Hay un error.",
+       "tokens": [
+        "A",
+        "Ana",
+        "foi",
+        "elegida",
+        "diretora",
+        "do",
+        "setor."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "eleita"
+       ],
+       "rule": "Con *ser* en voz pasiva corresponde la forma corta en femenino singular.",
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-3-tr-luzes-acesas",
+       "type": "translate",
+       "tag": "b2.participios.duplos",
+       "from": "es",
+       "source": "Las luces de la oficina están encendidas.",
+       "answers": [
+        "As luzes do escritório estão acesas."
+       ],
+       "dims": {
+        "aux": "estar",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "As luzes do escritório estão acendidas.",
+         "rule": "Con *estar* se emplea la forma corta para expresar estado."
+        },
+        {
+         "answer": "As luzes do escritório estão aceso.",
+         "rule": "La forma corta debe concordar en femenino plural con el sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "luz",
+        "escritório"
+       ]
+      },
+      {
+       "id": "b2t5-3-se-foi-salvada",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "prompt": "Aviso técnico do Martín após a atualização. Há um erro.",
+       "prompt_es": "Aviso técnico del Martín tras la actualización. Hay un error.",
+       "tokens": [
+        "A",
+        "planilha",
+        "financeira",
+        "foi",
+        "salvada",
+        "no",
+        "sistema."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "salva"
+       ],
+       "rule": "Con *ser* en voz pasiva se utiliza la forma corta concordando en femenino.",
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-3-tr-encomendas-entregues",
+       "type": "translate",
+       "tag": "b2.participios.duplos",
+       "from": "es",
+       "source": "Los paquetes fueron entregados hoy.",
+       "answers": [
+        "Os pacotes foram entregues hoje.",
+        "As encomendas foram entregues hoje."
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "Os pacotes foram entregados hoje.",
+         "rule": "Con *ser* se usa la forma corta en plural."
+        },
+        {
+         "answer": "Os pacotes foram entregue hoje.",
+         "rule": "La forma corta concuerda en plural con el sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-3-se-estava-acendida",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "prompt": "Comentário da Lea ao chegar em casa. Há um erro.",
+       "prompt_es": "Comentario de la Lea al llegar a casa. Hay un error.",
+       "tokens": [
+        "A",
+        "lâmpada",
+        "da",
+        "cozinha",
+        "estava",
+        "acendida",
+        "à",
+        "noite."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "acesa"
+       ],
+       "rule": "Con *estar* corresponde la forma corta en femenino singular.",
+       "dims": {
+        "aux": "estar",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "noite",
+        "cozinha"
+       ]
+      },
+      {
+       "id": "b2t5-3-tr-tinha-limpado",
+       "type": "translate",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "from": "es",
+       "source": "Martín había limpiado la mesa antes de salir. (norma culta)",
+       "answers": [
+        "O Martín tinha limpado a mesa antes de sair.",
+        "Martín tinha limpado a mesa antes de sair.",
+        "O Martín havia limpado a mesa antes de sair.",
+        "Martín havia limpado a mesa antes de sair."
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "errors": [
+        {
+         "answer": "O Martín tinha limpo a mesa antes de sair.",
+         "rule": "Con *ter/haver* en norma culta se usa el participio regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "sair"
+       ]
+      },
+      {
+       "id": "b2t5-3-se-tinha-solto",
+       "type": "spot-error",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "prompt": "Relato formal no livro de ocorrências do prédio. Há um erro na norma culta.",
+       "prompt_es": "Relato formal en el libro de novedades del edificio. Hay un error según la norma culta.",
+       "tokens": [
+        "O",
+        "porteiro",
+        "tinha",
+        "solto",
+        "o",
+        "cão",
+        "no",
+        "jardim."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "soltado"
+       ],
+       "rule": "Con *ter* en la norma culta se emplea el participio regular.",
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "reviewed": true,
+       "words": [
+        "jardim"
+       ]
+      },
+      {
+       "id": "b2t5-3-tr-orcamento-gasto",
+       "type": "translate",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "from": "es",
+       "source": "Todo el presupuesto fue gastado en marzo.",
+       "answers": [
+        "Todo o orçamento foi gasto em março."
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "Todo o orçamento foi gastado em março.",
+         "rule": "Con *ser* en voz pasiva se utiliza la forma corta."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Fechamento do mês no Rio",
+      "context": "Quarta · 16:00 · você resolve pendências administrativas com os colegas",
+      "context_es": "Miércoles · 16:00 · resolvés pendientes administrativos con los colegas"
+     },
+     "field": "trabalho",
+     "exercises": [
+      {
+       "id": "b2t5-4-sit-contratos",
+       "type": "situation",
+       "scene": {
+        "title": "Mesa da Ana",
+        "context": "16:05 · você atualiza o andamento dos documentos",
+        "context_es": "16:05 · actualizás el estado de los documentos"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O cliente já confirmou os termos do novo contrato?"
+        },
+        {
+         "who": "me",
+         "text": "Sim, ele já tinha ___ (aceitar) tudo por e-mail, e o documento final já foi ___ (imprimir) para assinatura."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "aceitado"
+         ],
+         "dims": {
+          "aux": "ter",
+          "form": "regular"
+         },
+         "errors": [
+          {
+           "answer": "aceito",
+           "rule": "Con *ter* en norma culta se usa el participio regular."
+          }
+         ]
+        },
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "impresso"
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         },
+         "errors": [
+          {
+           "answer": "imprimido",
+           "rule": "Con *ser* en voz pasiva corresponde la forma corta."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento"
+       ]
+      },
+      {
+       "id": "b2t5-4-tf-passiva-entregar",
+       "type": "transform",
+       "tag": "b2.participios.duplos",
+       "source": "O entregador tinha entregado as caixas na recepção.",
+       "instruction": "Reescreva na voz passiva com *ser*, começando por *As caixas*.",
+       "answers": [
+        "As caixas foram entregues na recepção.",
+        "As caixas foram entregues na recepção pelo entregador."
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "caixa"
+       ]
+      },
+      {
+       "id": "b2t5-4-sit-financeiro",
+       "type": "situation",
+       "scene": {
+        "title": "Revisão do orçamento",
+        "context": "16:20 · o Leo pergunta sobre as contas do mês",
+        "context_es": "16:20 · el Leo pregunta por las cuentas del mes"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "A gente conseguiu quitar o servidor novo antes do vencimento?"
+        },
+        {
+         "who": "me",
+         "text": "Conseguimos! Eu já tinha ___ (pagar) o boleto ontem, mas metade da verba do trimestre já foi ___ (gastar) nessa compra."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "pagado"
+         ],
+         "dims": {
+          "aux": "ter",
+          "form": "regular"
+         },
+         "errors": [
+          {
+           "answer": "pago",
+           "rule": "En la norma culta, el auxiliar *ter* pide el participio regular."
+          }
+         ]
+        },
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "gasta"
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         },
+         "errors": [
+          {
+           "answer": "gasto",
+           "rule": "*metade da verba* concuerda en femenino singular."
+          },
+          {
+           "answer": "gastada",
+           "rule": "Con *ser* se usa la forma corta."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-4-gap-havia-salvado",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete na norma culta com *haver* (salvar).",
+       "context_es": "Completá en norma culta con *haver* (salvar).",
+       "text": "Antes de desligar o computador, o Rafa havia ___ todos os relatórios.",
+       "answers": [
+        "salvado"
+       ],
+       "dims": {
+        "aux": "ter",
+        "form": "regular"
+       },
+       "errors": [
+        {
+         "answer": "salvo",
+         "rule": "Con *haver* se utiliza el participio regular invariable."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "computador",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t5-4-sit-eleicao",
+       "type": "situation",
+       "scene": {
+        "title": "Café da tarde com a Lea",
+        "context": "16:40 · vocês comentam o resultado da votação no prédio",
+        "context_es": "16:40 · comentan el resultado de la votación en el edificio"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Como terminou a votação da comissão de gestão ontem?"
+        },
+        {
+         "who": "me",
+         "text": "A maioria dos moradores tinha ___ (eleger) a chapa dois, e o prêmio de gestão sustentável foi ___ (ganhar) pelo nosso prédio."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "elegido"
+         ],
+         "dims": {
+          "aux": "ter",
+          "form": "regular"
+         },
+         "errors": [
+          {
+           "answer": "eleito",
+           "rule": "Con *ter* en voz activa corresponde el participio regular."
+          }
+         ]
+        },
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "ganho"
+         ],
+         "dims": {
+          "aux": "ser",
+          "form": "curto"
+         },
+         "errors": [
+          {
+           "answer": "ganhado",
+           "rule": "Con *ser* en voz pasiva se utiliza la forma corta."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-4-tf-passiva-pagar",
+       "type": "transform",
+       "tag": "b2.participios.duplos",
+       "source": "A equipe tinha pagado todas as faturas ontem.",
+       "instruction": "Passe para a voz passiva com *ser*, começando por *Todas as faturas*.",
+       "answers": [
+        "Todas as faturas foram pagas ontem.",
+        "Todas as faturas foram pagas ontem pela equipe.",
+        "Todas as faturas foram pagas pela equipe ontem."
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-4-gap-ficou-seca",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete com o particípio curto concordando com o sujeito (secar).",
+       "context_es": "Completá con el participio corto concordando con el sujeto (secar).",
+       "text": "Após a chuva forte, a varanda ficou ___.",
+       "answers": [
+        "seca"
+       ],
+       "dims": {
+        "aux": "ficar",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "secada",
+         "rule": "Con *ficar* se usa la forma corta."
+        },
+        {
+         "answer": "seco",
+         "rule": "*a varanda* es femenino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "varanda",
+        "chuva"
+       ]
+      },
+      {
+       "id": "b2t5-4-sit-escritorio",
+       "type": "situation",
+       "scene": {
+        "title": "Fechando o escritório",
+        "context": "17:45 · você confere as salas com o Tom antes de sair",
+        "context_es": "17:45 · revisás las salas con el Tom antes de salir"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Já podemos trancar a porta principal ou falta conferir alguma coisa?"
+        },
+        {
+         "who": "me",
+         "text": "A equipe da tarde tinha ___ (limpar) a sala de reuniões, mas a luz da copa ainda está ___ (acender)."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "limpado"
+         ],
+         "dims": {
+          "aux": "ter",
+          "form": "regular"
+         },
+         "errors": [
+          {
+           "answer": "limpo",
+           "rule": "Con *ter* en norma culta se usa el participio regular."
+          }
+         ]
+        },
+        {
+         "tag": "b2.participios.duplos",
+         "answers": [
+          "acesa"
+         ],
+         "dims": {
+          "aux": "estar",
+          "form": "curto"
+         },
+         "errors": [
+          {
+           "answer": "acendida",
+           "rule": "Con *estar* se emplea la forma corta para indicar estado."
+          },
+          {
+           "answer": "aceso",
+           "rule": "*a luz* es femenino singular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "porta",
+        "sala",
+        "luz",
+        "tarde",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b2t5-4-gap-esta-solta",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "context": "Complete indicando o estado da peça (soltar).",
+       "context_es": "Completá indicando el estado de la pieza (soltar).",
+       "text": "Cuidado ao abrir a porta: a maçaneta está ___.",
+       "answers": [
+        "solta"
+       ],
+       "dims": {
+        "aux": "estar",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "soltada",
+         "rule": "Con *estar* corresponde la forma corta."
+        },
+        {
+         "answer": "solto",
+         "rule": "*a maçaneta* es femenino singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "porta",
+        "abrir"
+       ]
+      },
+      {
+       "id": "b2t5-4-dict-fechamento",
+       "type": "dictation",
+       "tag": "b2.participios.duplos",
+       "text": "O relatório foi impresso cedo e a fatura já foi paga.",
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t5-4-tf-passiva-aceitar",
+       "type": "transform",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "source": "A diretoria havia aceitado a nova proposta.",
+       "instruction": "Reescreva na voz passiva com *ser*, começando por *A nova proposta*.",
+       "answers": [
+        "A nova proposta foi aceita pela diretoria.",
+        "A nova proposta foi aceita."
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t5-4-gap-foram-salvos",
+       "type": "gap",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "context": "Complete a voz passiva concordando com o sujeito (salvar).",
+       "context_es": "Completá la voz pasiva concordando con el sujeto (salvar).",
+       "text": "Por sorte, todos os arquivos do projeto foram ___ a tempo.",
+       "answers": [
+        "salvos"
+       ],
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "errors": [
+        {
+         "answer": "salvados",
+         "rule": "Con *ser* se utiliza la forma corta en plural."
+        },
+        {
+         "answer": "salvo",
+         "rule": "El sujeto es plural: la forma corta debe concordar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tempo",
+        "projeto"
+       ]
+      },
+      {
+       "id": "b2t5-4-dict-eleicao",
+       "type": "dictation",
+       "tag": "b2.participios.duplos",
+       "reserve": true,
+       "text": "A Ana foi eleita síndica e o salão já está limpo.",
+       "dims": {
+        "aux": "ser",
+        "form": "curto"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Balanço da semana",
+      "context": "Sexta · 17:30 · você redige mensagens formais e informais sobre a rotina no Rio",
+      "context_es": "Viernes · 17:30 · redactás mensajes formales e informales sobre la rutina en Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t5-5-wg-relatorio",
+       "type": "writing-guided",
+       "topic": "b2.t5",
+       "prompt": "Escreva um e-mail curto de fechamento de semana para a Ana resumindo o que a equipe já tinha feito e o que já ficou resolvido no escritório.",
+       "prompt_es": "Escribí un correo corto de cierre de semana para la Ana resumiendo qué había hecho ya el equipo y qué quedó resuelto en la oficina.",
+       "constraints": [
+        "Usá al menos dos participios regulares con *ter/haver* (por ejemplo, *tinha aceitado*, *havia imprimido*, *tinha pagado* o *havia salvado*).",
+        "Usá al menos tres participios cortos con *ser/estar/ficar* con concordancia de género y número (*foi aceita*, *foram entregues*, *está limpa*).",
+        "Entre 5 y 7 oraciones en registro formal de oficina."
+       ],
+       "tips": [
+        "Revisá si cada auxiliar es *ter/haver* (forma regular invariable) o *ser/estar/ficar* (forma corta concordada).",
+        "En femenino plural, recordá la concordancia: *as faturas foram pagas*, *as caixas foram entregues*."
+       ],
+       "checklist": [
+        "Usaste la forma regular invariable con *ter* o *haver*.",
+        "Usaste la forma corta con *ser*, *estar* o *ficar* concordando con el sujeto.",
+        "El correo tiene saludo, cierre y tono profesional natural en pt-BR."
+       ],
+       "model": "Olá, Ana! Segue o resumo do fechamento desta semana no escritório. Na quarta-feira, o cliente já tinha aceitado a proposta revista e a Lea havia imprimido todas as cópias do contrato. Hoje de manhã os documentos foram entregues na sede do parceiro e as faturas pendentes já foram pagas pelo financeiro. Antes de encerrar o expediente, o Martín havia salvado as planilhas no servidor, então todos os arquivos estão salvos e a sala de reuniões já ficou limpa para segunda-feira. Bom fim de semana!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-5-wg-condominio",
+       "type": "writing-guided",
+       "topic": "b2.t5",
+       "prompt": "Redija um comunicado para o mural do condomínio informando o resultado da eleição de síndico e o andamento da manutenção do prédio.",
+       "prompt_es": "Redactá un comunicado para la cartelera del consorcio informando el resultado de la elección de administrador y el estado del mantenimiento del edificio.",
+       "constraints": [
+        "Incluí los verbos *eleger*, *gastar*, *limpar* y *acender* (u otros abundantes de la unidad).",
+        "Combiná al menos dos construcciones activas con *ter/haver* y dos pasivas o de estado con *ser/estar/ficar*.",
+        "Entre 5 y 7 oraciones claras para vecinos."
+       ],
+       "tips": [
+        "Podés contrastar lo que los vecinos habían decidido (*tinham elegido*) con el resultado oficial (*foi eleito / foi eleita*).",
+        "Usá *estar* o *ficar* para describir el estado de las áreas comunes (*está limpo*, *ficou seca*, *estão acesas*)."
+       ],
+       "checklist": [
+        "Distinguiste correctamente el participio regular y el corto según el auxiliar.",
+        "Todas las formas cortas concuerdan en género y número con el sujeto.",
+        "El texto suena como un comunicado real de edificio en Brasil."
+       ],
+       "model": "Prezados moradores, informamos os resultados da assembleia desta semana. A maioria dos condôminos tinha elegido a chapa dois, portanto o Rafa foi eleito síndico para o próximo mandato. A administração já havia pagado o serviço de manutenção da fachada, e toda a verba prevista para o trimestre foi gasta na troca das lâmpadas do corredor. Agora as luzes externas estão acesas automaticamente ao anoitecer e o salão de festas já está limpo após a pintura. Contamos com a colaboração de todos para manter o prédio organizado.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t5-5-wf-mudanca",
+       "type": "writing-free",
+       "topic": "b2.t5",
+       "prompt": "Conte em um texto curto como foi uma semana agitada de mudança e reforma no escritório no Rio, destacando o que cada pessoa já tinha feito e como os espaços ficaram no fim.",
+       "prompt_es": "Contá en un texto corto cómo fue una semana agitada de mudanza o reforma en la oficina o en casa en Río, destacando qué había hecho ya cada persona y cómo quedaron los espacios al final.",
+       "tips": [
+        "Alterná acciones previas (*tinha entregado*, *havia limpado*, *tinha secado*, *tinha soltado*) con resultados (*foram entregues*, *ficou seco*, *está limpo*).",
+        "Recordá que en la norma culta los participios regulares nunca cambian de género ni de número."
+       ],
+       "checklist": [
+        "Usaste al menos cuatro verbos abundantes diferentes.",
+        "Respetaste el reparto *ter/haver* + regular y *ser/estar/ficar* + corto.",
+        "El relato tiene secuencia temporal clara y naturalidad en portugués brasileño."
+       ],
+       "model": "Esta semana foi corrida por causa da mudança para o novo escritório no Centro do Rio. Na segunda-feira, o Leo já tinha pagado a transportadora e a Ana havia entregado as chaves antigas na imobiliária. Na terça, todas as caixas foram entregues pela manhã, mas um cabo da internet estava solto na recepção. O Tom tinha limpado as mesas antes da chegada dos equipamentos, e a tinta da sala principal já ficou seca na quinta. No fim da sexta-feira, os novos contratos estavam impressos, os arquivos foram salvos na rede e o espaço finalmente ficou pronto para a equipe.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,774 @@
+# A2 · Unidade 3 · Tema 6: Imperativo.
+# Escenas: receitas na cozinha, direções nas ruas do Rio e dicas de saúde e viagem (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.person: voce | voces; dims.conj: ar | er | ir | irreg.
+# Trampas para hispanohablantes:
+# - Com *você*, o imperativo afirmativo e o negativo têm a MESMA forma (*Fale!* / *Não fale!*, *Venha!* / *Não venha!*).
+# - A regra geral parte da 1ª pessoa do presente (*eu*): tira-se o *-o* e inverte-se a vogal temática (*-ar → -e*, *-er/-ir → -a*).
+# - Mudanças ortográficas para conservar o som: *pegar → pegue*, *ficar → fique*, *ligar → ligue*, *começar → comece*.
+# - Irregulares-chave: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira*.
+# - Plural *vocês*: basta acrescentar *-m* à forma de *você* (*falem, comam, abram, vão, sejam*).
+topic: a2.t6
+tags: [a2.imperativo]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "No português padrão com **você**, o imperativo afirmativo e o negativo usam a **mesma forma** — ao contrário do espanhol (*habla / no hables*): *Fale!* / *Não fale!*, *Venha!* / *Não venha!*."
+    - "Regra geral: parta da 1ª pessoa do presente (*eu*), tire o *-o* e **inverta a vogal**: verbos em **-ar → -e** (*falo → fale*, *viro → vire*, *fico → fique*), verbos em **-er/-ir → -a** (*como → coma*, *abro → abra*, *faço → faça*, *peço → peça*, *durmo → durma*)."
+    - "Guarde os **6 irregulares essenciais**: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira*."
+    - "Para o plural **vocês**, basta acrescentar **-m** à forma de *você*: *falem*, *comam*, *abram*, *façam*, *vão*, *sejam*."
+  table:
+    head: ["Infinitivo", "Presente (eu)", "Imperativo (você / vocês)", "Exemplo"]
+    rows:
+      - ["falar / virar (-ar)", "falo / viro", "fale / falem · vire / virem", "Vire à direita na próxima esquina."]
+      - ["pegar / ficar (-gar/-car)", "pego / fico", "pegue / peguem · fique / fiquem", "Pegue o metrô e fique tranquilo."]
+      - ["comer / abrir (-er/-ir)", "como / abro", "coma / comam · abra / abram", "Coma frutas e abra a janela."]
+      - ["fazer / dizer / trazer", "faço / digo / trago", "faça / diga / traga (+ -m)", "Faça o chá e traga duas xícaras."]
+      - ["vir / pôr / pedir / dormir", "venho / ponho / peço / durmo", "venha / ponha / peça / durma", "Venha cedo e durma bem hoje."]
+      - ["ser / estar / ir / dar", "irregulares", "seja / esteja / vá / dê (+ -m)", "Vá devagar e seja paciente."]
+  more:
+    - "No Brasil falado é muito comum misturar formas informais de *tu* mesmo usando *você* (*Olha!*, *Vem cá!*, *Espera um pouco!*). Em receitas, placas, instruções de rua e fala educada, usa-se o padrão de *você* (*Olhe*, *Venha*, *Espere*)."
+    - "Verbos terminados em *-car*, *-gar* e *-çar* ajustam a escrita antes de *-e* para manter o som, igual ao espanhol: *ficar → fique*, *pegar → pegue*, *ligar → ligue*, *começar → comece*."
+    - "Atenção aos falsos amigos de forma com o espanhol: *haga → faça*, *diga → diga*, *traiga → traga*, *venga → venha*, *ponga → ponha*, *salga → saia*, *vaya → vá*, *dé → dê*."
+    - "Para pedidos gentis, basta somar *por favor* ao imperativo padrão: *Fale mais devagar, por favor* ou *Abra a porta, por favor*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Receita de família na cozinha", context: "Sábado · 11:00 · a Ana ensina uma receita simples de bolo ao Leo e à Lea", context_es: "Sábado · 11:00 · la Ana les enseña una receta simple de torta al Leo y a la Lea"}
+    exercises:
+      - id: a2t6-1-det-vogal-invertida
+        type: detective
+        tag: a2.imperativo
+        sentences:
+          - {pt: "Lave bem as mãos antes de cozinhar.", highlight: "Lave"}
+          - {pt: "Corte as bananas em rodelas finas.", highlight: "Corte"}
+          - {pt: "Beba um copo de água enquanto cozinha.", highlight: "Beba"}
+          - {pt: "Abra o forno só após trinta minutos.", highlight: "Abra"}
+          - {pt: "Não coloque sal demais na massa.", highlight: "Não coloque"}
+        rules:
+          - {text: "No imperativo de *você*, a vogal temática inverte (*-ar → -e*; *-er/-ir → -a*), e a forma negativa usa exatamente o mesmo verbo com *não* antes.", correct: true}
+          - {text: "No imperativo negativo de *você*, a terminação muda em relação ao afirmativo."}
+          - {text: "Todos os verbos no imperativo de *você* terminam sempre em *-a*."}
+        apply:
+          - {text: "___ o açúcar com os ovos numa tigela. (misturar)", answers: ["Misture"], dims: {person: voce, conj: ar}}
+          - {text: "___ uma fatia do bolo enquanto está morno. (comer)", answers: ["Coma"], dims: {person: voce, conj: er}}
+          - {text: "___ o endereço da padaria no caderno. (escrever)", answers: ["Escreva"], dims: {person: voce, conj: er}}
+        curiosities: ["No português padrão de *você*, afirmativo e negativo têm a mesma forma: *Misture* / *Não misture*."]
+        reviewed: true
+
+      - id: a2t6-1-det-base-eu-irreg
+        type: detective
+        tag: a2.imperativo
+        sentences:
+          - {pt: "Faça o café bem forte, por favor.", highlight: "Faça"}
+          - {pt: "Traga dois pratos limpos para a mesa.", highlight: "Traga"}
+          - {pt: "Venha provar este molho de tomate!", highlight: "Venha"}
+          - {pt: "Vá à feira comprar limão fresco.", highlight: "Vá"}
+          - {pt: "Seja paciente com o tempo do forno.", highlight: "Seja"}
+        rules:
+          - {text: "Muitos verbos seguem a raiz da 1ª pessoa do presente (*faço → faça*, *trago → traga*, *venho → venha*), enquanto *ir* e *ser* têm formas próprias.", correct: true}
+          - {text: "Os verbos irregulares no presente sempre usam o infinitivo no imperativo."}
+          - {text: "O imperativo de *fazer* e *trazer* termina em *-e* por ser irregular."}
+        apply:
+          - {text: "___ a verdade para a Ana sobre o bolo. (dizer)", answers: ["Diga"], dims: {person: voce, conj: er}}
+          - {text: "___ a panela no fogão baixo. (pôr)", answers: ["Ponha"], dims: {person: voce, conj: er}}
+          - {text: "___ uma colher de mel no chá. (dar)", answers: ["Dê"], dims: {person: voce, conj: irreg}}
+        reviewed: true
+
+      - id: a2t6-1-ch-negativo-mesma-forma
+        type: choice
+        tag: a2.imperativo
+        prompt: "O forno ainda está frio e o Leo quase abre a porta antes da hora. O que a Ana diz?"
+        prompt_es: "El horno todavía está frío y el Leo casi abre la puerta antes de tiempo. ¿Qué le dice la Ana?"
+        options:
+          - {text: "Não abra o forno agora!", correct: true}
+          - {text: "Não abre o forno agora!", rule: "No imperativo padrão de *você*, verbos em *-ir* invertem a vogal para *-a* tanto no afirmativo quanto no negativo."}
+          - {text: "Não abras o forno agora!", rule: "Com *você*, não se usa a terminação *-as* do espanhol nem da 2ª pessoa *tu*."}
+          - {text: "Não abrir o forno agora!", rule: "Para dar uma ordem direta a alguém, usa-se o imperativo conjugado, não o infinitivo."}
+        dims: {person: voce, conj: ir}
+        reviewed: true
+
+      - id: a2t6-1-ch-plural-voces
+        type: choice
+        tag: a2.imperativo
+        prompt: "A Ana chama o Leo e a Lea para a mesa do almoço. Qual frase está certa no plural?"
+        prompt_es: "La Ana llama al Leo y a la Lea a la mesa del almuerzo. ¿Qué frase está bien en plural?"
+        options:
+          - {text: "Venham almoçar enquanto está quente!", correct: true}
+          - {text: "Venha almoçar enquanto está quente!", rule: "A Ana fala com duas pessoas (*vocês*), então falta a marca de plural *-m*."}
+          - {text: "Vengan almoçar enquanto está quente!", rule: "*vengan* é do espanhol; em português a raiz vem de *eu venho*."}
+        dims: {person: voces, conj: ir}
+        reviewed: true
+
+      # Reserva
+      - id: a2t6-1-det-ortografia
+        type: detective
+        tag: a2.imperativo
+        reserve: true
+        sentences:
+          - {pt: "Pegue o guardanapo em cima da mesa.", highlight: "Pegue"}
+          - {pt: "Fique tranquilo, o bolo não queimou.", highlight: "Fique"}
+          - {pt: "Ligue o forno dez minutos antes.", highlight: "Ligue"}
+          - {pt: "Comece a cortar os legumes agora.", highlight: "Comece"}
+        rules:
+          - {text: "Antes de *-e*, verbos em *-gar*, *-car* e *-çar* mudam para *-gue*, *-que* e *-ce* para conservar o som original.", correct: true}
+          - {text: "Verbos em *-gar* e *-car* viram *-ga* e *-ca* no imperativo."}
+          - {text: "A letra *ç* se mantém antes de *-e* em português."}
+        apply:
+          - {text: "___ uma faca limpa na gaveta. (pegar)", answers: ["Pegue"], dims: {person: voce, conj: ar}}
+          - {text: "___ aqui na cozinha comigo. (ficar)", answers: ["Fique"], dims: {person: voce, conj: ar}}
+        reviewed: true
+
+      - id: a2t6-1-ch-ir-feira
+        type: choice
+        tag: a2.imperativo
+        reserve: true
+        prompt: "A Ana precisa de limão e manda o Tom à esquina. Qual forma do verbo *ir* está certa?"
+        prompt_es: "La Ana necesita limón y manda al Tom a la esquina. ¿Qué forma del verbo *ir* está bien?"
+        options:
+          - {text: "Vá à quitanda da esquina, por favor.", correct: true}
+          - {text: "Vaya à quitanda da esquina, por favor.", rule: "*vaya* é do espanhol; em português o imperativo de *ir* é uma forma curta com acento agudo."}
+          - {text: "Vaias à quitanda da esquina, por favor.", rule: "Essa forma não existe no imperativo de *ir* em português."}
+        dims: {person: voce, conj: irreg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Caminhando pelas ruas do Rio", context: "Sábado · 15:00 · o Rafa explica caminhos e dá conselhos práticos pela cidade", context_es: "Sábado · 15:00 · el Rafa explica caminos y da consejos prácticos por la ciudad"}
+    exercises:
+      - id: a2t6-2-gap-virar
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo de *você* (virar)."
+        context_es: "Completá en imperativo de *você* (virar)."
+        text: "___ à esquerda depois da farmácia."
+        answers: ["Vire"]
+        dims: {person: voce, conj: ar}
+        errors:
+          - {answer: "Vira", rule: "No imperativo padrão de *você*, verbos em *-ar* trocam a vogal para *-e*."}
+          - {answer: "Vires", rule: "Com *você*, não há *-s* no final."}
+        reviewed: true
+
+      - id: a2t6-2-gap-seguir
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo de *você* (seguir)."
+        context_es: "Completá en imperativo de *você* (seguir)."
+        text: "___ em frente por dois quarteirões até a praça."
+        answers: ["Siga"]
+        dims: {person: voce, conj: ir}
+        errors:
+          - {answer: "Segue", rule: "A forma padrão de *você* parte de *eu sigo* e termina em *-a*."}
+          - {answer: "Sige", rule: "Em português o presente é *sigo*, logo o imperativo troca *-o* por *-a*."}
+        reviewed: true
+
+      - id: a2t6-2-gap-pegar
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo de *você* (pegar)."
+        context_es: "Completá en imperativo de *você* (pegar)."
+        text: "___ o ônibus 433 na avenida principal."
+        answers: ["Pegue"]
+        dims: {person: voce, conj: ar}
+        errors:
+          - {answer: "Pege", rule: "Antes de *-e*, verbos em *-gar* precisam de *u* para manter o som duro do *g*."}
+          - {answer: "Pega", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+        reviewed: true
+
+      - id: a2t6-2-gap-sair
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo negativo de *você* (sair)."
+        context_es: "Completá en imperativo negativo de *você* (sair)."
+        text: "Não ___ sem guarda-chuva hoje, o céu está escuro."
+        answers: ["saia"]
+        dims: {person: voce, conj: ir}
+        errors:
+          - {answer: "salga", rule: "*salga* é do espanhol; em português parte de *eu saio*."}
+          - {answer: "sai", rule: "No imperativo padrão de *você*, parte-se de *eu saio* trocando *-o* por *-a*."}
+        reviewed: true
+
+      - id: a2t6-2-gap-estar
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo de *você* (estar)."
+        context_es: "Completá en imperativo de *você* (estar)."
+        text: "___ na estação às sete em ponto, por favor."
+        answers: ["Esteja"]
+        dims: {person: voce, conj: irreg}
+        errors:
+          - {answer: "Esté", rule: "*esté* é do espanhol; em português *estar* tem uma forma irregular com *j*."}
+          - {answer: "Está", rule: "*está* é presente do indicativo; no imperativo *estar* é irregular."}
+        reviewed: true
+
+      - id: a2t6-2-gap-pedir
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo de *você* (pedir)."
+        context_es: "Completá en imperativo de *você* (pedir)."
+        text: "Se tiver dúvida no caminho, ___ informação no metrô."
+        answers: ["peça"]
+        dims: {person: voce, conj: ir}
+        errors:
+          - {answer: "pida", rule: "*pida* é do espanhol; em português parte de *eu peço*."}
+          - {answer: "pede", rule: "No imperativo padrão de *você*, parte-se de *eu peço* trocando *-o* por *-a*."}
+        reviewed: true
+
+      - id: a2t6-2-gap-dormir
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo de *você* (dormir)."
+        context_es: "Completá en imperativo de *você* (dormir)."
+        text: "Amanhã saímos cedo: ___ pelo menos oito horas hoje."
+        answers: ["durma"]
+        dims: {person: voce, conj: ir}
+        errors:
+          - {answer: "duerma", rule: "*duerma* é do espanhol; em português não há ditongo *ue*."}
+          - {answer: "dorma", rule: "Parte-se da 1ª pessoa do presente (*eu durmo*), mantendo o *u*."}
+        reviewed: true
+
+      - id: a2t6-2-gap-voces-ir
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo de *vocês* (ir)."
+        context_es: "Completá en imperativo de *vocês* (ir)."
+        text: "Meninos, ___ pela rua da praia porque é mais iluminada."
+        answers: ["vão"]
+        dims: {person: voces, conj: irreg}
+        errors:
+          - {answer: "vayan", rule: "*vayan* é do espanhol; em português o plural de *ir* no imperativo é monossílabo nasal."}
+          - {answer: "vá", rule: "O sujeito é plural (*meninos / vocês*)."}
+        reviewed: true
+
+      - id: a2t6-2-se-haga
+        type: spot-error
+        tag: a2.imperativo
+        prompt: "Recado do Martín para o Leo antes do passeio. Há um erro."
+        prompt_es: "Nota del Martín para el Leo antes del paseo. Hay un error."
+        tokens: ["Por", "favor,", "haga", "a", "reserva", "do", "museu", "hoje."]
+        wrong: 2
+        corrections: ["faça"]
+        rule: "*haga* é do espanhol; em português parte-se de *eu faço* e troca-se *-o* por *-a*."
+        dims: {person: voce, conj: er}
+        reviewed: true
+
+      - id: a2t6-2-ord-vire-direita
+        type: order
+        tag: a2.imperativo
+        prompt: "Indique ao Tom onde virar na esquina."
+        prompt_es: "Indicale al Tom dónde doblar en la esquina."
+        chunks: ["na próxima esquina", "à direita", "vire"]
+        answers: [["vire", "à direita", "na próxima esquina"]]
+        dims: {person: voce, conj: ar}
+        reviewed: true
+
+      - id: a2t6-2-se-fique-esp
+        type: spot-error
+        tag: a2.imperativo
+        prompt: "Mensagem do Rafa para a Lea sobre o trânsito. Há um erro."
+        prompt_es: "Mensaje del Rafa para la Lea sobre el tránsito. Hay un error."
+        tokens: ["Não", "fice", "preocupada,", "o", "metrô", "é", "muito", "rápido."]
+        wrong: 1
+        corrections: ["fique"]
+        rule: "Antes de *-e*, verbos terminados em *-car* trocam *c* por *qu* para manter o som."
+        dims: {person: voce, conj: ar}
+        reviewed: true
+
+      - id: a2t6-2-ord-nao-esqueca
+        type: order
+        tag: a2.imperativo
+        prompt: "Lembre a Lea de levar o protetor solar."
+        prompt_es: "Recordale a la Lea llevar el protector solar."
+        chunks: ["o protetor solar", "esqueça", "não"]
+        answers: [["não", "esqueça", "o protetor solar"]]
+        dims: {person: voce, conj: er}
+        reviewed: true
+
+      - id: a2t6-2-ch-trazer
+        type: choice
+        tag: a2.imperativo
+        prompt: "O Rafa avisa o Leo e o Tom para levarem água para a trilha. Qual frase está certa?"
+        prompt_es: "El Rafa les avisa al Leo y al Tom que lleven agua para la caminata. ¿Qué frase está bien?"
+        options:
+          - {text: "Tragam bastante água para a trilha!", correct: true}
+          - {text: "Traigan bastante água para a trilha!", rule: "*traigan* é do espanhol; em português parte-se de *eu trago*, sem *i*."}
+          - {text: "Traga bastante água para a trilha!", rule: "O aviso é para duas pessoas (*vocês*), então precisa do *-m* final."}
+        dims: {person: voces, conj: er}
+        reviewed: true
+
+      - id: a2t6-2-ord-espere-aqui
+        type: order
+        tag: a2.imperativo
+        prompt: "Peça para o Leo esperar perto da bilheteria."
+        prompt_es: "Pedile al Leo que espere cerca de la boletería."
+        chunks: ["perto da bilheteria", "por favor", "espere"]
+        answers: [["espere", "perto da bilheteria", "por favor"]]
+        dims: {person: voce, conj: ar}
+        reviewed: true
+
+      # Reserva
+      - id: a2t6-2-se-ponga
+        type: spot-error
+        tag: a2.imperativo
+        reserve: true
+        prompt: "Instrução da Ana na cozinha. Há um erro."
+        prompt_es: "Instrucción de la Ana en la cocina. Hay un error."
+        tokens: ["Por", "favor,", "ponga", "os", "pratos", "em", "cima", "da", "mesa."]
+        wrong: 2
+        corrections: ["ponha"]
+        rule: "*ponga* é do espanhol; em português parte-se de *eu ponho* e troca-se *-o* por *-a*."
+        dims: {person: voce, conj: er}
+        reviewed: true
+
+      - id: a2t6-2-ord-falem-devagar
+        type: order
+        tag: a2.imperativo
+        reserve: true
+        prompt: "Peça aos amigos para falarem com calma."
+        prompt_es: "Pediles a los amigos que hablen despacio."
+        chunks: ["por favor", "mais devagar", "falem"]
+        answers: [["falem", "mais devagar", "por favor"]]
+        dims: {person: voces, conj: ar}
+        reviewed: true
+
+      - id: a2t6-2-se-sea
+        type: spot-error
+        tag: a2.imperativo
+        reserve: true
+        prompt: "Conselho do Rafa antes da entrevista do Tom. Há um erro."
+        prompt_es: "Consejo del Rafa antes de la entrevista del Tom. Hay un error."
+        tokens: ["Respire", "fundo", "e", "sea", "sincero", "nas", "respostas."]
+        wrong: 3
+        corrections: ["seja"]
+        rule: "*sea* é do espanhol; em português o imperativo de *ser* é irregular com *j*."
+        dims: {person: voce, conj: irreg}
+        reviewed: true
+
+      - id: a2t6-2-ord-beba-agua
+        type: order
+        tag: a2.imperativo
+        reserve: true
+        prompt: "Recomende ao Martín hidratar-se durante a caminhada."
+        prompt_es: "Recomendale al Martín hidratarse durante la caminata."
+        chunks: ["durante o passeio", "muita água", "beba"]
+        answers: [["beba", "muita água", "durante o passeio"]]
+        dims: {person: voce, conj: er}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Guia rápido de sobrevivência no Rio", context: "Domingo · 09:00 · a Ana escreve um bilhete com dicas úteis para os novos hóspedes", context_es: "Domingo · 09:00 · la Ana escribe una nota con consejos útiles para los nuevos huéspedes"}
+    exercises:
+      - id: a2t6-3-read-bilhete
+        type: reading
+        title: "Bem-vindos ao bairro!"
+        text: |
+          Oi, pessoal! Deixo aqui algumas dicas rápidas para o primeiro dia de vocês no Rio.
+          Para ir à praia, saiam pelo portão principal, virem à direita e sigam em frente por três quadras. Não atravessem a avenida fora da faixa de pedestres!
+          No calor, bebam bastante água, usem protetor solar e não fiquem no sol entre meio-dia e duas da tarde.
+          Na volta, passem na padaria da esquina e peçam um pão de queijo quentinho. Se precisarem de qualquer coisa, liguem para a recepção ou mandem mensagem.
+          Aproveitem muito o passeio e sejam sempre bem-vindos!
+          Ana
+        questions:
+          - tag: a2.imperativo
+            prompt: "Qual é o caminho que a Ana indica para chegar à praia?"
+            options:
+              - {text: "Sair pelo portão principal, virar à direita e seguir três quadras em frente.", correct: true}
+              - {text: "Virar à esquerda e pegar o metrô até a praça.", rule: "A Ana indica ir a pé virando à direita.", content: true}
+              - {text: "Passar primeiro pela padaria e depois voltar à recepção.", rule: "A padaria é uma dica para a volta.", content: true}
+            dims: {person: voces, conj: ar}
+          - tag: a2.imperativo
+            prompt: "O que a Ana recomenda NÃO fazer durante o dia?"
+            options:
+              - {text: "Não atravessar fora da faixa nem ficar no sol entre meio-dia e duas da tarde.", correct: true}
+              - {text: "Não beber água na praia nem comer pão de queijo.", rule: "Ela recomenda exatamente o contrário: hidratar-se e provar o pão de queijo.", content: true}
+              - {text: "Não mandar mensagem para a recepção.", rule: "Ela convida os hóspedes a ligar ou mandar mensagem se precisarem.", content: true}
+            dims: {person: voces, conj: ar}
+          - tag: a2.imperativo
+            prompt: "Por que a Ana usa «saiam», «virem», «sigam» e «bebam» em todo o bilhete?"
+            options:
+              - {text: "Porque ela se dirige a mais de uma pessoa (*vocês*), acrescentando *-m* ao imperativo.", correct: true}
+              - {text: "Porque no Brasil todo imperativo termina em *-m* mesmo falando com uma pessoa.", rule: "O *-m* final marca apenas o plural (*vocês*).", content: true}
+              - {text: "Porque essas formas estão no pretérito imperfeito.", rule: "São formas do imperativo usadas para dar instruções e dicas.", content: true}
+            dims: {person: voces, conj: er}
+          - tag: a2.imperativo
+            prompt: "De qual forma do presente vem o imperativo «peçam»?"
+            options:
+              - {text: "Da 1ª pessoa do presente do verbo *pedir* (*eu peço*), com vogal invertida e *-m* de plural.", correct: true}
+              - {text: "Do verbo *pesar* na 3ª pessoa.", rule: "No texto refere-se a pedir pão de queijo na padaria.", content: true}
+              - {text: "De uma exceção que não existe no singular.", rule: "Existe no singular (*peça*) e vem regularmente da raiz de *eu peço*.", content: true}
+            dims: {person: voces, conj: ir}
+        reviewed: true
+
+      - id: a2t6-3-tr-fale-devagar
+        type: translate
+        tag: a2.imperativo
+        from: es
+        source: "Hable más despacio, por favor."
+        answers: ["Fale mais devagar, por favor."]
+        dims: {person: voce, conj: ar}
+        errors:
+          - {answer: "Fala mais devagar, por favor.", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+          - {answer: "Hable mais devagar, por favor.", rule: "Em português o verbo é *falar*."}
+        reviewed: true
+
+      - id: a2t6-3-se-no-vayas
+        type: spot-error
+        tag: a2.imperativo
+        prompt: "Aviso do Leo para o Tom antes da chuva. Há um erro."
+        prompt_es: "Aviso del Leo para el Tom antes de la lluvia. Hay un error."
+        tokens: ["Não", "vayas", "à", "praia", "agora,", "vai", "chover", "forte."]
+        wrong: 1
+        corrections: ["vá"]
+        rule: "*vayas* é do espanhol; em português o imperativo de *ir* para *você* é igual no afirmativo e no negativo."
+        dims: {person: voce, conj: irreg}
+        reviewed: true
+
+      - id: a2t6-3-tr-abra-janela
+        type: translate
+        tag: a2.imperativo
+        from: es
+        source: "Abra la ventana de la sala, por favor."
+        answers: ["Abra a janela da sala, por favor."]
+        dims: {person: voce, conj: ir}
+        errors:
+          - {answer: "Abre a janela da sala, por favor.", rule: "No imperativo padrão de *você*, verbos em *-ir* terminam em *-a*."}
+        reviewed: true
+
+      - id: a2t6-3-se-ligue
+        type: spot-error
+        tag: a2.imperativo
+        prompt: "Bilhete da Ana na recepção. Há um erro."
+        prompt_es: "Nota de la Ana en la recepción. Hay un error."
+        tokens: ["Se", "precisar", "de", "táxi,", "lige", "para", "este", "número."]
+        wrong: 4
+        corrections: ["ligue"]
+        rule: "Antes de *-e*, verbos em *-gar* precisam de *u* para conservar o som do *g*."
+        dims: {person: voce, conj: ar}
+        reviewed: true
+
+      - id: a2t6-3-tr-nao-coma
+        type: translate
+        tag: a2.imperativo
+        from: es
+        source: "No coma tan rápido."
+        answers: ["Não coma tão rápido.", "Não coma tão depressa."]
+        dims: {person: voce, conj: er}
+        errors:
+          - {answer: "Não come tão rápido.", rule: "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."}
+        reviewed: true
+
+      - id: a2t6-3-se-salga
+        type: spot-error
+        tag: a2.imperativo
+        prompt: "Recomendação da Lea para o Martín. Há um erro."
+        prompt_es: "Recomendación de la Lea para el Martín. Hay un error."
+        tokens: ["Não", "salga", "sem", "levar", "o", "documento", "na", "mochila."]
+        wrong: 1
+        corrections: ["saia"]
+        rule: "*salga* é do espanhol; em português o imperativo de *sair* parte de *eu saio*."
+        dims: {person: voce, conj: ir}
+        reviewed: true
+
+      - id: a2t6-3-tr-venham-sabado
+        type: translate
+        tag: a2.imperativo
+        from: es
+        source: "Vengan a cenar el sábado."
+        answers: ["Venham jantar no sábado.", "Venham para jantar no sábado."]
+        dims: {person: voces, conj: ir}
+        errors:
+          - {answer: "Vengan jantar no sábado.", rule: "*vengan* é do espanhol; em português parte-se de *eu venho*."}
+          - {answer: "Venha jantar no sábado.", rule: "A frase está no plural (*vocês*), então precisa do *-m* final."}
+        reviewed: true
+
+      - id: a2t6-3-se-duerma
+        type: spot-error
+        tag: a2.imperativo
+        prompt: "Conselho da Ana depois da viagem longa. Há um erro."
+        prompt_es: "Consejo de la Ana después del viaje largo. Hay un error."
+        tokens: ["Descanse", "um", "pouco", "e", "duerma", "cedo", "hoje."]
+        wrong: 4
+        corrections: ["durma"]
+        rule: "*duerma* é do espanhol; em português parte-se de *eu durmo*, sem ditongo *ue*."
+        dims: {person: voce, conj: ir}
+        reviewed: true
+
+      # Reserva
+      - id: a2t6-3-tr-faca-cha
+        type: translate
+        tag: a2.imperativo
+        from: es
+        reserve: true
+        source: "Haga un té caliente con miel."
+        answers: ["Faça um chá quente com mel."]
+        dims: {person: voce, conj: er}
+        errors:
+          - {answer: "Haga um chá quente com mel.", rule: "*haga* é do espanhol; em português parte-se de *eu faço*."}
+        reviewed: true
+
+      - id: a2t6-3-se-traiga
+        type: spot-error
+        tag: a2.imperativo
+        reserve: true
+        prompt: "Mensagem do Tom no grupo do jantar. Há um erro."
+        prompt_es: "Mensaje del Tom en el grupo de la cena. Hay un error."
+        tokens: ["Por", "favor,", "traiga", "o", "violão", "para", "a", "festa."]
+        wrong: 2
+        corrections: ["traga"]
+        rule: "*traiga* é do espanhol; em português parte-se de *eu trago*, sem *i*."
+        dims: {person: voce, conj: er}
+        reviewed: true
+
+      - id: a2t6-3-tr-estejam-prontos
+        type: translate
+        tag: a2.imperativo
+        from: es
+        reserve: true
+        source: "Estén listos a las ocho."
+        answers: ["Estejam prontos às oito.", "Estejam prontos às 8 horas."]
+        dims: {person: voces, conj: irreg}
+        errors:
+          - {answer: "Estén prontos às oito.", rule: "*estén* é do espanhol; em português o imperativo de *estar* tem *j* e termina em *-m* no plural."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Cuidados de saúde na viagem", context: "Segunda · 10:00 · o Leo acorda resfriado e conversa com a médica e com a Ana", context_es: "Lunes · 10:00 · el Leo se despierta resfriado y charla con la médica y con la Ana"}
+    field: saude
+    exercises:
+      - id: a2t6-4-sit-consulta
+        type: situation
+        scene: {title: "No consultório", context: "10:15 · a médica passa as primeiras orientações para o Leo", context_es: "10:15 · la médica le da las primeras indicaciones al Leo"}
+        bubbles:
+          - {who: them, text: "Doutora, estou com dor de garganta e um pouco de febre. O que eu preciso fazer?"}
+          - {who: me, text: "É um resfriado leve. ___ (tomar) este remédio a cada oito horas e ___ (beber) bastante água ao longo do dia."}
+        gaps:
+          - tag: a2.imperativo
+            answers: ["Tome"]
+            dims: {person: voce, conj: ar}
+            errors:
+              - {answer: "Toma", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+          - tag: a2.imperativo
+            answers: ["beba"]
+            dims: {person: voce, conj: er}
+            errors:
+              - {answer: "bebe", rule: "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."}
+        reviewed: true
+
+      - id: a2t6-4-tf-negativo-sair
+        type: transform
+        tag: a2.imperativo
+        source: "Você sai no vento frio sem casaco."
+        instruction: "Transforme em uma proibição educada no imperativo negativo de *você*."
+        answers: ["Não saia no vento frio sem casaco."]
+        dims: {person: voce, conj: ir}
+        reviewed: true
+
+      - id: a2t6-4-sit-repouso
+        type: situation
+        scene: {title: "Repouso na pousada", context: "11:00 · a médica reforça o descanso antes de encerrar a consulta", context_es: "11:00 · la médica insiste en el descanso antes de cerrar la consulta"}
+        bubbles:
+          - {who: them, text: "Posso ir à praia à tarde se eu me sentir melhor?"}
+          - {who: me, text: "Hoje não! ___ (ficar) em casa e ___ (descansar) bem até amanhã."}
+        gaps:
+          - tag: a2.imperativo
+            answers: ["Fique"]
+            dims: {person: voce, conj: ar}
+            errors:
+              - {answer: "Fice", rule: "Antes de *-e*, verbos em *-car* trocam *c* por *qu*."}
+              - {answer: "Fica", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+          - tag: a2.imperativo
+            answers: ["descanse"]
+            dims: {person: voce, conj: ar}
+            errors:
+              - {answer: "descansa", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+        reviewed: true
+
+      - id: a2t6-4-gap-saber
+        type: gap
+        tag: a2.imperativo
+        context: "Complete com o imperativo irregular de *saber* (você)."
+        context_es: "Completá con el imperativo irregular de *saber* (você)."
+        text: "___ que você pode ligar para a clínica se a febre voltar."
+        answers: ["Saiba"]
+        dims: {person: voce, conj: irreg}
+        errors:
+          - {answer: "Sepa", rule: "*sepa* é do espanhol; em português o imperativo de *saber* é irregular e leva *i* depois do *a*."}
+          - {answer: "Sabe", rule: "*sabe* é presente do indicativo; no imperativo *saber* é irregular."}
+        reviewed: true
+
+      - id: a2t6-4-sit-cozinha-cha
+        type: situation
+        scene: {title: "Chá na pousada", context: "12:30 · a Ana ajuda o Leo e a Lea a preparar uma sopa leve", context_es: "12:30 · la Ana ayuda al Leo y a la Lea a preparar una sopa liviana"}
+        bubbles:
+          - {who: them, text: "Ana, como a gente faz aquele chá de gengibre que você comentou?"}
+          - {who: me, text: "É fácil: ___ (cortar) duas fatias de gengibre e ___ (pôr) água fervente na xícara."}
+        gaps:
+          - tag: a2.imperativo
+            answers: ["corte"]
+            dims: {person: voce, conj: ar}
+            errors:
+              - {answer: "corta", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+          - tag: a2.imperativo
+            answers: ["ponha"]
+            dims: {person: voce, conj: er}
+            errors:
+              - {answer: "ponga", rule: "*ponga* é do espanhol; em português parte-se de *eu ponho*."}
+        reviewed: true
+
+      - id: a2t6-4-tf-plural-dicas
+        type: transform
+        tag: a2.imperativo
+        source: "Coma bem e durma cedo hoje."
+        instruction: "Reescreva a frase dirigindo-se a duas pessoas (*vocês*)."
+        answers: ["Comam bem e durmam cedo hoje."]
+        dims: {person: voces, conj: er}
+        reviewed: true
+
+      - id: a2t6-4-gap-dar
+        type: gap
+        tag: a2.imperativo
+        context: "Complete com o imperativo irregular de *dar* (você)."
+        context_es: "Completá con el imperativo irregular de *dar* (você)."
+        text: "___ uma pausa no celular e descanse os olhos."
+        answers: ["Dê"]
+        dims: {person: voce, conj: irreg}
+        errors:
+          - {answer: "Dé", rule: "Em português o acento em *dar* no imperativo é circunflexo, não agudo."}
+          - {answer: "Dá", rule: "*dá* é presente do indicativo; no imperativo leva acento circunflexo."}
+        reviewed: true
+
+      - id: a2t6-4-sit-farmacia
+        type: situation
+        scene: {title: "Indo à farmácia", context: "14:00 · a Ana orienta o Tom e o Rafa antes de comprar o remédio", context_es: "14:00 · la Ana orienta al Tom y al Rafa antes de comprar el remedio"}
+        bubbles:
+          - {who: them, text: "Onde fica a farmácia aberta mais perto daqui?"}
+          - {who: me, text: "___ (ir) até a esquina do metrô e ___ (pedir) o xarope com a receita na mão."}
+        gaps:
+          - tag: a2.imperativo
+            answers: ["Vão"]
+            dims: {person: voces, conj: irreg}
+            errors:
+              - {answer: "Vá", rule: "A Ana fala com duas pessoas (*vocês*)."}
+              - {answer: "Vayan", rule: "*vayan* é do espanhol."}
+          - tag: a2.imperativo
+            answers: ["peçam"]
+            dims: {person: voces, conj: ir}
+            errors:
+              - {answer: "peça", rule: "No plural (*vocês*), acrescenta-se *-m*."}
+              - {answer: "pidam", rule: "Em português parte-se de *eu peço*, não de *pido*."}
+        reviewed: true
+
+      - id: a2t6-4-gap-evitar
+        type: gap
+        tag: a2.imperativo
+        context: "Complete no imperativo negativo de *você* (beber)."
+        context_es: "Completá en imperativo negativo de *você* (beber)."
+        text: "Com a garganta inflamada, não ___ nada muito gelado."
+        answers: ["beba"]
+        dims: {person: voce, conj: er}
+        errors:
+          - {answer: "bebe", rule: "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."}
+        reviewed: true
+
+      - id: a2t6-4-dict-saude
+        type: dictation
+        tag: a2.imperativo
+        text: "Tome bastante água, faça repouso hoje e não saia sem casaco."
+        dims: {person: voce, conj: ar}
+        reviewed: true
+
+      # Reserva
+      - id: a2t6-4-tf-negativo-falar
+        type: transform
+        tag: a2.imperativo
+        reserve: true
+        source: "Fale alto na biblioteca."
+        instruction: "Transforme a frase em um pedido no imperativo negativo de *você*."
+        answers: ["Não fale alto na biblioteca."]
+        dims: {person: voce, conj: ar}
+        reviewed: true
+
+      - id: a2t6-4-gap-querer
+        type: gap
+        tag: a2.imperativo
+        reserve: true
+        context: "Complete com a fórmula educada de *querer* (você)."
+        context_es: "Completá con la fórmula cortés de *querer* (você)."
+        text: "Por favor, ___ sentar-se enquanto aguarda a médica."
+        answers: ["queira"]
+        dims: {person: voce, conj: irreg}
+        errors:
+          - {answer: "quiera", rule: "*quiera* é do espanhol; em português *querer* não tem ditongo *ie*."}
+        reviewed: true
+
+      - id: a2t6-4-dict-direcao
+        type: dictation
+        tag: a2.imperativo
+        reserve: true
+        text: "Vire à esquerda na praça, siga em frente e pegue o metrô."
+        dims: {person: voce, conj: ar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Dicas que você passa adiante", context: "Segunda · 18:00 · você escreve instruções claras para amigos que chegam à cidade", context_es: "Lunes · 18:00 · escribís instrucciones claras para amigos que llegan a la ciudad"}
+    exercises:
+      - id: a2t6-5-wg-receita
+        type: writing-guided
+        topic: a2.t6
+        prompt: "Um amigo quer preparar um prato ou bebida simples que você conhece bem. Escreva o passo a passo da receita usando o imperativo de *você*."
+        prompt_es: "Un amigo quiere preparar un plato o bebida simple que conocés bien. Escribí el paso a paso de la receta usando el imperativo de *você*."
+        constraints:
+          - "Usá al menos 4 verbos en imperativo de *você* (combinando *-ar* e *-er/-ir*)."
+          - "Incluí al menos una instrucción negativa (*Não ...*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Acordate de invertir la vocal: *-ar → -e* (*lave, corte, misture*), *-er/-ir → -a* (*abra, ponha, sirva*)."
+          - "Afirmativo y negativo usan exactamente la misma forma."
+        checklist:
+          - "Usaste el imperativo estándar de *você* en todos los pasos."
+          - "Incluiste al menos una recomendación negativa con *não*."
+          - "Las instrucciones se entienden en orden lógico."
+        model: "Para fazer um suco de limão perfeito, lave bem três limões frescos e corte cada um ao meio. Esprema os limões numa jarra limpa e adicione um litro de água gelada. Ponha duas colheres de açúcar e misture tudo devagar. Não deixe a casca dentro da jarra por muito tempo, porque o suco fica amargo. Sirva com gelo na hora!"
+        reviewed: true
+
+      - id: a2t6-5-wg-direcoes
+        type: writing-guided
+        topic: a2.t6
+        prompt: "Dois amigos vão visitar o seu bairro pela primeira vez. Escreva uma mensagem explicando como chegar à sua casa ou a um lugar famoso dali, usando o imperativo de *vocês*."
+        prompt_es: "Dos amigos van a visitar tu barrio por primera vez. Escribí un mensaje explicando cómo llegar a tu casa o a un lugar famoso de ahí, usando el imperativo de *vocês*."
+        constraints:
+          - "Usá o imperativo no plural (*vocês*) em toda a mensagem."
+          - "Incluí ao menos um verbo irregular (*vão, sejam, estejam*) ou com ajuste ortográfico (*peguem, fiquem, liguem*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Para *vocês*, sumá *-m* a la forma de *você*: *saiam, virem, sigam, peguem, vão*."
+        checklist:
+          - "Todas las órdenes están en plural (*vocês*)."
+          - "Cuidaste la ortografía en verbos como *peguem* o *liguem*."
+          - "Diste referencias claras de calles o transporte."
+        model: "Oi, pessoal! Para chegar aqui, peguem o metrô até a estação central e saiam pela porta da praça. Virem à direita na rua das flores e sigam em frente por dois quarteirões. Não atravessem a avenida grande no sinal vermelho! Na esquina da padaria, vão até o prédio azul e liguem para mim no interfone. Sejam muito bem-vindos!"
+        reviewed: true
+
+      - id: a2t6-5-wf-dicas-viagem
+        type: writing-free
+        topic: a2.t6
+        prompt: "Escreva um guia curto com recomendações de saúde, segurança e lazer para alguém que vai passar um fim de semana no Rio de Janeiro."
+        prompt_es: "Escribí una guía corta con recomendaciones de salud, seguridad y paseo para alguien que va a pasar un fin de semana en Río de Janeiro."
+        tips:
+          - "Combiná consejos afirmativos y negativos (*Beba*, *Use*, *Não esqueça*, *Não saia*)."
+          - "Probá incluir verbos de raíz irregular (*faça, traga, venha, durma, vá, seja*)."
+        checklist:
+          - "Mantuviste una persona consistente (*você* o *vocês*) en todo el texto."
+          - "Usaste la misma forma para afirmativo y negativo."
+          - "No mezclaste formas del español (*haga, venga, vaya, duerma*)."
+        model: "Se você vai passar o fim de semana no Rio, prepare-se bem para aproveitar cada hora. Beba muita água durante o dia, use protetor solar e leve roupas leves na mochila. Faça os passeios ao ar livre bem cedo e não fique no sol forte depois do meio-dia. À noite, vá a um restaurante do bairro, peça um suco natural e prove a comida local. Durma bem no sábado para ter energia no domingo e seja curioso para conhecer novas ruas!"
+        reviewed: true

@@ -1,0 +1,774 @@
+# A2 · Unidade 1 · Tema 1: Pretérito perfeito irregular.
+# Escena: historias de viaje y una semana laboral caótica en Río de Janeiro (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.person: eu | ele | nos | eles; dims.verb: ser_ir | ter | estar | fazer | poder | querer | vir | dizer | trazer | ver | dar | saber | por.
+# Trampas para hispanohablantes:
+# - *foi* (nunca *fue*), *fez / fizeram* (nunca *hizo / hicieron*), *teve / tiveram* (nunca *tuvo / tuvieron*).
+# - *veio / vieram* (nunca *vino / vinieron*), *trouxe* (nunca *trajo*), *soube* (nunca *supe*).
+# - *pôde* (pasado con acento circunflejo) vs. *pode* (presente sin acento).
+# - *ver* (*vi, viu, vimos, viram*) vs. *vir* (*vim, veio, viemos, vieram*).
+topic: a2.t1
+tags: [a2.perfeito.irregular]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En portugués, los verbos más usados en el día a día cambian de raíz en el pretérito perfecto: *fui, tive, estive, fiz, pude, quis, vim, disse, trouxe, vi, dei, soube, pus*."
+    - "*Ser* e *ir* comparten exactamente las mismas formas (*fui, foi, fomos, foram*): el contexto aclara si hablás de cómo fue algo o de adónde fuiste (*A viagem foi ótima* / *Ele foi ao Rio*)."
+    - "Cuidado con las trampas del español: *foi* (no *fue*), *fez / fizeram* (no *hizo / hicieron*), *teve / tiveram* (no *tuvo / tuvieron*), *veio / vieram* (no *vino / vinieron*), *trouxe* (no *trajo*), *soube* (no *supe*)."
+    - "El acento circunflejo en *pôde* distingue el pasado del presente *pode* (*Ontem ela não pôde vir* vs. *Hoje ela pode*)."
+  table:
+    head: ["Verbo", "eu", "você / ele / ela / a gente", "nós", "vocês / eles / elas"]
+    rows:
+      - ["ser / ir", "fui", "foi", "fomos", "foram"]
+      - ["ter", "tive", "teve", "tivemos", "tiveram"]
+      - ["estar", "estive", "esteve", "estivemos", "estiveram"]
+      - ["fazer", "fiz", "fez", "fizemos", "fizeram"]
+      - ["poder", "pude", "pôde", "pudemos", "puderam"]
+      - ["querer", "quis", "quis", "quisemos", "quiseram"]
+      - ["vir", "vim", "veio", "viemos", "vieram"]
+      - ["dizer", "disse", "disse", "dissemos", "disseram"]
+      - ["trazer", "trouxe", "trouxe", "trouxemos", "trouxeram"]
+      - ["ver", "vi", "viu", "vimos", "viram"]
+      - ["dar", "dei", "deu", "demos", "deram"]
+      - ["saber", "soube", "soube", "soubemos", "souberam"]
+      - ["pôr", "pus", "pôs", "pusemos", "puseram"]
+  more:
+    - "*Você* y *a gente* conjugan siempre en tercera persona del singular: *Você fez o relatório?* · *A gente teve um problema no metrô.*"
+    - "En cuatro verbos muy frecuentes, *eu* y *ele/ela/você* son idénticos: *quis / quis*, *disse / disse*, *trouxe / trouxe*, *soube / soube*."
+    - "*Pôr* (poner) cambia la raíz a *pus-* y lleva acento circunflejo en tercera persona del singular: *pus, pôs, pusemos, puseram*."
+    - "No confundas *ver* y *vir* en pasado: *eu vi / ele viu / nós vimos / eles viram* (ver) vs. *eu vim / ele veio / nós viemos / eles vieram* (venir)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Histórias de viagem no café", context: "Sexta · 18:30 · no café do escritório no Rio, o grupo conversa sobre viagens e imprevistos", context_es: "Viernes · 18:30 · en el café de la oficina en Río, el grupo charla sobre viajes e imprevistos"}
+    exercises:
+      - id: a2t1-1-det-ser-ir-ter-fazer
+        type: detective
+        tag: a2.perfeito.irregular
+        sentences:
+          - {pt: "Ontem eu fui ao centro resolver um problema.", highlight: "fui"}
+          - {pt: "A viagem para o Rio foi incrível.", highlight: "foi"}
+          - {pt: "O Leo teve um atraso no aeroporto.", highlight: "teve"}
+          - {pt: "Nós fizemos o relatório antes do almoço.", highlight: "fizemos"}
+          - {pt: "Eles tiveram uma reunião longa na terça.", highlight: "tiveram"}
+        rules:
+          - {text: "Varios verbos muy frecuentes cambian de raíz en el pretérito perfecto, y *ser* e *ir* comparten exactamente las mismas formas.", correct: true}
+          - {text: "Todos los verbos del pretérito perfecto mantienen la raíz del infinitivo sin cambios."}
+          - {text: "*Ser* e *ir* tienen conjugaciones completamente distintas en el pasado."}
+        apply:
+          - {text: "No sábado nós ___ à praia de Ipanema. (ir)", answers: ["fomos"], dims: {person: nos, verb: ser_ir}}
+          - {text: "Ontem a Ana ___ um bolo para o escritório. (fazer)", answers: ["fez"], dims: {person: ele, verb: fazer}}
+          - {text: "Eu ___ muita sorte com o voo. (ter)", answers: ["tive"], dims: {person: eu, verb: ter}}
+        curiosities: ["*Ser* e *ir* comparten las mismas cuatro formas en el pretérito perfecto; el contexto define el sentido."]
+        reviewed: true
+
+      - id: a2t1-1-det-vir-dizer-trazer-poder
+        type: detective
+        tag: a2.perfeito.irregular
+        sentences:
+          - {pt: "Eu vim de metrô porque o trânsito estava parado.", highlight: "vim"}
+          - {pt: "O Tom veio do aeroporto direto para a sala.", highlight: "veio"}
+          - {pt: "A Lea trouxe café para toda a equipe.", highlight: "trouxe"}
+          - {pt: "O cliente disse que gostou da proposta.", highlight: "disse"}
+          - {pt: "Ontem o Rafa não pôde participar da chamada.", highlight: "pôde"}
+        rules:
+          - {text: "Algunos verbos irregulares repiten la misma forma en *eu* y *ele/ela/você*, y *poder* lleva acento circunflejo en tercera persona del pasado para distinguirse del presente.", correct: true}
+          - {text: "En portugués todos los pretéritos irregulares llevan acento en la última sílaba."}
+          - {text: "Las formas de *eu* y de *ele/ela* nunca coinciden en el pretérito perfecto."}
+        apply:
+          - {text: "Eles ___ de ônibus para a reunião. (vir)", answers: ["vieram"], dims: {person: eles, verb: vir}}
+          - {text: "Eu não ___ abrir o arquivo no celular. (poder)", answers: ["pude"], dims: {person: eu, verb: poder}}
+          - {text: "Nós ___ todos os documentos na pasta. (trazer)", answers: ["trouxemos"], dims: {person: nos, verb: trazer}}
+        reviewed: true
+
+      - id: a2t1-1-ch-foi-trampa
+        type: choice
+        tag: a2.perfeito.irregular
+        prompt: "O Martín comenta sobre o passeio dele no fim de semana. Qual frase está certa?"
+        prompt_es: "El Martín comenta sobre su paseo del fin de semana. ¿Qué frase está bien?"
+        options:
+          - {text: "A viagem para Búzios foi maravilhosa.", correct: true}
+          - {text: "A viagem para Búzios fue maravilhosa.", rule: "*fue* es del español; en portugués cambia el diptongo."}
+          - {text: "A viagem para Búzios fui maravilhosa.", rule: "Esa forma corresponde a la primera persona del singular, no a la tercera."}
+          - {text: "A viagem para Búzios foram maravilhosa.", rule: "El sujeto es singular y exige tercera persona del singular."}
+        dims: {person: ele, verb: ser_ir}
+        reviewed: true
+
+      - id: a2t1-1-ch-pode-acento
+        type: choice
+        tag: a2.perfeito.irregular
+        prompt: "A Ana explica que o chefe ficou sem tempo ontem. Qual frase está no passado?"
+        prompt_es: "La Ana explica que el jefe se quedó sin tiempo ayer. ¿Qué frase está en pasado?"
+        options:
+          - {text: "Na quarta-feira ele não pôde responder ao e-mail.", correct: true}
+          - {text: "Na quarta-feira ele não pode responder ao e-mail.", rule: "Sin acento circunflejo, ese verbo queda en presente."}
+          - {text: "Na quarta-feira ele não pude responder ao e-mail.", rule: "Esa forma corresponde a la primera persona del singular."}
+        dims: {person: ele, verb: poder}
+        reviewed: true
+
+      # Reserva
+      - id: a2t1-1-det-ver-dar-saber-por
+        type: detective
+        tag: a2.perfeito.irregular
+        reserve: true
+        sentences:
+          - {pt: "Eu vi o pôr do sol na praia de Copacabana.", highlight: "vi"}
+          - {pt: "A Ana deu uma boa ideia na reunião.", highlight: "deu"}
+          - {pt: "Nós soubemos da notícia pelo jornal.", highlight: "soubemos"}
+          - {pt: "O Leo pôs as chaves em cima da mesa.", highlight: "pôs"}
+          - {pt: "Eles viram o aviso na entrada do prédio.", highlight: "viram"}
+        rules:
+          - {text: "Verbos cortos como *ver*, *dar*, *saber* y *pôr* también tienen raíces propias en el pretérito perfecto.", correct: true}
+          - {text: "Los verbos de una sola sílaba son siempre regulares en portugués."}
+          - {text: "*Saber* usa la misma raíz que en español (*sup-*)."}
+        apply:
+          - {text: "Eu ___ a mochila perto da porta. (pôr)", answers: ["pus"], dims: {person: eu, verb: por}}
+          - {text: "Ela ___ do atraso só à noite. (saber)", answers: ["soube"], dims: {person: ele, verb: saber}}
+        reviewed: true
+
+      - id: a2t1-1-ch-fez-trampa
+        type: choice
+        tag: a2.perfeito.irregular
+        reserve: true
+        prompt: "O Tom fala do trabalho da Lea na semana passada. Qual frase está certa?"
+        prompt_es: "El Tom habla del trabajo de la Lea la semana pasada. ¿Qué frase está bien?"
+        options:
+          - {text: "Ela fez um excelente resumo da reunião.", correct: true}
+          - {text: "Ela hizo um excelente resumo da reunião.", rule: "*hizo* es del español; en portugués la tercera persona usa *f-*."}
+          - {text: "Ela fiz um excelente resumo da reunião.", rule: "Esa forma corresponde a la primera persona del singular."}
+        dims: {person: ele, verb: fazer}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Segunda-feira caótica no Rio", context: "Segunda · 19:00 · o pessoal repassa tudo o que aconteceu no escritório", context_es: "Lunes · 19:00 · el equipo repasa todo lo que pasó en la oficina"}
+    exercises:
+      - id: a2t1-2-gap-eu-fazer
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (fazer)."
+        context_es: "Completá en pretérito perfecto (fazer)."
+        text: "Hoje cedo eu ___ três ligações para o cliente."
+        answers: ["fiz"]
+        dims: {person: eu, verb: fazer}
+        errors:
+          - {answer: "fazi", rule: "Este verbo cambia de raíz en el pretérito perfecto."}
+          - {answer: "hice", rule: "*hice* es del español."}
+        reviewed: true
+
+      - id: a2t1-2-gap-ela-ter
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (ter)."
+        context_es: "Completá en pretérito perfecto (ter)."
+        text: "A Ana ___ um problema com a internet do prédio."
+        answers: ["teve"]
+        dims: {person: ele, verb: ter}
+        errors:
+          - {answer: "tuvo", rule: "*tuvo* es del español; en portugués la raíz lleva *e* en tercera persona."}
+          - {answer: "tive", rule: "Esa forma corresponde a la primera persona del singular."}
+        reviewed: true
+
+      - id: a2t1-2-gap-nos-estar
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (estar)."
+        context_es: "Completá en pretérito perfecto (estar)."
+        text: "Nós ___ no escritório até as oito da noite."
+        answers: ["estivemos"]
+        dims: {person: nos, verb: estar}
+        errors:
+          - {answer: "estuvimos", rule: "*estuvimos* es del español; en portugués la vocal es *i* y termina en *-emos*."}
+        reviewed: true
+
+      - id: a2t1-2-gap-eles-vir
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (vir)."
+        context_es: "Completá en pretérito perfecto (vir)."
+        text: "O Leo e o Rafa ___ de táxi por causa da chuva."
+        answers: ["vieram"]
+        dims: {person: eles, verb: vir}
+        errors:
+          - {answer: "vinieron", rule: "*vinieron* es del español; en portugués pierde la *n*."}
+          - {answer: "viram", rule: "*viram* es el pasado de *ver*, no de *vir*."}
+        reviewed: true
+
+      - id: a2t1-2-gap-eu-trazer
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (trazer)."
+        context_es: "Completá en pretérito perfecto (trazer)."
+        text: "Eu ___ os contratos assinados na mochila."
+        answers: ["trouxe"]
+        dims: {person: eu, verb: trazer}
+        errors:
+          - {answer: "traje", rule: "*traje* es del español; en portugués lleva *ou* y *x*."}
+          - {answer: "trazi", rule: "Este verbo es irregular en el pasado."}
+        reviewed: true
+
+      - id: a2t1-2-gap-ele-querer
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (querer)."
+        context_es: "Completá en pretérito perfecto (querer)."
+        text: "O diretor ___ mudar o horário da apresentação."
+        answers: ["quis"]
+        dims: {person: ele, verb: querer}
+        errors:
+          - {answer: "quiso", rule: "*quiso* es del español; en portugués no lleva vocal final."}
+        reviewed: true
+
+      - id: a2t1-2-gap-a-gente-dar
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete com *a gente* no pretérito perfeito (dar)."
+        context_es: "Completá con *a gente* en pretérito perfecto (dar)."
+        text: "Na reunião, a gente ___ uma solução rápida."
+        answers: ["deu"]
+        dims: {person: ele, verb: dar}
+        errors:
+          - {answer: "demos", rule: "*a gente* conjuga en tercera persona del singular."}
+          - {answer: "dio", rule: "*dio* es del español."}
+        reviewed: true
+
+      - id: a2t1-2-gap-eles-fazer
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (fazer)."
+        context_es: "Completá en pretérito perfecto (fazer)."
+        text: "Elas ___ a revisão do texto antes do almoço."
+        answers: ["fizeram"]
+        dims: {person: eles, verb: fazer}
+        errors:
+          - {answer: "hicieron", rule: "*hicieron* es del español; en portugués usa raíz *fiz-*."}
+          - {answer: "fazeram", rule: "La raíz cambia en el pretérito perfecto."}
+        reviewed: true
+
+      - id: a2t1-2-se-tuvo
+        type: spot-error
+        tag: a2.perfeito.irregular
+        prompt: "Mensagem do Martín sobre o trânsito. Há um erro."
+        prompt_es: "Mensaje del Martín sobre el tránsito. Hay un error."
+        tokens: ["Ontem", "o", "Leo", "tuvo", "um", "atraso", "no", "metrô."]
+        wrong: 3
+        corrections: ["teve"]
+        rule: "*tuvo* es del español; en portugués la tercera persona del singular de *ter* cambia la vocal."
+        dims: {person: ele, verb: ter}
+        reviewed: true
+
+      - id: a2t1-2-ord-eu-vim
+        type: order
+        tag: a2.perfeito.irregular
+        prompt: "Conte como o transporte funcionou cedo."
+        prompt_es: "Contás cómo funcionó el transporte temprano."
+        chunks: ["de ônibus", "eu", "vim", "para o centro"]
+        answers: [["eu", "vim", "de ônibus", "para o centro"], ["eu", "vim", "para o centro", "de ônibus"]]
+        dims: {person: eu, verb: vir}
+        reviewed: true
+
+      - id: a2t1-2-se-supe
+        type: spot-error
+        tag: a2.perfeito.irregular
+        prompt: "Recado da Lea para a equipe. Há um erro."
+        prompt_es: "Mensaje de la Lea para el equipo. Hay un error."
+        tokens: ["Eu", "supe", "da", "mudança", "só", "agora", "de", "manhã."]
+        wrong: 1
+        corrections: ["soube"]
+        rule: "*supe* es del español; en portugués *saber* usa diptongo *ou* y consonante *b* en pasado."
+        dims: {person: eu, verb: saber}
+        reviewed: true
+
+      - id: a2t1-2-ord-nao-pode
+        type: order
+        tag: a2.perfeito.irregular
+        prompt: "Explique a ausência do chefe na segunda-feira."
+        prompt_es: "Explicás la ausencia del jefe el lunes."
+        chunks: ["ele", "vir", "não", "pôde", "ontem"]
+        answers: [["ontem", "ele", "não", "pôde", "vir"], ["ele", "não", "pôde", "vir", "ontem"]]
+        dims: {person: ele, verb: poder}
+        reviewed: true
+
+      - id: a2t1-2-ch-ver-vir
+        type: choice
+        tag: a2.perfeito.irregular
+        prompt: "O Tom conta que encontrou uma colega na estação. Qual frase usa o verbo certo?"
+        prompt_es: "El Tom cuenta que encontró a una compañera en la estación. ¿Qué frase usa el verbo correcto?"
+        options:
+          - {text: "Eu vi a Ana na plataforma do metrô.", correct: true}
+          - {text: "Eu vim a Ana na plataforma do metrô.", rule: "*vim* es el pasado de *vir* (venir), no de *ver*."}
+          - {text: "Eu viu a Ana na plataforma do metrô.", rule: "Esa forma corresponde a la tercera persona del singular."}
+        dims: {person: eu, verb: ver}
+        reviewed: true
+
+      - id: a2t1-2-ord-nos-pusemos
+        type: order
+        tag: a2.perfeito.irregular
+        prompt: "Diga onde a equipe guardou os papéis."
+        prompt_es: "Decís dónde guardó los papeles el equipo."
+        chunks: ["na mesa", "nós", "os arquivos", "pusemos"]
+        answers: [["nós", "pusemos", "os arquivos", "na mesa"]]
+        dims: {person: nos, verb: por}
+        reviewed: true
+
+      # Reserva
+      - id: a2t1-2-se-trajo
+        type: spot-error
+        tag: a2.perfeito.irregular
+        reserve: true
+        prompt: "Nota do Rafa sobre o café da manhã. Há um erro."
+        prompt_es: "Nota del Rafa sobre el desayuno. Hay un error."
+        tokens: ["A", "Ana", "trajo", "pão", "de", "queijo", "para", "todos."]
+        wrong: 2
+        corrections: ["trouxe"]
+        rule: "*trajo* es del español; en portugués *trazer* cambia la raíz a *troux-*."
+        dims: {person: ele, verb: trazer}
+        reviewed: true
+
+      - id: a2t1-2-ord-eles-disseram
+        type: order
+        tag: a2.perfeito.irregular
+        reserve: true
+        prompt: "Conte a resposta dos clientes no telefone."
+        prompt_es: "Contás la respuesta de los clientes por teléfono."
+        chunks: ["a verdade", "eles", "disseram", "na ligação"]
+        answers: [["eles", "disseram", "a verdade", "na ligação"]]
+        dims: {person: eles, verb: dizer}
+        reviewed: true
+
+      - id: a2t1-2-se-vino
+        type: spot-error
+        tag: a2.perfeito.irregular
+        reserve: true
+        prompt: "Frase do Martín sobre o colega. Há um erro."
+        prompt_es: "Frase del Martín sobre el compañero. Hay un error."
+        tokens: ["O", "Tom", "vino", "cedo", "para", "arrumar", "a", "sala."]
+        wrong: 2
+        corrections: ["veio"]
+        rule: "*vino* es del español; en portugués la tercera persona de *vir* en pasado no lleva *n*."
+        dims: {person: ele, verb: vir}
+        reviewed: true
+
+      - id: a2t1-2-ord-voce-soube
+        type: order
+        tag: a2.perfeito.irregular
+        reserve: true
+        prompt: "Faça uma pergunta sobre a novidade do escritório."
+        prompt_es: "Hacés una pregunta sobre la novedad de la oficina."
+        chunks: ["da notícia?", "você", "já", "soube"]
+        answers: [["você", "já", "soube", "da notícia?"]]
+        dims: {person: ele, verb: saber}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Resumo de um dia intenso", context: "Segunda · 20:00 · a equipe registra em um e-mail o caos do expediente", context_es: "Lunes · 20:00 · el equipo registra en un correo el caos de la jornada"}
+    exercises:
+      - id: a2t1-3-read-caos-rio
+        type: reading
+        title: "Que segunda-feira no Rio!"
+        text: |
+          Oi, Martín! Você não imagina como foi a nossa segunda-feira no escritório.
+          De manhã choveu muito, então eu vim de metrô, mas o Leo e o Rafa tiveram um atraso enorme no trânsito e só vieram às dez. Quando eles chegaram, a internet caiu e ninguém pôde enviar os arquivos para São Paulo.
+          Mesmo assim, a equipe deu um jeito: a Lea trouxe um roteador portátil, eu fiz uma ligação rápida para o cliente e nós dissemos que o material ia chegar no início da tarde. O diretor quis ver a versão final antes do almoço, então nós pusemos tudo em ordem em uma hora.
+          No fim do dia, todo mundo soube que o cliente aprovou o projeto. A gente foi comemorar com um café na esquina!
+          Ana
+        questions:
+          - tag: a2.perfeito.irregular
+            prompt: "Por que o Leo e o Rafa chegaram tarde?"
+            options:
+              - {text: "Porque houve um atraso grande no trânsito.", correct: true}
+              - {text: "Porque perderam o metrô.", rule: "Quien tomó el subte fue la autora del correo.", content: true}
+              - {text: "Porque esqueceram os arquivos em casa.", rule: "El problema para enviar archivos fue por la conexión.", content: true}
+            dims: {person: eles, verb: ter}
+          - tag: a2.perfeito.irregular
+            prompt: "Como a Lea ajudou a resolver o problema da conexão?"
+            options:
+              - {text: "Ela trouxe um roteador portátil.", correct: true}
+              - {text: "Ela ligou para o cliente de São Paulo.", rule: "Quien llamó al cliente fue la Ana.", content: true}
+              - {text: "Ela foi até a cafeteria da esquina.", rule: "Al café fueron recién al final del día.", content: true}
+            dims: {person: ele, verb: trazer}
+          - tag: a2.perfeito.irregular
+            prompt: "O que o diretor pediu antes do meio-dia?"
+            options:
+              - {text: "Ver a versão final do projeto.", correct: true}
+              - {text: "Cancelar a entrega de São Paulo.", rule: "Al contrario, el equipo ordenó todo en una hora.", content: true}
+              - {text: "Mudar a reunião para terça-feira.", rule: "El texto no menciona cambiar el día.", content: true}
+            dims: {person: ele, verb: querer}
+          - tag: a2.perfeito.irregular
+            prompt: "Como terminou o expediente da equipe?"
+            options:
+              - {text: "O cliente aprovou o trabalho e todos comemoraram.", correct: true}
+              - {text: "Ninguém soube a resposta de São Paulo.", rule: "Al final del día recibieron la confirmación.", content: true}
+              - {text: "Todos precisaram ficar até a meia-noite.", rule: "Salieron a festejar con un café en la esquina.", content: true}
+            dims: {person: ele, verb: saber}
+        reviewed: true
+
+      - id: a2t1-3-tr-eu-fui-rio
+        type: translate
+        tag: a2.perfeito.irregular
+        from: es
+        source: "El sábado fui al centro con Ana."
+        answers: ["No sábado eu fui ao centro com a Ana.", "No sábado fui ao centro com a Ana.", "No sábado eu fui para o centro com a Ana.", "No sábado fui para o centro com a Ana."]
+        dims: {person: eu, verb: ser_ir}
+        errors:
+          - {answer: "No sábado eu foi ao centro com a Ana.", rule: "La primera persona del singular usa otra forma en pretérito perfecto."}
+        reviewed: true
+
+      - id: a2t1-3-se-hizo
+        type: spot-error
+        tag: a2.perfeito.irregular
+        prompt: "Resumo do Tom sobre a entrega. Há um erro."
+        prompt_es: "Resumen del Tom sobre la entrega. Hay un error."
+        tokens: ["A", "Lea", "hizo", "toda", "a", "planilha", "antes", "do", "almoço."]
+        wrong: 2
+        corrections: ["fez"]
+        rule: "*hizo* es del español; en portugués *fazer* usa *f-* y termina en *-z* en tercera persona."
+        dims: {person: ele, verb: fazer}
+        reviewed: true
+
+      - id: a2t1-3-tr-nos-tivemos
+        type: translate
+        tag: a2.perfeito.irregular
+        from: es
+        source: "Ayer tuvimos una reunión importante."
+        answers: ["Ontem nós tivemos uma reunião importante.", "Ontem tivemos uma reunião importante."]
+        dims: {person: nos, verb: ter}
+        errors:
+          - {answer: "Ontem nós tuvimos uma reunião importante.", rule: "*tuvimos* es del español; en portugués la raíz lleva *i* y termina en *-emos*."}
+        reviewed: true
+
+      - id: a2t1-3-se-fue
+        type: spot-error
+        tag: a2.perfeito.irregular
+        prompt: "Comentário do Martín sobre o passeio. Há um erro."
+        prompt_es: "Comentario del Martín sobre el paseo. Hay un error."
+        tokens: ["O", "nosso", "voo", "para", "o", "Rio", "fue", "muito", "tranquilo."]
+        wrong: 6
+        corrections: ["foi"]
+        rule: "*fue* es del español; en portugués cambia el diptongo en tercera persona."
+        dims: {person: ele, verb: ser_ir}
+        reviewed: true
+
+      - id: a2t1-3-tr-ele-nao-pode
+        type: translate
+        tag: a2.perfeito.irregular
+        from: es
+        source: "Leo no pudo venir a la oficina."
+        answers: ["O Leo não pôde vir ao escritório.", "Leo não pôde vir ao escritório.", "O Leo não pôde vir para o escritório.", "Leo não pôde vir para o escritório."]
+        dims: {person: ele, verb: poder}
+        errors:
+          - {answer: "O Leo não pode vir ao escritório.", rule: "Sin acento circunflejo, el verbo queda en presente."}
+          - {answer: "O Leo não pudo vir ao escritório.", rule: "*pudo* es del español."}
+        reviewed: true
+
+      - id: a2t1-3-se-tuvieron
+        type: spot-error
+        tag: a2.perfeito.irregular
+        prompt: "Mensagem da Ana sobre os colegas. Há um erro."
+        prompt_es: "Mensaje de la Ana sobre los compañeros. Hay un error."
+        tokens: ["Eles", "tuvieron", "um", "imprevisto", "no", "aeroporto."]
+        wrong: 1
+        corrections: ["tiveram"]
+        rule: "*tuvieron* es del español; en portugués *ter* usa raíz *tiv-* y terminación *-eram*."
+        dims: {person: eles, verb: ter}
+        reviewed: true
+
+      - id: a2t1-3-tr-ela-trouxe
+        type: translate
+        tag: a2.perfeito.irregular
+        from: es
+        source: "Ella trajo los documentos hoy."
+        answers: ["Ela trouxe os documentos hoje."]
+        dims: {person: ele, verb: trazer}
+        errors:
+          - {answer: "Ela trajo os documentos hoje.", rule: "*trajo* es del español; en portugués *trazer* usa raíz *troux-*."}
+        reviewed: true
+
+      - id: a2t1-3-se-puso
+        type: spot-error
+        tag: a2.perfeito.irregular
+        prompt: "Recado do Rafa sobre as chaves. Há um erro."
+        prompt_es: "Recado del Rafa sobre las llaves. Hay un error."
+        tokens: ["O", "Leo", "puso", "as", "chaves", "na", "recepção."]
+        wrong: 2
+        corrections: ["pôs"]
+        rule: "*puso* es del español; en portugués la tercera persona de *pôr* es monosilábica y lleva acento circunflejo."
+        dims: {person: ele, verb: por}
+        reviewed: true
+
+      # Reserva
+      - id: a2t1-3-tr-eles-disseram
+        type: translate
+        tag: a2.perfeito.irregular
+        reserve: true
+        from: es
+        source: "Ellos dijeron la verdad."
+        answers: ["Eles disseram a verdade."]
+        dims: {person: eles, verb: dizer}
+        errors:
+          - {answer: "Eles dijeron a verdade.", rule: "*dijeron* es del español; en portugués *dizer* usa *ss*."}
+        reviewed: true
+
+      - id: a2t1-3-se-hicieron
+        type: spot-error
+        tag: a2.perfeito.irregular
+        reserve: true
+        prompt: "Anotação da Lea sobre o projeto. Há um erro."
+        prompt_es: "Anotación de la Lea sobre el proyecto. Hay un error."
+        tokens: ["Elas", "hicieron", "um", "ótimo", "trabalho", "na", "sexta."]
+        wrong: 1
+        corrections: ["fizeram"]
+        rule: "*hicieron* es del español; en portugués *fazer* usa raíz *fiz-*."
+        dims: {person: eles, verb: fazer}
+        reviewed: true
+
+      - id: a2t1-3-tr-eu-vi
+        type: translate
+        tag: a2.perfeito.irregular
+        reserve: true
+        from: es
+        source: "Yo vi a Tom en la playa."
+        answers: ["Eu vi o Tom na praia.", "Vi o Tom na praia."]
+        dims: {person: eu, verb: ver}
+        errors:
+          - {answer: "Eu vim o Tom na praia.", rule: "*vim* es el pasado de *vir* (venir), no de *ver*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Resolvendo pendências no escritório", context: "Terça · 10:00 · você conversa com o grupo sobre pendências da semana", context_es: "Martes · 10:00 · charlás con el grupo sobre pendientes de la semana"}
+    field: trabalho
+    exercises:
+      - id: a2t1-4-sit-chegada
+        type: situation
+        scene: {title: "Na recepção do escritório", context: "10:05 · a Ana pergunta sobre o voo e a chegada", context_es: "10:05 · la Ana pregunta por el vuelo y la llegada"}
+        bubbles:
+          - {who: them, text: "Que bom ver você aqui! Como correu a viagem para o Rio?"}
+          - {who: me, text: "O voo ___ (ser) ótimo, mas eu ___ (ter) um atraso na hora de pegar a mala."}
+        gaps:
+          - tag: a2.perfeito.irregular
+            answers: ["foi"]
+            dims: {person: ele, verb: ser_ir}
+            errors:
+              - {answer: "fue", rule: "*fue* es del español."}
+          - tag: a2.perfeito.irregular
+            answers: ["tive"]
+            dims: {person: eu, verb: ter}
+            errors:
+              - {answer: "tuve", rule: "*tuve* es del español; en portugués lleva *i*."}
+        reviewed: true
+
+      - id: a2t1-4-tf-eu-fazer
+        type: transform
+        tag: a2.perfeito.irregular
+        source: "Eu faço o relatório de manhã."
+        instruction: "Passe a frase para o pretérito perfeito."
+        answers: ["Eu fiz o relatório de manhã.", "Fiz o relatório de manhã."]
+        dims: {person: eu, verb: fazer}
+        reviewed: true
+
+      - id: a2t1-4-sit-reuniao
+        type: situation
+        scene: {title: "Na sala de reunião", context: "10:30 · o Leo pergunta sobre os materiais do cliente", context_es: "10:30 · el Leo pregunta por los materiales del cliente"}
+        bubbles:
+          - {who: them, text: "Vocês trouxeram os contratos impressos para a apresentação?"}
+          - {who: me, text: "Sim! Eu ___ (trazer) as duas cópias e a Lea ___ (pôr) a pasta em cima da mesa."}
+        gaps:
+          - tag: a2.perfeito.irregular
+            answers: ["trouxe"]
+            dims: {person: eu, verb: trazer}
+            errors:
+              - {answer: "traje", rule: "*traje* es del español."}
+          - tag: a2.perfeito.irregular
+            answers: ["pôs"]
+            dims: {person: ele, verb: por}
+            errors:
+              - {answer: "puso", rule: "*puso* es del español; en portugués lleva acento circunflejo."}
+              - {answer: "pos", rule: "La tercera persona del singular de *pôr* lleva acento circunflejo."}
+        reviewed: true
+
+      - id: a2t1-4-gap-nos-poder
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (poder)."
+        context_es: "Completá en pretérito perfecto (poder)."
+        text: "Ontem nós não ___ terminar a apresentação antes das seis."
+        answers: ["pudemos"]
+        dims: {person: nos, verb: poder}
+        errors:
+          - {answer: "pudimos", rule: "*pudimos* es del español; en portugués termina en *-emos*."}
+        reviewed: true
+
+      - id: a2t1-4-sit-cliente
+        type: situation
+        scene: {title: "Depois da ligação", context: "11:15 · o Tom quer saber o retorno do cliente", context_es: "11:15 · el Tom quiere saber la respuesta del cliente"}
+        bubbles:
+          - {who: them, text: "E aí, o que o pessoal de São Paulo respondeu sobre a proposta?"}
+          - {who: me, text: "Eles ___ (dizer) que gostaram muito, mas ___ (querer) ajustar duas datas do cronograma."}
+        gaps:
+          - tag: a2.perfeito.irregular
+            answers: ["disseram"]
+            dims: {person: eles, verb: dizer}
+            errors:
+              - {answer: "dijeron", rule: "*dijeron* es del español."}
+          - tag: a2.perfeito.irregular
+            answers: ["quiseram"]
+            dims: {person: eles, verb: querer}
+            errors:
+              - {answer: "quisieron", rule: "*quisieron* es del español; en portugués no lleva *i* después de la *s*."}
+        reviewed: true
+
+      - id: a2t1-4-tf-eles-ir
+        type: transform
+        tag: a2.perfeito.irregular
+        source: "Eles vão ao aeroporto de táxi."
+        instruction: "Passe a frase para o pretérito perfeito."
+        answers: ["Eles foram ao aeroporto de táxi."]
+        dims: {person: eles, verb: ser_ir}
+        reviewed: true
+
+      - id: a2t1-4-gap-ele-vir
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Complete no pretérito perfeito (vir)."
+        context_es: "Completá en pretérito perfecto (vir)."
+        text: "O Rafa ___ direto do hotel para o escritório."
+        answers: ["veio"]
+        dims: {person: ele, verb: vir}
+        errors:
+          - {answer: "vino", rule: "*vino* es del español; en portugués no lleva *n*."}
+        reviewed: true
+
+      - id: a2t1-4-sit-almoco
+        type: situation
+        scene: {title: "No café da esquina", context: "13:00 · a Lea pergunta quem já conhece a novidade", context_es: "13:00 · la Lea pregunta quién ya conoce la novedad"}
+        bubbles:
+          - {who: them, text: "Vocês já contaram para o Martín que o projeto passou?"}
+          - {who: me, text: "Sim! Nós ___ (ver) o Martín na entrada e ___ (dar) a notícia na hora."}
+        gaps:
+          - tag: a2.perfeito.irregular
+            answers: ["vimos"]
+            dims: {person: nos, verb: ver}
+            errors:
+              - {answer: "viemos", rule: "*viemos* es el pasado de *vir* (venir), no de *ver*."}
+          - tag: a2.perfeito.irregular
+            answers: ["demos"]
+            dims: {person: nos, verb: dar}
+            errors:
+              - {answer: "dimos", rule: "*dimos* es del español; en portugués lleva *e*."}
+        reviewed: true
+
+      - id: a2t1-4-gap-voce-saber
+        type: gap
+        tag: a2.perfeito.irregular
+        context: "Pergunte para a Ana no pretérito perfeito (saber)."
+        context_es: "Preguntale a la Ana en pretérito perfecto (saber)."
+        text: "Ana, você ___ a que horas o diretor saiu?"
+        answers: ["soube"]
+        dims: {person: ele, verb: saber}
+        errors:
+          - {answer: "supo", rule: "*supo* es del español; en portugués lleva *ou* y *b*."}
+        reviewed: true
+
+      - id: a2t1-4-dict-escritorio
+        type: dictation
+        tag: a2.perfeito.irregular
+        text: "Ontem eu fiz o relatório, mas o Leo não pôde vir."
+        dims: {person: eu, verb: fazer}
+        reviewed: true
+
+      # Reserva
+      - id: a2t1-4-tf-nos-estar
+        type: transform
+        tag: a2.perfeito.irregular
+        reserve: true
+        source: "Nós estamos na sala de reunião."
+        instruction: "Passe a frase para o pretérito perfeito."
+        answers: ["Nós estivemos na sala de reunião.", "Estivemos na sala de reunião."]
+        dims: {person: nos, verb: estar}
+        reviewed: true
+
+      - id: a2t1-4-gap-eles-poder
+        type: gap
+        tag: a2.perfeito.irregular
+        reserve: true
+        context: "Complete no pretérito perfeito (poder)."
+        context_es: "Completá en pretérito perfecto (poder)."
+        text: "Com a chuva forte, eles não ___ sair do prédio."
+        answers: ["puderam"]
+        dims: {person: eles, verb: poder}
+        errors:
+          - {answer: "pudieron", rule: "*pudieron* es del español; en portugués termina en *-eram*."}
+        reviewed: true
+
+      - id: a2t1-4-dict-viagem
+        type: dictation
+        tag: a2.perfeito.irregular
+        reserve: true
+        text: "A viagem foi ótima e nós trouxemos fotos do Rio."
+        dims: {person: nos, verb: trazer}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Diário de viagem e trabalho", context: "Terça · 19:00 · você conta como correram os últimos dias no Rio", context_es: "Martes · 19:00 · contás cómo salieron los últimos días en Río"}
+    exercises:
+      - id: a2t1-5-wg-dia-caotico
+        type: writing-guided
+        topic: a2.t1
+        prompt: "Conte para um amigo como foi um dia agitado no trabalho ou nos estudos: que imprevistos aconteceram e como você resolveu tudo."
+        prompt_es: "Contale a un amigo cómo fue un día agitado en el trabajo o en los estudios: qué imprevistos pasaron y cómo resolviste todo."
+        constraints:
+          - "Usá al menos cinco pretéritos irregulares distintos (*fui, tive, fiz, pude, vim, disse, trouxe, pôs*...)."
+          - "Incluí al menos una oración en negativo con *poder* en pasado (*não pude / não pôde*)."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Revisá el acento circunflejo en *pôde* y *pôs*."
+          - "Evitá las trampas del español: *foi*, *teve*, *fez*, *veio*, *trouxe*."
+        checklist:
+          - "Usaste al menos cinco pretéritos irregulares bien conjugados."
+          - "No se escapó ninguna forma del español (*fue, tuvo, hizo, vino, trajo*)."
+          - "El texto tiene inicio, problema y cierre claros."
+        model: "Ontem o dia no escritório foi uma loucura! De manhã eu vim de metrô, mas o Leo teve um atraso no trânsito e não pôde participar da primeira reunião. Eu fiz a apresentação sozinho e trouxe todas as planilhas impressas. Depois a Ana disse que o cliente gostou da ideia, e nós fomos almoçar juntos para comemorar."
+        reviewed: true
+
+      - id: a2t1-5-wg-viagem-recente
+        type: writing-guided
+        topic: a2.t1
+        prompt: "A Ana pediu dicas da sua última viagem. Escreva uma mensagem contando para onde você foi, o que viu e o que trouxe na mala."
+        prompt_es: "La Ana te pidió consejos de tu último viaje. Escribí un mensaje contando adónde fuiste, qué viste y qué trajiste en la valija."
+        constraints:
+          - "Usá al menos una forma de *ir*, una de *ver*, una de *trazer* y una de *fazer* en pretérito perfecto."
+          - "Combiná *eu* con *nós* o *a gente*."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Recordá la diferencia entre *vi / vimos* (ver) y *vim / viemos* (venir)."
+          - "Conectá los momentos con *No primeiro dia*, *Depois*, *No fim da viagem*."
+        checklist:
+          - "Conjugaste bien *ir*, *ver*, *trazer* y *fazer* en pasado."
+          - "Diferenciaste *vi* (ver) de *vim* (venir)."
+          - "La respuesta suena natural como mensaje a una amiga."
+        model: "Oi, Ana! Na minha última viagem eu fui para o Rio de Janeiro com dois amigos. No primeiro dia nós fizemos uma caminhada pela orla e vimos o pôr do sol em Ipanema. A gente teve muita sorte com o tempo e esteve na praia quase todos os dias. Antes de voltar, eu trouxe café brasileiro e fotos lindas na mala."
+        reviewed: true
+
+      - id: a2t1-5-wf-semana
+        type: writing-free
+        topic: a2.t1
+        prompt: "Escreva um relato curto sobre a sua última semana: lugares aonde foi, pessoas que viu, algo que soube ou decidiu e um imprevisto que precisou resolver."
+        prompt_es: "Escribí un relato corto sobre tu última semana: lugares adonde fuiste, personas que viste, algo que supiste o decidiste y un imprevisto que tuviste que resolver."
+        tips:
+          - "Mezclá verbos irregulares frecuentes: *fui, estive, tive, fiz, soube, dei, pus, vim*."
+          - "Si hablás de otra persona con *poder*, no olvides el acento: *ela não pôde*."
+        checklist:
+          - "El texto está todo en pasado coherente."
+          - "Los verbos irregulares están bien escritos en portugués de Brasil."
+          - "Incluiste al menos un imprevisto y cómo se resolvió."
+        model: "Na semana passada eu estive muito ocupado com um projeto novo. Na terça-feira eu fui ao centro resolver um documento, mas não pude terminar tudo no mesmo dia porque o sistema caiu. Na quarta eu vim cedo para o escritório, pus a agenda em ordem e fiz todas as entregas. Na sexta eu vi meus amigos à noite, soube das novidades deles e dei muitas risadas."
+        reviewed: true

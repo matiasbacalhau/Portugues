@@ -38,6 +38,7 @@ test('reviewCandidates: solo cerrados de un ítem de otros temas sin borrador', 
     {topic: 't1', steps: [{n: 1, exercises: [{id: 'a', type: 'gap', tag: 'x'}]}]},
     {topic: 't2', steps: [{n: 1, exercises: [
       {id: 'b', type: 'gap', tag: 'y'}, {id: 'c', type: 'writing-guided'}, {id: 'e', type: 'writing-free'},
+      {id: 'd1', type: 'dictation', tag: 'y', text: 'Eu moro aqui.'}, {id: 'p1', type: 'pares', tag: 'y', pair: [{pt: 'pão', n: 1}]},
       {...sit, id: 'f'}, {id: 'g', type: 'choice', tag: 'y', options: []}, {...det, id: 'h'},
     ]}]},
     {topic: 't3', draft: true, steps: [{n: 1, exercises: [{id: 'z', type: 'gap', tag: 'w'}]}]},
@@ -358,4 +359,11 @@ test('applyRewrite: recuperar puntaje y limpiar marcas al corregir una escritura
   assert.equal(r.score, 0.75);
   assert.deepEqual(r.marks, []);
   assert.deepEqual(r.penalties, []);
+
+  // Una reescritura con puntaje menor o igual no baja el score previo
+  const hi = {
+    ...g,
+    results: [{key: 'w1', tag: null, ok: true, score: 0.9, marks: [], penalties: []}],
+  };
+  assert.equal(applyRewrite(hi, 'w1', {ok: true, score: 0.8, marks: [], penalties: []}).results[0].score, 0.9);
 });

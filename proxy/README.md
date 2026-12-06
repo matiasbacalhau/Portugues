@@ -1,8 +1,8 @@
 # Corrector de gramática (Cloudflare Worker)
 
-LanguageTool deja pasar los errores de caso y de artículo del tema 3, como *Ich habe ein Hund.* Este Worker le pide a un LLM que los marque, usando un catálogo cerrado de categorías (`llm_categories` en `content-src/lt-map.yaml`).
+LanguageTool deja pasar errores frecuentes de hispanohablantes en portugués de Brasil —cambios de género (*a leite*, *o viagem*), contracciones faltantes (*em o quarto*), *ser*/*estar* (*eu sou cansado*) y concordancia verbal (*eu mora*, *a gente moramos*)—. Este Worker le pide a un LLM que los marque usando un catálogo cerrado de categorías (`llm_categories` en `content-src/lt-map.yaml`).
 
-- La app nunca muestra texto del modelo, solo el `es` del catálogo (regla 3).
+- La app nunca muestra texto del modelo, solo el `es` del catálogo (regla 3; ver [docs/CORRECCION.md](../docs/CORRECCION.md)).
 - La clave del proveedor vive en el Worker y nunca en el repo, que es público.
 
 ## Puesta en marcha (la hacés vos: cuentas y claves)
@@ -35,16 +35,11 @@ LanguageTool deja pasar los errores de caso y de artículo del tema 3, como *Ich
    APP_TOKEN=<tu clave> node tools/grammar_bench.mjs https://portugues-grammar.<tu-cuenta>.workers.dev
    ```
    Para comparar con Gemini, agregá `gemini` al final.
-7. **Solo si el bench da 0 falsos positivos:** poné esa URL en `API` (`js/services/grammar.js`), commiteá y hacé push.
+7. **Solo si el bench da 0 falsos positivos:** verificá que `API` en `js/services/grammar.js` coincida con tu URL (`https://portugues-grammar.<tu-cuenta>.workers.dev/`), commiteá si cambió y hacé push.
 
 ## Modo juez: "Revisar com IA"
 
-Cuando la devolución de una respuesta escrita no corresponde con el error, la app ofrece **Revisar com IA** (una vez por ítem). Manda `{mode: 'judge', context, expected, answer, token}`: el ejercicio, las respuestas aceptadas y la del usuario.
-
-- El modelo elige un veredicto de una lista cerrada: `correct`, `content`, `grammar`, `spelling` o `accent`.
-- Además cita la parte equivocada de la respuesta (`quote`). Nunca devuelve una corrección ni una explicación.
-- `judge.js` descarta una cita que no esté en la respuesta, y un veredicto desconocido es un error 502.
-- La app elige su propia devolución según el veredicto (regla 3) y guarda la revisión en los reportes (⚑).
+El mismo Worker atiende `{mode: 'judge', context, expected, answer, token}` para la revisión con IA descripta en [docs/CORRECCION.md](../docs/CORRECCION.md). `judge.js` valida que el veredicto pertenezca a `['correct', 'content', 'grammar', 'spelling', 'accent']` (si no, responde 502) y descarta cualquier `quote` que no aparezca literal en `answer`.
 
 ## Cambiar de proveedor o de modelo
 

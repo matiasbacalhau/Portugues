@@ -1,0 +1,6 @@
+id: a2.u03
+level: A2
+title: "Comparar e pedir"
+topics:
+  - {id: a2.t5, file: t5-comparativos.yaml}
+  - {id: a2.t6, file: t6-imperativo.yaml}

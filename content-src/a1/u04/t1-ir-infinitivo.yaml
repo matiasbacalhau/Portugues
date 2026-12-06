@@ -1,0 +1,768 @@
+# A1 · Unidade 4 · Tema 1: Ir + infinitivo (futuro próximo).
+# Escena: viernes por la tarde en la Pousada Maré — armando los planes del feriado y el paseo en barco a la isla.
+# dims.person: eu | ele | nos | eles; dims.form: afirm | neg | perg | destino.
+# Trampas para hispanohablantes:
+# - NUNCA va *a* entre *ir* y el infinitivo (*vou estudar*, nunca *vou a estudar*).
+# - El segundo verbo queda siempre en infinitivo sin conjugar (*vamos viajar*, nunca *vamos viajamos*).
+# - Se evita *vou ir* + lugar: en Brasil se dice directo *Vou à praia* / *Vou para a ilha*.
+# - *a gente* y *você* conjugan *ir* en tercera persona del singular (*vai*).
+topic: a1.u4.t1
+tags: [a1.ir.infinitivo]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En portugués, el futuro más usado todos los días se forma con *ir* en presente + el **infinitivo directo**, **sin *a*** en el medio: *Eu vou estudar*, *Ela vai cozinhar*, *Nós vamos viajar*."
+    - "Nunca pongas *a* como en español: ~~vou a sair~~ es incorrecto; siempre *vou sair*."
+    - "El segundo verbo nunca se conjuga: queda siempre en infinitivo (*Vocês vão comer*, *A gente vai nadar*)."
+    - "Si ya hablás de desplazarte a un lugar, evitá repetir *ir*: en vez de ~~vou ir à praia~~, en Brasil se dice directo *Vou à praia* o *Vou para a praia*."
+  table:
+    head: ["Persona", "ir (presente)", "+ infinitivo", "Ejemplo"]
+    rows:
+      - ["eu", "vou", "viajar", "Eu vou viajar no sábado."]
+      - ["você / ele / ela / a gente", "vai", "cozinhar", "A gente vai cozinhar hoje."]
+      - ["nós", "vamos", "visitar", "Nós vamos visitar a ilha."]
+      - ["vocês / eles / elas", "vão", "sair", "Eles vão sair cedo."]
+  more:
+    - "En la negación, *não* va siempre delante de *ir*: *Eu não vou trabalhar amanhã*, *Eles não vão pegar o barco*."
+    - "Para preguntar por planes, el orden es igual al afirmativo y cambia la entonación: *Você vai descansar hoje?* · *Onde vocês vão almoçar?*"
+    - "Ojo con *vamos* + infinitivo: en portugués *Vamos sair!* sirve tanto para futuro ('Vamos a salir') como para invitar ('¡Salgamos!')."
+    - "Aunque existe un futuro sintético (*viajarei*, *comerei*), en el Brasil cotidiano casi siempre se usa *ir + infinitivo*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Planos para o feriado", context: "Sexta · 18:00 · na varanda da pousada o grupo combina o passeio de sábado", context_es: "Viernes · 18:00 · en el balcón de la pousada el grupo arregla el paseo del sábado"}
+    exercises:
+      - id: u4t1-1-det-sem-a
+        type: detective
+        tag: a1.ir.infinitivo
+        sentences:
+          - {pt: "Eu vou comprar a passagem amanhã.", highlight: "vou comprar"}
+          - {pt: "A Lea vai preparar o almoço.", highlight: "vai preparar"}
+          - {pt: "A gente vai visitar a ilha.", highlight: "vai visitar"}
+          - {pt: "Nós vamos fazer uma trilha.", highlight: "vamos fazer"}
+          - {pt: "Eles vão dormir cedo hoje.", highlight: "vão dormir"}
+        rules:
+          - {text: "El futuro próximo une *ir* conjugado directamente con el infinitivo, sin ninguna preposición en el medio.", correct: true}
+          - {text: "Igual que en español, siempre lleva *a* entre *ir* y el infinitivo."}
+          - {text: "Los dos verbos se conjugan en la misma persona del presente."}
+        apply:
+          - {text: "Eu ___ viajar no feriado. (ir)", answers: ["vou"], dims: {person: eu, form: afirm}}
+          - {text: "O Tom ___ nadar na cachoeira. (ir)", answers: ["vai"], dims: {person: ele, form: afirm}}
+          - {text: "Nós ___ caminhar na areia. (ir)", answers: ["vamos"], dims: {person: nos, form: afirm}}
+        curiosities: ["Diferencia clave con el español: en portugués nunca va *a* antes del infinitivo."]
+        reviewed: true
+
+      - id: u4t1-1-det-neg-perg
+        type: detective
+        tag: a1.ir.infinitivo
+        sentences:
+          - {pt: "Eu não vou trabalhar no sábado.", highlight: "não vou trabalhar"}
+          - {pt: "Você vai levar guarda-chuva?", highlight: "vai levar"}
+          - {pt: "A Ana não vai sair de casa.", highlight: "não vai sair"}
+          - {pt: "Vocês vão almoçar na praia?", highlight: "vão almoçar"}
+          - {pt: "O Leo e o Rafa vão descansar.", highlight: "vão descansar"}
+        rules:
+          - {text: "En la negación, *não* va antes del verbo auxiliar; en preguntas y respuestas el segundo verbo queda siempre en infinitivo.", correct: true}
+          - {text: "En la negación, *não* se coloca entre el verbo auxiliar y el infinitivo."}
+          - {text: "En las preguntas el verbo auxiliar se conjuga igual para *você* y *vocês*."}
+        apply:
+          - {text: "Eles ___ assistir ao filme hoje. (ir)", answers: ["vão"], dims: {person: eles, form: afirm}}
+          - {text: "Você não ___ esperar o barco? (ir)", answers: ["vai"], dims: {person: ele, form: neg}}
+          - {text: "A gente ___ pedir peixe no almoço. (ir)", answers: ["vai"], dims: {person: ele, form: afirm}}
+        reviewed: true
+
+      - id: u4t1-1-ch-sem-a
+        type: choice
+        tag: a1.ir.infinitivo
+        prompt: "O Leo conta o plano dele para amanhã de manhã. Qual frase está certa?"
+        prompt_es: "El Leo cuenta su plan para mañana a la mañana. ¿Qué frase está bien?"
+        options:
+          - {text: "Amanhã eu vou estudar na varanda.", correct: true}
+          - {text: "Amanhã eu vou a estudar na varanda.", rule: "En portugués no se pone *a* entre el verbo auxiliar y el infinitivo."}
+          - {text: "Amanhã eu vou estudo na varanda.", rule: "El segundo verbo queda siempre en infinitivo, sin conjugar."}
+          - {text: "Amanhã eu vai estudar na varanda.", rule: "El verbo auxiliar tiene que concordar con la primera persona del singular."}
+        dims: {person: eu, form: afirm}
+        reviewed: true
+
+      - id: u4t1-1-ch-destino
+        type: choice
+        tag: a1.ir.infinitivo
+        prompt: "O Rafa avisa que amanhã o destino dele é a praia. Qual frase soa natural no Brasil?"
+        prompt_es: "El Rafa avisa que mañana su destino es la playa. ¿Qué frase suena natural en Brasil?"
+        options:
+          - {text: "Amanhã eu vou para a praia cedo.", correct: true}
+          - {text: "Amanhã eu vou ir para a praia cedo.", rule: "En portugués se evita repetir dos veces el mismo verbo de movimiento: alcanza con conjugarlo una sola vez."}
+          - {text: "Amanhã eu vou a ir para a praia cedo.", rule: "Ni se pone *a* ni se repite el verbo de movimiento."}
+        dims: {person: eu, form: destino}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-1-det-pessoas
+        type: detective
+        tag: a1.ir.infinitivo
+        reserve: true
+        sentences:
+          - {pt: "Eu vou ligar para a minha mãe.", highlight: "vou ligar"}
+          - {pt: "Você vai ver o pôr do sol?", highlight: "vai ver"}
+          - {pt: "Nós vamos ler na rede.", highlight: "vamos ler"}
+          - {pt: "Elas vão comprar frutas na feira.", highlight: "vão comprar"}
+        rules:
+          - {text: "El verbo auxiliar cambia según la persona, mientras el verbo de la acción se mantiene siempre en infinitivo.", correct: true}
+          - {text: "El verbo de la acción cambia de terminación según la persona."}
+          - {text: "La forma de *vocês/eles* termina igual que la de *você*."}
+        apply:
+          - {text: "Nós ___ preparar um bolo hoje. (ir)", answers: ["vamos"], dims: {person: nos, form: afirm}}
+          - {text: "Vocês ___ morar perto do mar? (ir)", answers: ["vão"], dims: {person: eles, form: perg}}
+        reviewed: true
+
+      - id: u4t1-1-ch-a-gente
+        type: choice
+        tag: a1.ir.infinitivo
+        reserve: true
+        prompt: "A Ana fala dos planos do grupo todo usando *a gente*. Qual frase está certa?"
+        prompt_es: "La Ana habla de los planes de todo el grupo usando *a gente*. ¿Qué frase está bien?"
+        options:
+          - {text: "No domingo a gente vai descansar aqui.", correct: true}
+          - {text: "No domingo a gente vamos descansar aqui.", rule: "*a gente* conjuga siempre en tercera persona del singular."}
+          - {text: "No domingo a gente vai a descansar aqui.", rule: "En portugués no se agrega *a* antes del infinitivo."}
+        dims: {person: ele, form: afirm}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Preparando as mochilas", context: "Sexta · 20:00 · cada pessoa organiza os planos para o fim de semana", context_es: "Viernes · 20:00 · cada persona organiza sus planes para el fin de semana"}
+    exercises:
+      - id: u4t1-2-gap-eu-viajar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete com a forma certa do futuro próximo (ir + viajar)."
+        context_es: "Completá con el futuro próximo (ir + viajar)."
+        text: "No feriado eu ___ para o sul."
+        answers: ["vou viajar"]
+        dims: {person: eu, form: afirm}
+        errors:
+          - {answer: "vou a viajar", rule: "En portugués no se escribe *a* entre los dos verbos."}
+          - {answer: "vou viajo", rule: "El segundo verbo queda siempre en infinitivo."}
+        reviewed: true
+
+      - id: u4t1-2-gap-ela-cozinhar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete o plano da Lea para o jantar (ir + cozinhar)."
+        context_es: "Completá el plan de la Lea para la cena (ir + cozinhar)."
+        text: "Hoje à noite a Lea ___ arroz e peixe."
+        answers: ["vai cozinhar"]
+        dims: {person: ele, form: afirm}
+        errors:
+          - {answer: "vai a cozinhar", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+          - {answer: "va cozinhar", rule: "*va* es del español: la tercera persona del singular lleva diptongo en portugués."}
+        reviewed: true
+
+      - id: u4t1-2-gap-nos-visitar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete o plano do grupo (ir + visitar)."
+        context_es: "Completá el plan del grupo (ir + visitar)."
+        text: "Amanhã nós ___ a cachoeira grande."
+        answers: ["vamos visitar"]
+        dims: {person: nos, form: afirm}
+        errors:
+          - {answer: "vamos a visitar", rule: "En portugués nunca se pone *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-2-gap-eles-sair
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete o plano do Tom e do Leo (ir + sair)."
+        context_es: "Completá el plan del Tom y del Leo (ir + sair)."
+        text: "Eles ___ da pousada às sete da manhã."
+        answers: ["vão sair"]
+        dims: {person: eles, form: afirm}
+        errors:
+          - {answer: "vão a sair", rule: "Sin *a* entre los dos verbos."}
+          - {answer: "van sair", rule: "*van* es del español: en portugués lleva diptongo nasal."}
+        reviewed: true
+
+      - id: u4t1-2-gap-a-gente-fazer
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete com *a gente* (ir + fazer)."
+        context_es: "Completá con *a gente* (ir + fazer)."
+        text: "No sábado a gente ___ uma trilha na montanha."
+        answers: ["vai fazer"]
+        dims: {person: ele, form: afirm}
+        errors:
+          - {answer: "vamos fazer", rule: "*a gente* conjuga en tercera persona del singular."}
+          - {answer: "vai a fazer", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-2-gap-eu-nao-trabalhar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Negue o plano para o domingo (não + ir + trabalhar)."
+        context_es: "Negá el plan para el domingo (não + ir + trabalhar)."
+        text: "Neste domingo eu ___."
+        answers: ["não vou trabalhar"]
+        dims: {person: eu, form: neg}
+        errors:
+          - {answer: "vou não trabalhar", rule: "La negación va siempre delante del verbo auxiliar."}
+          - {answer: "não vou a trabalhar", rule: "En portugués no se usa *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-2-gap-voce-comprar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Pergunte para a Mia sobre o bilhete (ir + comprar)."
+        context_es: "Preguntale a la Mia por el pasaje (ir + comprar)."
+        text: "Você ___ a passagem do barco hoje?"
+        answers: ["vai comprar"]
+        dims: {person: ele, form: perg}
+        errors:
+          - {answer: "vai a comprar", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+          - {answer: "vas comprar", rule: "*você* usa la tercera persona del singular, nunca *vas*."}
+        reviewed: true
+
+      - id: u4t1-2-gap-elas-esperar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete o plano da Ana e da Lea (ir + esperar)."
+        context_es: "Completá el plan de la Ana y la Lea (ir + esperar)."
+        text: "Elas ___ o ônibus na esquina."
+        answers: ["vão esperar"]
+        dims: {person: eles, form: afirm}
+        errors:
+          - {answer: "vão a esperar", rule: "En portugués el infinitivo sigue directo, sin *a*."}
+        reviewed: true
+
+      - id: u4t1-2-se-conjugado
+        type: spot-error
+        tag: a1.ir.infinitivo
+        prompt: "Mensagem do Leo no grupo da pousada. Há um erro."
+        prompt_es: "Mensaje del Leo en el grupo de la pousada. Hay un error."
+        tokens: ["Amanhã", "eu", "vou", "almoço", "perto", "do", "mar."]
+        wrong: 3
+        corrections: ["almoçar"]
+        rule: "Después del verbo auxiliar, el segundo verbo va siempre en infinitivo."
+        dims: {person: eu, form: afirm}
+        reviewed: true
+
+      - id: u4t1-2-ord-vamos-nadar
+        type: order
+        tag: a1.ir.infinitivo
+        prompt: "Conte o plano do grupo depois da trilha."
+        prompt_es: "Contás el plan del grupo después del sendero."
+        chunks: ["na cachoeira", "nós", "nadar", "vamos"]
+        answers: [["nós", "vamos", "nadar", "na cachoeira"]]
+        dims: {person: nos, form: afirm}
+        reviewed: true
+
+      - id: u4t1-2-se-van
+        type: spot-error
+        tag: a1.ir.infinitivo
+        prompt: "Frase do Martín sobre os amigos. Há um erro."
+        prompt_es: "Frase del Martín sobre los amigos. Hay un error."
+        tokens: ["Eles", "van", "visitar", "o", "parque", "hoje."]
+        wrong: 1
+        corrections: ["vão"]
+        rule: "*van* es del español: en portugués la tercera persona del plural termina con diptongo nasal."
+        dims: {person: eles, form: afirm}
+        reviewed: true
+
+      - id: u4t1-2-ord-nao-vai-chover
+        type: order
+        tag: a1.ir.infinitivo
+        prompt: "Diga que a previsão do tempo é boa para amanhã."
+        prompt_es: "Decís que el pronóstico es bueno para mañana."
+        chunks: ["chover", "amanhã", "não", "vai"]
+        answers: [["amanhã", "não", "vai", "chover"], ["não", "vai", "chover", "amanhã"]]
+        dims: {person: ele, form: neg}
+        reviewed: true
+
+      - id: u4t1-2-ch-previsao
+        type: choice
+        tag: a1.ir.infinitivo
+        prompt: "O céu está bem azul. Como a Ana comenta sobre o clima do passeio?"
+        prompt_es: "El cielo está bien azul. ¿Cómo comenta la Ana sobre el clima del paseo?"
+        options:
+          - {text: "Hoje vai fazer muito sol!", correct: true}
+          - {text: "Hoje vai a fazer muito sol!", rule: "En portugués no se usa *a* antes del infinitivo."}
+          - {text: "Hoje vai faz muito sol!", rule: "El segundo verbo queda siempre en infinitivo."}
+        dims: {person: ele, form: afirm}
+        reviewed: true
+
+      - id: u4t1-2-ord-voces-vao-levar
+        type: order
+        tag: a1.ir.infinitivo
+        prompt: "Pergunte para o grupo se eles planejam levar toalha."
+        prompt_es: "Preguntás al grupo si planean llevar toalla."
+        chunks: ["toalha?", "vão", "vocês", "levar"]
+        answers: [["vocês", "vão", "levar", "toalha?"]]
+        dims: {person: eles, form: perg}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-2-se-a-gente-vamos
+        type: spot-error
+        tag: a1.ir.infinitivo
+        reserve: true
+        prompt: "Recado do Tom para a Ana. Há um erro."
+        prompt_es: "Nota del Tom para la Ana. Hay un error."
+        tokens: ["A", "gente", "vamos", "chegar", "às", "oito."]
+        wrong: 2
+        corrections: ["vai"]
+        rule: "*a gente* conjuga el verbo auxiliar en tercera persona del singular."
+        dims: {person: ele, form: afirm}
+        reviewed: true
+
+      - id: u4t1-2-ord-vou-ligar
+        type: order
+        tag: a1.ir.infinitivo
+        reserve: true
+        prompt: "Avise que você planeja telefonar para a recepção."
+        prompt_es: "Avisás que vas a llamar por teléfono a recepción."
+        chunks: ["para a recepção", "eu", "ligar", "vou"]
+        answers: [["eu", "vou", "ligar", "para a recepção"]]
+        dims: {person: eu, form: afirm}
+        reviewed: true
+
+      - id: u4t1-2-se-vas
+        type: spot-error
+        tag: a1.ir.infinitivo
+        reserve: true
+        prompt: "Pergunta do Martín para o Leo. Há um erro."
+        prompt_es: "Pregunta del Martín al Leo. Hay un error."
+        tokens: ["Leo,", "você", "vas", "descansar", "depois", "do", "almoço?"]
+        wrong: 2
+        corrections: ["vai"]
+        rule: "*vas* es del español: con *você* se usa la tercera persona del singular en portugués."
+        dims: {person: ele, form: perg}
+        reviewed: true
+
+      - id: u4t1-2-ord-nao-vamos-pegar
+        type: order
+        tag: a1.ir.infinitivo
+        reserve: true
+        prompt: "Diga que o grupo não planeja pegar o ônibus."
+        prompt_es: "Decís que el grupo no va a tomar el colectivo."
+        chunks: ["pegar", "não", "o ônibus", "vamos", "nós"]
+        answers: [["nós", "não", "vamos", "pegar", "o ônibus"]]
+        dims: {person: nos, form: neg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Roteiro do sábado", context: "Sexta · 21:30 · a Ana manda o plano do passeio para a Ilha Grande no grupo", context_es: "Viernes · 21:30 · la Ana manda el plan del paseo a Ilha Grande en el grupo"}
+    exercises:
+      - id: u4t1-3-read-ilha
+        type: reading
+        title: "Passeio de sábado!"
+        text: |
+          Oi, pessoal! Aqui está o plano do nosso passeio de amanhã para a ilha:
+          Nós vamos sair da pousada às sete horas. O ônibus até o porto passa cedo, então não vamos esperar ninguém na esquina!
+          Às nove, a gente vai pegar o barco. Quando chegar lá, o Tom e o Leo vão fazer a trilha até a cachoeira. Eu e a Lea não vamos subir a montanha: nós vamos descansar na areia e nadar no mar.
+          À uma da tarde todo mundo vai almoçar no restaurante do cais. E fiquem tranquilos: segundo a previsão, não vai chover!
+          Ana
+        questions:
+          - tag: a1.ir.infinitivo
+            prompt: "A que horas o grupo planeja sair da pousada?"
+            options:
+              - {text: "Às sete horas.", correct: true}
+              - {text: "Às nove horas.", rule: "A las nueve toman el barco.", content: true}
+              - {text: "À uma da tarde.", rule: "A la una almuerzan en el restaurante.", content: true}
+            dims: {person: nos, form: afirm}
+          - tag: a1.ir.infinitivo
+            prompt: "O que o Tom e o Leo planejam fazer na ilha?"
+            options:
+              - {text: "A trilha até a cachoeira.", correct: true}
+              - {text: "Descansar na areia e nadar.", rule: "Ese es el plan de la Ana y la Lea.", content: true}
+              - {text: "Ficar na pousada.", rule: "Todos salen juntos a las siete.", content: true}
+            dims: {person: eles, form: afirm}
+          - tag: a1.ir.infinitivo
+            prompt: "Qual é o plano da Ana e da Lea na ilha?"
+            options:
+              - {text: "Descansar na areia e nadar no mar.", correct: true}
+              - {text: "Subir a montanha com o Tom.", rule: "Ellas dicen que no suben la montaña.", content: true}
+              - {text: "Esperar o ônibus na esquina.", rule: "No van a esperar a nadie en la esquina.", content: true}
+            dims: {person: nos, form: neg}
+          - tag: a1.ir.infinitivo
+            prompt: "Como está a previsão do tempo para o passeio?"
+            options:
+              - {text: "Não vai chover.", correct: true}
+              - {text: "Vai chover o dia inteiro.", rule: "La Ana dice que se queden tranquilos con el pronóstico.", content: true}
+              - {text: "O texto não fala do tempo.", rule: "Mirá la última oración antes de la firma.", content: true}
+            dims: {person: ele, form: neg}
+        reviewed: true
+
+      - id: u4t1-3-tr-eu-estudar
+        type: translate
+        tag: a1.ir.infinitivo
+        from: es
+        source: "Mañana voy a estudiar portugués."
+        answers: ["Amanhã eu vou estudar português.", "Amanhã vou estudar português."]
+        dims: {person: eu, form: afirm}
+        errors:
+          - {answer: "Amanhã eu vou a estudar português.", rule: "En portugués nunca va *a* entre el verbo auxiliar y el infinitivo."}
+          - {answer: "Amanhã vou a estudar português.", rule: "En portugués nunca va *a* entre el verbo auxiliar y el infinitivo."}
+        reviewed: true
+
+      - id: u4t1-3-se-vai-trabalha
+        type: spot-error
+        tag: a1.ir.infinitivo
+        prompt: "Recado do Rafa sobre a segunda-feira. Há um erro."
+        prompt_es: "Nota del Rafa sobre el lunes. Hay un error."
+        tokens: ["Na", "segunda", "o", "Rafa", "vai", "trabalha", "no", "centro."]
+        wrong: 5
+        corrections: ["trabalhar"]
+        rule: "Después del verbo auxiliar, el segundo verbo va siempre en infinitivo."
+        dims: {person: ele, form: afirm}
+        reviewed: true
+
+      - id: u4t1-3-tr-nos-visitar
+        type: translate
+        tag: a1.ir.infinitivo
+        from: es
+        source: "Nosotros vamos a visitar la isla."
+        answers: ["Nós vamos visitar a ilha.", "Vamos visitar a ilha."]
+        dims: {person: nos, form: afirm}
+        errors:
+          - {answer: "Nós vamos a visitar a ilha.", rule: "Sin *a* antes del infinitivo en portugués."}
+        reviewed: true
+
+      - id: u4t1-3-se-eles-vai
+        type: spot-error
+        tag: a1.ir.infinitivo
+        prompt: "Frase da Lea sobre os hóspedes novos. Há um erro."
+        prompt_es: "Frase de la Lea sobre los huéspedes nuevos. Hay un error."
+        tokens: ["Eles", "vai", "pegar", "o", "barco", "das", "nove."]
+        wrong: 1
+        corrections: ["vão"]
+        rule: "Con *eles*, el verbo auxiliar va en tercera persona del plural."
+        dims: {person: eles, form: afirm}
+        reviewed: true
+
+      - id: u4t1-3-tr-ela-nao-sair
+        type: translate
+        tag: a1.ir.infinitivo
+        from: es
+        source: "Ella no va a salir hoy."
+        answers: ["Ela não vai sair hoje."]
+        dims: {person: ele, form: neg}
+        errors:
+          - {answer: "Ela não vai a sair hoje.", rule: "En portugués el infinitivo sigue directo, sin *a*."}
+          - {answer: "Ela vai não sair hoje.", rule: "La negación va siempre delante del verbo auxiliar."}
+        reviewed: true
+
+      - id: u4t1-3-se-nos-vao
+        type: spot-error
+        tag: a1.ir.infinitivo
+        prompt: "Mensagem do Leo sobre o jantar. Há um erro."
+        prompt_es: "Mensaje del Leo sobre la cena. Hay un error."
+        tokens: ["Hoje", "nós", "vão", "cozinhar", "na", "pousada."]
+        wrong: 2
+        corrections: ["vamos"]
+        rule: "Con *nós*, el verbo auxiliar va en primera persona del plural."
+        dims: {person: nos, form: afirm}
+        reviewed: true
+
+      - id: u4t1-3-tr-voces-almocar
+        type: translate
+        tag: a1.ir.infinitivo
+        from: es
+        source: "¿Ustedes van a almorzar aquí?"
+        answers: ["Vocês vão almoçar aqui?"]
+        dims: {person: eles, form: perg}
+        errors:
+          - {answer: "Vocês vão a almoçar aqui?", rule: "Sin *a* entre los dos verbos en portugués."}
+          - {answer: "Vocês van almoçar aqui?", rule: "*van* es del español."}
+        reviewed: true
+
+      - id: u4t1-3-se-eu-vai
+        type: spot-error
+        tag: a1.ir.infinitivo
+        prompt: "Anotação do Tom na agenda. Há um erro."
+        prompt_es: "Anotación del Tom en la agenda. Hay un error."
+        tokens: ["No", "domingo", "eu", "vai", "dormir", "até", "tarde."]
+        wrong: 3
+        corrections: ["vou"]
+        rule: "Con *eu*, el verbo auxiliar usa la primera persona del singular."
+        dims: {person: eu, form: afirm}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-3-tr-a-gente-descansar
+        type: translate
+        tag: a1.ir.infinitivo
+        reserve: true
+        from: es
+        source: "Hoy vamos a descansar en la playa. (con a gente)"
+        answers: ["Hoje a gente vai descansar na praia.", "A gente vai descansar na praia hoje."]
+        dims: {person: ele, form: afirm}
+        errors:
+          - {answer: "Hoje a gente vamos descansar na praia.", rule: "*a gente* conjuga en tercera persona del singular."}
+          - {answer: "Hoje a gente vai a descansar na praia.", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-3-se-vamos-dormimos
+        type: spot-error
+        tag: a1.ir.infinitivo
+        reserve: true
+        prompt: "Recado da Ana para os amigos. Há um erro."
+        prompt_es: "Recado de la Ana para los amigos. Hay un error."
+        tokens: ["Hoje", "nós", "vamos", "dormimos", "bem", "cedo."]
+        wrong: 3
+        corrections: ["dormir"]
+        rule: "El segundo verbo nunca se conjuga: va siempre en infinitivo."
+        dims: {person: nos, form: afirm}
+        reviewed: true
+
+      - id: u4t1-3-tr-nao-vai-chover
+        type: translate
+        tag: a1.ir.infinitivo
+        reserve: true
+        from: es
+        source: "Mañana no va a llover."
+        answers: ["Amanhã não vai chover.", "Não vai chover amanhã."]
+        dims: {person: ele, form: neg}
+        errors:
+          - {answer: "Amanhã não vai a chover.", rule: "En portugués nunca va *a* antes del infinitivo."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "No porto e na ilha", context: "Sábado · 8:30 · você organiza o passeio com o grupo antes de embarcar", context_es: "Sábado · 8:30 · organizás el paseo con el grupo antes de embarcar"}
+    field: viagem
+    exercises:
+      - id: u4t1-4-sit-porto
+        type: situation
+        scene: {title: "Na bilheteria do porto", context: "8:35 · você combina as passagens com a Ana", context_es: "8:35 · coordinás los pasajes con la Ana"}
+        bubbles:
+          - {who: them, text: "O barco sai em vinte minutos. Você já comprou sua passagem?"}
+          - {who: me, text: "Ainda não: eu ___ (ir + comprar) agora na fila. E o Tom e o Leo ___ (ir + esperar) a gente lá perto do barco."}
+        gaps:
+          - tag: a1.ir.infinitivo
+            answers: ["vou comprar"]
+            dims: {person: eu, form: afirm}
+            errors:
+              - {answer: "vou a comprar", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+          - tag: a1.ir.infinitivo
+            answers: ["vão esperar"]
+            dims: {person: eles, form: afirm}
+            errors:
+              - {answer: "vão a esperar", rule: "Sin *a* antes del infinitivo."}
+              - {answer: "vai esperar", rule: "El sujeto es plural (el Tom y el Leo)."}
+        reviewed: true
+
+      - id: u4t1-4-tf-futuro-estudar
+        type: transform
+        tag: a1.ir.infinitivo
+        source: "Eu estudo português hoje."
+        instruction: "Passe a frase para o futuro próximo trocando *hoje* por *amanhã*."
+        answers: ["Eu vou estudar português amanhã.", "Vou estudar português amanhã."]
+        dims: {person: eu, form: afirm}
+        reviewed: true
+
+      - id: u4t1-4-sit-trilha
+        type: situation
+        scene: {title: "Na entrada da trilha", context: "10:00 · você conversa com o Tom sobre o caminho", context_es: "10:00 · charlás con el Tom sobre el recorrido"}
+        bubbles:
+          - {who: them, text: "A trilha da montanha é longa. Vocês querem subir com a gente?"}
+          - {who: me, text: "Nós ___ (ir + caminhar) até a cachoeira, mas não ___ (ir + subir) até o topo porque faz muito calor."}
+        gaps:
+          - tag: a1.ir.infinitivo
+            answers: ["vamos caminhar"]
+            dims: {person: nos, form: afirm}
+            errors:
+              - {answer: "vamos a caminhar", rule: "Sin *a* entre los dos verbos."}
+          - tag: a1.ir.infinitivo
+            answers: ["vamos subir"]
+            dims: {person: nos, form: neg}
+            errors:
+              - {answer: "vamos a subir", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-4-gap-a-gente-nadar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete com *a gente* (ir + nadar)."
+        context_es: "Completá con *a gente* (ir + nadar)."
+        text: "Depois do almoço, a gente ___ no mar."
+        answers: ["vai nadar"]
+        dims: {person: ele, form: afirm}
+        errors:
+          - {answer: "vamos nadar", rule: "*a gente* conjuga en tercera persona del singular."}
+          - {answer: "vai a nadar", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-4-sit-almoco
+        type: situation
+        scene: {title: "No restaurante do cais", context: "13:00 · o garçom pergunta o que vocês querem pedir", context_es: "13:00 · el mozo pregunta qué van a pedir"}
+        bubbles:
+          - {who: them, text: "Boa tarde! Vocês já decidiram o almoço?"}
+          - {who: me, text: "Sim! Eu ___ (ir + pedir) o peixe com salada, e a Lea ___ (ir + comer) arroz com feijão."}
+        gaps:
+          - tag: a1.ir.infinitivo
+            answers: ["vou pedir"]
+            dims: {person: eu, form: afirm}
+            errors:
+              - {answer: "vou a pedir", rule: "Sin *a* antes del infinitivo."}
+          - tag: a1.ir.infinitivo
+            answers: ["vai comer"]
+            dims: {person: ele, form: afirm}
+            errors:
+              - {answer: "vai a comer", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-4-tf-futuro-eles
+        type: transform
+        tag: a1.ir.infinitivo
+        source: "Eles descansam na praia."
+        instruction: "Passe a frase para o futuro próximo começando com *Amanhã*."
+        answers: ["Amanhã eles vão descansar na praia."]
+        dims: {person: eles, form: afirm}
+        reviewed: true
+
+      - id: u4t1-4-gap-voce-ligar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Pergunte para a Ana se ela planeja telefonar para o motorista (ir + ligar)."
+        context_es: "Preguntale a la Ana si va a llamar al chofer (ir + ligar)."
+        text: "Ana, você ___ para o motorista antes de voltar?"
+        answers: ["vai ligar"]
+        dims: {person: ele, form: perg}
+        errors:
+          - {answer: "vai a ligar", rule: "En portugués no se usa *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-4-sit-volta
+        type: situation
+        scene: {title: "Voltando de barco", context: "17:30 · vocês combinam a noite na pousada", context_es: "17:30 · arreglan la noche en la pousada"}
+        bubbles:
+          - {who: them, text: "Que dia incrível! O que vocês têm planejado para hoje à noite?"}
+          - {who: me, text: "Eu ___ (não + ir + sair) porque estou cansado. Mas o Rafa e o Tom ___ (ir + assistir) a um filme na sala."}
+        gaps:
+          - tag: a1.ir.infinitivo
+            answers: ["não vou sair"]
+            dims: {person: eu, form: neg}
+            errors:
+              - {answer: "não vou a sair", rule: "Sin *a* antes del infinitivo."}
+          - tag: a1.ir.infinitivo
+            answers: ["vão assistir"]
+            dims: {person: eles, form: afirm}
+            errors:
+              - {answer: "vão a assistir", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-4-gap-nos-voltar
+        type: gap
+        tag: a1.ir.infinitivo
+        context: "Complete com *nós* (ir + voltar)."
+        context_es: "Completá con *nós* (ir + voltar)."
+        text: "No próximo feriado nós ___ para essa ilha!"
+        answers: ["vamos voltar"]
+        dims: {person: nos, form: afirm}
+        errors:
+          - {answer: "vamos a voltar", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-4-dict-passeio
+        type: dictation
+        tag: a1.ir.infinitivo
+        text: "Amanhã nós vamos visitar a ilha de barco."
+        dims: {person: nos, form: afirm}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-4-tf-futuro-nos
+        type: transform
+        tag: a1.ir.infinitivo
+        reserve: true
+        source: "Nós compramos frutas na feira."
+        instruction: "Passe a frase para o futuro próximo começando com *No sábado*."
+        answers: ["No sábado nós vamos comprar frutas na feira.", "No sábado vamos comprar frutas na feira."]
+        dims: {person: nos, form: afirm}
+        reviewed: true
+
+      - id: u4t1-4-gap-eles-ler
+        type: gap
+        tag: a1.ir.infinitivo
+        reserve: true
+        context: "Complete com *eles* (ir + ler)."
+        context_es: "Completá con *eles* (ir + ler)."
+        text: "Depois do café, eles ___ o mapa da estrada."
+        answers: ["vão ler"]
+        dims: {person: eles, form: afirm}
+        errors:
+          - {answer: "vão a ler", rule: "Sin *a* antes del infinitivo."}
+        reviewed: true
+
+      - id: u4t1-4-dict-chover
+        type: dictation
+        tag: a1.ir.infinitivo
+        reserve: true
+        text: "Hoje não vai chover, então eu vou nadar no mar."
+        dims: {person: eu, form: neg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Planos do fim de semana", context: "Sexta · 22:00 · você conta seus planos no grupo da pousada", context_es: "Viernes · 22:00 · contás tus planes en el grupo de la pousada"}
+    exercises:
+      - id: u4t1-5-wg-fim-de-semana
+        type: writing-guided
+        topic: a1.u4.t1
+        prompt: "Conte ao grupo o que você e seus amigos planejam fazer neste fim de semana."
+        prompt_es: "Contale al grupo qué planes tenés con tus amigos para este fin de semana."
+        constraints:
+          - "Usá al menos tres personas distintas de *ir + infinitivo* (*vou*, *vai*, *vamos* o *vão*)."
+          - "Incluí una negación (*não vou / não vamos*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Nunca pongas *a* entre *ir* y el infinitivo: *vou visitar*, *vamos comer*."
+          - "Con *a gente* el verbo va en singular: *a gente vai sair*."
+        checklist:
+          - "Ninguna frase lleva *a* entre *ir* y el infinitivo."
+          - "El segundo verbo quedó siempre en infinitivo."
+          - "Incluiste al menos una negación y un plan grupal."
+        model: "Oi, pessoal! Neste sábado eu vou acordar cedo e vou visitar a ilha com o grupo. Nós vamos pegar o barco das nove e a gente vai almoçar perto do mar. No domingo eu não vou trabalhar: eu vou descansar na varanda e ler um livro. Vocês vão levar toalha?"
+        reviewed: true
+
+      - id: u4t1-5-wg-feriado
+        type: writing-guided
+        topic: a1.u4.t1
+        prompt: "A Ana perguntou o que você planeja fazer no próximo feriado. Responda com um recado curto."
+        prompt_es: "La Ana preguntó qué pensás hacer el próximo feriado. Respondé con un mensaje corto."
+        constraints:
+          - "Mencioná tus planes y el plan de otra persona (un amigo o familiar)."
+          - "Evitá repetir *vou ir* para destinos."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Para destinos decí directo *Vou para a praia* o *Vou à montanha*."
+          - "Podés cerrar combinando un encuentro con *vamos* + infinitivo."
+        checklist:
+          - "Conjugaste bien *ir* según cada persona."
+          - "No pusiste *a* antes del infinitivo ni repetiste *vou ir*."
+          - "Tiene saludo y cierre natural."
+        model: "Oi, Ana! No próximo feriado eu vou viajar para a montanha com a minha irmã. Nós vamos fazer uma trilha e visitar uma cachoeira. Ela vai tirar muitas fotos e eu vou cozinhar à noite na casa. Quando a gente voltar, vamos jantar juntos na pousada!"
+        reviewed: true
+
+      - id: u4t1-5-wf-amanha
+        type: writing-free
+        topic: a1.u4.t1
+        prompt: "Escreva um texto curto contando seus planos para amanhã, da manhã até a noite: o que você pretende fazer, o que prefere evitar e com quem pretende se encontrar."
+        prompt_es: "Escribí un texto corto contando tus planes para mañana, de la mañana a la noche: qué pensás hacer, qué preferís evitar y con quién pensás verte."
+        tips:
+          - "Conectá los momentos del día: *De manhã*, *Depois do almoço*, *À noite*."
+          - "Recordá que *não* va siempre antes de *vou / vai / vamos / vão*."
+        checklist:
+          - "Usaste *ir + infinitivo* sin *a* en todo el texto."
+          - "Incluiste planes positivos y al menos uno negativo."
+          - "El texto fluye de la mañana a la noche."
+        model: "Amanhã eu vou acordar às oito e vou tomar café na cozinha da pousada. De manhã eu vou estudar português na varanda. Depois do almoço eu e o Leo vamos caminhar no parque, mas nós não vamos pegar o metrô. À noite a gente vai assistir a um filme na sala e eu vou dormir cedo."
+        reviewed: true

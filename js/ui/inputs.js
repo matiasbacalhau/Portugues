@@ -23,7 +23,7 @@ export function answerInput({ multiline = false, label, lang = 'pt-BR' } = {}) {
     onpointerdown: e => e.preventDefault(),
     onclick: () => insert(ch),
   }, ch));
-  const root = h('div', { class: 'answer' }, label && h('label', { for: id }, label), field, h('div', { class: 'umlauts' }, keys));
+  const root = h('div', { class: 'answer' }, label && h('label', { for: id }, label), field, h('div', { class: 'diacritics' }, keys));
   root.value = () => field.value.normalize('NFC');
   root.focus = () => field.focus();
   return root;

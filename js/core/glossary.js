@@ -1,13 +1,5 @@
 // Glosario 30/40/30 (spec §5.4). Puro: el azar entra por `rng` (() => [0,1)).
-
-function shuffled(list, rng) {
-  const a = [...list];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
+import { shuffled } from './random.js';
 
 // Devuelve [{lemma, article|null, plural, es, image|null, group: 'vista'|'cercana'|'nivel'}].
 // Si falta en un grupo, se completa con no vistas (primero del campo, después del nivel, después cualquiera).

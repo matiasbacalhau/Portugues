@@ -3,11 +3,11 @@
 // equivocada copiada de la respuesta (regla 3: la app no muestra la forma correcta).
 
 export const VERDICTS = ['correct', 'content', 'grammar', 'spelling', 'accent'];
-export const LIMITS = {context: 3000, answer: 500, expected: 20, expectedChars: 300};
+const LIMITS = {context: 3000, answer: 500, expected: 20, expectedChars: 300};
 
 export function buildJudgePrompt({context, expected, answer}) {
   const system = [
-    'You review one short answer that a Spanish-speaking A1 learner of Brazilian Portuguese wrote in an exercise.',
+    'You review one short answer that a Spanish-speaking learner (A1-C1) of Brazilian Portuguese wrote in an exercise.',
     'You get the exercise (instructions, text, question), the accepted answers and the learner answer.',
     'Pick one verdict:',
     '- correct: it means the same as an accepted answer and it is grammatical Brazilian Portuguese. Ignore capitalization and final punctuation. Leaving out the article before a person\'s name is fine.',

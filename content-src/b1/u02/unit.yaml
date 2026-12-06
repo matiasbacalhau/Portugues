@@ -1,0 +1,6 @@
+id: b1.u02
+level: B1
+title: "Condições e infinito"
+topics:
+  - {id: b1.t3, file: t3-subj-imperfeito.yaml}
+  - {id: b1.t4, file: t4-infinitivo-pessoal.yaml}

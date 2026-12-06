@@ -2,9 +2,9 @@
 // El corrector de gramática (js/services/grammar.js) suma marcas {offset, length, llm: categoría, src}, traducidas por lt-map.llm_categories.
 // El texto de cada marca sale solo de lt-map, nunca del mensaje de LanguageTool ni de sus reemplazos (regla 3).
 import { result } from './common.js';
-import { normalizeAcceptedWord, buildAcceptedWordsSet, isAcceptedWord } from '../accepted-words.js';
+import { buildAcceptedWordsSet, isAcceptedWord } from '../accepted-words.js';
 
-export { normalizeAcceptedWord, buildAcceptedWordsSet, isAcceptedWord };
+export { buildAcceptedWordsSet, isAcceptedWord };
 
 // Corrector ortográfico de LanguageTool para pt-BR (los demás errores de ortografía llegan con la categoría TYPOS).
 export const SPELLER_RULE = 'MORFOLOGIK_RULE_PT_BR';
@@ -85,13 +85,21 @@ export function gradeWriting(allMatches, ltMap, opts = {}) {
     marks.push({...base, text: entry?.es ?? fallback, kind});
     if (active && entry?.tag && !penalties.some(p => p.tag === entry.tag)) penalties.push({tag: entry.tag});
   }
+  const sentences = countSentences(text);
+  const errorCount = marks.filter(x => x.kind === 'error').length;
+  const { ok, score } = scoreMarks(marks, text);
+  void sentences; void errorCount;
+  return {ok, ...(text !== undefined ? {score} : {}), marks, penalties};
+}
+
+export function scoreMarks(marks, text) {
   const errorCount = marks.filter(x => x.kind === 'error').length;
   const sentences = countSentences(text);
   const score = sentences > 0
     ? Math.max(0, (sentences - errorCount) / sentences)
     : (errorCount === 0 ? 1 : 0);
   const ok = errorCount === 0 || (sentences > 0 && score >= 0.8);
-  return {ok, ...(text !== undefined ? {score} : {}), marks, penalties};
+  return { ok, score };
 }
 
 // Para el log de uso: una entrada por marca; las del corrector llevan proveedor, modelo y traceId.

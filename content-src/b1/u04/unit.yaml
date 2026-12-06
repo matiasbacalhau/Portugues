@@ -1,0 +1,6 @@
+id: b1.u04
+level: B1
+title: "Relatar e argumentar"
+topics:
+  - {id: b1.t7, file: t7-discurso-indireto.yaml}
+  - {id: b1.t8, file: t8-conectores.yaml}

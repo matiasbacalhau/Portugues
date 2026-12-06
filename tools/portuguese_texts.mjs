@@ -19,17 +19,33 @@ function exerciseTexts(ex) {
   if (ex.scene?.context_es) add('scene.context', ex.scene.context);
   switch (ex.type) {
     case 'gap':
-      add('text', fill(ex.text, ex.answers[0]));
+      ex.answers.forEach((a, n) => add(n ? `text[${n}]` : 'text', fill(ex.text, a)));
       break;
     case 'situation': {
       let i = 0;
       ex.bubbles.forEach((b, n) => {
+        const start = i;
         const text = b.text.replace(/___/g, () => ex.gaps[i++]?.answers[0] ?? '___');
         add(`bubbles[${n}]`, text);
+        for (let k = start; k < i; k++) {
+          const alts = ex.gaps[k]?.answers ?? [];
+          for (let m = 1; m < alts.length; m++) {
+            let j = start;
+            const altText = b.text.replace(/___/g, () => {
+              const v = j === k ? alts[m] : ex.gaps[j]?.answers[0];
+              j++;
+              return v ?? '___';
+            });
+            add(`bubbles[${n}][${k - start}:${m}]`, altText);
+          }
+        }
       });
       break;
     }
     case 'transform':
+      if (ex.instruction) add('instruction', ex.instruction);
+      ex.answers.forEach((a, n) => add(`answers[${n}]`, a));
+      break;
     case 'translate':
       ex.answers.forEach((a, n) => add(`answers[${n}]`, a));
       break;
@@ -42,12 +58,16 @@ function exerciseTexts(ex) {
     case 'choice':
       ex.options.forEach((o, n) => { if (o.correct) add(`options[${n}]`, o.text); });
       break;
-    case 'spot-error': {
-      const tokens = ex.tokens.slice();
-      tokens[ex.wrong] = ex.corrections[0];
-      add('corrected', tokens.join(' '));
+    case 'spot-error':
+      ex.corrections.forEach((c, n) => {
+        const tokens = ex.tokens.slice();
+        tokens[ex.wrong] = c;
+        add(n ? `corrected[${n}]` : 'corrected', tokens.join(' '));
+      });
       break;
-    }
+    case 'dictation':
+      add('text', ex.text);
+      break;
     case 'reading':
       add('text', ex.text, true);
       // Las preguntas se escriben en portugués (prompt, respuestas escritas y opciones); si una

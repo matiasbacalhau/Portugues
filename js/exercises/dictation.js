@@ -7,13 +7,13 @@ import { onceButton, onEnter } from './common.js';
 
 export function render(ex, el, { submit, onNoAudio }) {
   // speak() rechaza si otra frase la interrumpe: no es un error para el usuario.
-  const play = (rate) => () => tts.speak(ex.text, { rate }).catch(() => {});
+  const play = (rate) => () => { if (tts.supported()) tts.speak(ex.text, { rate }).catch(() => {}); };
   const input = answerInput({ label: 'O que você ouviu' });
   const btn = onceButton('Verificar', () => submit(input.value()), () => input.value().trim() !== '');
   input.addEventListener('input', btn.refresh);
   onEnter(input, () => btn.click());
   el.append(
-    h('p', { class: 'muted' }, 'Ouça e escreva a frase.'),
+    h('p', { class: 'muted', lang: 'pt-BR' }, 'Ouça e escreva a frase.'),
     h('p', { class: 'listen-row' },
       h('button', { type: 'button', class: 'listen', 'aria-label': 'Ouvir mais devagar', lang: 'pt-BR', onclick: play(0.8) }, speakerIcon()),
       h('button', { type: 'button', class: 'secondary small', 'aria-label': 'Velocidade normal', lang: 'pt-BR', onclick: play(1) }, '1×'),

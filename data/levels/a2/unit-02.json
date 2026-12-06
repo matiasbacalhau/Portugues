@@ -1,0 +1,3792 @@
+{
+ "id": "a2.u02",
+ "level": "A2",
+ "title": "Contar e conectar",
+ "topics": [
+  {
+   "topic": "a2.t3",
+   "tags": [
+    "a2.perfeito.imperfeito"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "En una historia pasada, el **imperfeito** pinta el escenario (clima, hora, estado o acción en curso): *Chovia muito*, *Eram oito horas*, *Eu estava cansado*.",
+     "El **perfeito** cuenta el hecho puntual que interrumpe o hace avanzar la historia: *quando o telefone tocou*, *o ônibus quebrou*, *nós decidimos voltar*.",
+     "Para hábitos repetidos en el pasado se usa **imperfeito** (*Todos os dias eu pegava o metrô*); para un hecho único y cerrado, **perfeito** (*Ontem eu peguei um táxi*).",
+     "En el portugués oral de Brasil, un plan del pasado que no se cumplió se expresa con **ia + infinitivo** (sin *a*): *Eu ia sair, mas começou a chover*."
+    ],
+    "table": {
+     "head": [
+      "Uso na narrativa",
+      "Tempo verbal",
+      "Marcador típico",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Cenário, clima, hora, estado",
+       "Imperfeito",
+       "enquanto, naquela noite",
+       "Chovia forte e fazia frio."
+      ],
+      [
+       "Evento pontual ou interrupção",
+       "Perfeito",
+       "quando, de repente, ontem",
+       "O ônibus quebrou na avenida."
+      ],
+      [
+       "Hábito repetido no passado",
+       "Imperfeito",
+       "sempre, todos os dias",
+       "Todo sábado nós íamos à praia."
+      ],
+      [
+       "Plano frustrado no passado",
+       "ia + infinitivo",
+       "mas, só que",
+       "Eu ia nadar, mas o mar ficou agitado."
+      ]
+     ]
+    },
+    "more": [
+     "La pareja *estava + gerúndio* + *quando* + *perfeito* es muy frecuente para interrupciones: *Eu estava cozinhando quando a luz acabou*.",
+     "Para decir la hora o la edad en el pasado se usa siempre *imperfeito*: *Eram nove horas*, *Ela tinha vinte anos*.",
+     "Con *ia + infinitivo*, nunca pongas *a* en el medio: *Nós íamos visitar o museu* (nunca ~~íamos a visitar~~).",
+     "Recordá que en portugués los verbos en *-ar* llevan *-ava* en imperfecto (*pegava*, *morava*, *caminhava*), nunca *-aba*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Imprevistos no Rio",
+      "context": "Domingo · 19:00 · o grupo relembra as histórias do fim de semana na mesa do café",
+      "context_es": "Domingo · 19:00 · el grupo recuerda las historias del fin de semana en la mesa del café"
+     },
+     "exercises": [
+      {
+       "id": "a2t3-1-det-cenario-evento",
+       "type": "detective",
+       "tag": "a2.perfeito.imperfeito",
+       "sentences": [
+        {
+         "pt": "Chovia muito quando o ônibus quebrou.",
+         "highlight": "Chovia"
+        },
+        {
+         "pt": "Eram oito horas quando a luz acabou.",
+         "highlight": "Eram oito horas"
+        },
+        {
+         "pt": "Eu estava cansado, mas decidi caminhar até o hotel.",
+         "highlight": "decidi caminhar"
+        },
+        {
+         "pt": "Fazia calor quando nós chegamos à praia.",
+         "highlight": "Fazia calor"
+        },
+        {
+         "pt": "O Leo dormia quando o telefone tocou.",
+         "highlight": "dormia"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El imperfecto describe el escenario, el clima, la hora o la acción en curso, y el perfecto marca el hecho puntual que ocurre o interrumpe.",
+         "correct": true
+        },
+        {
+         "text": "El perfecto describe el clima y la hora, y el imperfecto marca las acciones repentinas."
+        },
+        {
+         "text": "Los dos tiempos se pueden intercambiar sin cambiar el sentido de la historia."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ muito quando nós saímos do museu. (chover)",
+         "answers": [
+          "Chovia"
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         }
+        },
+        {
+         "text": "Eu estava lendo quando o telefone ___. (tocar)",
+         "answers": [
+          "tocou"
+         ],
+         "dims": {
+          "role": "evento",
+          "tense": "perfeito"
+         }
+        },
+        {
+         "text": "___ nove horas quando a Ana chegou ao café. (ser)",
+         "answers": [
+          "Eram"
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         }
+        }
+       ],
+       "curiosities": [
+        "Para clima, hora y estado en el pasado, el portugués usa siempre imperfecto, igual que el español."
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "ônibus",
+        "luz",
+        "café",
+        "ser",
+        "caminhar",
+        "chover",
+        "hora",
+        "museu"
+       ]
+      },
+      {
+       "id": "a2t3-1-det-habito-plano",
+       "type": "detective",
+       "tag": "a2.perfeito.imperfeito",
+       "sentences": [
+        {
+         "pt": "Todos os dias eu pegava o metrô para o centro.",
+         "highlight": "pegava"
+        },
+        {
+         "pt": "Ontem eu peguei um táxi porque estava atrasado.",
+         "highlight": "peguei"
+        },
+        {
+         "pt": "Eu ia sair cedo, mas começou a chover.",
+         "highlight": "ia sair"
+        },
+        {
+         "pt": "A Lea ia comprar ingressos, mas o teatro fechou.",
+         "highlight": "ia comprar"
+        },
+        {
+         "pt": "Nós íamos jantar fora, mas ficamos no hotel.",
+         "highlight": "íamos jantar"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El imperfecto expresa hábitos repetidos y, con *ir + infinitivo*, planes frustrados; el perfecto narra el hecho concreto que ocurrió.",
+         "correct": true
+        },
+        {
+         "text": "El perfecto se usa para todos los hábitos con *todos os dias*, y el imperfecto solo para ayer."
+        },
+        {
+         "text": "Para planes frustrados se pone *a* entre *ia* y el infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Antigamente o Rafa ___ o metrô todo dia. (pegar)",
+         "answers": [
+          "pegava"
+         ],
+         "dims": {
+          "role": "habito",
+          "tense": "imperfeito"
+         }
+        },
+        {
+         "text": "Ontem à noite nós ___ no hotel por causa da chuva. (ficar)",
+         "answers": [
+          "ficamos"
+         ],
+         "dims": {
+          "role": "evento",
+          "tense": "perfeito"
+         }
+        },
+        {
+         "text": "Eu ___ cedo, mas o tempo mudou. (ir + sair)",
+         "answers": [
+          "ia sair"
+         ],
+         "dims": {
+          "role": "plano",
+          "tense": "ia_inf"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ficar",
+        "comprar",
+        "jantar",
+        "ir",
+        "chover",
+        "sair",
+        "centro",
+        "metrô",
+        "ingresso",
+        "tempo",
+        "dia",
+        "chuva",
+        "teatro"
+       ]
+      },
+      {
+       "id": "a2t3-1-ch-interrupcao",
+       "type": "choice",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "O Tom conta o que aconteceu na noite de sábado. Qual frase contrasta bem cenário e evento?",
+       "prompt_es": "El Tom cuenta qué pasó el sábado a la noche. ¿Qué frase contrasta bien escenario y evento?",
+       "options": [
+        {
+         "text": "A gente caminhava na orla quando começou a chover.",
+         "correct": true
+        },
+        {
+         "text": "A gente caminhou na orla quando começava a chover.",
+         "rule": "La acción en curso que hace de fondo va en imperfecto, y el evento que la interrumpe va en perfecto."
+        },
+        {
+         "text": "A gente caminhava na orla quando começava a chover.",
+         "rule": "Cuando un hecho puntual interrumpe una acción en curso, el hecho puntual va en perfecto."
+        },
+        {
+         "text": "A gente caminhaba na orla quando começou a chover.",
+         "rule": "En portugués la terminación del imperfecto para verbos en *-ar* usa *v*, nunca *b*."
+        }
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "chover"
+       ]
+      },
+      {
+       "id": "a2t3-1-ch-plano-frustrado",
+       "type": "choice",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "A Ana tinha um plano para domingo de manhã, mas o tempo mudou. Qual frase soa natural no Brasil?",
+       "prompt_es": "La Ana tenía un plan para el domingo a la mañana, pero el tiempo cambió. ¿Qué frase suena natural en Brasil?",
+       "options": [
+        {
+         "text": "Eu ia subir o morro, mas ficou muito nublado.",
+         "correct": true
+        },
+        {
+         "text": "Eu ia a subir o morro, mas ficou muito nublado.",
+         "rule": "En portugués no se escribe *a* entre el verbo auxiliar y el infinitivo."
+        },
+        {
+         "text": "Eu fui subir o morro, mas ficava muito nublado.",
+         "rule": "Para un plan que no se concretó se usa el imperfecto de *ir* + infinitivo, y el hecho que lo frenó va en perfecto."
+        }
+       ],
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-1-det-estado-acao",
+       "type": "detective",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "A rua estava vazia quando o táxi parou.",
+         "highlight": "estava vazia"
+        },
+        {
+         "pt": "O Martín tinha fome, então pediu um sanduíche.",
+         "highlight": "tinha fome"
+        },
+        {
+         "pt": "O museu estava fechado quando nós chegamos.",
+         "highlight": "estava fechado"
+        },
+        {
+         "pt": "Fazia duas horas que esperávamos, até que o ônibus passou.",
+         "highlight": "esperávamos"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los estados, descripciones y situaciones de fondo van en imperfecto; las decisiones o eventos concretos, en perfecto.",
+         "correct": true
+        },
+        {
+         "text": "Los estados como *estar* y *ter* van siempre en perfecto en una historia."
+        },
+        {
+         "text": "El evento que cierra una espera va en imperfecto."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O teatro ___ fechado quando chegamos lá. (estar)",
+         "answers": [
+          "estava"
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         }
+        },
+        {
+         "text": "A Lea estava com fome e ___ um bolo de milho. (pedir)",
+         "answers": [
+          "pediu"
+         ],
+         "dims": {
+          "role": "evento",
+          "tense": "perfeito"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "bolo",
+        "estar",
+        "pedir",
+        "rua",
+        "hora",
+        "fome",
+        "teatro",
+        "museu"
+       ]
+      },
+      {
+       "id": "a2t3-1-ch-habito-unico",
+       "type": "choice",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "prompt": "O Leo compara o costume dele com o que aconteceu ontem. Qual frase está certa?",
+       "prompt_es": "El Leo compara su costumbre con lo que pasó ayer. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Sempre almoçava cedo, mas ontem almocei às três.",
+         "correct": true
+        },
+        {
+         "text": "Sempre almocei cedo, mas ontem almoçava às três.",
+         "rule": "Los hábitos con *sempre* van en imperfecto, y un hecho puntual de ayer va en perfecto."
+        },
+        {
+         "text": "Sempre almoçaba cedo, mas ontem almocei às três.",
+         "rule": "En portugués el imperfecto de los verbos en *-ar* lleva *v*, no *b*."
+        }
+       ],
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Diário do passeio",
+      "context": "Segunda · 9:00 · você organiza as anotações sobre o fim de semana no Rio",
+      "context_es": "Lunes · 9:00 · organizás tus apuntes sobre el fin de semana en Río"
+     },
+     "exercises": [
+      {
+       "id": "a2t3-2-gap-clima",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Descreva o clima de fundo da cena (chover).",
+       "context_es": "Describí el clima de fondo de la escena (chover).",
+       "text": "Quando nós saímos do hotel, ___ forte na avenida.",
+       "answers": [
+        "chovia"
+       ],
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "choveu",
+         "rule": "El clima que ya estaba pasando cuando ocurrió la acción principal va en imperfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chover"
+       ]
+      },
+      {
+       "id": "a2t3-2-gap-interrupcao",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete com o evento pontual que interrompeu a conversa (tocar).",
+       "context_es": "Completá con el evento puntual que interrumpió la charla (tocar).",
+       "text": "A gente conversava na sala quando o celular da Ana ___.",
+       "answers": [
+        "tocou"
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "errors": [
+        {
+         "answer": "tocava",
+         "rule": "Un hecho repentino que interrumpe una acción en curso va en perfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "celular",
+        "evento"
+       ]
+      },
+      {
+       "id": "a2t3-2-gap-hora",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Indique o horário da cena no passado (ser).",
+       "context_es": "Indicá la hora de la escena en el pasado (ser).",
+       "text": "___ dez horas da noite quando chegamos à estação.",
+       "answers": [
+        "Eram"
+       ],
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "Foram",
+         "rule": "Para decir la hora en el pasado se usa siempre el imperfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ser",
+        "estação",
+        "horário",
+        "hora"
+       ]
+      },
+      {
+       "id": "a2t3-2-gap-habito",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete o costume antigo do Rafa (pegar).",
+       "context_es": "Completá la costumbre antigua del Rafa (pegar).",
+       "text": "Quando morava no Rio, o Rafa sempre ___ o metrô cedo.",
+       "answers": [
+        "pegava"
+       ],
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "pegou",
+         "rule": "Con *sempre* para una costumbre del pasado se usa imperfecto."
+        },
+        {
+         "answer": "pegaba",
+         "rule": "En portugués el imperfecto de verbos en *-ar* se escribe con *v*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t3-2-gap-unico",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete o fato pontual de sábado (pegar).",
+       "context_es": "Completá el hecho puntual del sábado (pegar).",
+       "text": "No sábado o metrô parou, então eu ___ um táxi.",
+       "answers": [
+        "peguei"
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "errors": [
+        {
+         "answer": "pegava",
+         "rule": "Un hecho único y terminado en un momento concreto va en perfecto."
+        },
+        {
+         "answer": "pegei",
+         "rule": "Antes de *e*, el sonido fuerte de *g* necesita *u* en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t3-2-gap-plano",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete o plano que não aconteceu (ir + visitar).",
+       "context_es": "Completá el plan que no ocurrió (ir + visitar).",
+       "text": "Nós ___ o jardim botânico, mas começou a chover.",
+       "answers": [
+        "íamos visitar"
+       ],
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "errors": [
+        {
+         "answer": "íamos a visitar",
+         "rule": "En portugués nunca va *a* entre el auxiliar y el infinitivo."
+        },
+        {
+         "answer": "fomos visitar",
+         "rule": "Para un plan del pasado que se canceló se usa el imperfecto de *ir* + infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jardim",
+        "ir",
+        "visitar",
+        "chover",
+        "plano"
+       ]
+      },
+      {
+       "id": "a2t3-2-gap-estado",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Descreva o estado do grupo antes da decisão (estar).",
+       "context_es": "Describí el estado del grupo antes de la decisión (estar).",
+       "text": "O Leo e o Tom ___ muito cansados, então voltaram cedo.",
+       "answers": [
+        "estavam"
+       ],
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "estiveram",
+         "rule": "El estado de fondo que explica una decisión va en imperfecto."
+        },
+        {
+         "answer": "estaban",
+         "rule": "En portugués la tercera persona del plural termina en *-am* con *v*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar",
+        "decisão"
+       ]
+      },
+      {
+       "id": "a2t3-2-gap-quebrar",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete o imprevisto no caminho (quebrar).",
+       "context_es": "Completá el imprevisto en el camino (quebrar).",
+       "text": "Fazia sol e o trânsito estava calmo, mas de repente o ônibus ___.",
+       "answers": [
+        "quebrou"
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "errors": [
+        {
+         "answer": "quebrava",
+         "rule": "Con *de repente* para un imprevisto puntual se usa perfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "sol"
+       ]
+      },
+      {
+       "id": "a2t3-2-se-aba",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Anotação do Martín sobre a rotina antiga dele. Há um erro.",
+       "prompt_es": "Apunte del Martín sobre su rutina antigua. Hay un error.",
+       "tokens": [
+        "Todos",
+        "os",
+        "dias",
+        "eu",
+        "caminhaba",
+        "na",
+        "praia."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "caminhava"
+       ],
+       "rule": "En portugués el imperfecto de los verbos terminados en *-ar* usa *v*, nunca *b*.",
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t3-2-ord-chovia-quebrou",
+       "type": "order",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Conte o imprevisto do caminho para o museu.",
+       "prompt_es": "Contás el imprevisto camino al museo.",
+       "chunks": [
+        "quando",
+        "chovia muito",
+        "o ônibus",
+        "quebrou"
+       ],
+       "answers": [
+        [
+         "chovia muito",
+         "quando",
+         "o ônibus",
+         "quebrou"
+        ]
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus"
+       ]
+      },
+      {
+       "id": "a2t3-2-se-hora",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Frase da Lea sobre o início do jantar. Há um erro.",
+       "prompt_es": "Frase de la Lea sobre el inicio de la cena. Hay un error.",
+       "tokens": [
+        "Foram",
+        "oito",
+        "horas",
+        "quando",
+        "a",
+        "luz",
+        "acabou."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Eram"
+       ],
+       "rule": "Para indicar la hora como escenario de un hecho pasado se usa el imperfecto.",
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "luz",
+        "hora"
+       ]
+      },
+      {
+       "id": "a2t3-2-ord-ia-sair",
+       "type": "order",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Explique por que você não saiu do hotel.",
+       "prompt_es": "Explicás por qué no saliste del hotel.",
+       "chunks": [
+        "mas",
+        "eu ia sair,",
+        "a chover",
+        "começou"
+       ],
+       "answers": [
+        [
+         "eu ia sair,",
+         "mas",
+         "começou",
+         "a chover"
+        ]
+       ],
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "reviewed": true,
+       "words": [
+        "chover",
+        "sair"
+       ]
+      },
+      {
+       "id": "a2t3-2-ch-estava-quando",
+       "type": "choice",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "A Ana conta o que fazia quando a chuva começou. Qual frase está certa?",
+       "prompt_es": "La Ana cuenta qué estaba haciendo cuando empezó a llover. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu estava tirando fotos quando a chuva começou.",
+         "correct": true
+        },
+        {
+         "text": "Eu estive tirando fotos quando a chuva começava.",
+         "rule": "La acción en curso lleva imperfecto y la interrupción lleva perfecto."
+        },
+        {
+         "text": "Eu estava tirando fotos quando a chuva começava.",
+         "rule": "El comienzo puntual de la lluvia interrumpe la acción y va en perfecto."
+        }
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "foto",
+        "chuva"
+       ]
+      },
+      {
+       "id": "a2t3-2-ord-habito-ontem",
+       "type": "order",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Compare o costume com o que aconteceu ontem.",
+       "prompt_es": "Comparás la costumbre con lo que pasó ayer.",
+       "chunks": [
+        "o metrô,",
+        "sempre pegava",
+        "mas ontem",
+        "peguei um táxi"
+       ],
+       "answers": [
+        [
+         "sempre pegava",
+         "o metrô,",
+         "mas ontem",
+         "peguei um táxi"
+        ]
+       ],
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t3-2-se-interrupcao",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "prompt": "Mensagem do Leo sobre a manhã de sábado. Há um erro.",
+       "prompt_es": "Mensaje del Leo sobre la mañana del sábado. Hay un error.",
+       "tokens": [
+        "Eu",
+        "tomava",
+        "café",
+        "quando",
+        "o",
+        "Rafa",
+        "chegava",
+        "ao",
+        "hotel."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "chegou"
+       ],
+       "rule": "El hecho puntual que interrumpe una acción en curso va en perfecto.",
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "a2t3-2-ord-estava-cansado",
+       "type": "order",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "prompt": "Explique por que o grupo voltou cedo.",
+       "prompt_es": "Explicás por qué el grupo volvió temprano.",
+       "chunks": [
+        "então",
+        "eu estava",
+        "muito cansado,",
+        "decidi voltar"
+       ],
+       "answers": [
+        [
+         "eu estava",
+         "muito cansado,",
+         "então",
+         "decidi voltar"
+        ]
+       ],
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-2-se-ia-a",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "prompt": "Recado da Ana sobre o plano cancelado. Há um erro.",
+       "prompt_es": "Nota de la Ana sobre el plan cancelado. Hay un error.",
+       "tokens": [
+        "Nós",
+        "fomos",
+        "almoçar",
+        "fora,",
+        "mas",
+        "o",
+        "restaurante",
+        "estava",
+        "fechado."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "íamos"
+       ],
+       "rule": "Si el plan no se cumplió, se usa el imperfecto de *ir* + infinitivo.",
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t3-2-ord-todos-os-dias",
+       "type": "order",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "prompt": "Conte o hábito antigo do Tom na cidade.",
+       "prompt_es": "Contás el hábito antiguo del Tom en la ciudad.",
+       "chunks": [
+        "todos os dias",
+        "o Tom",
+        "de bicicleta",
+        "ia trabalhar"
+       ],
+       "answers": [
+        [
+         "todos os dias",
+         "o Tom",
+         "ia trabalhar",
+         "de bicicleta"
+        ],
+        [
+         "o Tom",
+         "ia trabalhar",
+         "de bicicleta",
+         "todos os dias"
+        ]
+       ],
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "bicicleta",
+        "trabalhar",
+        "dia"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "A noite da tempestade",
+      "context": "Domingo · 21:00 · o Leo manda no grupo o relato completo do sábado no Rio",
+      "context_es": "Domingo · 21:00 · el Leo manda al grupo el relato completo del sábado en Río"
+     },
+     "exercises": [
+      {
+       "id": "a2t3-3-read-sabado-rio",
+       "type": "reading",
+       "title": "Um sábado cheio de imprevistos",
+       "text": "Pessoal, que sábado maluco no Rio! De manhã fazia sol e o céu estava bem azul. Nós íamos visitar o mirante do morro cedo, porque todo fim de semana de viagem a gente gostava de sair às oito.\nQuando estávamos na parada, o ônibus atrasou e depois quebrou no meio da avenida! Eram nove e meia quando nós decidimos pegar um táxi até o centro.\nÀ tarde o tempo mudou de repente: chovia muito e ventava forte na praça. A Lea estava cansada e tinha fome, então entramos num café antigo. Nós íamos ficar só meia hora, mas a chuva não parou e acabamos jantando lá mesmo. No fim, foi a melhor noite da viagem!\n",
+       "questions": [
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "prompt": "Como estava o tempo no início da manhã de sábado?",
+         "options": [
+          {
+           "text": "Fazia sol e o céu estava azul.",
+           "correct": true
+          },
+          {
+           "text": "Chovia muito e ventava forte.",
+           "rule": "Eso ocurrió recién a la tarde.",
+           "content": true
+          },
+          {
+           "text": "Estava nublado desde as oito.",
+           "rule": "El relato dice que el cielo estaba bien azul a la mañana.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         }
+        },
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "prompt": "Qual plano o grupo não conseguiu cumprir de manhã?",
+         "options": [
+          {
+           "text": "Eles iam visitar o morro cedo, mas o ônibus quebrou.",
+           "correct": true
+          },
+          {
+           "text": "Eles iam almoçar na praça, mas estava fechada.",
+           "rule": "El texto habla del paseo de la mañana y del colectivo.",
+           "content": true
+          },
+          {
+           "text": "Eles iam ficar no hotel descansando.",
+           "rule": "A la mañana salieron temprano a la parada.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "role": "plano",
+          "tense": "ia_inf"
+         }
+        },
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "prompt": "Por que o grupo entrou no café antigo à tarde?",
+         "options": [
+          {
+           "text": "Porque chovia muito e a Lea estava cansada e com fome.",
+           "correct": true
+          },
+          {
+           "text": "Porque eram nove e meia da manhã.",
+           "rule": "A las nueve y media tomaron el taxi al centro.",
+           "content": true
+          },
+          {
+           "text": "Porque eles sempre jantavam naquele café.",
+           "rule": "Entraron por la lluvia y el cansancio, no por costumbre.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         }
+        },
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "prompt": "Quanto tempo eles planejavam ficar no café?",
+         "options": [
+          {
+           "text": "Só meia hora, mas acabaram jantando lá.",
+           "correct": true
+          },
+          {
+           "text": "A tarde inteira desde o começo.",
+           "rule": "Usan *íamos ficar só meia hora* para marcar el plan original.",
+           "content": true
+          },
+          {
+           "text": "Cinco minutos para pedir um táxi.",
+           "rule": "El taxi lo tomaron a la mañana.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "role": "plano",
+          "tense": "ia_inf"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "viagem",
+        "ônibus",
+        "café",
+        "ficar",
+        "visitar",
+        "sair",
+        "pedir",
+        "centro",
+        "tempo",
+        "hora",
+        "semana",
+        "meia",
+        "sol",
+        "chuva",
+        "manhã",
+        "tarde",
+        "minuto",
+        "começo",
+        "fim",
+        "praça",
+        "fome"
+       ]
+      },
+      {
+       "id": "a2t3-3-tr-chovia-tocou",
+       "type": "translate",
+       "tag": "a2.perfeito.imperfeito",
+       "from": "es",
+       "source": "Llovía mucho cuando sonó el teléfono.",
+       "answers": [
+        "Chovia muito quando o telefone tocou.",
+        "Chovia muito quando tocou o telefone."
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "errors": [
+        {
+         "answer": "Choveu muito quando o telefone tocou.",
+         "rule": "El clima de fondo que ya estaba en curso va en imperfecto."
+        },
+        {
+         "answer": "Chovia muito quando o telefone tocava.",
+         "rule": "El sonido repentino del teléfono interrumpe la escena y va en perfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-3-se-estive-cansado",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Mensagem do Rafa sobre a volta para o hotel. Há um erro.",
+       "prompt_es": "Mensaje del Rafa sobre la vuelta al hotel. Hay un error.",
+       "tokens": [
+        "Eu",
+        "estive",
+        "muito",
+        "cansado,",
+        "então",
+        "fui",
+        "dormir",
+        "cedo."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "estava"
+       ],
+       "rule": "Un estado físico que sirve de fondo o motivo en la narrativa va en imperfecto.",
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "dormir"
+       ]
+      },
+      {
+       "id": "a2t3-3-tr-ia-sair",
+       "type": "translate",
+       "tag": "a2.perfeito.imperfeito",
+       "from": "es",
+       "source": "Yo iba a salir, pero empezó a llover.",
+       "answers": [
+        "Eu ia sair, mas começou a chover.",
+        "Ia sair, mas começou a chover."
+       ],
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "errors": [
+        {
+         "answer": "Eu ia a sair, mas começou a chover.",
+         "rule": "En portugués no se pone *a* entre el verbo auxiliar y el infinitivo."
+        },
+        {
+         "answer": "Eu fui sair, mas começou a chover.",
+         "rule": "Un plan frustrado usa el imperfecto de *ir* + infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chover",
+        "sair"
+       ]
+      },
+      {
+       "id": "a2t3-3-se-habito-pegou",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Frase do Tom sobre o tempo em que morou no Rio. Há um erro.",
+       "prompt_es": "Frase del Tom sobre la época en que vivió en Río. Hay un error.",
+       "tokens": [
+        "Naquela",
+        "época",
+        "todos",
+        "os",
+        "dias",
+        "eu",
+        "peguei",
+        "o",
+        "metrô."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "pegava"
+       ],
+       "rule": "Una acción habitual marcada por *todos os dias* en el pasado va en imperfecto.",
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "metrô",
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t3-3-tr-eram-oito",
+       "type": "translate",
+       "tag": "a2.perfeito.imperfeito",
+       "from": "es",
+       "source": "Eran las ocho cuando el colectivo se rompió.",
+       "answers": [
+        "Eram oito horas quando o ônibus quebrou.",
+        "Eram oito quando o ônibus quebrou."
+       ],
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "Foram oito horas quando o ônibus quebrou.",
+         "rule": "La hora en el pasado va siempre en imperfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "hora"
+       ]
+      },
+      {
+       "id": "a2t3-3-se-fez-calor",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Comentário da Ana sobre a tarde na praia. Há um erro.",
+       "prompt_es": "Comentario de la Ana sobre la tarde en la playa. Hay un error.",
+       "tokens": [
+        "Fez",
+        "muito",
+        "calor",
+        "quando",
+        "nós",
+        "chegamos",
+        "à",
+        "praia."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Fazia"
+       ],
+       "rule": "El clima que ya reinaba como escenario cuando ocurrió otro evento va en imperfecto.",
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "a2t3-3-tr-habito-metro",
+       "type": "translate",
+       "tag": "a2.perfeito.imperfeito",
+       "from": "es",
+       "source": "Todos los días yo tomaba el subte, pero ayer tomé un taxi.",
+       "answers": [
+        "Todos os dias eu pegava o metrô, mas ontem eu peguei um táxi.",
+        "Todos os dias eu pegava o metrô, mas ontem peguei um táxi.",
+        "Todos os dias pegava o metrô, mas ontem peguei um táxi."
+       ],
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "Todos os dias eu pegaba o metrô, mas ontem eu peguei um táxi.",
+         "rule": "En portugués el imperfecto de *-ar* lleva *v*, no *b*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "metrô",
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t3-3-se-decidiamos",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Frase do Martín sobre o final do passeio. Há um erro.",
+       "prompt_es": "Frase del Martín sobre el final del paseo. Hay un error.",
+       "tokens": [
+        "O",
+        "céu",
+        "estava",
+        "escuro,",
+        "então",
+        "nós",
+        "decidíamos",
+        "voltar",
+        "logo."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "decidimos"
+       ],
+       "rule": "Una decisión puntual que hace avanzar la historia va en perfecto.",
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-3-tr-iamos-jantar",
+       "type": "translate",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "from": "es",
+       "source": "Íbamos a cenar afuera, pero el restaurante cerró.",
+       "answers": [
+        "Nós íamos jantar fora, mas o restaurante fechou.",
+        "Íamos jantar fora, mas o restaurante fechou."
+       ],
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "errors": [
+        {
+         "answer": "Nós íamos a jantar fora, mas o restaurante fechou.",
+         "rule": "Sin *a* antes del infinitivo en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jantar",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t3-3-se-teve-idade",
+       "type": "spot-error",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "prompt": "História da Lea sobre a primeira viagem dela. Há um erro.",
+       "prompt_es": "Historia de la Lea sobre su primer viaje. Hay un error.",
+       "tokens": [
+        "Eu",
+        "tive",
+        "dezoito",
+        "anos",
+        "quando",
+        "visitei",
+        "o",
+        "Rio."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "tinha"
+       ],
+       "rule": "La edad en el pasado se expresa siempre en imperfecto.",
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "ano"
+       ]
+      },
+      {
+       "id": "a2t3-3-tr-dormia-tocou",
+       "type": "translate",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "from": "es",
+       "source": "Yo estaba durmiendo cuando el colectivo llegó.",
+       "answers": [
+        "Eu estava dormindo quando o ônibus chegou.",
+        "Estava dormindo quando o ônibus chegou."
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "errors": [
+        {
+         "answer": "Eu estava dormindo quando o ônibus chegava.",
+         "rule": "La llegada puntual que interrumpe el sueño va en perfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Contando o fim de semana",
+      "context": "Segunda · 11:00 · você conversa com colegas sobre as histórias da viagem ao Rio",
+      "context_es": "Lunes · 11:00 · charlás con colegas sobre las historias del viaje a Río"
+     },
+     "field": "cidade",
+     "exercises": [
+      {
+       "id": "a2t3-4-sit-onibus",
+       "type": "situation",
+       "scene": {
+        "title": "No corredor do escritório",
+        "context": "11:05 · a Ana pergunta por que vocês atrasaram no sábado",
+        "context_es": "11:05 · la Ana pregunta por qué se atrasaron el sábado"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês não chegaram cedo ao museu no sábado, né? O que houve?"
+        },
+        {
+         "who": "me",
+         "text": "Olha, ___ (chover) muito na avenida e, no meio do caminho, o ônibus ___ (quebrar)!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "chovia"
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         },
+         "errors": [
+          {
+           "answer": "choveu",
+           "rule": "El clima de fondo mientras ocurría el viaje va en imperfecto."
+          }
+         ]
+        },
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "quebrou"
+         ],
+         "dims": {
+          "role": "evento",
+          "tense": "perfeito"
+         },
+         "errors": [
+          {
+           "answer": "quebrava",
+           "rule": "El imprevisto puntual que interrumpió el trayecto va en perfecto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "chover",
+        "museu"
+       ]
+      },
+      {
+       "id": "a2t3-4-tf-plano",
+       "type": "transform",
+       "tag": "a2.perfeito.imperfeito",
+       "source": "Eu vou sair cedo hoje.",
+       "instruction": "Transforme em um plano frustrado do passado completando com *, mas começou a chover.*",
+       "answers": [
+        "Eu ia sair cedo, mas começou a chover.",
+        "Eu ia sair cedo hoje, mas começou a chover."
+       ],
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "reviewed": true,
+       "words": [
+        "chover",
+        "sair"
+       ]
+      },
+      {
+       "id": "a2t3-4-sit-cafe",
+       "type": "situation",
+       "scene": {
+        "title": "Na pausa do café",
+        "context": "11:20 · o Leo pergunta sobre o plano do jardim botânico",
+        "context_es": "11:20 · el Leo pregunta por el plan del jardín botánico"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "E no domingo de manhã vocês foram ao jardim botânico?"
+        },
+        {
+         "who": "me",
+         "text": "Nós ___ (ir + visitar) o parque às nove, mas eu ___ (estar) muito cansado e preferi descansar."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "íamos visitar"
+         ],
+         "dims": {
+          "role": "plano",
+          "tense": "ia_inf"
+         },
+         "errors": [
+          {
+           "answer": "íamos a visitar",
+           "rule": "Sin *a* entre el verbo auxiliar y el infinitivo."
+          },
+          {
+           "answer": "fomos visitar",
+           "rule": "Para un plan que no se realizó se usa el imperfecto de *ir* + infinitivo."
+          }
+         ]
+        },
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "estava"
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         },
+         "errors": [
+          {
+           "answer": "estive",
+           "rule": "El estado físico de fondo va en imperfecto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jardim",
+        "estar",
+        "ir",
+        "visitar",
+        "descansar",
+        "parque",
+        "manhã"
+       ]
+      },
+      {
+       "id": "a2t3-4-gap-luz",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete o imprevisto no restaurante (acabar).",
+       "context_es": "Completá el imprevisto en el restaurante (acabar).",
+       "text": "A gente jantava na varanda quando a luz ___.",
+       "answers": [
+        "acabou"
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "errors": [
+        {
+         "answer": "acabava",
+         "rule": "El corte repentino interrumpe la cena y va en perfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "varanda",
+        "luz",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t3-4-sit-transporte",
+       "type": "situation",
+       "scene": {
+        "title": "Voltando para o centro",
+        "context": "11:35 · o Tom pergunta como você circulava pela cidade",
+        "context_es": "11:35 · el Tom pregunta cómo te movías por la ciudad"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Quando você morava lá, usava muito o metrô?"
+        },
+        {
+         "who": "me",
+         "text": "Sim, todos os dias eu ___ (pegar) o metrô, mas no sábado passado eu ___ (pegar) um táxi por causa da tempestade."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "pegava"
+         ],
+         "dims": {
+          "role": "habito",
+          "tense": "imperfeito"
+         },
+         "errors": [
+          {
+           "answer": "peguei",
+           "rule": "Una costumbre repetida con *todos os dias* va en imperfecto."
+          },
+          {
+           "answer": "pegaba",
+           "rule": "En portugués el imperfecto de *-ar* lleva *v*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "peguei"
+         ],
+         "dims": {
+          "role": "evento",
+          "tense": "perfeito"
+         },
+         "errors": [
+          {
+           "answer": "pegava",
+           "rule": "Un hecho puntual de un sábado concreto va en perfecto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "metrô",
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t3-4-tf-interrupcao",
+       "type": "transform",
+       "tag": "a2.perfeito.imperfeito",
+       "source": "Eu leio um livro. O telefone toca.",
+       "instruction": "Una as duas frases no passado com *quando*, colocando a primeira como ação em curso e a segunda como interrupção.",
+       "answers": [
+        "Eu lia um livro quando o telefone tocou.",
+        "Eu estava lendo um livro quando o telefone tocou."
+       ],
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "a2t3-4-gap-idade",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete a idade da Lea naquela viagem (ter).",
+       "context_es": "Completá la edad de la Lea en aquel viaje (ter).",
+       "text": "A Lea ___ vinte anos quando conheceu o Rio.",
+       "answers": [
+        "tinha"
+       ],
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "teve",
+         "rule": "La edad como marco de una historia pasada va siempre en imperfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "ter",
+        "ano"
+       ]
+      },
+      {
+       "id": "a2t3-4-sit-jantar",
+       "type": "situation",
+       "scene": {
+        "title": "Fim do expediente",
+        "context": "18:00 · a Lea pergunta como terminou a noite de sábado",
+        "context_es": "18:00 · la Lea pregunta cómo terminó el sábado a la noche"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "E depois da chuva vocês ainda saíram à noite?"
+        },
+        {
+         "who": "me",
+         "text": "Já ___ (ser) dez horas quando parou de chover, então nós ___ (decidir) voltar para o hotel."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "eram"
+         ],
+         "dims": {
+          "role": "cenario",
+          "tense": "imperfeito"
+         },
+         "errors": [
+          {
+           "answer": "foram",
+           "rule": "La hora en el pasado va siempre en imperfecto."
+          }
+         ]
+        },
+        {
+         "tag": "a2.perfeito.imperfeito",
+         "answers": [
+          "decidimos"
+         ],
+         "dims": {
+          "role": "evento",
+          "tense": "perfeito"
+         },
+         "errors": [
+          {
+           "answer": "decidíamos",
+           "rule": "Una decisión puntual que cierra el episodio va en perfecto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ser",
+        "decidir",
+        "chover",
+        "hora",
+        "chuva"
+       ]
+      },
+      {
+       "id": "a2t3-4-gap-plano-rafa",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "context": "Complete o plano frustrado do Rafa (ir + correr).",
+       "context_es": "Completá el plan frustrado del Rafa (ir + correr).",
+       "text": "No domingo o Rafa ___ na praia, mas acordou tarde.",
+       "answers": [
+        "ia correr"
+       ],
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "errors": [
+        {
+         "answer": "ia a correr",
+         "rule": "Sin *a* entre el verbo auxiliar y el infinitivo."
+        },
+        {
+         "answer": "foi correr",
+         "rule": "Como no llegó a hacerlo, se usa el imperfecto de *ir* + infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "ir",
+        "plano",
+        "tarde"
+       ]
+      },
+      {
+       "id": "a2t3-4-dict-tempestade",
+       "type": "dictation",
+       "tag": "a2.perfeito.imperfeito",
+       "text": "Chovia muito quando o ônibus quebrou, então nós decidimos pegar um táxi.",
+       "dims": {
+        "role": "evento",
+        "tense": "perfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus"
+       ]
+      },
+      {
+       "id": "a2t3-4-tf-habito-unico",
+       "type": "transform",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "source": "Sempre almoço em casa, mas hoje almoço na praça.",
+       "instruction": "Passe a frase inteira para o passado trocando *hoje* por *ontem*.",
+       "answers": [
+        "Sempre almoçava em casa, mas ontem almocei na praça."
+       ],
+       "dims": {
+        "role": "habito",
+        "tense": "imperfeito"
+       },
+       "reviewed": true,
+       "words": [
+        "casa",
+        "almoço",
+        "praça"
+       ]
+      },
+      {
+       "id": "a2t3-4-gap-estava-dormindo",
+       "type": "gap",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "context": "Complete o estado de fundo do Martín (dormir).",
+       "context_es": "Completá la acción en curso del Martín (dormir).",
+       "text": "O Martín ___ no quarto quando o grupo bateu à porta.",
+       "answers": [
+        "dormia",
+        "estava dormindo"
+       ],
+       "dims": {
+        "role": "cenario",
+        "tense": "imperfeito"
+       },
+       "errors": [
+        {
+         "answer": "dormiu",
+         "rule": "La acción que ya estaba en curso al momento de la interrupción va en imperfecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "porta",
+        "dormir"
+       ]
+      },
+      {
+       "id": "a2t3-4-dict-plano",
+       "type": "dictation",
+       "tag": "a2.perfeito.imperfeito",
+       "reserve": true,
+       "text": "Eu ia sair cedo, mas estava muito cansado e fiquei no hotel.",
+       "dims": {
+        "role": "plano",
+        "tense": "ia_inf"
+       },
+       "reviewed": true,
+       "words": [
+        "sair"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Sua história do fim de semana",
+      "context": "Segunda · 19:00 · você conta uma anedota real ou inventada para o grupo",
+      "context_es": "Lunes · 19:00 · contás una anécdota real o inventada para el grupo"
+     },
+     "exercises": [
+      {
+       "id": "a2t3-5-wg-imprevisto",
+       "type": "writing-guided",
+       "topic": "a2.t3",
+       "prompt": "Conte para a Ana um imprevisto que aconteceu durante um passeio de fim de semana.",
+       "prompt_es": "Contale a la Ana un imprevisto que pasó durante un paseo de fin de semana.",
+       "constraints": [
+        "Describí el escenario con al menos dos verbos en imperfeito (clima, hora o estado).",
+        "Incluí al menos una interrupción con *quando* + perfeito.",
+        "Incluí un plan frustrado con *ia / íamos + infinitivo*.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Abrí con el clima o la hora: *Fazia calor...*, *Eram nove horas...*",
+        "Recordá no poner *a* después de *ia / íamos*."
+       ],
+       "checklist": [
+        "Usaste imperfeito para escenario y perfeito para hechos puntuales.",
+        "Ningún verbo en *-ar* quedó escrito con *-aba*.",
+        "El plan frustrado no lleva *a* antes del infinitivo."
+       ],
+       "model": "Oi, Ana! No sábado nós íamos visitar o museu do centro logo cedo. Fazia sol e eram oito horas quando saímos do hotel. A gente caminhava tranquila para a estação quando o celular do Leo tocou com uma notícia urgente. Nós estávamos longe da praça, então decidimos pegar um táxi e voltar. No fim tudo deu certo e ainda jantamos num café ótimo.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-5-wg-habito-excecao",
+       "type": "writing-guided",
+       "topic": "a2.t3",
+       "prompt": "Escreva um recado curto comparando um costume que você tinha antigamente com um dia diferente que aconteceu recentemente.",
+       "prompt_es": "Escribí un mensaje corto comparando una costumbre que tenías antes con un día distinto que pasó hace poco.",
+       "constraints": [
+        "Usá al menos dos verbos en imperfeito para hábitos pasados (*sempre*, *todos os dias*).",
+        "Contrastá con al menos dos verbos en perfeito para el episodio único.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Conectá el contraste con *mas ontem*, *mas no sábado passado* o *só que um dia*.",
+        "Revisá las terminaciones *-ava* y los irregulares *era*, *tinha*, *ia*."
+       ],
+       "checklist": [
+        "Los hábitos pasados están en imperfeito.",
+        "El día diferente está narrado en perfeito.",
+        "El texto tiene cierre natural."
+       ],
+       "model": "Antigamente eu sempre pegava o metrô às sete da manhã e tomava café perto do trabalho. Todo sábado eu caminhava na praça com o Tom e voltava cedo para casa. Mas no fim de semana passado chovia forte e o trânsito parou na avenida. Eu peguei um táxi, encontrei o pessoal num restaurante novo e fiquei conversando até a noite.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-5-wf-anedota",
+       "type": "writing-free",
+       "topic": "a2.t3",
+       "prompt": "Escreva uma anedota curta sobre um dia em que seus planos mudaram de repente: conte o que você ia fazer, como estava o ambiente e o que acabou acontecendo.",
+       "prompt_es": "Escribí una anécdota corta sobre un día en que tus planes cambiaron de repente: contá qué ibas a hacer, cómo estaba el ambiente y qué terminó pasando.",
+       "tips": [
+        "Combiná fondo (*estava*, *chovia*, *eram*) con hechos (*começou*, *quebrou*, *decidimos*).",
+        "Usá *ia + infinitivo* para el plan inicial que se frenó."
+       ],
+       "checklist": [
+        "Se entiende claramente el contraste entre escenario y eventos.",
+        "Incluiste al menos un plan frustrado sin *a* antes del infinitivo.",
+        "La historia tiene principio, giro y cierre."
+       ],
+       "model": "No domingo passado eu ia passar a tarde inteira na praia com a Lea e o Rafa. Eram duas horas, fazia calor e a rua estava cheia de gente. A gente esperava o ônibus na esquina quando começou uma tempestade enorme. Como estávamos sem guarda-chuva, entramos numa livraria perto dali. Tomamos um café quente, rimos muito da situação e decidimos voltar para a praia no próximo feriado.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a2.t4",
+   "tags": [
+    "a2.pron.objeto"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Los pronombres objeto más usados en Brasil son **me**, **te** (se combina libremente con *você* en el uso cotidiano: *Eu te aviso*, *Posso te ajudar?*), **nos** y **para ele / ela / eles** en lugar de *lhe*.",
+     "En portugués brasileño la posición preferida es **antes del verbo (próclise)** cuando hay sujeto o palabra atractora: *Eu te ligo*, *Você me ajuda?*, *A Ana já nos avisou*.",
+     "Hay palabras que **exigen** el pronombre antes del verbo: negaciones (*não me disse*, *nunca te vi*), adverbios (*já nos mandou*, *sempre me ajuda*), interrogativos (*quem te falou?*) y *que* (*o livro que me emprestou*).",
+     "En escritura estándar se evita empezar la frase con un pronombre átono (*Avise-me* o *Você pode me avisar* en lugar de *Me avise*), y tras infinitivos en *-r*, *o / a / os / as* pasan a **-lo / -la / -los / -las** (*encontrá-lo*, *vê-la*)."
+    ],
+    "table": {
+     "head": [
+      "Persona / función",
+      "Pronombre (PT-BR)",
+      "Uso típico en Brasil",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "1.ª sing. (eu)",
+       "me",
+       "antes del verbo con sujeto o atractor",
+       "Você me empresta o carregador?"
+      ],
+      [
+       "2.ª / você",
+       "te / para você",
+       "*te* se usa con *você* en el habla diaria",
+       "Eu te mando o arquivo agora."
+      ],
+      [
+       "1.ª pl. (nós)",
+       "nos / para a gente",
+       "*nos* antes del verbo; *para a gente* en oral",
+       "A Ana já nos avisou do horário."
+      ],
+      [
+       "3.ª objeto directo",
+       "o, a, os, as (-lo, -la)",
+       "en escrito; tras *-r* cae la *r* → *-lo/-la*",
+       "Preciso encontrá-lo antes das cinco."
+      ],
+      [
+       "3.ª objeto indirecto",
+       "para ele/ela (o lhe)",
+       "*para ele/ela* es lo natural; *lhe* es formal",
+       "Eu enviei a mensagem para ela."
+      ]
+     ]
+    },
+    "more": [
+     "En la charla diaria en Brasil vas a escuchar *Me passa o sal?* o *Te ligo depois*, empezando con pronombre. Al escribir en registros neutros o formales, poné un sujeto delante (*Você me passa o sal?*, *Eu te ligo depois*) o usá ênclise (*Passe-me o sal*).",
+     "Con infinitivos terminados en *-r* (*comprar*, *fazer*, *ver*, *ouvir*), el pronombre *o / a / os / as* elimina la *-r* final y toma *-l-*: *comprá-lo*, *fazê-la*, *vê-los*, *ouvi-la*. Notá el acento en *-á-* y *-ê-*.",
+     "En español decís *te lo mando* o *me la prestó*. En portugués brasileño **no se juntan dos pronombres átonos** (*~~mo~~*, *~~to~~* están en desuso): se dice *Eu te mando isso*, *Ela me emprestou o livro* o *Eu mandei o arquivo para você*.",
+     "En correos formales de trabajo podés encontrar *lhe / lhes* (*Envio-lhe o relatório*) y ênclise al inicio de oración (*Agradeço-lhe a atenção*, *Envie-me os dados*). Con colegas, *Eu envio o relatório para você* suena más natural."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Favores no coworking",
+      "context": "Segunda · 10:00 · colegas trocam recados e combinam tarefas no escritório",
+      "context_es": "Lunes · 10:00 · colegas intercambian recados y coordinan tareas en la oficina"
+     },
+     "exercises": [
+      {
+       "id": "a2t4-1-det-brasil",
+       "type": "detective",
+       "tag": "a2.pron.objeto",
+       "sentences": [
+        {
+         "pt": "Eu te mando o link do documento agora.",
+         "highlight": "te"
+        },
+        {
+         "pt": "Você pode me emprestar o seu carregador?",
+         "highlight": "me"
+        },
+        {
+         "pt": "A Ana sempre nos ajuda com as apresentações.",
+         "highlight": "nos"
+        },
+        {
+         "pt": "Eu já enviei o relatório para ele hoje cedo.",
+         "highlight": "para ele"
+        },
+        {
+         "pt": "O Leo não te viu na reunião da manhã.",
+         "highlight": "te"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En el portugués de Brasil, los pronombres átonos suelen ir antes del verbo principal, la forma de segunda persona se combina con *você* en el habla diaria y *para* + pronombre tónico expresa el destinatario de forma natural.",
+         "correct": true
+        },
+        {
+         "text": "En Brasil la forma de segunda persona solo se usa con *tu*, nunca con *você*."
+        },
+        {
+         "text": "Los pronombres objeto siempre deben ir pegados al final del verbo con guion."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Eu ___ aviso assim que o arquivo chegar. (referente a você)",
+         "answers": [
+          "te"
+         ],
+         "dims": {
+          "pron": "te",
+          "pos": "proclise"
+         }
+        },
+        {
+         "text": "Você pode ___ passar o telefone da Ana? (eu)",
+         "answers": [
+          "me"
+         ],
+         "dims": {
+          "pron": "me",
+          "pos": "proclise"
+         }
+        },
+        {
+         "text": "O professor sempre ___ explica tudo com calma. (referente a nós)",
+         "answers": [
+          "nos"
+         ],
+         "dims": {
+          "pron": "nos",
+          "pos": "proclise"
+         }
+        }
+       ],
+       "curiosities": [
+        "En el habla cotidiana de Brasil, *você* convive sin problema con el pronombre objeto de segunda persona: *Eu te ligo depois*."
+       ],
+       "reviewed": true,
+       "words": [
+        "documento",
+        "professor",
+        "chegar",
+        "manhã",
+        "reunião",
+        "relatório"
+       ]
+      },
+      {
+       "id": "a2t4-1-det-atratores",
+       "type": "detective",
+       "tag": "a2.pron.objeto",
+       "sentences": [
+        {
+         "pt": "O Tom não me respondeu ainda.",
+         "highlight": "não me"
+        },
+        {
+         "pt": "Eu nunca te contei essa história do Rio.",
+         "highlight": "nunca te"
+        },
+        {
+         "pt": "A Lea já nos mandou os slides da aula.",
+         "highlight": "já nos"
+        },
+        {
+         "pt": "Quem te falou sobre a mudança de horário?",
+         "highlight": "Quem te"
+        },
+        {
+         "pt": "Esse é o caderno que você me emprestou ontem.",
+         "highlight": "que você me"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Las palabras negativas, los adverbios de tiempo o frecuencia, los interrogativos y el relativo *que* atraen el pronombre átono hacia adelante del verbo (próclise obligatoria).",
+         "correct": true
+        },
+        {
+         "text": "Después de una negación o un adverbio, el pronombre átono debe ir detrás del verbo con guion."
+        },
+        {
+         "text": "Solo las preguntas llevan el pronombre antes del verbo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A Ana ___ disse nada sobre o atraso. (negação + 1.ª sing.)",
+         "answers": [
+          "não me"
+         ],
+         "dims": {
+          "pron": "me",
+          "pos": "proclise"
+         }
+        },
+        {
+         "text": "O Rafa ___ enviou o convite ontem à noite. (advérbio de conclusão + 1.ª pl.)",
+         "answers": [
+          "já nos"
+         ],
+         "dims": {
+          "pron": "nos",
+          "pos": "proclise"
+         }
+        },
+        {
+         "text": "Eu ___ esqueci do livro que você pediu. (advérbio negativo + 1.ª sing.)",
+         "answers": [
+          "nunca me"
+         ],
+         "dims": {
+          "pron": "me",
+          "pos": "proclise"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "horário",
+        "aula",
+        "livro",
+        "caderno",
+        "história",
+        "mudança"
+       ]
+      },
+      {
+       "id": "a2t4-1-ch-negacao",
+       "type": "choice",
+       "tag": "a2.pron.objeto",
+       "prompt": "O Leo não recebeu a ligação do Tom. Qual frase está certa?",
+       "prompt_es": "El Leo no recibió la llamada del Tom. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O Tom não me ligou ontem à noite.",
+         "correct": true
+        },
+        {
+         "text": "O Tom não ligou-me ontem à noite.",
+         "rule": "La palabra negativa exige colocar el pronombre átono antes del verbo."
+        },
+        {
+         "text": "O Tom me não ligou ontem à noite.",
+         "rule": "La palabra negativa va primero, seguida del pronombre y luego el verbo."
+        }
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "noite"
+       ]
+      },
+      {
+       "id": "a2t4-1-ch-inicio",
+       "type": "choice",
+       "tag": "a2.pron.objeto",
+       "prompt": "Você escreve um e-mail formal para a coordenação pedindo retorno. Qual abertura segue a norma escrita?",
+       "prompt_es": "Escribís un correo formal a la coordinación pidiendo respuesta. ¿Qué apertura sigue la norma escrita?",
+       "options": [
+        {
+         "text": "Avise-me quando o documento estiver pronto, por favor.",
+         "correct": true
+        },
+        {
+         "text": "Me avise quando o documento estiver pronto, por favor.",
+         "rule": "En la norma escrita estándar se evita iniciar la oración con un pronombre átono."
+        },
+        {
+         "text": "Avise-te quando o documento estiver pronto, por favor.",
+         "rule": "El pronombre debe corresponder a la primera persona del singular."
+        }
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": [
+        "documento"
+       ]
+      },
+      {
+       "id": "a2t4-1-det-lo-la",
+       "type": "detective",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Preciso encontrá-lo antes da reunião das três.",
+         "highlight": "encontrá-lo"
+        },
+        {
+         "pt": "A Ana comprou a revista e vai lê-la no metrô.",
+         "highlight": "lê-la"
+        },
+        {
+         "pt": "Nós vamos entregá-los na recepção hoje.",
+         "highlight": "entregá-los"
+        },
+        {
+         "pt": "O Martín vai ouvi-la com atenção.",
+         "highlight": "ouvi-la"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Cuando un infinitivo termina en *-r* y se une a un pronombre de tercera persona, cae la *-r* y el pronombre toma *-l-*, con acento en *-á-* y *-ê-*.",
+         "correct": true
+        },
+        {
+         "text": "La *-r* del infinitivo se conserva siempre delante del pronombre objeto."
+        },
+        {
+         "text": "Las formas con guion solo se usan en tiempo pasado."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Vou ___ amanhã na biblioteca. (encontrar + ele)",
+         "answers": [
+          "encontrá-lo"
+         ],
+         "dims": {
+          "pron": "o_lo",
+          "pos": "enclise"
+         }
+        },
+        {
+         "text": "Ela vai ___ ainda hoje. (ver + ela)",
+         "answers": [
+          "vê-la"
+         ],
+         "dims": {
+          "pron": "o_lo",
+          "pos": "enclise"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "ver",
+        "metrô",
+        "reunião",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "a2t4-1-ch-para-ele",
+       "type": "choice",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "prompt": "A Lea enviou os slides ao Rafa e conta isso para a Ana. Qual frase soa mais natural no Brasil?",
+       "prompt_es": "La Lea envió las diapositivas al Rafa y se lo cuenta a la Ana. ¿Qué frase suena más natural en Brasil?",
+       "options": [
+        {
+         "text": "Eu já mandei os slides para ele.",
+         "correct": true
+        },
+        {
+         "text": "Eu já lhe os mandei.",
+         "rule": "En portugués brasileño no se combinan dos pronombres átonos seguidos."
+        },
+        {
+         "text": "Eu já mandei os slides em ele.",
+         "rule": "Para indicar destinatario se usa la preposición de dirección, no *em*."
+        }
+       ],
+       "dims": {
+        "pron": "para",
+        "pos": "prep"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Organizando a semana",
+      "context": "Segunda · 14:00 · colegas combinam mensagens sobre cadernos, arquivos e horários",
+      "context_es": "Lunes · 14:00 · colegas coordinan mensajes sobre cuadernos, archivos y horarios"
+     },
+     "exercises": [
+      {
+       "id": "a2t4-2-gap-te-aviso",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete com pronome (referente a você) + presente de *avisar*.",
+       "context_es": "Completá con pronombre (referido a você) + presente de *avisar*.",
+       "text": "Fica tranquilo: eu ___ assim que sair da aula.",
+       "answers": [
+        "te aviso"
+       ],
+       "dims": {
+        "pron": "te",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "aviso-te",
+         "rule": "Con sujeto explícito delante, en Brasil el pronombre va antes del verbo."
+        },
+        {
+         "answer": "se aviso",
+         "rule": "Para dirigirse a *você* se usa el pronombre objeto de segunda persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sair",
+        "aula",
+        "presente",
+        "avisar"
+       ]
+      },
+      {
+       "id": "a2t4-2-gap-me-ajuda",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete com pronome (1.ª sing.) + presente de *ajudar*.",
+       "context_es": "Completá con pronombre (1.ª sing.) + presente de *ajudar*.",
+       "text": "A Ana sempre ___ quando tenho dúvida de gramática.",
+       "answers": [
+        "me ajuda"
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "ajuda-me",
+         "rule": "El adverbio de frecuencia exige colocar el pronombre antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente",
+        "ajudar"
+       ]
+      },
+      {
+       "id": "a2t4-2-gap-nos-convidou",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete com pronome (1.ª pl.) + pretérito de *convidar*.",
+       "context_es": "Completá con pronombre (1.ª pl.) + pretérito de *convidar*.",
+       "text": "O Rafa já ___ para o almoço de sexta-feira.",
+       "answers": [
+        "nos convidou"
+       ],
+       "dims": {
+        "pron": "nos",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "convidou-nos",
+         "rule": "El adverbio *já* atrae el pronombre hacia adelante del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "almoço"
+       ]
+      },
+      {
+       "id": "a2t4-2-gap-nao-me-lembro",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete na negativa com pronome (1.ª sing.) + presente de *lembrar*.",
+       "context_es": "Completá en negativa con pronombre (1.ª sing.) + presente de *lembrar*.",
+       "text": "Desculpe, mas eu ___ da senha do Wi-Fi.",
+       "answers": [
+        "não me lembro"
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "não lembro-me",
+         "rule": "La negación exige próclise: el pronombre va entre la negación y el verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "senha",
+        "wi-fi",
+        "presente",
+        "lembrar"
+       ]
+      },
+      {
+       "id": "a2t4-2-gap-quem-te-falou",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete a pergunta com interrogativo + pronome (para você) + pretérito de *falar*.",
+       "context_es": "Completá la pregunta con interrogativo + pronombre (para você) + pretérito de *falar*.",
+       "text": "___ sobre a mudança da sala de estudos?",
+       "answers": [
+        "Quem te falou"
+       ],
+       "dims": {
+        "pron": "te",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "Quem falou-te",
+         "rule": "Los pronombres interrogativos atraen el pronombre átono antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "falar",
+        "mudança"
+       ]
+      },
+      {
+       "id": "a2t4-2-gap-para-ele",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete com preposição de destino + pronome tônico (3.ª masc. sing.).",
+       "context_es": "Completá con preposición de destino + pronombre tónico (3.ª masc. sing.).",
+       "text": "O Leo esqueceu o caderno aqui; eu vou levar o caderno ___ amanhã.",
+       "answers": [
+        "para ele"
+       ],
+       "dims": {
+        "pron": "para",
+        "pos": "prep"
+       },
+       "errors": [
+        {
+         "answer": "a ele",
+         "rule": "En el uso brasileño cotidiano se prefiere la preposición de destino antes del pronombre tónico."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "caderno"
+       ]
+      },
+      {
+       "id": "a2t4-2-gap-encontra-lo",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Una o infinitivo *encontrar* + pronome masculino singular.",
+       "context_es": "Uní el infinitivo *encontrar* + pronombre masculino singular.",
+       "text": "O relatório sumiu, mas precisamos ___ antes da reunião.",
+       "answers": [
+        "encontrá-lo"
+       ],
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "errors": [
+        {
+         "answer": "encontrar-o",
+         "rule": "Al unir el infinitivo en *-r* con el pronombre, cae la *-r* y se usa *-l-* con tilde en la *a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "reunião",
+        "encontrar",
+        "relatório"
+       ]
+      },
+      {
+       "id": "a2t4-2-gap-ve-la",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Una o infinitivo *ver* + pronome feminino singular.",
+       "context_es": "Uní el infinitivo *ver* + pronombre femenino singular.",
+       "text": "A Lea chegou ao Rio ontem e eu quero ___ hoje à tarde.",
+       "answers": [
+        "vê-la"
+       ],
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "errors": [
+        {
+         "answer": "ver-a",
+         "rule": "Cae la *-r* final del infinitivo y el pronombre toma *-l-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ver",
+        "tarde"
+       ]
+      },
+      {
+       "id": "a2t4-2-se-nao-enclise",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "prompt": "Mensagem do Leo sobre o Tom. Há um erro de colocação.",
+       "prompt_es": "Mensaje del Leo sobre el Tom. Hay un error de colocación.",
+       "tokens": [
+        "O",
+        "Tom",
+        "não",
+        "ligou-me",
+        "depois",
+        "da",
+        "aula."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "me ligou"
+       ],
+       "rule": "La negación exige colocar el pronombre átono antes del verbo, sin guion.",
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "aula"
+       ]
+      },
+      {
+       "id": "a2t4-2-ord-eu-te-mando",
+       "type": "order",
+       "tag": "a2.pron.objeto",
+       "prompt": "Avise que você envia o endereço agora.",
+       "prompt_es": "Avisás que enviás la dirección ahora.",
+       "chunks": [
+        "o endereço",
+        "mando",
+        "eu",
+        "te"
+       ],
+       "answers": [
+        [
+         "eu",
+         "te",
+         "mando",
+         "o endereço"
+        ]
+       ],
+       "dims": {
+        "pron": "te",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "endereço"
+       ]
+      },
+      {
+       "id": "a2t4-2-se-encontrar-o",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "prompt": "Recado da Ana sobre o ponto de encontro. Há um erro.",
+       "prompt_es": "Recado de la Ana sobre el punto de encuentro. Hay un error.",
+       "tokens": [
+        "Nós",
+        "vamos",
+        "encontrar-o",
+        "na",
+        "estação",
+        "central."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "encontrá-lo"
+       ],
+       "rule": "Cuando el infinitivo termina en *-r* y se une al pronombre objeto, cae la *-r*, la *a* lleva acento agudo y el pronombre toma *-l-*.",
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": [
+        "estação",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "a2t4-2-ord-nao-nos-avisou",
+       "type": "order",
+       "tag": "a2.pron.objeto",
+       "prompt": "Conte que ele esqueceu de avisar o grupo sobre a mudança.",
+       "prompt_es": "Contás que él olvidó avisar al grupo sobre el cambio.",
+       "chunks": [
+        "avisou",
+        "ele",
+        "da troca",
+        "não",
+        "nos"
+       ],
+       "answers": [
+        [
+         "ele",
+         "não",
+         "nos",
+         "avisou",
+         "da troca"
+        ]
+       ],
+       "dims": {
+        "pron": "nos",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-2-ch-sempre",
+       "type": "choice",
+       "tag": "a2.pron.objeto",
+       "prompt": "O Martín agradece à Ana pela ajuda constante nos estudos. Qual frase está certa?",
+       "prompt_es": "El Martín agradece a la Ana por la ayuda constante en los estudios. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "A Ana sempre me ajuda com os textos em português.",
+         "correct": true
+        },
+        {
+         "text": "A Ana sempre ajuda-me com os textos em português.",
+         "rule": "Los adverbios de frecuencia atraen el pronombre átono hacia adelante del verbo."
+        },
+        {
+         "text": "A Ana me sempre ajuda com os textos em português.",
+         "rule": "El adverbio va primero, antes del pronombre átono."
+        }
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "texto"
+       ]
+      },
+      {
+       "id": "a2t4-2-ord-voce-me-empresta",
+       "type": "order",
+       "tag": "a2.pron.objeto",
+       "prompt": "Peça uma caneta emprestada para um colega.",
+       "prompt_es": "Pedile una lapicera prestada a un colega.",
+       "chunks": [
+        "a caneta?",
+        "me",
+        "você",
+        "empresta"
+       ],
+       "answers": [
+        [
+         "você",
+         "me",
+         "empresta",
+         "a caneta?"
+        ]
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "caneta"
+       ]
+      },
+      {
+       "id": "a2t4-2-se-ver-a",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "prompt": "Comentário do Rafa no corredor. Há um erro.",
+       "prompt_es": "Comentario del Rafa en el pasillo. Hay un error.",
+       "tokens": [
+        "O",
+        "Rafa",
+        "passou",
+        "aqui",
+        "para",
+        "ver-a",
+        "cedo."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "vê-la"
+       ],
+       "rule": "Tras infinitivo en *-r*, cae la *-r*, la vocal lleva circunflejo y el pronombre toma *-l-*.",
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": [
+        "ver"
+       ]
+      },
+      {
+       "id": "a2t4-2-ord-ja-me-respondeu",
+       "type": "order",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "prompt": "Conte que a Ana já mandou resposta.",
+       "prompt_es": "Contás que la Ana ya mandó respuesta.",
+       "chunks": [
+        "respondeu",
+        "já",
+        "a Ana",
+        "me"
+       ],
+       "answers": [
+        [
+         "a Ana",
+         "já",
+         "me",
+         "respondeu"
+        ]
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-2-se-nunca-enclise",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "prompt": "Frase do Tom no café da esquina. Há um erro de colocação.",
+       "prompt_es": "Frase del Tom en el café de la esquina. Hay un error de colocación.",
+       "tokens": [
+        "Eu",
+        "nunca",
+        "vi-te",
+        "neste",
+        "café",
+        "antes."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "te vi"
+       ],
+       "rule": "El adverbio negativo *nunca* exige colocar el pronombre átono antes del verbo.",
+       "dims": {
+        "pron": "te",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "a2t4-2-ord-livro-que-me",
+       "type": "order",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "prompt": "Fale sobre o livro emprestado por um colega.",
+       "prompt_es": "Hablás sobre el libro prestado por un colega.",
+       "chunks": [
+        "emprestou",
+        "que",
+        "o livro",
+        "me",
+        "você"
+       ],
+       "answers": [
+        [
+         "o livro",
+         "que",
+         "você",
+         "me",
+         "emprestou"
+        ]
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Mensagens do projeto",
+      "context": "Terça · 11:30 · o Leo manda um recado contando novidades do projeto de estudos",
+      "context_es": "Martes · 11:30 · el Leo manda un recado contando novedades del proyecto de estudios"
+     },
+     "exercises": [
+      {
+       "id": "a2t4-3-read-recado",
+       "type": "reading",
+       "title": "Recado rápido sobre o projeto",
+       "text": "Oi, Ana! Tudo bem?\nEu te escrevo rápido porque o Tom já nos mandou a versão final dos slides. Ele também enviou uma cópia para a Lea, mas ela ainda não me respondeu.\nSobre o livro de história do Rio que você me emprestou na semana passada: eu terminei de lê-lo ontem à noite e vou levá-lo amanhã para a aula.\nSe o Rafa passar pelo escritório hoje, avise-me por mensagem, por favor. Eu preciso entregar a chave da sala para ele antes das cinco.\nObrigado!\nLeo\n",
+       "questions": [
+        {
+         "tag": "a2.pron.objeto",
+         "prompt": "Quem enviou a versão final dos slides para o grupo?",
+         "options": [
+          {
+           "text": "O Tom.",
+           "correct": true
+          },
+          {
+           "text": "A Lea.",
+           "rule": "Ela recebeu uma cópia, mas ainda não respondeu.",
+           "content": true
+          },
+          {
+           "text": "O Rafa.",
+           "rule": "O Rafa vai receber a chave da sala.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "pron": "nos",
+          "pos": "proclise"
+         }
+        },
+        {
+         "tag": "a2.pron.objeto",
+         "prompt": "O que o Leo vai fazer com o livro que a Ana emprestou?",
+         "options": [
+          {
+           "text": "Vai levá-lo amanhã para a aula.",
+           "correct": true
+          },
+          {
+           "text": "Vai entregá-lo ao Tom hoje.",
+           "rule": "O texto diz que ele leva o livro amanhã para a aula.",
+           "content": true
+          },
+          {
+           "text": "Vai deixá-lo na casa do Rafa.",
+           "rule": "Para o Rafa, o Leo precisa entregar a chave da sala.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "pron": "o_lo",
+          "pos": "enclise"
+         }
+        },
+        {
+         "tag": "a2.pron.objeto",
+         "prompt": "Por que o Leo quer saber se o Rafa passa pelo escritório hoje?",
+         "options": [
+          {
+           "text": "Porque precisa entregar a chave da sala para ele.",
+           "correct": true
+          },
+          {
+           "text": "Porque quer pedir os slides da apresentação.",
+           "rule": "Os slides já foram enviados pelo Tom.",
+           "content": true
+          },
+          {
+           "text": "Porque quer devolver um carregador.",
+           "rule": "O texto menciona a chave da sala, não um carregador.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "pron": "para",
+          "pos": "prep"
+         }
+        },
+        {
+         "tag": "a2.pron.objeto",
+         "prompt": "Por que o pronome *me* vem antes do verbo em «não me respondeu»?",
+         "options": [
+          {
+           "text": "Porque a negação exige o pronome antes do verbo.",
+           "correct": true
+          },
+          {
+           "text": "Porque o verbo está no presente simples.",
+           "rule": "O verbo está no passado; o motivo é a palavra negativa.",
+           "content": true
+          },
+          {
+           "text": "Porque se trata de uma frase muito formal.",
+           "rule": "A próclise após negação vale em todos os registros.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "pron": "me",
+          "pos": "proclise"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chave",
+        "noite",
+        "mensagem",
+        "casa",
+        "sala",
+        "pedir",
+        "semana",
+        "aula",
+        "presente",
+        "livro",
+        "escritório",
+        "história"
+       ]
+      },
+      {
+       "id": "a2t4-3-tr-eu-te-ligo",
+       "type": "translate",
+       "tag": "a2.pron.objeto",
+       "from": "es",
+       "source": "Yo te llamo mañana por la mañana.",
+       "answers": [
+        "Eu te ligo amanhã de manhã.",
+        "Eu te ligo amanhã pela manhã."
+       ],
+       "dims": {
+        "pron": "te",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "Eu te chamo amanhã de manhã.",
+         "rule": "Para llamar por teléfono en portugués se usa el verbo *ligar*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "manhã"
+       ]
+      },
+      {
+       "id": "a2t4-3-se-ja-enclise",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "prompt": "Aviso do Martín no grupo do curso. Há um erro de colocação.",
+       "prompt_es": "Aviso del Martín en el grupo del curso. Hay un error de colocación.",
+       "tokens": [
+        "A",
+        "Lea",
+        "já",
+        "avisou-nos",
+        "sobre",
+        "o",
+        "atraso."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "nos avisou"
+       ],
+       "rule": "El adverbio *já* atrae el pronombre átono hacia adelante del verbo.",
+       "dims": {
+        "pron": "nos",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-3-tr-nao-me-disse",
+       "type": "translate",
+       "tag": "a2.pron.objeto",
+       "from": "es",
+       "source": "Él no me dijo la hora de la reunión.",
+       "answers": [
+        "Ele não me disse a hora da reunião.",
+        "Ele não me disse o horário da reunião."
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "Ele não disse-me a hora da reunião.",
+         "rule": "Después de la negación, el pronombre átono va antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "horário",
+        "hora",
+        "reunião"
+       ]
+      },
+      {
+       "id": "a2t4-3-se-fazer-o",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "prompt": "Comentário da Ana sobre um trabalho. Há um erro.",
+       "prompt_es": "Comentario de la Ana sobre un trabajo. Hay un error.",
+       "tokens": [
+        "Precisamos",
+        "fazer-o",
+        "antes",
+        "do",
+        "almoço."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "fazê-lo"
+       ],
+       "rule": "Al unir el infinitivo en *-er* con el pronombre objeto, cae la *-r*, la *e* lleva circunflejo y aparece *-l-*.",
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": [
+        "fazer",
+        "almoço"
+       ]
+      },
+      {
+       "id": "a2t4-3-tr-mandei-para-ela",
+       "type": "translate",
+       "tag": "a2.pron.objeto",
+       "from": "es",
+       "source": "Yo le envié el documento a ella.",
+       "answers": [
+        "Eu enviei o documento para ela.",
+        "Eu mandei o documento para ela."
+       ],
+       "dims": {
+        "pron": "para",
+        "pos": "prep"
+       },
+       "errors": [
+        {
+         "answer": "Eu lhe o enviei o documento.",
+         "rule": "En portugués brasileño no se juntan dos pronombres átonos; usá preposición + pronombre tónico."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento"
+       ]
+      },
+      {
+       "id": "a2t4-3-se-que-enclise",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "prompt": "Recado do Leo na mesa do escritório. Há um erro de colocação.",
+       "prompt_es": "Recado del Leo en la mesa de la oficina. Hay un error de colocación.",
+       "tokens": [
+        "A",
+        "pasta",
+        "que",
+        "você",
+        "deu-me",
+        "está",
+        "na",
+        "mesa."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "me deu"
+       ],
+       "rule": "En una oración introducida por el relativo *que*, el pronombre átono va antes del verbo.",
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "mesa"
+       ]
+      },
+      {
+       "id": "a2t4-3-tr-que-me-emprestou",
+       "type": "translate",
+       "tag": "a2.pron.objeto",
+       "from": "es",
+       "source": "El libro que tú me prestaste es muy bueno.",
+       "answers": [
+        "O livro que você me emprestou é muito bom."
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "O livro que você emprestou-me é muito bom.",
+         "rule": "El pronombre relativo exige colocar el pronombre átono antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "a2t4-3-se-ninguem-enclise",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "prompt": "Reclamação do Tom depois da aula. Há um erro de colocação.",
+       "prompt_es": "Queja del Tom después de la clase. Hay un error de colocación.",
+       "tokens": [
+        "Ninguém",
+        "disse-me",
+        "que",
+        "a",
+        "aula",
+        "mudou."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "me disse"
+       ],
+       "rule": "Las palabras negativas como *ninguém* exigen colocar el pronombre átono antes del verbo.",
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": [
+        "aula"
+       ]
+      },
+      {
+       "id": "a2t4-3-tr-ja-nos-ajudou",
+       "type": "translate",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "from": "es",
+       "source": "Ana ya nos ayudó con el texto.",
+       "answers": [
+        "A Ana já nos ajudou com o texto.",
+        "Ana já nos ajudou com o texto."
+       ],
+       "dims": {
+        "pron": "nos",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "A Ana já ajudou-nos com o texto.",
+         "rule": "El adverbio de tiempo atrae el pronombre átono hacia adelante del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "texto"
+       ]
+      },
+      {
+       "id": "a2t4-3-se-levar-a",
+       "type": "spot-error",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "prompt": "Mensagem da Lea sobre uma revista. Há um erro.",
+       "prompt_es": "Mensaje de la Lea sobre una revista. Hay un error.",
+       "tokens": [
+        "Eu",
+        "vou",
+        "levar-a",
+        "para",
+        "a",
+        "biblioteca",
+        "hoje."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "levá-la"
+       ],
+       "rule": "Tras un infinitivo en *-ar*, cae la *-r*, la *a* lleva tilde y el pronombre toma *-l-*.",
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-3-tr-quero-ve-lo",
+       "type": "translate",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "from": "es",
+       "source": "Quiero verlo antes del viaje.",
+       "answers": [
+        "Quero vê-lo antes da viagem.",
+        "Eu quero vê-lo antes da viagem."
+       ],
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "errors": [
+        {
+         "answer": "Quero ver-o antes da viagem.",
+         "rule": "Cae la *-r* del infinitivo, la *e* lleva circunflejo y el pronombre toma *-l-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viagem"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Dia corrido no escritório",
+      "context": "Quarta · 15:00 · você coordena pedidos, empréstimos e e-mails no escritório",
+      "context_es": "Miércoles · 15:00 · coordinás pedidos, préstamos y correos en la oficina"
+     },
+     "field": "trabalho",
+     "exercises": [
+      {
+       "id": "a2t4-4-sit-carregador",
+       "type": "situation",
+       "scene": {
+        "title": "Sem bateria",
+        "context": "15:05 · você pede ajuda ao Tom na mesa ao lado",
+        "context_es": "15:05 · le pedís ayuda al Tom en la mesa de al lado"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Tudo bem aí? Você parece preocupado com o celular."
+        },
+        {
+         "who": "me",
+         "text": "A bateria acabou! Você pode ___ (pronome 1.ª sing. + emprestar) o seu carregador? Eu ___ (pronome para você + devolver) antes das seis."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "me emprestar"
+         ],
+         "dims": {
+          "pron": "me",
+          "pos": "proclise"
+         },
+         "errors": [
+          {
+           "answer": "emprestar-me",
+           "rule": "En Brasil, con auxiliar *poder* + infinitivo, el pronombre va delante del infinitivo."
+          }
+         ]
+        },
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "te devolvo"
+         ],
+         "dims": {
+          "pron": "te",
+          "pos": "proclise"
+         },
+         "errors": [
+          {
+           "answer": "devolvo-te",
+           "rule": "Con sujeto *eu* delante, el uso brasileño coloca el pronombre antes del verbo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "celular"
+       ]
+      },
+      {
+       "id": "a2t4-4-tf-negacao",
+       "type": "transform",
+       "tag": "a2.pron.objeto",
+       "source": "O Leo me contou a novidade.",
+       "instruction": "Passe a frase para a negativa com *não*, mantendo a posição correta do pronome.",
+       "answers": [
+        "O Leo não me contou a novidade."
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-4-sit-reuniao",
+       "type": "situation",
+       "scene": {
+        "title": "Horário da reunião",
+        "context": "15:20 · a Ana pergunta pelo retorno do Rafa",
+        "context_es": "15:20 · la Ana pregunta por la respuesta del Rafa"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O Rafa confirmou a sala da reunião de amanhã?"
+        },
+        {
+         "who": "me",
+         "text": "Ainda não. Ele ___ (negação + 1.ª sing. + respondeu), mas a Lea já ___ (1.ª pl. + mandou) a pauta por e-mail."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "não me respondeu"
+         ],
+         "dims": {
+          "pron": "me",
+          "pos": "proclise"
+         },
+         "errors": [
+          {
+           "answer": "não respondeu-me",
+           "rule": "La negación exige colocar el pronombre átono antes del verbo."
+          }
+         ]
+        },
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "nos mandou"
+         ],
+         "dims": {
+          "pron": "nos",
+          "pos": "proclise"
+         },
+         "errors": [
+          {
+           "answer": "mandou-nos",
+           "rule": "El adverbio *já* exige próclise."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "reunião"
+       ]
+      },
+      {
+       "id": "a2t4-4-gap-sempre-nos",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete com pronome (1.ª pl.) + presente de *apoiar*.",
+       "context_es": "Completá con pronombre (1.ª pl.) + presente de *apoiar*.",
+       "text": "A equipe do Rio sempre ___ nos projetos difíceis.",
+       "answers": [
+        "nos apoia"
+       ],
+       "dims": {
+        "pron": "nos",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "apoia-nos",
+         "rule": "El adverbio *sempre* atrae el pronombre antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente",
+        "projeto"
+       ]
+      },
+      {
+       "id": "a2t4-4-sit-relatorio",
+       "type": "situation",
+       "scene": {
+        "title": "Entrega do contrato",
+        "context": "15:40 · o Leo pergunta pelo documento da cliente",
+        "context_es": "15:40 · el Leo pregunta por el documento de la clienta"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você conseguiu revisar o contrato novo?"
+        },
+        {
+         "who": "me",
+         "text": "Sim, acabei de ___ (revisar + ele) agora pouco e já enviei a cópia ___ (preposição de destino + 3.ª fem. sing.)."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "revisá-lo"
+         ],
+         "dims": {
+          "pron": "o_lo",
+          "pos": "enclise"
+         },
+         "errors": [
+          {
+           "answer": "revisar-o",
+           "rule": "Cae la *-r* final, la *a* lleva acento agudo y el pronombre toma *-l-*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "para ela"
+         ],
+         "dims": {
+          "pron": "para",
+          "pos": "prep"
+         },
+         "errors": [
+          {
+           "answer": "em ela",
+           "rule": "El destinatario se introduce con preposición de dirección."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-4-tf-infinitivo-lo",
+       "type": "transform",
+       "tag": "a2.pron.objeto",
+       "source": "Preciso entregar o relatório hoje.",
+       "instruction": "Substitua «o relatório» pelo pronome átono ligado ao infinitivo.",
+       "answers": [
+        "Preciso entregá-lo hoje."
+       ],
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "a2t4-4-gap-quem-me",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Complete a pergunta com interrogativo + pronome (1.ª sing.) + pretérito de *procurar*.",
+       "context_es": "Completá la pregunta con interrogativo + pronombre (1.ª sing.) + pretérito de *procurar*.",
+       "text": "___ na recepção hoje de manhã?",
+       "answers": [
+        "Quem me procurou"
+       ],
+       "dims": {
+        "pron": "me",
+        "pos": "proclise"
+       },
+       "errors": [
+        {
+         "answer": "Quem procurou-me",
+         "rule": "El interrogativo exige colocar el pronombre antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "manhã"
+       ]
+      },
+      {
+       "id": "a2t4-4-sit-email-formal",
+       "type": "situation",
+       "scene": {
+        "title": "E-mail formal",
+        "context": "16:00 · você ajusta uma mensagem para a diretora",
+        "context_es": "16:00 · ajustás un mensaje para la directora"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Como você vai fechar o e-mail para a diretora?"
+        },
+        {
+         "who": "me",
+         "text": "Vou escrever: «___ (enviar no imperativo + ênclise 1.ª sing.) os dados quando puder, e eu ___ (pronome formal 3.ª sing. + agradeço) desde já.»"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "Envie-me"
+         ],
+         "dims": {
+          "pron": "me",
+          "pos": "enclise"
+         },
+         "errors": [
+          {
+           "answer": "Me envie",
+           "rule": "En un correo formal se evita empezar la oración con pronombre átono."
+          }
+         ]
+        },
+        {
+         "tag": "a2.pron.objeto",
+         "answers": [
+          "lhe agradeço"
+         ],
+         "dims": {
+          "pron": "lhe",
+          "pos": "proclise"
+         },
+         "errors": [
+          {
+           "answer": "o agradeço",
+           "rule": "El destinatario en registro formal usa el pronombre indirecto de tercera persona."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "escrever"
+       ]
+      },
+      {
+       "id": "a2t4-4-gap-compra-la",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "context": "Una o infinitivo *comprar* + pronome feminino singular.",
+       "context_es": "Uní el infinitivo *comprar* + pronombre femenino singular.",
+       "text": "A impressora nova está em promoção; vamos ___ ainda esta semana.",
+       "answers": [
+        "comprá-la"
+       ],
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "errors": [
+        {
+         "answer": "comprar-a",
+         "rule": "Al caer la *-r* de verbos en *-ar*, la *a* lleva acento agudo y el pronombre toma *-l-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "comprar",
+        "semana"
+       ]
+      },
+      {
+       "id": "a2t4-4-dict-recado",
+       "type": "dictation",
+       "tag": "a2.pron.objeto",
+       "text": "Eu já te mandei o arquivo, mas a Ana ainda não me respondeu.",
+       "dims": {
+        "pron": "te",
+        "pos": "proclise"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-4-tf-infinitivo-la",
+       "type": "transform",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "source": "Vou buscar a chave na portaria.",
+       "instruction": "Substitua «a chave» pelo pronome átono ligado ao infinitivo.",
+       "answers": [
+        "Vou buscá-la na portaria."
+       ],
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": [
+        "chave"
+       ]
+      },
+      {
+       "id": "a2t4-4-gap-para-eles",
+       "type": "gap",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "context": "Complete com preposição de destino + pronome tônico (3.ª masc. pl.).",
+       "context_es": "Completá con preposición de destino + pronombre tónico (3.ª masc. pl.).",
+       "text": "O Martín preparou o resumo e já mandou tudo ___ por e-mail.",
+       "answers": [
+        "para eles"
+       ],
+       "dims": {
+        "pron": "para",
+        "pos": "prep"
+       },
+       "errors": [
+        {
+         "answer": "em eles",
+         "rule": "El destinatario se expresa con la preposición de dirección."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-4-dict-livro",
+       "type": "dictation",
+       "tag": "a2.pron.objeto",
+       "reserve": true,
+       "text": "O livro que você me emprestou é ótimo e eu vou devolvê-lo amanhã.",
+       "dims": {
+        "pron": "o_lo",
+        "pos": "enclise"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Recados do fim do dia",
+      "context": "Quarta · 18:00 · você encerra o dia mandando mensagens e um e-mail curto",
+      "context_es": "Miércoles · 18:00 · cerrás el día mandando mensajes y un correo corto"
+     },
+     "exercises": [
+      {
+       "id": "a2t4-5-wg-favor",
+       "type": "writing-guided",
+       "topic": "a2.t4",
+       "prompt": "Mande uma mensagem para um colega pedindo um livro ou equipamento emprestado e combinando a devolução.",
+       "prompt_es": "Mandale un mensaje a un colega pidiendo un libro o equipo prestado y combinando la devolución.",
+       "constraints": [
+        "Usá *me*, *te* y al menos una negación con próclise (*não me...* o *nunca te...*).",
+        "Incluí al menos una referencia indirecta con *para ele* o *para ela*.",
+        "Evitá empezar oraciones con pronombre átono (*Você pode me...*, *Eu te...*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Con *você*, usá *te* naturalmente: *Eu te devolvo amanhã*, *Eu te aviso*.",
+        "Recordá que en Brasil no se juntan dos pronombres átonos (*Eu enviei o arquivo para ele*)."
+       ],
+       "checklist": [
+        "Usaste *me* y *te* con colocación natural de Brasil.",
+        "Respetaste la próclise después de *não* o *já*.",
+        "Ninguna oración empieza con pronombre átono suelto."
+       ],
+       "model": "Oi, Ana! Tudo bem? Você pode me emprestar o seu livro de português até sexta-feira? Eu te devolvo o livro na aula da manhã sem falta. O Leo ainda não me mandou os exercícios da semana, mas eu já enviei o meu resumo para ele hoje cedo. Se você precisar de ajuda com os slides, eu te aviso assim que terminar o meu trabalho.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-5-wg-email-formal",
+       "type": "writing-guided",
+       "topic": "a2.t4",
+       "prompt": "Escreva um e-mail curto e formal para a coordenação confirmando o recebimento de um relatório e pedindo confirmação de horário.",
+       "prompt_es": "Escribí un correo corto y formal a la coordinación confirmando la recepción de un informe y pidiendo confirmación de horario.",
+       "constraints": [
+        "Usá al menos una ênclise al inicio de oración (*Avise-me...* o *Envie-me...*).",
+        "Usá al menos un infinitivo con *-lo* o *-la* (*revisá-lo*, *enviá-la*).",
+        "Incluí una negación con próclise (*ninguém me...* o *não nos...*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Al caer la *-r* de verbos en *-ar* o *-er*, acordate de la tilde: *revisá-lo*, *fazê-lo*.",
+        "Para cerrar de forma formal podés usar *Agradeço-lhe desde já*."
+       ],
+       "checklist": [
+        "Usaste ênclise correcta al empezar la oración formal.",
+        "Formaste bien el infinitivo con *-lo / -la* y su acento.",
+        "Respetaste la próclise tras palabras negativas."
+       ],
+       "model": "Prezada Carla, boa tarde. Eu já recebi o relatório mensal e vou revisá-lo ainda hoje à tarde. A equipe também nos enviou a planilha atualizada, mas ninguém me confirmou o horário da reunião de sexta-feira. Avise-me, por favor, se o encontro continua às dez horas. Agradeço-lhe desde já pela atenção.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t4-5-wf-coordenacao",
+       "type": "writing-free",
+       "topic": "a2.t4",
+       "prompt": "Conte como foi um dia movimentado de trabalho ou estudos no Rio, descrevendo recados, favores e empréstimos trocados com amigos ou colegas.",
+       "prompt_es": "Contá cómo fue un día movido de trabajo o estudios en Río, describiendo recados, favores y préstamos intercambiados con amigos o colegas.",
+       "tips": [
+        "Combiná *me*, *te*, *nos*, *para ele/ela* y algún infinitivo con *-lo / -la*.",
+        "Usá atractores de próclise (*não*, *já*, *sempre*, *que*) para que el texto fluya natural."
+       ],
+       "checklist": [
+        "Alternaste pronombres átonos y formas con *para*.",
+        "Todas las negaciones y adverbios llevan el pronombre antes del verbo.",
+        "El texto evita empezar oraciones con pronombres átonos."
+       ],
+       "model": "Hoje o dia no escritório foi bem corrido, mas todo mundo nos ajudou bastante. Logo cedo, o Rafa me ligou para confirmar a entrega dos documentos e eu já enviei a versão final para ele. No almoço, a Lea trouxe o caderno que eu lhe emprestei na terça-feira e eu nem me lembrava mais dele. À tarde, o Tom precisou do meu carregador e eu te garanto que ele devolveu tudo antes das cinco. Agora só falta terminar um texto curto, mas vou deixá-lo para amanhã de manhã.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

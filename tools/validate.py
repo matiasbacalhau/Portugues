@@ -6,6 +6,8 @@ import unicodedata
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 MINIMOS = {1: 10, 2: 14, 3: 12, 4: 14}
+STEP_NAMES = {2: 'Reconhecer', 5: 'Escrever livremente'}
+CLOSED_TYPES = ('gap', 'choice', 'order', 'transform', 'translate', 'spot-error', 'dictation', 'detective')
 LEXICO_CAMPOS = ['lemma', 'pos', 'es', 'field', 'freq', 'level']
 
 
@@ -22,12 +24,24 @@ def count_items(ex):
 
 
 def tags_de(ex):
-    """Todos los tags que usa un ejercicio, incluidos los de gaps y preguntas internas."""
+    """Todos los tags que usa un ejercicio, incluidos los de gaps, preguntas y apply internos."""
     out = [ex['tag']] if ex.get('tag') else []
-    for sub in ex.get('gaps', []) + ex.get('questions', []):
+    for sub in ex.get('gaps', []) + ex.get('questions', []) + ex.get('apply', []):
         if sub.get('tag'):
             out.append(sub['tag'])
     return out
+
+
+def _pick_example_ok(tag_info, dims):
+    keys = list((dims or {}).keys())
+    if not keys:
+        return True
+    for ex in tag_info.get('examples', []):
+        ed = ex.get('dims', {})
+        shared = [k for k in keys if k in ed]
+        if shared and all(ed[k] != dims[k] for k in shared):
+            return True
+    return False
 
 
 def hay_ciclo(tags):
@@ -109,16 +123,62 @@ def validar_ejercicio(ex, tags, ids, errs):
     for t in tags_de(ex):
         if t not in tags:
             errs.append(f'{eid}: tag inexistente: {t}')
-    if ex.get('type') == 'order':
+    et = ex.get('type')
+    if et in CLOSED_TYPES and not ex.get('tag'):
+        errs.append(f'{eid}: falta tag en ejercicio {et}')
+    if et == 'order':
         chunks = ex.get('chunks', [])
+        if chunks in ex.get('answers', []):
+            errs.append(f'{eid}: chunks ya viene resuelto en answers')
         for ans in ex.get('answers', []):
             for c in ans:
                 if c not in chunks:
                     errs.append(f'{eid}: la respuesta usa "{c}", que no está en chunks')
+    elif et == 'situation':
+        holes = sum(b.get('text', '').count('___') for b in ex.get('bubbles', []))
+        gaps = ex.get('gaps', [])
+        if holes != len(gaps):
+            errs.append(f'{eid}: situation tiene {holes} huecos y {len(gaps)} gaps')
+        for i, g in enumerate(gaps):
+            if not (g.get('tag') or ex.get('tag')):
+                errs.append(f'{eid}: gaps[{i}] sin tag')
+    elif et == 'reading':
+        for i, q in enumerate(ex.get('questions', [])):
+            if not (q.get('tag') or ex.get('tag')):
+                errs.append(f'{eid}: questions[{i}] sin tag')
+    elif et == 'detective':
+        for i, e in enumerate(ex.get('examples', [])):
+            hl = e.get('highlight')
+            if hl and hl not in e.get('pt', ''):
+                errs.append(f'{eid}: examples[{i}].highlight "{hl}" no está en pt')
+        for i, a in enumerate(ex.get('apply', [])):
+            if not (a.get('tag') or ex.get('tag')):
+                errs.append(f'{eid}: apply[{i}] sin tag')
+    elif et == 'spot-error':
+        w = ex.get('wrong')
+        if not isinstance(w, int) or isinstance(w, bool) or w < 0 or w >= len(ex.get('tokens', [])):
+            errs.append(f'{eid}: wrong ({w}) fuera de rango en tokens')
+    for sub in ex.get('gaps', []) + ex.get('apply', []) + [ex]:
+        sub_tag = sub.get('tag') or ex.get('tag')
+        if sub_tag in tags and sub.get('dims') and not _pick_example_ok(tags[sub_tag], sub['dims']):
+            errs.append(f'{eid}: dims {sub["dims"]} sin ejemplo contrastante en {sub_tag}')
+
+
+def validar_templates(templates, lexicon, errs):
+    cubiertos = set()
+    for t in templates:
+        slot = t.get('slot', {})
+        if slot.get('pos') == 'noun':
+            cubiertos.update(slot.get('fields', []))
+    faltan = sorted({w['field'] for w in lexicon if w.get('pos') == 'noun' and w.get('article')} - cubiertos)
+    if faltan:
+        errs.append(f'templates: campos de sustantivos sin plantilla: {", ".join(faltan)}')
 
 
 def validar_escalon(tid, s, errs):
     n = s.get('n')
+    if n in STEP_NAMES and s.get('name') != STEP_NAMES[n]:
+        errs.append(f'{tid}: escalón {n} debe llamarse "{STEP_NAMES[n]}" (dice "{s.get("name")}")')
     exs = s.get('exercises', [])
     if n in MINIMOS:
         items = sum(count_items(e) for e in exs if not e.get('reserve')) + s.get('generated', 0)
@@ -158,6 +218,8 @@ def validate(data):
     if 'images' in data:
         validar_imagenes(data.get('lexicon', []), data['images'], data.get('credits', []), errs)
     validar_ltmap(data.get('ltMap', {}), tags, errs)
+    if data.get('templates'):
+        validar_templates(data['templates'], data.get('lexicon', []), errs)
     validar_unidades(data.get('units', {}), tags, errs)
     return errs
 

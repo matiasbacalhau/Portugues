@@ -1,0 +1,3803 @@
+{
+ "id": "a2.u04",
+ "level": "A2",
+ "title": "Caminhos e rotina",
+ "topics": [
+  {
+   "topic": "a2.t7",
+   "tags": [
+    "a2.por.para"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Usá **por** para causa o motivo (*por causa da chuva*), trayecto (*passar pela ponte*), medio (*por telefone*, *por e-mail*), intercambio o precio (*vinte reais por pessoa*) y duración aproximada (*por duas horas*).",
+     "Delante de un artículo definido, **por** se contrae obligatoriamente: *por + o = **pelo***, *por + a = **pela***, *por + os = **pelos***, *por + as = **pelas***. Nunca se escribe ~~por o~~ ni ~~por a~~.",
+     "Usá **para** para destino (*ir para a praia*, *voltar para casa*), finalidad (*para aprender português*), destinatario (*esse livro é para você*), plazo (*o projeto é para sexta-feira*) y opinión (*para mim*).",
+     "Trampa clave del español: en Brasil, llamar por teléfono a alguien es siempre *ligar **para*** (*Vou ligar para a Ana*), nunca ~~ligar a~~."
+    ],
+    "table": {
+     "head": [
+      "Preposición / Contracción",
+      "Usos principales",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "por",
+       "causa, medio, precio, duración",
+       "Falamos por telefone por duas horas."
+      ],
+      [
+       "pelo / pela / pelos / pelas",
+       "por + artículo (trayecto, causa)",
+       "Caminhei pelo parque. Obrigado pela ajuda!"
+      ],
+      [
+       "para",
+       "destino, finalidad, destinatario",
+       "Vou para a praia. Esse livro é para você."
+      ],
+      [
+       "para",
+       "plazo, opinión, ligar para",
+       "O projeto é para sexta. Liguei para a Ana."
+      ]
+     ]
+    },
+    "more": [
+     "Con *obrigado/a* + sustantivo con artículo, la contracción es obligatoria: *Obrigado **pela** ajuda*, *Obrigada **pelo** convite*, *Obrigado **pelos** livros*.",
+     "En *por causa de*, *por* nunca se contrae porque no le sigue un artículo, sino *causa*: *Atrasamos por causa da chuva*.",
+     "En la escritura estándar, **para** no se contrae con el artículo: escribimos *para o centro*, *para a praia* (en la oralidad brasileña es común escuchar *pro / pra*).",
+     "Contraste en caminos: *Vou **para** o centro* indica el destino final; *Passo **pelo** centro* indica un lugar de paso en la ruta."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Entregas e ligações no Rio",
+      "context": "Segunda · 10:00 · no escritório do Rio, Ana, Leo e Rafa organizam entregas, rotas e telefonemas",
+      "context_es": "Lunes · 10:00 · en la oficina de Río, Ana, Leo y Rafa organizan entregas, rutas y llamados"
+     },
+     "exercises": [
+      {
+       "id": "a2t7-1-det-por-contracao",
+       "type": "detective",
+       "tag": "a2.por.para",
+       "sentences": [
+        {
+         "pt": "Obrigado pela ajuda com as caixas!",
+         "highlight": "pela ajuda"
+        },
+        {
+         "pt": "O Leo caminha pelo parque todas as manhãs.",
+         "highlight": "pelo parque"
+        },
+        {
+         "pt": "A Ana confirmou o endereço por telefone.",
+         "highlight": "por telefone"
+        },
+        {
+         "pt": "O ônibus atrasou por causa da chuva.",
+         "highlight": "por causa"
+        },
+        {
+         "pt": "Eles passaram pelas ruas do centro.",
+         "highlight": "pelas ruas"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Cuando se indica causa, trayecto o medio y sigue un artículo definido, la preposición se contrae siempre en *pelo / pela / pelos / pelas*.",
+         "correct": true
+        },
+        {
+         "text": "En portugués se mantiene siempre la preposición separada del artículo definido."
+        },
+        {
+         "text": "La contracción solo existe en singular y nunca cambia en plural."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Obrigada ___ convite, Ana! (por + o)",
+         "answers": [
+          "pelo"
+         ],
+         "dims": {
+          "prep": "contracao",
+          "uso": "causa"
+         }
+        },
+        {
+         "text": "Nós vamos passar ___ ponte nova. (por + a)",
+         "answers": [
+          "pela"
+         ],
+         "dims": {
+          "prep": "contracao",
+          "uso": "trajeto"
+         }
+        },
+        {
+         "text": "O Rafa avisou o cliente ___ e-mail. (meio)",
+         "answers": [
+          "por"
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "meio"
+         }
+        }
+       ],
+       "curiosities": [
+        "En portugués nunca existe *por o* ni *por a*: siempre se contrae en *pelo / pela*."
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "caixa",
+        "rua",
+        "centro",
+        "parque",
+        "endereço",
+        "chuva",
+        "manhã",
+        "ponte"
+       ]
+      },
+      {
+       "id": "a2t7-1-det-para",
+       "type": "detective",
+       "tag": "a2.por.para",
+       "sentences": [
+        {
+         "pt": "Esse pacote chegou hoje para você.",
+         "highlight": "para você"
+        },
+        {
+         "pt": "A Lea vai voltar para casa às seis.",
+         "highlight": "para casa"
+        },
+        {
+         "pt": "O projeto final é para sexta-feira.",
+         "highlight": "para sexta-feira"
+        },
+        {
+         "pt": "Eu preciso ligar para a Ana agora.",
+         "highlight": "ligar para"
+        },
+        {
+         "pt": "Estudo todos os dias para falar bem.",
+         "highlight": "para falar"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Destinos, destinatarios, plazos, objetivos y llamadas telefónicas usan la misma preposición sin contraerla con el artículo.",
+         "correct": true
+        },
+        {
+         "text": "Con llamadas telefónicas en Brasil se usa *a* igual que en español."
+        },
+        {
+         "text": "Antes de un artículo definido femenino, esta preposición se contrae obligatoriamente."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Esse livro é ___ você, Tom. (destinatário)",
+         "answers": [
+          "para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "destinatario"
+         }
+        },
+        {
+         "text": "A entrega ficou ___ amanhã cedo. (prazo)",
+         "answers": [
+          "para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "prazo"
+         }
+        },
+        {
+         "text": "Vou ligar ___ o Leo depois do almoço. (ligação)",
+         "answers": [
+          "para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "destino"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "feira",
+        "falar",
+        "ligar",
+        "dia",
+        "livro",
+        "almoço",
+        "projeto",
+        "prazo"
+       ]
+      },
+      {
+       "id": "a2t7-1-ch-contracao",
+       "type": "choice",
+       "tag": "a2.por.para",
+       "prompt": "O Tom agradece a ajuda da Lea com a entrega. Qual frase está certa?",
+       "prompt_es": "El Tom agradece la ayuda de la Lea con la entrega. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Obrigado pela ajuda, Lea!",
+         "correct": true
+        },
+        {
+         "text": "Obrigado por a ajuda, Lea!",
+         "rule": "Nunca se escriben separadas esa preposición y el artículo definido femenino."
+        },
+        {
+         "text": "Obrigado para a ajuda, Lea!",
+         "rule": "Cuando agradecemos un motivo o causa, no usamos la preposición de destino."
+        },
+        {
+         "text": "Obrigado pelo ajuda, Lea!",
+         "rule": "*ajuda* es femenino, así que la contracción debe concordar en género."
+        }
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "causa"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-1-ch-ligar",
+       "type": "choice",
+       "tag": "a2.por.para",
+       "prompt": "O Martín precisa telefonar ao Rafa antes das cinco. Qual frase soa natural no Brasil?",
+       "prompt_es": "El Martín necesita llamar al Rafa antes de las cinco. ¿Qué frase suena natural en Brasil?",
+       "options": [
+        {
+         "text": "Vou ligar para o Rafa antes das cinco.",
+         "correct": true
+        },
+        {
+         "text": "Vou ligar ao Rafa antes das cinco.",
+         "rule": "En Brasil, el verbo *ligar* (llamar) no se construye con *ao*."
+        },
+        {
+         "text": "Vou ligar pelo Rafa antes das cinco.",
+         "rule": "Con *ligar* no se usa contracción de causa ni trayecto."
+        }
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "destino"
+       },
+       "reviewed": true,
+       "words": [
+        "ligar"
+       ]
+      },
+      {
+       "id": "a2t7-1-det-troca-opiniao",
+       "type": "detective",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "O almoço custa vinte reais por pessoa.",
+         "highlight": "por pessoa"
+        },
+        {
+         "pt": "Troquei a camisa azul por uma verde.",
+         "highlight": "por uma verde"
+        },
+        {
+         "pt": "Para mim, a rota da ponte é mais rápida.",
+         "highlight": "Para mim"
+        },
+        {
+         "pt": "Esperamos o entregador por duas horas.",
+         "highlight": "por duas horas"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Intercambios, precios y duraciones usan la preposición de causa/medio; las opiniones usan la de destino/finalidad.",
+         "correct": true
+        },
+        {
+         "text": "Las opiniones personales en portugués se introducen con *pelo*."
+        },
+        {
+         "text": "El precio de cada persona se expresa con la preposición de finalidad."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O ingresso custa trinta reais ___ pessoa. (preço)",
+         "answers": [
+          "por"
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "troca"
+         }
+        },
+        {
+         "text": "___ mim, o plano está ótimo. (opinião)",
+         "answers": [
+          "Para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "opiniao"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "real",
+        "preço",
+        "ingresso",
+        "hora",
+        "camisa",
+        "plano",
+        "almoço",
+        "ponte",
+        "opinião"
+       ]
+      },
+      {
+       "id": "a2t7-1-ch-rota",
+       "type": "choice",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "prompt": "A Ana explica o trajeto até o escritório. Qual frase está certa?",
+       "prompt_es": "La Ana explica el recorrido hasta la oficina. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Hoje eu passei pelo parque no caminho.",
+         "correct": true
+        },
+        {
+         "text": "Hoje eu passei por o parque no caminho.",
+         "rule": "Antes de un sustantivo masculino con artículo, la contracción es obligatoria."
+        },
+        {
+         "text": "Hoje eu passei para o parque no caminho.",
+         "rule": "Con *passar* indicando lugar de paso, no se usa la preposición de destino final."
+        }
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "reviewed": true,
+       "words": [
+        "parque"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Rotas, entregas e prazos",
+      "context": "Segunda · 14:00 · a equipe confere encomendas, trajetos e horários no Rio",
+      "context_es": "Lunes · 14:00 · el equipo revisa encomiendas, recorridos y horarios en Río"
+     },
+     "exercises": [
+      {
+       "id": "a2t7-2-gap-pelo-parque",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Complete o trajeto do Leo (contração masculina singular).",
+       "context_es": "Completá el recorrido del Leo (contracción masculina singular).",
+       "text": "De manhã, o Leo gosta de caminhar ___ parque.",
+       "answers": [
+        "pelo"
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "errors": [
+        {
+         "answer": "por o",
+         "rule": "En portugués nunca se escriben separadas esa preposición y el artículo masculino singular."
+        },
+        {
+         "answer": "pela",
+         "rule": "*parque* es masculino, así que la contracción debe ser masculina."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "caminhar",
+        "parque",
+        "manhã"
+       ]
+      },
+      {
+       "id": "a2t7-2-gap-pela-ponte",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Complete o caminho do ônibus (contração feminina singular).",
+       "context_es": "Completá el camino del colectivo (contracción femenina singular).",
+       "text": "O ônibus passa ___ ponte antes de chegar ao centro.",
+       "answers": [
+        "pela"
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "errors": [
+        {
+         "answer": "por a",
+         "rule": "La contracción con el artículo femenino singular es obligatoria."
+        },
+        {
+         "answer": "pelo",
+         "rule": "*ponte* es femenino en portugués (*a ponte*)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "chegar",
+        "centro",
+        "ponte"
+       ]
+      },
+      {
+       "id": "a2t7-2-gap-pelos-corredores",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Complete o trajeto no prédio (contração masculina plural).",
+       "context_es": "Completá el recorrido en el edificio (contracción masculina plural).",
+       "text": "O entregador andou ___ corredores do escritório.",
+       "answers": [
+        "pelos"
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "errors": [
+        {
+         "answer": "por os",
+         "rule": "La contracción con el artículo masculino plural es obligatoria."
+        },
+        {
+         "answer": "pelo",
+         "rule": "*corredores* está en plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "escritório"
+       ]
+      },
+      {
+       "id": "a2t7-2-gap-pelas-ruas",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Complete o passeio da Lea (contração feminina plural).",
+       "context_es": "Completá el paseo de la Lea (contracción femenina plural).",
+       "text": "No sábado, a Lea caminhou ___ ruas de Santa Teresa.",
+       "answers": [
+        "pelas"
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "errors": [
+        {
+         "answer": "por as",
+         "rule": "En portugués la contracción con el artículo femenino plural es obligatoria."
+        },
+        {
+         "answer": "pela",
+         "rule": "*ruas* está en plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "rua",
+        "passeio"
+       ]
+      },
+      {
+       "id": "a2t7-2-gap-por-telefone",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Indique o meio de comunicação usado.",
+       "context_es": "Indicá el medio de comunicación usado.",
+       "text": "A Ana resolveu o pedido ___ telefone.",
+       "answers": [
+        "por"
+       ],
+       "dims": {
+        "prep": "por",
+        "uso": "meio"
+       },
+       "errors": [
+        {
+         "answer": "para",
+         "rule": "Con medios de comunicación se usa la preposición de medio, no *para*."
+        },
+        {
+         "answer": "pelo",
+         "rule": "Aquí no hay artículo delante de *telefone*, así que no se contrae."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-2-gap-para-praia",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Indique o destino da viagem de fim de semana.",
+       "context_es": "Indicá el destino del viaje de fin de semana.",
+       "text": "No sábado cedo, nós vamos ___ a praia.",
+       "answers": [
+        "para"
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "destino"
+       },
+       "errors": [
+        {
+         "answer": "por",
+         "rule": "Con destinos finales se usa la preposición de dirección y destino."
+        },
+        {
+         "answer": "pela",
+         "rule": "Aquí se expresa el destino final, no un lugar de paso."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "praia",
+        "semana",
+        "fim"
+       ]
+      },
+      {
+       "id": "a2t7-2-gap-para-sexta",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Indique o prazo de entrega do trabalho.",
+       "context_es": "Indicá el plazo de entrega del trabajo.",
+       "text": "O relatório do cliente é ___ sexta-feira.",
+       "answers": [
+        "para"
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "prazo"
+       },
+       "errors": [
+        {
+         "answer": "por",
+         "rule": "Los plazos o fechas límite se indican con la preposición de finalidad y límite."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "trabalho",
+        "prazo",
+        "relatório"
+       ]
+      },
+      {
+       "id": "a2t7-2-gap-por-duas-horas",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Indique a duração aproximada da reunião.",
+       "context_es": "Indicá la duración aproximada de la reunión.",
+       "text": "Eles conversaram na sala ___ duas horas.",
+       "answers": [
+        "por"
+       ],
+       "dims": {
+        "prep": "por",
+        "uso": "duracao"
+       },
+       "errors": [
+        {
+         "answer": "para",
+         "rule": "La duración de una actividad se expresa con la preposición de trayecto y tiempo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "hora",
+        "reunião"
+       ]
+      },
+      {
+       "id": "a2t7-2-se-pela-ajuda",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "prompt": "Mensagem do Martín no grupo do escritório. Há um erro.",
+       "prompt_es": "Mensaje del Martín en el grupo de la oficina. Hay un error.",
+       "tokens": [
+        "Obrigado",
+        "pelo",
+        "ajuda",
+        "com",
+        "os",
+        "documentos!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "pela"
+       ],
+       "rule": "*ajuda* es un sustantivo femenino, así que la contracción debe ir en femenino singular.",
+       "dims": {
+        "prep": "contracao",
+        "uso": "causa"
+       },
+       "reviewed": true,
+       "words": [
+        "documento"
+       ]
+      },
+      {
+       "id": "a2t7-2-ord-ligar-ana",
+       "type": "order",
+       "tag": "a2.por.para",
+       "prompt": "Avise que você precisa telefonar à Ana hoje.",
+       "prompt_es": "Avisá que necesitás llamar a la Ana hoy.",
+       "chunks": [
+        "hoje",
+        "preciso",
+        "para a Ana",
+        "eu",
+        "ligar"
+       ],
+       "answers": [
+        [
+         "eu",
+         "preciso",
+         "ligar",
+         "para a Ana",
+         "hoje"
+        ],
+        [
+         "hoje",
+         "eu",
+         "preciso",
+         "ligar",
+         "para a Ana"
+        ]
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "destino"
+       },
+       "reviewed": true,
+       "words": [
+        "ligar"
+       ]
+      },
+      {
+       "id": "a2t7-2-se-ligar-com",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "prompt": "Recado do Tom sobre o cliente. Há um erro.",
+       "prompt_es": "Recado del Tom sobre el cliente. Hay un error.",
+       "tokens": [
+        "Eu",
+        "vou",
+        "ligar",
+        "com",
+        "a",
+        "Ana",
+        "agora."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "para"
+       ],
+       "rule": "En Brasil, el verbo *ligar* (llamar) se construye con la preposición de destinatario.",
+       "dims": {
+        "prep": "para",
+        "uso": "destino"
+       },
+       "reviewed": true,
+       "words": [
+        "ligar"
+       ]
+      },
+      {
+       "id": "a2t7-2-ord-obrigado-pela",
+       "type": "order",
+       "tag": "a2.por.para",
+       "prompt": "Agradeça a entrega rápida.",
+       "prompt_es": "Agradecé la entrega rápida.",
+       "chunks": [
+        "entrega",
+        "rápida!",
+        "pela",
+        "obrigado"
+       ],
+       "answers": [
+        [
+         "obrigado",
+         "pela",
+         "entrega",
+         "rápida!"
+        ]
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "causa"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-2-ch-causa-chuva",
+       "type": "choice",
+       "tag": "a2.por.para",
+       "prompt": "O trânsito parou no centro. Como o Leo explica o atraso?",
+       "prompt_es": "El tránsito paró en el centro. ¿Cómo explica el Leo el atraso?",
+       "options": [
+        {
+         "text": "Atrasamos por causa da chuva.",
+         "correct": true
+        },
+        {
+         "text": "Atrasamos para causa da chuva.",
+         "rule": "La locución de motivo lleva la preposición de causa, no la de destino."
+        },
+        {
+         "text": "Atrasamos pela causa da chuva.",
+         "rule": "En la expresión fija *causa de* no se usa artículo antes de *causa*."
+        }
+       ],
+       "dims": {
+        "prep": "por",
+        "uso": "causa"
+       },
+       "reviewed": true,
+       "words": [
+        "chuva"
+       ]
+      },
+      {
+       "id": "a2t7-2-ord-livro-voce",
+       "type": "order",
+       "tag": "a2.por.para",
+       "prompt": "Entregue o livro ao destinatário certo.",
+       "prompt_es": "Entregale el libro al destinatario correcto.",
+       "chunks": [
+        "para",
+        "esse livro",
+        "você",
+        "é"
+       ],
+       "answers": [
+        [
+         "esse livro",
+         "é",
+         "para",
+         "você"
+        ]
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "destinatario"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "a2t7-2-se-prazo",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "prompt": "Anotação da Lea no calendário. Há um erro.",
+       "prompt_es": "Anotación de la Lea en el calendario. Hay un error.",
+       "tokens": [
+        "O",
+        "projeto",
+        "é",
+        "por",
+        "sexta-feira."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "para"
+       ],
+       "rule": "Las fechas límite y plazos se expresan con la preposición de límite y finalidad.",
+       "dims": {
+        "prep": "para",
+        "uso": "prazo"
+       },
+       "reviewed": true,
+       "words": [
+        "feira",
+        "projeto"
+       ]
+      },
+      {
+       "id": "a2t7-2-ord-por-email",
+       "type": "order",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "prompt": "Diga como o Rafa mandou o contrato.",
+       "prompt_es": "Decí cómo mandó el Rafa el contrato.",
+       "chunks": [
+        "o contrato",
+        "mandou",
+        "por e-mail",
+        "o Rafa"
+       ],
+       "answers": [
+        [
+         "o Rafa",
+         "mandou",
+         "o contrato",
+         "por e-mail"
+        ]
+       ],
+       "dims": {
+        "prep": "por",
+        "uso": "meio"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-2-se-troca",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "prompt": "Frase do Leo na loja. Há um erro.",
+       "prompt_es": "Frase del Leo en la tienda. Hay un error.",
+       "tokens": [
+        "Troquei",
+        "a",
+        "jaqueta",
+        "para",
+        "uma",
+        "mochila."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "por"
+       ],
+       "rule": "Los intercambios usan la preposición de causa y cambio, no *para*.",
+       "dims": {
+        "prep": "por",
+        "uso": "troca"
+       },
+       "reviewed": true,
+       "words": [
+        "mochila",
+        "jaqueta"
+       ]
+      },
+      {
+       "id": "a2t7-2-ord-para-mim",
+       "type": "order",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "prompt": "Dê sua opinião sobre a nova rota.",
+       "prompt_es": "Da tu opinión sobre la nueva ruta.",
+       "chunks": [
+        "é melhor",
+        "essa rota",
+        "para mim,"
+       ],
+       "answers": [
+        [
+         "para mim,",
+         "essa rota",
+         "é melhor"
+        ]
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "opiniao"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Dia corrido no escritório",
+      "context": "Terça · 16:00 · a Ana manda um e-mail resumindo entregas, ligações e prazos da semana",
+      "context_es": "Martes · 16:00 · la Ana manda un correo resumiendo entregas, llamadas y plazos de la semana"
+     },
+     "exercises": [
+      {
+       "id": "a2t7-3-read-entregas",
+       "type": "reading",
+       "title": "Resumo das entregas da semana",
+       "text": "Oi, equipe!\nHoje o trânsito atrasou bastante por causa da chuva, então o entregador precisou passar pela ponte nova e caminhar pelas ruas do centro. Mesmo assim, todas as caixas chegaram bem. Obrigada pela paciência!\nO pacote azul é para o cliente de Copacabana, e o relatório final ficou para sexta-feira. Eu já confirmei o endereço por telefone e vou ligar para o Leo às cinco para revisar os números.\nPara mim, o plano desta semana está bem organizado. Depois do trabalho, podemos jantar num restaurante que custa trinta reais por pessoa.\nAna\n",
+       "questions": [
+        {
+         "tag": "a2.por.para",
+         "prompt": "Qual foi o motivo do atraso no trânsito?",
+         "options": [
+          {
+           "text": "A chuva.",
+           "correct": true
+          },
+          {
+           "text": "Uma obra na ponte nova.",
+           "rule": "La ponte nova fue el camino alternativo, no el motivo.",
+           "content": true
+          },
+          {
+           "text": "O restaurante cheio.",
+           "rule": "El restaurante es el plan de la noche.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "causa"
+         }
+        },
+        {
+         "tag": "a2.por.para",
+         "prompt": "Qual é o prazo do relatório final?",
+         "options": [
+          {
+           "text": "Sexta-feira.",
+           "correct": true
+          },
+          {
+           "text": "Hoje às cinco.",
+           "rule": "A las cinco la Ana llama al Leo.",
+           "content": true
+          },
+          {
+           "text": "Amanhã de manhã.",
+           "rule": "El texto indica un día específico de la semana.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "prazo"
+         }
+        },
+        {
+         "tag": "a2.por.para",
+         "prompt": "Como a Ana confirmou o endereço da entrega?",
+         "options": [
+          {
+           "text": "Por telefone.",
+           "correct": true
+          },
+          {
+           "text": "Por e-mail.",
+           "rule": "En el correo dice que confirmó hablando, no escribiendo.",
+           "content": true
+          },
+          {
+           "text": "Pessoalmente em Copacabana.",
+           "rule": "Ella no fue hasta Copacabana.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "meio"
+         }
+        },
+        {
+         "tag": "a2.por.para",
+         "prompt": "Quanto custa o jantar sugerido no fim do texto?",
+         "options": [
+          {
+           "text": "Trinta reais por pessoa.",
+           "correct": true
+          },
+          {
+           "text": "Vinte reais por pessoa.",
+           "rule": "Revisá el número exacto en la última oración.",
+           "content": true
+          },
+          {
+           "text": "É grátis.",
+           "rule": "La Ana menciona el precio individual del restaurante.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "troca"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "caixa",
+        "real",
+        "feira",
+        "jantar",
+        "caminhar",
+        "ligar",
+        "rua",
+        "centro",
+        "restaurante",
+        "endereço",
+        "semana",
+        "trabalho",
+        "plano",
+        "chuva",
+        "manhã",
+        "ponte",
+        "obra",
+        "relatório"
+       ]
+      },
+      {
+       "id": "a2t7-3-tr-obrigado-ajuda",
+       "type": "translate",
+       "tag": "a2.por.para",
+       "from": "es",
+       "source": "Gracias por la ayuda.",
+       "answers": [
+        "Obrigado pela ajuda.",
+        "Obrigada pela ajuda."
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "causa"
+       },
+       "errors": [
+        {
+         "answer": "Obrigado por a ajuda.",
+         "rule": "En portugués la preposición y el artículo femenino se contraen obligatoriamente."
+        },
+        {
+         "answer": "Obrigada por a ajuda.",
+         "rule": "En portugués la preposición y el artículo femenino se contraen obligatoriamente."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-3-se-caminhar-pelo",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "prompt": "Mensagem do Rafa sobre o passeio de domingo. Há um erro.",
+       "prompt_es": "Mensaje del Rafa sobre el paseo del domingo. Hay un error.",
+       "tokens": [
+        "Nós",
+        "gostamos",
+        "de",
+        "caminhar",
+        "pela",
+        "parque",
+        "cedo."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "pelo"
+       ],
+       "rule": "*parque* es masculino en portugués, así que la contracción debe ir en masculino singular.",
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "reviewed": true,
+       "words": [
+        "caminhar",
+        "parque"
+       ]
+      },
+      {
+       "id": "a2t7-3-tr-ligar-ana",
+       "type": "translate",
+       "tag": "a2.por.para",
+       "from": "es",
+       "source": "Voy a llamar a la Ana.",
+       "answers": [
+        "Vou ligar para a Ana.",
+        "Eu vou ligar para a Ana."
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "destino"
+       },
+       "errors": [
+        {
+         "answer": "Vou ligar à Ana.",
+         "rule": "En Brasil, *ligar* no se usa con *à* ni *a*."
+        },
+        {
+         "answer": "Vou ligar a Ana.",
+         "rule": "En Brasil, *ligar* lleva la preposición de destinatario."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ligar"
+       ]
+      },
+      {
+       "id": "a2t7-3-se-meio",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "prompt": "Aviso da Lea sobre o envio da nota. Há um erro.",
+       "prompt_es": "Aviso de la Lea sobre el envío de la factura. Hay un error.",
+       "tokens": [
+        "Enviei",
+        "os",
+        "dados",
+        "para",
+        "e-mail",
+        "ontem."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "por"
+       ],
+       "rule": "El medio de envío o comunicación se expresa con la otra preposición.",
+       "dims": {
+        "prep": "por",
+        "uso": "meio"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-3-tr-voltar-casa",
+       "type": "translate",
+       "tag": "a2.por.para",
+       "from": "es",
+       "source": "Quiero volver a casa temprano.",
+       "answers": [
+        "Quero voltar para casa cedo.",
+        "Eu quero voltar para casa cedo."
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "destino"
+       },
+       "errors": [
+        {
+         "answer": "Quero voltar a casa cedo.",
+         "rule": "En Brasil, con *voltar* + *casa* se usa la preposición de destino."
+        },
+        {
+         "answer": "Quero voltar por casa cedo.",
+         "rule": "Aquí *casa* es el destino final, no un lugar de paso."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa"
+       ]
+      },
+      {
+       "id": "a2t7-3-se-finalidade",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "prompt": "Comentário do Martín na aula. Há um erro.",
+       "prompt_es": "Comentario del Martín en clase. Hay un error.",
+       "tokens": [
+        "Eu",
+        "leio",
+        "notícias",
+        "por",
+        "aprender",
+        "português."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "para"
+       ],
+       "rule": "La finalidad o el objetivo de una acción se introduce con la preposición de meta.",
+       "dims": {
+        "prep": "para",
+        "uso": "finalidade"
+       },
+       "reviewed": true,
+       "words": [
+        "aprender",
+        "notícia"
+       ]
+      },
+      {
+       "id": "a2t7-3-tr-preco-pessoa",
+       "type": "translate",
+       "tag": "a2.por.para",
+       "from": "es",
+       "source": "Cuesta veinte reales por persona.",
+       "answers": [
+        "Custa vinte reais por pessoa."
+       ],
+       "dims": {
+        "prep": "por",
+        "uso": "troca"
+       },
+       "errors": [
+        {
+         "answer": "Custa vinte reais para pessoa.",
+         "rule": "Los precios unitarios usan la preposición de intercambio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "real"
+       ]
+      },
+      {
+       "id": "a2t7-3-se-duracao",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "prompt": "Nota do Tom sobre o atraso do voo. Há um erro.",
+       "prompt_es": "Nota del Tom sobre el atraso del vuelo. Hay un error.",
+       "tokens": [
+        "Esperamos",
+        "no",
+        "aeroporto",
+        "para",
+        "duas",
+        "horas."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "por"
+       ],
+       "rule": "La duración de una espera se expresa con la preposición de tiempo y trayecto.",
+       "dims": {
+        "prep": "por",
+        "uso": "duracao"
+       },
+       "reviewed": true,
+       "words": [
+        "hora"
+       ]
+      },
+      {
+       "id": "a2t7-3-tr-para-mim",
+       "type": "translate",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "from": "es",
+       "source": "Para mí, el café está genial.",
+       "answers": [
+        "Para mim, o café está ótimo.",
+        "Para mim o café está ótimo."
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "opiniao"
+       },
+       "errors": [
+        {
+         "answer": "Por mim, o café está ótimo.",
+         "rule": "Las opiniones personales se introducen con la preposición de perspectiva."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "a2t7-3-se-destinatario",
+       "type": "spot-error",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "prompt": "Etiqueta de um presente na recepção. Há um erro.",
+       "prompt_es": "Etiqueta de un regalo en recepción. Hay un error.",
+       "tokens": [
+        "Esse",
+        "livro",
+        "novo",
+        "é",
+        "por",
+        "você."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "para"
+       ],
+       "rule": "El destinatario de un objeto se indica con la preposición de destino.",
+       "dims": {
+        "prep": "para",
+        "uso": "destinatario"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "a2t7-3-tr-passar-ponte",
+       "type": "translate",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "from": "es",
+       "source": "Pasamos por el puente hoy.",
+       "answers": [
+        "Passamos pela ponte hoje.",
+        "Nós passamos pela ponte hoje."
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "errors": [
+        {
+         "answer": "Passamos pelo ponte hoje.",
+         "rule": "*ponte* es femenino en portugués (*a ponte*)."
+        },
+        {
+         "answer": "Passamos por a ponte hoje.",
+         "rule": "La preposición y el artículo femenino se contraen obligatoriamente."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ponte"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Coordenação no escritório",
+      "context": "Quarta · 11:00 · você atende ligações, combina entregas e fecha prazos no Rio",
+      "context_es": "Miércoles · 11:00 · atendés llamadas, coordinás entregas y cerrás plazos en Río"
+     },
+     "field": "trabalho",
+     "exercises": [
+      {
+       "id": "a2t7-4-sit-entrega",
+       "type": "situation",
+       "scene": {
+        "title": "Na recepção do escritório",
+        "context": "11:05 · você recebe uma encomenda com a Lea",
+        "context_es": "11:05 · recibís una encomienda con la Lea"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Chegou uma caixa grande na portaria. Você sabe quem vai receber?"
+        },
+        {
+         "who": "me",
+         "text": "Sim! Essa caixa é ___ (destinatário) a Ana. Obrigada ___ (por + o) aviso, Lea!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "destinatario"
+         },
+         "errors": [
+          {
+           "answer": "por",
+           "rule": "El destinatario lleva la preposición de destino."
+          }
+         ]
+        },
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "pelo"
+         ],
+         "dims": {
+          "prep": "contracao",
+          "uso": "causa"
+         },
+         "errors": [
+          {
+           "answer": "por o",
+           "rule": "La contracción con el artículo masculino singular es obligatoria."
+          },
+          {
+           "answer": "pela",
+           "rule": "*aviso* es masculino."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "caixa"
+       ]
+      },
+      {
+       "id": "a2t7-4-tf-pela-avenida",
+       "type": "transform",
+       "tag": "a2.por.para",
+       "source": "Nós vamos para a avenida.",
+       "instruction": "Troque *vamos* por *passamos* e ajuste a preposição indicando lugar de passagem.",
+       "answers": [
+        "Nós passamos pela avenida.",
+        "Passamos pela avenida."
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-4-sit-ligacao",
+       "type": "situation",
+       "scene": {
+        "title": "Ligação de um cliente",
+        "context": "11:30 · o Rafa pergunta sobre o contato com o fornecedor",
+        "context_es": "11:30 · el Rafa pregunta por el contacto con el proveedor"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você já falou com o fornecedor sobre o prazo da entrega?"
+        },
+        {
+         "who": "me",
+         "text": "Ainda não, vou ligar ___ (ligação) o Leo agora e mandar o contrato ___ (meio) e-mail."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "destino"
+         },
+         "errors": [
+          {
+           "answer": "a",
+           "rule": "En Brasil, *ligar* se usa con la preposición de destinatario."
+          }
+         ]
+        },
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "por"
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "meio"
+         },
+         "errors": [
+          {
+           "answer": "para",
+           "rule": "Los medios de envío usan la preposición de canal."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ligar",
+        "prazo"
+       ]
+      },
+      {
+       "id": "a2t7-4-gap-causa",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Explique o motivo do atraso da entrega.",
+       "context_es": "Explicá el motivo del atraso de la entrega.",
+       "text": "O caminhão atrasou ___ causa do trânsito.",
+       "answers": [
+        "por"
+       ],
+       "dims": {
+        "prep": "por",
+        "uso": "causa"
+       },
+       "errors": [
+        {
+         "answer": "para",
+         "rule": "En la locución fija de motivo se usa la preposición de causa."
+        },
+        {
+         "answer": "pela",
+         "rule": "Delante de *causa* aquí no va artículo, así que no se contrae."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-4-sit-prazo",
+       "type": "situation",
+       "scene": {
+        "title": "Reunião de equipe",
+        "context": "14:00 · o Tom define a agenda da semana",
+        "context_es": "14:00 · el Tom define la agenda de la semana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Quando precisamos entregar a apresentação? E quanto tempo vamos discutir hoje?"
+        },
+        {
+         "who": "me",
+         "text": "A apresentação é ___ (prazo) quinta-feira. Hoje podemos conversar ___ (duração) uma hora."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "prazo"
+         },
+         "errors": [
+          {
+           "answer": "por",
+           "rule": "Las fechas límite usan la preposición de plazo."
+          }
+         ]
+        },
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "por"
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "duracao"
+         },
+         "errors": [
+          {
+           "answer": "para",
+           "rule": "La duración de una actividad usa la preposición de tiempo y trayecto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "tempo",
+        "hora",
+        "prazo"
+       ]
+      },
+      {
+       "id": "a2t7-4-tf-ligar-rafa",
+       "type": "transform",
+       "tag": "a2.por.para",
+       "source": "Eu mandei uma mensagem para o Rafa.",
+       "instruction": "Reescreva usando *liguei* no lugar de *mandei uma mensagem*.",
+       "answers": [
+        "Eu liguei para o Rafa.",
+        "Liguei para o Rafa."
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "destino"
+       },
+       "reviewed": true,
+       "words": [
+        "mensagem"
+       ]
+      },
+      {
+       "id": "a2t7-4-gap-pelas-escadas",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Complete o trajeto quando o elevador quebra (contração feminina plural).",
+       "context_es": "Completá el recorrido cuando se rompe el ascensor (contracción femenina plural).",
+       "text": "Hoje subimos ___ escadas até o terceiro andar.",
+       "answers": [
+        "pelas"
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "errors": [
+        {
+         "answer": "por as",
+         "rule": "La contracción con el artículo femenino plural es obligatoria."
+        },
+        {
+         "answer": "pelos",
+         "rule": "*escadas* es femenino plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "escada",
+        "elevador"
+       ]
+      },
+      {
+       "id": "a2t7-4-sit-almoco-equipe",
+       "type": "situation",
+       "scene": {
+        "title": "Planejando o almoço",
+        "context": "12:30 · você combina o restaurante com o Martín",
+        "context_es": "12:30 · arreglás el restaurante con el Martín"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O restaurante novo perto da praça é caro? Você acha que vale a pena ir lá?"
+        },
+        {
+         "who": "me",
+         "text": "___ (opinião) mim, vale muito a pena! O prato do dia custa vinte e cinco reais ___ (preço) pessoa."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "Para"
+         ],
+         "dims": {
+          "prep": "para",
+          "uso": "opiniao"
+         },
+         "errors": [
+          {
+           "answer": "Por",
+           "rule": "Las opiniones personales se expresan con la preposición de perspectiva."
+          }
+         ]
+        },
+        {
+         "tag": "a2.por.para",
+         "answers": [
+          "por"
+         ],
+         "dims": {
+          "prep": "por",
+          "uso": "troca"
+         },
+         "errors": [
+          {
+           "answer": "para",
+           "rule": "El precio individual lleva la preposición de intercambio."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "prato",
+        "real",
+        "preço",
+        "ir",
+        "restaurante",
+        "dia",
+        "praça",
+        "opinião"
+       ]
+      },
+      {
+       "id": "a2t7-4-gap-finalidade",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "context": "Indique o objetivo da viagem ao Rio.",
+       "context_es": "Indicá el objetivo del viaje a Río.",
+       "text": "O Martín veio ao Rio ___ trabalhar no novo escritório.",
+       "answers": [
+        "para"
+       ],
+       "dims": {
+        "prep": "para",
+        "uso": "finalidade"
+       },
+       "errors": [
+        {
+         "answer": "por",
+         "rule": "El objetivo o finalidad delante de un infinitivo usa la preposición de meta."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "trabalhar",
+        "escritório"
+       ]
+      },
+      {
+       "id": "a2t7-4-dict-pelo-parque",
+       "type": "dictation",
+       "tag": "a2.por.para",
+       "text": "Obrigado pela ajuda, agora vou voltar para casa pelo parque.",
+       "dims": {
+        "prep": "contracao",
+        "uso": "trajeto"
+       },
+       "reviewed": true,
+       "words": [
+        "casa",
+        "parque"
+       ]
+      },
+      {
+       "id": "a2t7-4-tf-pelos-arquivos",
+       "type": "transform",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "source": "Obrigado pelo arquivo.",
+       "instruction": "Passe *arquivo* para o plural e ajuste a contração.",
+       "answers": [
+        "Obrigado pelos arquivos."
+       ],
+       "dims": {
+        "prep": "contracao",
+        "uso": "causa"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-4-gap-troca",
+       "type": "gap",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "context": "Indique a troca de turno no trabalho.",
+       "context_es": "Indicá el cambio de turno en el trabajo.",
+       "text": "A Ana trocou o turno da manhã ___ um turno à tarde.",
+       "answers": [
+        "por"
+       ],
+       "dims": {
+        "prep": "por",
+        "uso": "troca"
+       },
+       "errors": [
+        {
+         "answer": "para",
+         "rule": "Los intercambios se expresan con la preposición de cambio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "trabalho",
+        "manhã",
+        "tarde"
+       ]
+      },
+      {
+       "id": "a2t7-4-dict-prazo",
+       "type": "dictation",
+       "tag": "a2.por.para",
+       "reserve": true,
+       "text": "O projeto é para sexta-feira, então vou ligar para a Ana hoje.",
+       "dims": {
+        "prep": "para",
+        "uso": "prazo"
+       },
+       "reviewed": true,
+       "words": [
+        "feira",
+        "ligar",
+        "projeto"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Mensagens do dia",
+      "context": "Quinta · 17:00 · você envia recados de trabalho e combina planos no Rio",
+      "context_es": "Jueves · 17:00 · mandás recados de trabajo y arreglás planes en Río"
+     },
+     "exercises": [
+      {
+       "id": "a2t7-5-wg-entrega",
+       "type": "writing-guided",
+       "topic": "a2.t7",
+       "prompt": "Escreva um recado curto à equipe explicando uma entrega, o caminho usado e o prazo do próximo projeto.",
+       "prompt_es": "Escribí un mensaje corto al equipo explicando una entrega, el camino usado y el plazo del próximo proyecto.",
+       "constraints": [
+        "Usá al menos dos contracciones de *por* (*pelo*, *pela*, *pelos* o *pelas*).",
+        "Incluí un plazo y un destinatario con *para*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Nunca escribas *por o* ni *por a*: siempre *pelo / pela*.",
+        "Podés agradecer al cierre con *Obrigado/a pela ajuda*."
+       ],
+       "checklist": [
+        "Contraíste *por* + artículo en todas las frases donde correspondía.",
+        "Usaste *para* en el plazo y en el destinatario.",
+        "El recado es claro y natural para un equipo de trabajo."
+       ],
+       "model": "Oi, equipe! Hoje passei pela ponte nova e cheguei ao escritório no horário. O pacote grande é para o cliente do centro e já confirmei tudo por telefone. O relatório final ficou para sexta-feira à tarde. Obrigado pela ajuda com as caixas!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-5-wg-ligacao",
+       "type": "writing-guided",
+       "topic": "a2.t7",
+       "prompt": "Mande uma mensagem ao Leo agradecendo algo, avisando que você vai telefonar e propondo um passeio no fim de semana.",
+       "prompt_es": "Mandale un mensaje al Leo agradeciendo algo, avisando que lo vas a llamar y proponiendo un paseo el fin de semana.",
+       "constraints": [
+        "Usá *ligar para* en al menos una oración.",
+        "Incluí un destino con *para* y un trayecto o motivo con *pelo / pela*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Recordá: en Brasil se dice *ligar para o Leo*, nunca *ligar ao Leo*.",
+        "Podés sumar tu opinión con *Para mim,...*."
+       ],
+       "checklist": [
+        "Usaste *ligar para* correctamente.",
+        "Diferenciaste destino (*para*) de trayecto o agradecimiento (*pelo / pela*).",
+        "Tiene saludo y cierre natural."
+       ],
+       "model": "Oi, Leo! Obrigado pelo café de ontem. Hoje à noite eu vou ligar para você para combinar o sábado. Para mim, podemos ir para a praia cedo e caminhar pelo calçadão depois do almoço. Me avisa por mensagem se esse plano funciona!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t7-5-wf-rotina-rio",
+       "type": "writing-free",
+       "topic": "a2.t7",
+       "prompt": "Conte como foi o seu dia no Rio: o trajeto até o trabalho ou curso, como você se comunicou com as pessoas, um prazo importante e sua opinião sobre a semana.",
+       "prompt_es": "Contá cómo fue tu día en Río: el recorrido hasta el trabajo o curso, cómo te comunicaste con las personas, un plazo importante y tu opinión sobre la semana.",
+       "tips": [
+        "Combiná *por / pelo / pela* (causa, trayecto, medio, duración) con *para* (destino, finalidad, plazo, opinión).",
+        "Revisá si escribiste *por causa de* (sin contracción) o *pelo / pela* (con artículo)."
+       ],
+       "checklist": [
+        "Usaste tanto *por* (y sus contracciones) como *para* con sentido claro.",
+        "No quedó ningún *por o* ni *por a* sin contraer.",
+        "El texto fluye de principio a fin."
+       ],
+       "model": "Hoje de manhã eu saí cedo de casa para ir para o escritório. O ônibus atrasou um pouco por causa da chuva, mas depois passou pela avenida principal bem rápido. Resolvi quase tudo por e-mail e conversei com a Ana por meia hora sobre o projeto que é para sexta-feira. Para mim, a semana foi corrida, mas muito produtiva. Agora vou caminhar pelo parque para descansar um pouco!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a2.t8",
+   "tags": [
+    "a2.reflexivos"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Los verbos reflexivos llevan un pronombre que concuerda con el sujeto: *eu me*, *você/ele/ela/a gente se*, *nós nos*, *vocês/eles/elas se*.",
+     "Trampa clave para hispanohablantes: *acordar* («despertarse») y *dormir* («dormirse») **no llevan pronombre** en portugués (*Eu acordo às sete*, *Eu durmo cedo* — nunca ~~Eu me acordo~~).",
+     "Con *você*, el pronombre reflexivo estándar es **se** (*Você se sente bem?*, *Não se preocupe!*), no *te*.",
+     "En Brasil el pronombre suele ir **antes del verbo**, pero al escribir colocá siempre el sujeto o una negación/adverbio delante (*Eu me levanto*, *Nós nos encontramos*, *Nunca me esqueço*)."
+    ],
+    "table": {
+     "head": [
+      "Sujeito",
+      "Pronome",
+      "Exemplo reflexivo",
+      "Nota para hispanohablantes"
+     ],
+     "rows": [
+      [
+       "eu",
+       "me",
+       "Eu me levanto às sete.",
+       "Con *acordar* y *dormir*: sin pronombre (*Eu acordo*)."
+      ],
+      [
+       "você / ele / ela",
+       "se",
+       "Você se sente bem hoje?",
+       "Con *você* va *se*, nunca *te*."
+      ],
+      [
+       "a gente",
+       "se",
+       "A gente se encontra no café.",
+       "*a gente* siempre conjuga en 3.ª singular."
+      ],
+      [
+       "nós",
+       "nos",
+       "Nós nos lembramos da rua.",
+       "Verbo en 1.ª plural + *nos*."
+      ],
+      [
+       "vocês / eles / elas",
+       "se",
+       "Eles se divertem no Rio.",
+       "Mismo pronombre *se* en 3.ª plural."
+      ]
+     ]
+    },
+    "more": [
+     "Verbos reflexivos muy frecuentes en la rutina y el trato diario: *levantar-se*, *sentar-se*, *vestir-se*, *sentir-se*, *chamar-se*, *lembrar-se de*, *esquecer-se de*, *encontrar-se*, *preocupar-se*, *divertir-se*.",
+     "En el portugués hablado de Brasil, verbos como *casar*, *mudar* y *deitar* se usan muchas veces sin pronombre (*Eles casaram*, *Eu mudei de casa*), mientras *sentir-se*, *preocupar-se*, *divertir-se* y *levantar-se* conservan el pronombre.",
+     "Ojo con la preposición *de* en *lembrar-se de* y *esquecer-se de*: *Eu me lembro do nome*, *Ela se esquece da chave*.",
+     "Cuidá la ortografía del presente en portugués (sin diptongación del español): *ele se sente* (no ~~siente~~), *eles se divertem* (no ~~divierten~~), *a gente se senta* (no ~~sienta~~)."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Manhã na pousada",
+      "context": "Segunda · 08:00 · o pessoal começa o dia no Rio e combina a programação",
+      "context_es": "Lunes · 08:00 · el grupo arranca el día en Río y combina el programa"
+     },
+     "exercises": [
+      {
+       "id": "a2t8-1-det-pronomes",
+       "type": "detective",
+       "tag": "a2.reflexivos",
+       "sentences": [
+        {
+         "pt": "Eu me levanto às sete todos os dias.",
+         "highlight": "me levanto"
+        },
+        {
+         "pt": "Você se sente bem hoje?",
+         "highlight": "se sente"
+        },
+        {
+         "pt": "A Ana se veste rápido para trabalhar.",
+         "highlight": "se veste"
+        },
+        {
+         "pt": "Nós nos encontramos na praia depois do almoço.",
+         "highlight": "nos encontramos"
+        },
+        {
+         "pt": "Eles se divertem muito no Rio.",
+         "highlight": "se divertem"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El pronombre reflexivo concuerda con el sujeto (*eu me*, *você/ele/ela/a gente se*, *nós nos*, *vocês/eles/elas se*) y en Brasil suele ir antes del verbo.",
+         "correct": true
+        },
+        {
+         "text": "Todos los sujetos usan el mismo pronombre reflexivo."
+        },
+        {
+         "text": "Con *você* hay que usar el pronombre *te* igual que con *tu*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A gente ___ bem nesta pousada. (sentir-se)",
+         "answers": [
+          "se sente"
+         ],
+         "dims": {
+          "person": "ele",
+          "kind": "reflexivo"
+         }
+        },
+        {
+         "text": "Eu ___ na cadeira da varanda. (sentar-se)",
+         "answers": [
+          "me sento"
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "reflexivo"
+         }
+        },
+        {
+         "text": "Nós ___ do nome da rua. (lembrar-se)",
+         "answers": [
+          "nos lembramos"
+         ],
+         "dims": {
+          "person": "nos",
+          "kind": "reflexivo"
+         }
+        }
+       ],
+       "curiosities": [
+        "Con *você*, el pronombre reflexivo estándar es *se* (*Você se sente bem?*), no *te*."
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "praia",
+        "cadeira",
+        "varanda",
+        "trabalhar",
+        "rua",
+        "dia",
+        "almoço",
+        "sentir",
+        "lembrar",
+        "sentar"
+       ]
+      },
+      {
+       "id": "a2t8-1-det-assimetrias",
+       "type": "detective",
+       "tag": "a2.reflexivos",
+       "sentences": [
+        {
+         "pt": "Eu acordo às seis e meia sem despertador.",
+         "highlight": "acordo"
+        },
+        {
+         "pt": "O Leo dorme cedo durante a semana.",
+         "highlight": "dorme"
+        },
+        {
+         "pt": "A Lea se preocupa com a saúde da avó.",
+         "highlight": "se preocupa"
+        },
+        {
+         "pt": "Eu sempre me esqueço do guarda-chuva.",
+         "highlight": "me esqueço"
+        },
+        {
+         "pt": "Não se preocupe, vai dar tudo certo!",
+         "highlight": "se preocupe"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Algunos verbos que son reflexivos en español (*despertarse*, *dormirse*) NO llevan pronombre en portugués (*acordar*, *dormir*).",
+         "correct": true
+        },
+        {
+         "text": "Todos los verbos que llevan pronombre en español llevan pronombre en portugués."
+        },
+        {
+         "text": "En portugués ningún verbo lleva pronombre reflexivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O Tom ___ às sete para correr na orla. (acordar)",
+         "answers": [
+          "acorda"
+         ],
+         "dims": {
+          "person": "ele",
+          "kind": "assimetrico"
+         }
+        },
+        {
+         "text": "Eu ___ muito bem quando chove à noite. (dormir)",
+         "answers": [
+          "durmo"
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "assimetrico"
+         }
+        },
+        {
+         "text": "A Ana ___ do horário da consulta. (esquecer-se)",
+         "answers": [
+          "se esquece"
+         ],
+         "dims": {
+          "person": "ele",
+          "kind": "reflexivo"
+         }
+        }
+       ],
+       "curiosities": [
+        "Nunca digas ~~Eu me acordo~~ ni ~~Eu me durmo~~: en portugués *acordar* y *dormir* van sin pronombre."
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "avó",
+        "acordar",
+        "dar",
+        "dormir",
+        "horário",
+        "semana",
+        "meia",
+        "guarda-chuva",
+        "chuva",
+        "saúde",
+        "consulta",
+        "esquecer"
+       ]
+      },
+      {
+       "id": "a2t8-1-ch-acordar",
+       "type": "choice",
+       "tag": "a2.reflexivos",
+       "prompt": "O Leo quer dizer que abre os olhos às sete da manhã. Qual frase está certa?",
+       "prompt_es": "El Leo quiere decir que se despierta a las siete de la mañana. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu acordo às sete da manhã.",
+         "correct": true
+        },
+        {
+         "text": "Eu me acordo às sete da manhã.",
+         "rule": "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."
+        },
+        {
+         "text": "Eu se acordo às sete da manhã.",
+         "rule": "Además de que *acordar* no lleva pronombre, *se* no concuerda con *eu*."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "assimetrico"
+       },
+       "reviewed": true,
+       "words": [
+        "manhã"
+       ]
+      },
+      {
+       "id": "a2t8-1-ch-voce-sentir",
+       "type": "choice",
+       "tag": "a2.reflexivos",
+       "prompt": "A Ana pergunta ao Martín sobre a saúde dele hoje. Qual pergunta está certa?",
+       "prompt_es": "La Ana le pregunta al Martín cómo está de salud hoy. ¿Qué pregunta está bien?",
+       "options": [
+        {
+         "text": "Você se sente bem hoje?",
+         "correct": true
+        },
+        {
+         "text": "Você me sente bem hoje?",
+         "rule": "Con *você*, el pronombre debe concordar con la tercera persona del singular."
+        },
+        {
+         "text": "Você nos sente bem hoje?",
+         "rule": "*nos* corresponde a *nós*, no a *você*."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-1-det-chamar-encontrar",
+       "type": "detective",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "O médico da clínica se chama doutor Carlos.",
+         "highlight": "se chama"
+        },
+        {
+         "pt": "Eu me chamo Martín e moro em Copacabana.",
+         "highlight": "me chamo"
+        },
+        {
+         "pt": "Vocês se encontram no metrô às nove?",
+         "highlight": "se encontram"
+        },
+        {
+         "pt": "A gente se vê na recepção da clínica.",
+         "highlight": "se vê"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Para presentarse (*chamar-se*) y combinar encuentros (*encontrar-se*, *ver-se*), el pronombre cambia según el sujeto y con *a gente* va en tercera persona singular.",
+         "correct": true
+        },
+        {
+         "text": "Con *a gente* hay que usar *nos* delante del verbo."
+        },
+        {
+         "text": "*chamar-se* solo existe en primera persona."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Como ela ___? (chamar-se)",
+         "answers": [
+          "se chama"
+         ],
+         "dims": {
+          "person": "ele",
+          "kind": "reflexivo"
+         }
+        },
+        {
+         "text": "Nós ___ na frente do parque. (encontrar-se)",
+         "answers": [
+          "nos encontramos"
+         ],
+         "dims": {
+          "person": "nos",
+          "kind": "reflexivo"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "médico",
+        "metrô",
+        "parque",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "a2t8-1-ch-dormir",
+       "type": "choice",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "prompt": "A Lea está cansada e quer contar que pega no sono rápido. Qual frase está certa?",
+       "prompt_es": "La Lea está cansada y quiere contar que se duerme rápido. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu durmo rápido depois do jantar.",
+         "correct": true
+        },
+        {
+         "text": "Eu me durmo rápido depois do jantar.",
+         "rule": "En portugués, *dormir* no lleva pronombre reflexivo."
+        },
+        {
+         "text": "Eu se durmo rápido depois do jantar.",
+         "rule": "*dormir* no es reflexivo y *se* tampoco concuerda con *eu*."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "assimetrico"
+       },
+       "reviewed": true,
+       "words": [
+        "jantar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Rotina do dia a dia",
+      "context": "Segunda · 09:00 · cada pessoa conta como organiza a própria rotina",
+      "context_es": "Lunes · 09:00 · cada persona cuenta cómo organiza su propia rutina"
+     },
+     "exercises": [
+      {
+       "id": "a2t8-2-gap-eu-levantar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o pronome e o verbo (levantar-se).",
+       "context_es": "Completá con el pronombre y el verbo (levantar-se).",
+       "text": "Todos os dias eu ___ às seis e meia.",
+       "answers": [
+        "me levanto"
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "se levanto",
+         "rule": "Con *eu*, el pronombre reflexivo es el de primera persona singular."
+        },
+        {
+         "answer": "levanto",
+         "rule": "Este verbo lleva pronombre reflexivo antes de la forma conjugada."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia",
+        "meia",
+        "levantar"
+       ]
+      },
+      {
+       "id": "a2t8-2-gap-voce-sentir",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o pronome e o verbo (sentir-se).",
+       "context_es": "Completá con el pronombre y el verbo (sentir-se).",
+       "text": "Como você ___ depois do descanso?",
+       "answers": [
+        "se sente"
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "te sente",
+         "rule": "Con *você*, el pronombre estándar es el de tercera persona."
+        },
+        {
+         "answer": "se siente",
+         "rule": "El presente de *sentir* en portugués no diptonga (*e*, no *ie*)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "descanso",
+        "sentir"
+       ]
+      },
+      {
+       "id": "a2t8-2-gap-nos-encontrar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o pronome e o verbo (encontrar-se).",
+       "context_es": "Completá con el pronombre y el verbo (encontrar-se).",
+       "text": "À noite nós ___ no restaurante da esquina.",
+       "answers": [
+        "nos encontramos"
+       ],
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "se encontramos",
+         "rule": "Con *nós*, el pronombre reflexivo debe concordar con la primera persona plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "restaurante",
+        "esquina",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "a2t8-2-gap-eles-divertir",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o pronome e o verbo (divertir-se).",
+       "context_es": "Completá con el pronombre y el verbo (divertir-se).",
+       "text": "O Leo e o Tom sempre ___ na aula de samba.",
+       "answers": [
+        "se divertem"
+       ],
+       "dims": {
+        "person": "eles",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "se divierten",
+         "rule": "En portugués *divertir* no diptonga en tercera persona plural."
+        },
+        {
+         "answer": "nos divertem",
+         "rule": "Con sujetos en tercera persona plural, el pronombre es el de tercera persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "aula"
+       ]
+      },
+      {
+       "id": "a2t8-2-gap-eu-acordar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o presente do verbo (acordar — atenção: sem pronome!).",
+       "context_es": "Completá con el presente del verbo (acordar — atención: sin pronombre).",
+       "text": "No domingo eu ___ mais tarde para descansar.",
+       "answers": [
+        "acordo"
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "assimetrico"
+       },
+       "errors": [
+        {
+         "answer": "me acordo",
+         "rule": "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "acordar",
+        "descansar",
+        "presente",
+        "tarde"
+       ]
+      },
+      {
+       "id": "a2t8-2-gap-ela-preocupar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o pronome e o verbo (preocupar-se).",
+       "context_es": "Completá con el pronombre y el verbo (preocupar-se).",
+       "text": "A Ana não ___ com o trânsito do centro.",
+       "answers": [
+        "se preocupa"
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "me preocupa",
+         "rule": "Con *ela*, el pronombre debe concordar con la tercera persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "centro"
+       ]
+      },
+      {
+       "id": "a2t8-2-gap-eu-lembrar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o pronome e o verbo (lembrar-se).",
+       "context_es": "Completá con el pronombre y el verbo (lembrar-se).",
+       "text": "Eu sempre ___ do nome dos meus alunos.",
+       "answers": [
+        "me lembro"
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "se lembro",
+         "rule": "Con *eu*, hace falta el pronombre de primera persona singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "lembrar"
+       ]
+      },
+      {
+       "id": "a2t8-2-gap-a-gente-sentar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com *a gente* (sentar-se).",
+       "context_es": "Completá con *a gente* (sentar-se).",
+       "text": "No café, a gente ___ perto da janela.",
+       "answers": [
+        "se senta"
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "nos senta",
+         "rule": "*a gente* pide pronombre y verbo en tercera persona del singular."
+        },
+        {
+         "answer": "se sienta",
+         "rule": "En portugués *sentar* no diptonga (*e*, no *ie*)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "janela",
+        "café",
+        "sentar"
+       ]
+      },
+      {
+       "id": "a2t8-2-se-eu-se-visto",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "prompt": "Frase do Martín sobre a rotina da manhã. Há um erro.",
+       "prompt_es": "Frase del Martín sobre su rutina matinal. Hay un error.",
+       "tokens": [
+        "Eu",
+        "se",
+        "visto",
+        "rápido",
+        "antes",
+        "do",
+        "café."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "me"
+       ],
+       "rule": "Con el sujeto *eu*, hace falta el pronombre reflexivo de primera persona singular.",
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "a2t8-2-ord-eu-me-levanto",
+       "type": "order",
+       "tag": "a2.reflexivos",
+       "prompt": "Diga que você sai da cama cedo todo dia.",
+       "prompt_es": "Decís que te levantás temprano todos los días.",
+       "chunks": [
+        "todo dia",
+        "levanto",
+        "cedo",
+        "me",
+        "eu"
+       ],
+       "answers": [
+        [
+         "eu",
+         "me",
+         "levanto",
+         "cedo",
+         "todo dia"
+        ]
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t8-2-se-nos-se-encontramos",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "prompt": "Recado do Leo no grupo da pousada. Há um erro.",
+       "prompt_es": "Nota del Leo en el grupo de la pousada. Hay un error.",
+       "tokens": [
+        "Nós",
+        "se",
+        "encontramos",
+        "na",
+        "praia",
+        "às",
+        "dez."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "nos"
+       ],
+       "rule": "Con *nós*, el pronombre reflexivo debe concordar con la primera persona del plural.",
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "a2t8-2-ord-nao-se-preocupe",
+       "type": "order",
+       "tag": "a2.reflexivos",
+       "prompt": "Acalme o amigo dizendo para ficar tranquilo.",
+       "prompt_es": "Calmá al amigo diciéndole que no se preocupe.",
+       "chunks": [
+        "com",
+        "se",
+        "isso",
+        "não",
+        "preocupe"
+       ],
+       "answers": [
+        [
+         "não",
+         "se",
+         "preocupe",
+         "com",
+         "isso"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-2-ch-esquecer",
+       "type": "choice",
+       "tag": "a2.reflexivos",
+       "prompt": "O Tom sai correndo sem a chave do quarto. Qual frase está certa?",
+       "prompt_es": "El Tom sale apurado sin la llave del cuarto. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu sempre me esqueço da chave!",
+         "correct": true
+        },
+        {
+         "text": "Eu sempre se esqueço da chave!",
+         "rule": "Con *eu*, el pronombre reflexivo es el de primera persona singular."
+        },
+        {
+         "text": "Eu sempre me olvido da chave!",
+         "rule": "*olvidar* es del español; en portugués el verbo es *esquecer-se de*."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "chave"
+       ]
+      },
+      {
+       "id": "a2t8-2-ord-eles-se-divertem",
+       "type": "order",
+       "tag": "a2.reflexivos",
+       "prompt": "Conte que o Rafa e a Lea curtem muito o passeio.",
+       "prompt_es": "Contás que el Rafa y la Lea se divierten mucho en el paseo.",
+       "chunks": [
+        "muito",
+        "divertem",
+        "no passeio",
+        "eles",
+        "se"
+       ],
+       "answers": [
+        [
+         "eles",
+         "se",
+         "divertem",
+         "muito",
+         "no passeio"
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "passeio"
+       ]
+      },
+      {
+       "id": "a2t8-2-se-voce-te-sente",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "prompt": "Pergunta da Ana para o Rafa. Há um erro.",
+       "prompt_es": "Pregunta de la Ana para el Rafa. Hay un error.",
+       "tokens": [
+        "Você",
+        "te",
+        "sente",
+        "melhor",
+        "agora?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "se"
+       ],
+       "rule": "Con *você*, el pronombre reflexivo estándar es el de tercera persona, no *te*.",
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-2-ord-nos-nos-lembramos",
+       "type": "order",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "prompt": "Diga que vocês recordam bem daquele lugar.",
+       "prompt_es": "Decís que ustedes se acuerdan bien de aquel lugar.",
+       "chunks": [
+        "daquele lugar",
+        "lembramos",
+        "nós",
+        "bem",
+        "nos"
+       ],
+       "answers": [
+        [
+         "nós",
+         "nos",
+         "lembramos",
+         "bem",
+         "daquele lugar"
+        ]
+       ],
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-2-se-ela-me-chama",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "prompt": "Apresentação da nova vizinha. Há um erro.",
+       "prompt_es": "Presentación de la nueva vecina. Hay un error.",
+       "tokens": [
+        "A",
+        "minha",
+        "irmã",
+        "me",
+        "chama",
+        "Beatriz."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "se"
+       ],
+       "rule": "El sujeto es *a minha irmã* (tercera persona singular), así que el pronombre reflexivo debe concordar con *ela*.",
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "irmã"
+       ]
+      },
+      {
+       "id": "a2t8-2-ord-a-gente-se-ve",
+       "type": "order",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "prompt": "Combine de encontrar o pessoal amanhã.",
+       "prompt_es": "Combinás ver al grupo mañana.",
+       "chunks": [
+        "amanhã",
+        "vê",
+        "a gente",
+        "se",
+        "no café"
+       ],
+       "answers": [
+        [
+         "a gente",
+         "se",
+         "vê",
+         "amanhã",
+         "no café"
+        ],
+        [
+         "a gente",
+         "se",
+         "vê",
+         "no café",
+         "amanhã"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Recado do Martín",
+      "context": "Terça · 10:30 · o Martín conta como anda a rotina e a saúde no Rio",
+      "context_es": "Martes · 10:30 · el Martín cuenta cómo viene su rutina y su salud en Río"
+     },
+     "exercises": [
+      {
+       "id": "a2t8-3-read-rotina",
+       "type": "reading",
+       "title": "Rotina nova no Rio",
+       "text": "Oi, Ana! Tudo bem?\nNesta semana eu mudei a minha rotina e já me sinto bem melhor. Agora eu acordo às seis e meia, tomo um banho rápido e já me visto para caminhar na praia. Eu me levanto disposto e vou direto para a orla. Antes eu ficava com dor nas costas, mas o médico da clínica, que se chama doutor Paulo, disse que caminhar cedo ajuda muito.\nNa volta, eu e a Lea nos encontramos na padaria perto da pousada. A gente se senta na mesa da calçada e toma café com pão na chapa. Eu nunca me esqueço de levar água, porque o calor está forte.\nÀ noite eu durmo antes das onze e não me preocupo mais com o trabalho. No sábado, nós todos nos divertimos muito no parque!\nUm abraço,\nMartín\n",
+       "questions": [
+        {
+         "tag": "a2.reflexivos",
+         "prompt": "Por que o Martín mudou a rotina nesta semana?",
+         "options": [
+          {
+           "text": "Para cuidar das costas e melhorar a saúde.",
+           "correct": true
+          },
+          {
+           "text": "Porque trocou de pousada no centro.",
+           "rule": "El texto dice que cambió su rutina por recomendación médica.",
+           "content": true
+          },
+          {
+           "text": "Porque começou um trabalho novo à noite.",
+           "rule": "Al contrario: a la noche ya no se preocupa por el trabajo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "reflexivo"
+         }
+        },
+        {
+         "tag": "a2.reflexivos",
+         "prompt": "Onde o Martín e a Lea se encontram depois da caminhada?",
+         "options": [
+          {
+           "text": "Na padaria perto da pousada.",
+           "correct": true
+          },
+          {
+           "text": "Na clínica do doutor Paulo.",
+           "rule": "En la clínica atendió el médico, no es el lugar del desayuno.",
+           "content": true
+          },
+          {
+           "text": "No parque da cidade.",
+           "rule": "Al parque fueron el sábado.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "nos",
+          "kind": "reflexivo"
+         }
+        },
+        {
+         "tag": "a2.reflexivos",
+         "prompt": "O que o Martín faz à noite agora?",
+         "options": [
+          {
+           "text": "Ele dorme antes das onze e não se preocupa com o trabalho.",
+           "correct": true
+          },
+          {
+           "text": "Ele caminha na praia com a Lea.",
+           "rule": "La caminata en la playa es por la mañana.",
+           "content": true
+          },
+          {
+           "text": "Ele vai ao médico da clínica.",
+           "rule": "Ya consultó al médico antes de cambiar la rutina.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "assimetrico"
+         }
+        },
+        {
+         "tag": "a2.reflexivos",
+         "prompt": "Na frase «Agora eu acordo às seis e meia», por que o verbo *acordar* não tem pronome?",
+         "options": [
+          {
+           "text": "Porque em português *acordar* não é verbo reflexivo.",
+           "correct": true
+          },
+          {
+           "text": "Porque o pronome só existe no plural.",
+           "rule": "En portugués hay pronombres reflexivos en singular y en plural.",
+           "content": true
+          },
+          {
+           "text": "Porque só a terceira pessoa usa pronome.",
+           "rule": "Todas las personas tienen su pronombre reflexivo cuando el verbo lo pide.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "assimetrico"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "noite",
+        "praia",
+        "mesa",
+        "pão",
+        "café",
+        "água",
+        "padaria",
+        "médico",
+        "acordar",
+        "caminhar",
+        "centro",
+        "parque",
+        "semana",
+        "trabalho",
+        "meia",
+        "saúde",
+        "dor"
+       ]
+      },
+      {
+       "id": "a2t8-3-tr-eu-levanto",
+       "type": "translate",
+       "tag": "a2.reflexivos",
+       "from": "es",
+       "source": "Me levanto a las siete todos los días.",
+       "answers": [
+        "Eu me levanto às sete todos os dias."
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "Eu se levanto às sete todos os dias.",
+         "rule": "Con *eu*, el pronombre reflexivo es el de primera persona singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t8-3-se-a-gente-nos",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "prompt": "Mensagem do Tom no celular. Há um erro.",
+       "prompt_es": "Mensaje del Tom en el celular. Hay un error.",
+       "tokens": [
+        "A",
+        "gente",
+        "nos",
+        "encontra",
+        "na",
+        "estação",
+        "às",
+        "oito."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "se"
+       ],
+       "rule": "Con *a gente*, tanto el verbo como el pronombre reflexivo van en tercera persona del singular.",
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "estação"
+       ]
+      },
+      {
+       "id": "a2t8-3-tr-eu-acordo",
+       "type": "translate",
+       "tag": "a2.reflexivos",
+       "from": "es",
+       "source": "Me despierto temprano todos los días.",
+       "answers": [
+        "Eu acordo cedo todos os dias.",
+        "Acordo cedo todos os dias."
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "assimetrico"
+       },
+       "errors": [
+        {
+         "answer": "Eu me acordo cedo todos os dias.",
+         "rule": "En portugués, *acordar* no lleva pronombre reflexivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t8-3-se-eles-nos",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "prompt": "Comentário da Ana sobre os amigos. Há um erro.",
+       "prompt_es": "Comentario de la Ana sobre los amigos. Hay un error.",
+       "tokens": [
+        "Eles",
+        "nos",
+        "divertem",
+        "muito",
+        "nas",
+        "férias."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "se"
+       ],
+       "rule": "Con *eles*, el pronombre reflexivo debe concordar con la tercera persona.",
+       "dims": {
+        "person": "eles",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "férias"
+       ]
+      },
+      {
+       "id": "a2t8-3-tr-voce-sente",
+       "type": "translate",
+       "tag": "a2.reflexivos",
+       "from": "es",
+       "source": "¿Te sentís bien hoy?",
+       "answers": [
+        "Você se sente bem hoje?"
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "Você te sente bem hoje?",
+         "rule": "Con *você*, el pronombre reflexivo es el de tercera persona, no *te*."
+        },
+        {
+         "answer": "Você se siente bem hoje?",
+         "rule": "El presente de *sentir* en portugués no diptonga."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-3-se-eu-te-lembro",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "prompt": "Frase do Rafa na conversa. Há um erro.",
+       "prompt_es": "Frase del Rafa en la conversación. Hay un error.",
+       "tokens": [
+        "Eu",
+        "te",
+        "lembro",
+        "muito",
+        "bem",
+        "daquele",
+        "dia."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "me"
+       ],
+       "rule": "Para hablar de un recuerdo propio con *eu*, el pronombre reflexivo es el de primera persona singular.",
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "a2t8-3-tr-nao-preocupe",
+       "type": "translate",
+       "tag": "a2.reflexivos",
+       "from": "es",
+       "source": "No te preocupes por eso.",
+       "answers": [
+        "Não se preocupe com isso."
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "Não te preocupe com isso.",
+         "rule": "Con imperativo de *você*, el pronombre reflexivo es el de tercera persona."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-3-se-nos-se-sentamos",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "prompt": "Descrição do Leo no café. Há um erro.",
+       "prompt_es": "Descripción del Leo en el café. Hay un error.",
+       "tokens": [
+        "Nós",
+        "se",
+        "sentamos",
+        "perto",
+        "da",
+        "porta."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "nos"
+       ],
+       "rule": "Con *nós*, el pronombre reflexivo concuerda con la primera persona del plural.",
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "porta"
+       ]
+      },
+      {
+       "id": "a2t8-3-tr-eu-durmo",
+       "type": "translate",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "from": "es",
+       "source": "Me duermo temprano todas las noches.",
+       "answers": [
+        "Eu durmo cedo todas as noites.",
+        "Durmo cedo todas as noites."
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "assimetrico"
+       },
+       "errors": [
+        {
+         "answer": "Eu me durmo cedo todas as noites.",
+         "rule": "En portugués, *dormir* no lleva pronombre reflexivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite"
+       ]
+      },
+      {
+       "id": "a2t8-3-se-voce-me-esquece",
+       "type": "spot-error",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "prompt": "Aviso da Lea para o irmão. Há um erro.",
+       "prompt_es": "Aviso de la Lea para el hermano. Hay un error.",
+       "tokens": [
+        "Você",
+        "sempre",
+        "me",
+        "esquece",
+        "do",
+        "guarda-chuva."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "se"
+       ],
+       "rule": "Con *você*, el pronombre reflexivo debe concordar con la tercera persona.",
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "guarda-chuva",
+        "chuva"
+       ]
+      },
+      {
+       "id": "a2t8-3-tr-nos-encontramos",
+       "type": "translate",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "from": "es",
+       "source": "Nos encontramos en la plaza a las seis.",
+       "answers": [
+        "Nós nos encontramos na praça às seis."
+       ],
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "Nós se encontramos na praça às seis.",
+         "rule": "Con *nós*, hace falta el pronombre reflexivo de primera persona plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praça"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Consulta e cuidados no Rio",
+      "context": "Quarta · 14:00 · você conversa sobre saúde, sono e rotina no posto de saúde",
+      "context_es": "Miércoles · 14:00 · conversás sobre salud, sueño y rutina en el centro de salud"
+     },
+     "field": "saude",
+     "exercises": [
+      {
+       "id": "a2t8-4-sit-consulta",
+       "type": "situation",
+       "scene": {
+        "title": "Na recepção da clínica",
+        "context": "14:05 · a recepcionista pede seus dados e pergunta como anda o seu dia",
+        "context_es": "14:05 · la recepcionista pide tus datos y pregunta cómo anda tu día"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Boa tarde! Qual é o seu nome e como está a sua saúde hoje?"
+        },
+        {
+         "who": "me",
+         "text": "Boa tarde! Eu ___ (chamar-se) Leo e hoje eu não ___ (sentir-se) muito bem."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "me chamo"
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "reflexivo"
+         },
+         "errors": [
+          {
+           "answer": "se chamo",
+           "rule": "Con *eu*, el pronombre es el de primera persona singular."
+          }
+         ]
+        },
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "me sinto"
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "reflexivo"
+         },
+         "errors": [
+          {
+           "answer": "me sento",
+           "rule": "La primera persona singular de *sentir* es irregular con *i*."
+          },
+          {
+           "answer": "se sinto",
+           "rule": "Con *eu*, hace falta el pronombre de primera persona."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tarde",
+        "saúde",
+        "sentir"
+       ]
+      },
+      {
+       "id": "a2t8-4-tf-nos-levantar",
+       "type": "transform",
+       "tag": "a2.reflexivos",
+       "source": "Eu me levanto às sete.",
+       "instruction": "Reescreva a frase trocando o sujeito *eu* por *nós*.",
+       "answers": [
+        "Nós nos levantamos às sete."
+       ],
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-4-sit-sono",
+       "type": "situation",
+       "scene": {
+        "title": "No consultório",
+        "context": "14:15 · o médico pergunta sobre os seus horários de sono",
+        "context_es": "14:15 · el médico pregunta sobre tus horarios de sueño"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você está descansando bem à noite?"
+        },
+        {
+         "who": "me",
+         "text": "Mais ou menos. Eu ___ (dormir — sem pronome) tarde e ___ (acordar — sem pronome) às seis com dor de cabeça."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "durmo"
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "assimetrico"
+         },
+         "errors": [
+          {
+           "answer": "me durmo",
+           "rule": "En portugués *dormir* no es reflexivo."
+          }
+         ]
+        },
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "acordo"
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "assimetrico"
+         },
+         "errors": [
+          {
+           "answer": "me acordo",
+           "rule": "En portugués *acordar* no es reflexivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "acordar",
+        "dormir",
+        "tarde",
+        "dor",
+        "cabeça"
+       ]
+      },
+      {
+       "id": "a2t8-4-gap-eu-preocupar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com o pronome e o verbo (preocupar-se).",
+       "context_es": "Completá con el pronombre y el verbo (preocupar-se).",
+       "text": "Quando fico gripado, eu ___ com o trabalho.",
+       "answers": [
+        "me preocupo"
+       ],
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "se preocupo",
+         "rule": "Con *eu*, el pronombre debe concordar con la primera persona singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "trabalho"
+       ]
+      },
+      {
+       "id": "a2t8-4-sit-farmacia",
+       "type": "situation",
+       "scene": {
+        "title": "Na farmácia",
+        "context": "14:35 · você fala com a Ana pelo telefone depois da consulta",
+        "context_es": "14:35 · hablás con la Ana por teléfono después de la consulta"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O médico passou algum remédio? Precisa de ajuda?"
+        },
+        {
+         "who": "me",
+         "text": "Não ___ (preocupar-se), Ana! Eu já comprei o remédio e não ___ (esquecer-se) de tomar depois do jantar."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "se preocupe"
+         ],
+         "dims": {
+          "person": "ele",
+          "kind": "reflexivo"
+         },
+         "errors": [
+          {
+           "answer": "te preocupe",
+           "rule": "Con *você*, el pronombre reflexivo es el de tercera persona."
+          }
+         ]
+        },
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "me esqueço"
+         ],
+         "dims": {
+          "person": "eu",
+          "kind": "reflexivo"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "médico",
+        "tomar",
+        "jantar",
+        "remédio",
+        "esquecer"
+       ]
+      },
+      {
+       "id": "a2t8-4-tf-ela-sentir",
+       "type": "transform",
+       "tag": "a2.reflexivos",
+       "source": "Eu me sinto cansado depois da corrida.",
+       "instruction": "Reescreva a frase trocando o sujeito *eu* por *a Lea* (lembre de ajustar o adjetivo).",
+       "answers": [
+        "A Lea se sente cansada depois da corrida."
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-4-gap-nos-sentar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete com *nós* (sentar-se).",
+       "context_es": "Completá con *nós* (sentar-se).",
+       "text": "Na sala de espera, nós ___ perto do ventilador.",
+       "answers": [
+        "nos sentamos"
+       ],
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "se sentamos",
+         "rule": "Con *nós*, el pronombre reflexivo es el de primera persona plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "sentar"
+       ]
+      },
+      {
+       "id": "a2t8-4-sit-parque",
+       "type": "situation",
+       "scene": {
+        "title": "Caminhada no parque",
+        "context": "17:00 · no dia seguinte você já está melhor e encontra os amigos",
+        "context_es": "17:00 · al día siguiente ya estás mejor y encontrás a los amigos"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Que bom ver vocês por aqui! Como está o passeio?"
+        },
+        {
+         "who": "me",
+         "text": "Ótimo! Nós ___ (encontrar-se) aqui todo fim de tarde e a gente sempre ___ (divertir-se) caminhando."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "nos encontramos"
+         ],
+         "dims": {
+          "person": "nos",
+          "kind": "reflexivo"
+         },
+         "errors": [
+          {
+           "answer": "se encontramos",
+           "rule": "*Eu e o Rafa* equivale a *nós*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.reflexivos",
+         "answers": [
+          "se diverte"
+         ],
+         "dims": {
+          "person": "ele",
+          "kind": "reflexivo"
+         },
+         "errors": [
+          {
+           "answer": "nos diverte",
+           "rule": "*a gente* pide pronombre y verbo en tercera persona del singular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ver",
+        "passeio",
+        "tarde",
+        "fim",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "a2t8-4-gap-voce-lembrar",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "context": "Complete a pergunta com *você* (lembrar-se).",
+       "context_es": "Completá la pregunta con *você* (lembrar-se).",
+       "text": "Você ___ do nome daquele remédio natural?",
+       "answers": [
+        "se lembra"
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "reflexivo"
+       },
+       "errors": [
+        {
+         "answer": "te lembra",
+         "rule": "Con *você*, el pronombre reflexivo es el de tercera persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "remédio",
+        "lembrar"
+       ]
+      },
+      {
+       "id": "a2t8-4-dict-rotina",
+       "type": "dictation",
+       "tag": "a2.reflexivos",
+       "text": "Eu me levanto cedo, tomo café e não me preocupo com nada.",
+       "dims": {
+        "person": "eu",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "a2t8-4-tf-eles-vestir",
+       "type": "transform",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "source": "Eu me visto para a caminhada.",
+       "instruction": "Reescreva a frase trocando o sujeito *eu* por *eles*.",
+       "answers": [
+        "Eles se vestem para a caminhada."
+       ],
+       "dims": {
+        "person": "eles",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-4-gap-ele-dormir",
+       "type": "gap",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "context": "Complete com o presente do verbo (dormir — atenção: sem pronome!).",
+       "context_es": "Completá con el presente del verbo (dormir — atención: sin pronombre).",
+       "text": "O Tom ___ oito horas por noite para manter a saúde.",
+       "answers": [
+        "dorme"
+       ],
+       "dims": {
+        "person": "ele",
+        "kind": "assimetrico"
+       },
+       "errors": [
+        {
+         "answer": "se dorme",
+         "rule": "En portugués, *dormir* no lleva pronombre reflexivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "dormir",
+        "hora",
+        "presente",
+        "saúde"
+       ]
+      },
+      {
+       "id": "a2t8-4-dict-encontro",
+       "type": "dictation",
+       "tag": "a2.reflexivos",
+       "reserve": true,
+       "text": "Nós nos encontramos no parque e a gente se diverte muito.",
+       "dims": {
+        "person": "nos",
+        "kind": "reflexivo"
+       },
+       "reviewed": true,
+       "words": [
+        "parque"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Diário de rotina e bem-estar",
+      "context": "Quinta · 20:00 · você escreve sobre os seus hábitos diários no Rio",
+      "context_es": "Jueves · 20:00 · escribís sobre tus hábitos diarios en Río"
+     },
+     "exercises": [
+      {
+       "id": "a2t8-5-wg-manha",
+       "type": "writing-guided",
+       "topic": "a2.t8",
+       "prompt": "Conte para um amigo como é a sua rotina da manhã e o que você faz para cuidar da saúde.",
+       "prompt_es": "Contale a un amigo cómo es tu rutina de la mañana y qué hacés para cuidar la salud.",
+       "constraints": [
+        "Usá al menos tres verbos reflexivos (*levantar-se*, *vestir-se*, *sentir-se*, *lembrar-se*).",
+        "Incluí *acordar* o *dormir* SIN pronombre reflexivo.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Poné el sujeto o un adverbio antes del pronombre: *Eu me levanto*, *Sempre me sinto bem*.",
+        "Acordate: *Eu acordo às sete* (nunca *Eu me acordo*)."
+       ],
+       "checklist": [
+        "Usaste al menos tres verbos reflexivos con el pronombre correcto.",
+        "Usaste *acordar* o *dormir* sin pronombre.",
+        "Ninguna oración empieza con el pronombre suelto."
+       ],
+       "model": "Oi! Durante a semana eu acordo às seis e meia e eu me levanto logo em seguida. Eu me visto com roupa leve e saio para caminhar perto da praia. Depois do exercício, eu sempre me sinto muito bem e com energia. Eu nunca me esqueço de beber bastante água antes de começar a trabalhar. À noite eu durmo cedo para descansar direito.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-5-wg-encontro",
+       "type": "writing-guided",
+       "topic": "a2.t8",
+       "prompt": "Escreva uma mensagem para o Leo combinando um encontro no fim de semana e perguntando como ele anda de saúde.",
+       "prompt_es": "Escribí un mensaje para el Leo combinando un encuentro el fin de semana y preguntándole cómo anda de salud.",
+       "constraints": [
+        "Preguntale cómo se siente usando *você se...*.",
+        "Usá *nós nos...* o *a gente se...* para combinar el encuentro.",
+        "Incluí una frase con *não se preocupe*."
+       ],
+       "tips": [
+        "Con *você*, usá *se*: *Você se sente melhor hoje?*",
+        "Con *a gente*, usá *se* + verbo en 3.ª singular; con *nós*, usá *nos* + verbo en 1.ª plural."
+       ],
+       "checklist": [
+        "Usaste *você se...* (sin *te*).",
+        "Combinaste el encuentro con *nós nos...* o *a gente se...*.",
+        "Incluiste *não se preocupe* en un contexto natural."
+       ],
+       "model": "Oi, Leo! Você se sente melhor daquela gripe hoje? Não se preocupe com o trabalho, o mais importante é descansar. Se você estiver disposto no sábado, nós nos encontramos na praça às dez para tomar um café. A gente se senta na sombra e conversa com calma. Tenho certeza de que nós nos divertimos bastante!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t8-5-wf-semana",
+       "type": "writing-free",
+       "topic": "a2.t8",
+       "prompt": "Escreva um parágrafo contando como você e seus amigos organizam a rotina, cuidam da saúde e passam o tempo livre juntos.",
+       "prompt_es": "Escribí un párrafo contando cómo vos y tus amigos organizan la rutina, cuidan la salud y pasan el tiempo libre juntos.",
+       "tips": [
+        "Variá las personas: *eu me*, *ele/ela se*, *nós nos*, *a gente se*, *eles se*.",
+        "Contrastá los verbos reflexivos (*sentir-se*, *lembrar-se*, *divertir-se*) con los no reflexivos (*acordar*, *dormir*)."
+       ],
+       "checklist": [
+        "Variaste las personas y los pronombres reflexivos.",
+        "Usaste *acordar* y *dormir* sin pronombre.",
+        "El texto fluye natural en portugués brasileño."
+       ],
+       "model": "Na nossa pousada todo mundo tem uma rotina bem diferente. Eu acordo às sete, eu me levanto rápido e tomo café na varanda. A Ana também acorda cedo e ela se veste para correr na praia antes do sol ficar forte. No fim da tarde, nós nos encontramos na sala e a gente se senta para conversar sobre o dia. O Tom às vezes se esquece da hora do jantar, mas ninguém se preocupa. Nos fins de semana, todos nós nos divertimos muito juntos e dormimos cedo no domingo.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

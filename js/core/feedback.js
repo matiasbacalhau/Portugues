@@ -4,7 +4,7 @@ const pick = (list, rng) => list[Math.floor(rng() * list.length)];
 // Sin `dims` (o vacío) vale cualquier ejemplo; con `dims`, solo los que comparten alguna clave y difieren en todas las compartidas.
 export function pickExample(tag, dims, curriculum, rng) {
   // Solo cuentan las claves compartidas: el ejemplo comparte al menos una y difiere en todas las que comparte
-  // (los gaps generados traen kase y det, que los ejemplos del curriculum no tienen).
+  // (los gaps generados traen genero/prep y det, que los ejemplos del curriculum no tienen).
   const keys = Object.keys(dims ?? {});
   const options = (curriculum.tags[tag]?.examples ?? []).filter((e) => {
     if (!keys.length) return true;

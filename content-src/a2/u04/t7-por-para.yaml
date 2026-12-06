@@ -1,0 +1,769 @@
+# A2 · Unidade 4 · Tema 7: Por e para (e contrações pelo / pela / pelos / pelas).
+# Escena: entregas, telefonemas, rotas e prazos no escritório do Rio (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.prep: por | para | contracao; dims.uso: causa | trajeto | meio | troca | duracao | destino | finalidade | destinatario | prazo | opiniao.
+# Trampas para hispanohablantes:
+# - Contracción obligatoria de *por* + artículo definido: *pelo / pela / pelos / pelas* (NUNCA *por o*, *por a*).
+# - *ligar para* (llamar por teléfono a alguien) vs español *llamar a*: *Vou ligar para a Ana*.
+# - *obrigado/a pelo / pela* lleva contracción cuando sigue sustantivo con artículo (*Obrigado pela ajuda*).
+# - *por causa de* no contrae *por* porque no sigue un artículo (*por causa da chuva*).
+topic: a2.t7
+tags: [a2.por.para]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Usá **por** para causa o motivo (*por causa da chuva*), trayecto (*passar pela ponte*), medio (*por telefone*, *por e-mail*), intercambio o precio (*vinte reais por pessoa*) y duración aproximada (*por duas horas*)."
+    - "Delante de un artículo definido, **por** se contrae obligatoriamente: *por + o = **pelo***, *por + a = **pela***, *por + os = **pelos***, *por + as = **pelas***. Nunca se escribe ~~por o~~ ni ~~por a~~."
+    - "Usá **para** para destino (*ir para a praia*, *voltar para casa*), finalidad (*para aprender português*), destinatario (*esse livro é para você*), plazo (*o projeto é para sexta-feira*) y opinión (*para mim*)."
+    - "Trampa clave del español: en Brasil, llamar por teléfono a alguien es siempre *ligar **para*** (*Vou ligar para a Ana*), nunca ~~ligar a~~."
+  table:
+    head: ["Preposición / Contracción", "Usos principales", "Ejemplo"]
+    rows:
+      - ["por", "causa, medio, precio, duración", "Falamos por telefone por duas horas."]
+      - ["pelo / pela / pelos / pelas", "por + artículo (trayecto, causa)", "Caminhei pelo parque. Obrigado pela ajuda!"]
+      - ["para", "destino, finalidad, destinatario", "Vou para a praia. Esse livro é para você."]
+      - ["para", "plazo, opinión, ligar para", "O projeto é para sexta. Liguei para a Ana."]
+  more:
+    - "Con *obrigado/a* + sustantivo con artículo, la contracción es obligatoria: *Obrigado **pela** ajuda*, *Obrigada **pelo** convite*, *Obrigado **pelos** livros*."
+    - "En *por causa de*, *por* nunca se contrae porque no le sigue un artículo, sino *causa*: *Atrasamos por causa da chuva*."
+    - "En la escritura estándar, **para** no se contrae con el artículo: escribimos *para o centro*, *para a praia* (en la oralidad brasileña es común escuchar *pro / pra*)."
+    - "Contraste en caminos: *Vou **para** o centro* indica el destino final; *Passo **pelo** centro* indica un lugar de paso en la ruta."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Entregas e ligações no Rio", context: "Segunda · 10:00 · no escritório do Rio, Ana, Leo e Rafa organizam entregas, rotas e telefonemas", context_es: "Lunes · 10:00 · en la oficina de Río, Ana, Leo y Rafa organizan entregas, rutas y llamados"}
+    exercises:
+      - id: a2t7-1-det-por-contracao
+        type: detective
+        tag: a2.por.para
+        sentences:
+          - {pt: "Obrigado pela ajuda com as caixas!", highlight: "pela ajuda"}
+          - {pt: "O Leo caminha pelo parque todas as manhãs.", highlight: "pelo parque"}
+          - {pt: "A Ana confirmou o endereço por telefone.", highlight: "por telefone"}
+          - {pt: "O ônibus atrasou por causa da chuva.", highlight: "por causa"}
+          - {pt: "Eles passaram pelas ruas do centro.", highlight: "pelas ruas"}
+        rules:
+          - {text: "Cuando se indica causa, trayecto o medio y sigue un artículo definido, la preposición se contrae siempre en *pelo / pela / pelos / pelas*.", correct: true}
+          - {text: "En portugués se mantiene siempre la preposición separada del artículo definido."}
+          - {text: "La contracción solo existe en singular y nunca cambia en plural."}
+        apply:
+          - {text: "Obrigada ___ convite, Ana! (por + o)", answers: ["pelo"], dims: {prep: contracao, uso: causa}}
+          - {text: "Nós vamos passar ___ ponte nova. (por + a)", answers: ["pela"], dims: {prep: contracao, uso: trajeto}}
+          - {text: "O Rafa avisou o cliente ___ e-mail. (meio)", answers: ["por"], dims: {prep: por, uso: meio}}
+        curiosities: ["En portugués nunca existe *por o* ni *por a*: siempre se contrae en *pelo / pela*."]
+        reviewed: true
+
+      - id: a2t7-1-det-para
+        type: detective
+        tag: a2.por.para
+        sentences:
+          - {pt: "Esse pacote chegou hoje para você.", highlight: "para você"}
+          - {pt: "A Lea vai voltar para casa às seis.", highlight: "para casa"}
+          - {pt: "O projeto final é para sexta-feira.", highlight: "para sexta-feira"}
+          - {pt: "Eu preciso ligar para a Ana agora.", highlight: "ligar para"}
+          - {pt: "Estudo todos os dias para falar bem.", highlight: "para falar"}
+        rules:
+          - {text: "Destinos, destinatarios, plazos, objetivos y llamadas telefónicas usan la misma preposición sin contraerla con el artículo.", correct: true}
+          - {text: "Con llamadas telefónicas en Brasil se usa *a* igual que en español."}
+          - {text: "Antes de un artículo definido femenino, esta preposición se contrae obligatoriamente."}
+        apply:
+          - {text: "Esse livro é ___ você, Tom. (destinatário)", answers: ["para"], dims: {prep: para, uso: destinatario}}
+          - {text: "A entrega ficou ___ amanhã cedo. (prazo)", answers: ["para"], dims: {prep: para, uso: prazo}}
+          - {text: "Vou ligar ___ o Leo depois do almoço. (ligação)", answers: ["para"], dims: {prep: para, uso: destino}}
+        reviewed: true
+
+      - id: a2t7-1-ch-contracao
+        type: choice
+        tag: a2.por.para
+        prompt: "O Tom agradece a ajuda da Lea com a entrega. Qual frase está certa?"
+        prompt_es: "El Tom agradece la ayuda de la Lea con la entrega. ¿Qué frase está bien?"
+        options:
+          - {text: "Obrigado pela ajuda, Lea!", correct: true}
+          - {text: "Obrigado por a ajuda, Lea!", rule: "Nunca se escriben separadas esa preposición y el artículo definido femenino."}
+          - {text: "Obrigado para a ajuda, Lea!", rule: "Cuando agradecemos un motivo o causa, no usamos la preposición de destino."}
+          - {text: "Obrigado pelo ajuda, Lea!", rule: "*ajuda* es femenino, así que la contracción debe concordar en género."}
+        dims: {prep: contracao, uso: causa}
+        reviewed: true
+
+      - id: a2t7-1-ch-ligar
+        type: choice
+        tag: a2.por.para
+        prompt: "O Martín precisa telefonar ao Rafa antes das cinco. Qual frase soa natural no Brasil?"
+        prompt_es: "El Martín necesita llamar al Rafa antes de las cinco. ¿Qué frase suena natural en Brasil?"
+        options:
+          - {text: "Vou ligar para o Rafa antes das cinco.", correct: true}
+          - {text: "Vou ligar ao Rafa antes das cinco.", rule: "En Brasil, el verbo *ligar* (llamar) no se construye con *ao*."}
+          - {text: "Vou ligar pelo Rafa antes das cinco.", rule: "Con *ligar* no se usa contracción de causa ni trayecto."}
+        dims: {prep: para, uso: destino}
+        reviewed: true
+
+      # Reserva
+      - id: a2t7-1-det-troca-opiniao
+        type: detective
+        tag: a2.por.para
+        reserve: true
+        sentences:
+          - {pt: "O almoço custa vinte reais por pessoa.", highlight: "por pessoa"}
+          - {pt: "Troquei a camisa azul por uma verde.", highlight: "por uma verde"}
+          - {pt: "Para mim, a rota da ponte é mais rápida.", highlight: "Para mim"}
+          - {pt: "Esperamos o entregador por duas horas.", highlight: "por duas horas"}
+        rules:
+          - {text: "Intercambios, precios y duraciones usan la preposición de causa/medio; las opiniones usan la de destino/finalidad.", correct: true}
+          - {text: "Las opiniones personales en portugués se introducen con *pelo*."}
+          - {text: "El precio de cada persona se expresa con la preposición de finalidad."}
+        apply:
+          - {text: "O ingresso custa trinta reais ___ pessoa. (preço)", answers: ["por"], dims: {prep: por, uso: troca}}
+          - {text: "___ mim, o plano está ótimo. (opinião)", answers: ["Para"], dims: {prep: para, uso: opiniao}}
+        reviewed: true
+
+      - id: a2t7-1-ch-rota
+        type: choice
+        tag: a2.por.para
+        reserve: true
+        prompt: "A Ana explica o trajeto até o escritório. Qual frase está certa?"
+        prompt_es: "La Ana explica el recorrido hasta la oficina. ¿Qué frase está bien?"
+        options:
+          - {text: "Hoje eu passei pelo parque no caminho.", correct: true}
+          - {text: "Hoje eu passei por o parque no caminho.", rule: "Antes de un sustantivo masculino con artículo, la contracción es obligatoria."}
+          - {text: "Hoje eu passei para o parque no caminho.", rule: "Con *passar* indicando lugar de paso, no se usa la preposición de destino final."}
+        dims: {prep: contracao, uso: trajeto}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Rotas, entregas e prazos", context: "Segunda · 14:00 · a equipe confere encomendas, trajetos e horários no Rio", context_es: "Lunes · 14:00 · el equipo revisa encomiendas, recorridos y horarios en Río"}
+    exercises:
+      - id: a2t7-2-gap-pelo-parque
+        type: gap
+        tag: a2.por.para
+        context: "Complete o trajeto do Leo (contração masculina singular)."
+        context_es: "Completá el recorrido del Leo (contracción masculina singular)."
+        text: "De manhã, o Leo gosta de caminhar ___ parque."
+        answers: ["pelo"]
+        dims: {prep: contracao, uso: trajeto}
+        errors:
+          - {answer: "por o", rule: "En portugués nunca se escriben separadas esa preposición y el artículo masculino singular."}
+          - {answer: "pela", rule: "*parque* es masculino, así que la contracción debe ser masculina."}
+        reviewed: true
+
+      - id: a2t7-2-gap-pela-ponte
+        type: gap
+        tag: a2.por.para
+        context: "Complete o caminho do ônibus (contração feminina singular)."
+        context_es: "Completá el camino del colectivo (contracción femenina singular)."
+        text: "O ônibus passa ___ ponte antes de chegar ao centro."
+        answers: ["pela"]
+        dims: {prep: contracao, uso: trajeto}
+        errors:
+          - {answer: "por a", rule: "La contracción con el artículo femenino singular es obligatoria."}
+          - {answer: "pelo", rule: "*ponte* es femenino en portugués (*a ponte*)."}
+        reviewed: true
+
+      - id: a2t7-2-gap-pelos-corredores
+        type: gap
+        tag: a2.por.para
+        context: "Complete o trajeto no prédio (contração masculina plural)."
+        context_es: "Completá el recorrido en el edificio (contracción masculina plural)."
+        text: "O entregador andou ___ corredores do escritório."
+        answers: ["pelos"]
+        dims: {prep: contracao, uso: trajeto}
+        errors:
+          - {answer: "por os", rule: "La contracción con el artículo masculino plural es obligatoria."}
+          - {answer: "pelo", rule: "*corredores* está en plural."}
+        reviewed: true
+
+      - id: a2t7-2-gap-pelas-ruas
+        type: gap
+        tag: a2.por.para
+        context: "Complete o passeio da Lea (contração feminina plural)."
+        context_es: "Completá el paseo de la Lea (contracción femenina plural)."
+        text: "No sábado, a Lea caminhou ___ ruas de Santa Teresa."
+        answers: ["pelas"]
+        dims: {prep: contracao, uso: trajeto}
+        errors:
+          - {answer: "por as", rule: "En portugués la contracción con el artículo femenino plural es obligatoria."}
+          - {answer: "pela", rule: "*ruas* está en plural."}
+        reviewed: true
+
+      - id: a2t7-2-gap-por-telefone
+        type: gap
+        tag: a2.por.para
+        context: "Indique o meio de comunicação usado."
+        context_es: "Indicá el medio de comunicación usado."
+        text: "A Ana resolveu o pedido ___ telefone."
+        answers: ["por"]
+        dims: {prep: por, uso: meio}
+        errors:
+          - {answer: "para", rule: "Con medios de comunicación se usa la preposición de medio, no *para*."}
+          - {answer: "pelo", rule: "Aquí no hay artículo delante de *telefone*, así que no se contrae."}
+        reviewed: true
+
+      - id: a2t7-2-gap-para-praia
+        type: gap
+        tag: a2.por.para
+        context: "Indique o destino da viagem de fim de semana."
+        context_es: "Indicá el destino del viaje de fin de semana."
+        text: "No sábado cedo, nós vamos ___ a praia."
+        answers: ["para"]
+        dims: {prep: para, uso: destino}
+        errors:
+          - {answer: "por", rule: "Con destinos finales se usa la preposición de dirección y destino."}
+          - {answer: "pela", rule: "Aquí se expresa el destino final, no un lugar de paso."}
+        reviewed: true
+
+      - id: a2t7-2-gap-para-sexta
+        type: gap
+        tag: a2.por.para
+        context: "Indique o prazo de entrega do trabalho."
+        context_es: "Indicá el plazo de entrega del trabajo."
+        text: "O relatório do cliente é ___ sexta-feira."
+        answers: ["para"]
+        dims: {prep: para, uso: prazo}
+        errors:
+          - {answer: "por", rule: "Los plazos o fechas límite se indican con la preposición de finalidad y límite."}
+        reviewed: true
+
+      - id: a2t7-2-gap-por-duas-horas
+        type: gap
+        tag: a2.por.para
+        context: "Indique a duração aproximada da reunião."
+        context_es: "Indicá la duración aproximada de la reunión."
+        text: "Eles conversaram na sala ___ duas horas."
+        answers: ["por"]
+        dims: {prep: por, uso: duracao}
+        errors:
+          - {answer: "para", rule: "La duración de una actividad se expresa con la preposición de trayecto y tiempo."}
+        reviewed: true
+
+      - id: a2t7-2-se-pela-ajuda
+        type: spot-error
+        tag: a2.por.para
+        prompt: "Mensagem do Martín no grupo do escritório. Há um erro."
+        prompt_es: "Mensaje del Martín en el grupo de la oficina. Hay un error."
+        tokens: ["Obrigado", "pelo", "ajuda", "com", "os", "documentos!"]
+        wrong: 1
+        corrections: ["pela"]
+        rule: "*ajuda* es un sustantivo femenino, así que la contracción debe ir en femenino singular."
+        dims: {prep: contracao, uso: causa}
+        reviewed: true
+
+      - id: a2t7-2-ord-ligar-ana
+        type: order
+        tag: a2.por.para
+        prompt: "Avise que você precisa telefonar à Ana hoje."
+        prompt_es: "Avisá que necesitás llamar a la Ana hoy."
+        chunks: ["hoje", "preciso", "para a Ana", "eu", "ligar"]
+        answers: [["eu", "preciso", "ligar", "para a Ana", "hoje"], ["hoje", "eu", "preciso", "ligar", "para a Ana"]]
+        dims: {prep: para, uso: destino}
+        reviewed: true
+
+      - id: a2t7-2-se-ligar-com
+        type: spot-error
+        tag: a2.por.para
+        prompt: "Recado do Tom sobre o cliente. Há um erro."
+        prompt_es: "Recado del Tom sobre el cliente. Hay un error."
+        tokens: ["Eu", "vou", "ligar", "com", "a", "Ana", "agora."]
+        wrong: 3
+        corrections: ["para"]
+        rule: "En Brasil, el verbo *ligar* (llamar) se construye con la preposición de destinatario."
+        dims: {prep: para, uso: destino}
+        reviewed: true
+
+      - id: a2t7-2-ord-obrigado-pela
+        type: order
+        tag: a2.por.para
+        prompt: "Agradeça a entrega rápida."
+        prompt_es: "Agradecé la entrega rápida."
+        chunks: ["entrega", "rápida!", "pela", "obrigado"]
+        answers: [["obrigado", "pela", "entrega", "rápida!"]]
+        dims: {prep: contracao, uso: causa}
+        reviewed: true
+
+      - id: a2t7-2-ch-causa-chuva
+        type: choice
+        tag: a2.por.para
+        prompt: "O trânsito parou no centro. Como o Leo explica o atraso?"
+        prompt_es: "El tránsito paró en el centro. ¿Cómo explica el Leo el atraso?"
+        options:
+          - {text: "Atrasamos por causa da chuva.", correct: true}
+          - {text: "Atrasamos para causa da chuva.", rule: "La locución de motivo lleva la preposición de causa, no la de destino."}
+          - {text: "Atrasamos pela causa da chuva.", rule: "En la expresión fija *causa de* no se usa artículo antes de *causa*."}
+        dims: {prep: por, uso: causa}
+        reviewed: true
+
+      - id: a2t7-2-ord-livro-voce
+        type: order
+        tag: a2.por.para
+        prompt: "Entregue o livro ao destinatário certo."
+        prompt_es: "Entregale el libro al destinatario correcto."
+        chunks: ["para", "esse livro", "você", "é"]
+        answers: [["esse livro", "é", "para", "você"]]
+        dims: {prep: para, uso: destinatario}
+        reviewed: true
+
+      # Reserva
+      - id: a2t7-2-se-prazo
+        type: spot-error
+        tag: a2.por.para
+        reserve: true
+        prompt: "Anotação da Lea no calendário. Há um erro."
+        prompt_es: "Anotación de la Lea en el calendario. Hay un error."
+        tokens: ["O", "projeto", "é", "por", "sexta-feira."]
+        wrong: 3
+        corrections: ["para"]
+        rule: "Las fechas límite y plazos se expresan con la preposición de límite y finalidad."
+        dims: {prep: para, uso: prazo}
+        reviewed: true
+
+      - id: a2t7-2-ord-por-email
+        type: order
+        tag: a2.por.para
+        reserve: true
+        prompt: "Diga como o Rafa mandou o contrato."
+        prompt_es: "Decí cómo mandó el Rafa el contrato."
+        chunks: ["o contrato", "mandou", "por e-mail", "o Rafa"]
+        answers: [["o Rafa", "mandou", "o contrato", "por e-mail"]]
+        dims: {prep: por, uso: meio}
+        reviewed: true
+
+      - id: a2t7-2-se-troca
+        type: spot-error
+        tag: a2.por.para
+        reserve: true
+        prompt: "Frase do Leo na loja. Há um erro."
+        prompt_es: "Frase del Leo en la tienda. Hay un error."
+        tokens: ["Troquei", "a", "jaqueta", "para", "uma", "mochila."]
+        wrong: 3
+        corrections: ["por"]
+        rule: "Los intercambios usan la preposición de causa y cambio, no *para*."
+        dims: {prep: por, uso: troca}
+        reviewed: true
+
+      - id: a2t7-2-ord-para-mim
+        type: order
+        tag: a2.por.para
+        reserve: true
+        prompt: "Dê sua opinião sobre a nova rota."
+        prompt_es: "Da tu opinión sobre la nueva ruta."
+        chunks: ["é melhor", "essa rota", "para mim,"]
+        answers: [["para mim,", "essa rota", "é melhor"]]
+        dims: {prep: para, uso: opiniao}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Dia corrido no escritório", context: "Terça · 16:00 · a Ana manda um e-mail resumindo entregas, ligações e prazos da semana", context_es: "Martes · 16:00 · la Ana manda un correo resumiendo entregas, llamadas y plazos de la semana"}
+    exercises:
+      - id: a2t7-3-read-entregas
+        type: reading
+        title: "Resumo das entregas da semana"
+        text: |
+          Oi, equipe!
+          Hoje o trânsito atrasou bastante por causa da chuva, então o entregador precisou passar pela ponte nova e caminhar pelas ruas do centro. Mesmo assim, todas as caixas chegaram bem. Obrigada pela paciência!
+          O pacote azul é para o cliente de Copacabana, e o relatório final ficou para sexta-feira. Eu já confirmei o endereço por telefone e vou ligar para o Leo às cinco para revisar os números.
+          Para mim, o plano desta semana está bem organizado. Depois do trabalho, podemos jantar num restaurante que custa trinta reais por pessoa.
+          Ana
+        questions:
+          - tag: a2.por.para
+            prompt: "Qual foi o motivo do atraso no trânsito?"
+            options:
+              - {text: "A chuva.", correct: true}
+              - {text: "Uma obra na ponte nova.", rule: "La ponte nova fue el camino alternativo, no el motivo.", content: true}
+              - {text: "O restaurante cheio.", rule: "El restaurante es el plan de la noche.", content: true}
+            dims: {prep: por, uso: causa}
+          - tag: a2.por.para
+            prompt: "Qual é o prazo do relatório final?"
+            options:
+              - {text: "Sexta-feira.", correct: true}
+              - {text: "Hoje às cinco.", rule: "A las cinco la Ana llama al Leo.", content: true}
+              - {text: "Amanhã de manhã.", rule: "El texto indica un día específico de la semana.", content: true}
+            dims: {prep: para, uso: prazo}
+          - tag: a2.por.para
+            prompt: "Como a Ana confirmou o endereço da entrega?"
+            options:
+              - {text: "Por telefone.", correct: true}
+              - {text: "Por e-mail.", rule: "En el correo dice que confirmó hablando, no escribiendo.", content: true}
+              - {text: "Pessoalmente em Copacabana.", rule: "Ella no fue hasta Copacabana.", content: true}
+            dims: {prep: por, uso: meio}
+          - tag: a2.por.para
+            prompt: "Quanto custa o jantar sugerido no fim do texto?"
+            options:
+              - {text: "Trinta reais por pessoa.", correct: true}
+              - {text: "Vinte reais por pessoa.", rule: "Revisá el número exacto en la última oración.", content: true}
+              - {text: "É grátis.", rule: "La Ana menciona el precio individual del restaurante.", content: true}
+            dims: {prep: por, uso: troca}
+        reviewed: true
+
+      - id: a2t7-3-tr-obrigado-ajuda
+        type: translate
+        tag: a2.por.para
+        from: es
+        source: "Gracias por la ayuda."
+        answers: ["Obrigado pela ajuda.", "Obrigada pela ajuda."]
+        dims: {prep: contracao, uso: causa}
+        errors:
+          - {answer: "Obrigado por a ajuda.", rule: "En portugués la preposición y el artículo femenino se contraen obligatoriamente."}
+          - {answer: "Obrigada por a ajuda.", rule: "En portugués la preposición y el artículo femenino se contraen obligatoriamente."}
+        reviewed: true
+
+      - id: a2t7-3-se-caminhar-pelo
+        type: spot-error
+        tag: a2.por.para
+        prompt: "Mensagem do Rafa sobre o passeio de domingo. Há um erro."
+        prompt_es: "Mensaje del Rafa sobre el paseo del domingo. Hay un error."
+        tokens: ["Nós", "gostamos", "de", "caminhar", "pela", "parque", "cedo."]
+        wrong: 4
+        corrections: ["pelo"]
+        rule: "*parque* es masculino en portugués, así que la contracción debe ir en masculino singular."
+        dims: {prep: contracao, uso: trajeto}
+        reviewed: true
+
+      - id: a2t7-3-tr-ligar-ana
+        type: translate
+        tag: a2.por.para
+        from: es
+        source: "Voy a llamar a la Ana."
+        answers: ["Vou ligar para a Ana.", "Eu vou ligar para a Ana."]
+        dims: {prep: para, uso: destino}
+        errors:
+          - {answer: "Vou ligar à Ana.", rule: "En Brasil, *ligar* no se usa con *à* ni *a*."}
+          - {answer: "Vou ligar a Ana.", rule: "En Brasil, *ligar* lleva la preposición de destinatario."}
+        reviewed: true
+
+      - id: a2t7-3-se-meio
+        type: spot-error
+        tag: a2.por.para
+        prompt: "Aviso da Lea sobre o envio da nota. Há um erro."
+        prompt_es: "Aviso de la Lea sobre el envío de la factura. Hay un error."
+        tokens: ["Enviei", "os", "dados", "para", "e-mail", "ontem."]
+        wrong: 3
+        corrections: ["por"]
+        rule: "El medio de envío o comunicación se expresa con la otra preposición."
+        dims: {prep: por, uso: meio}
+        reviewed: true
+
+      - id: a2t7-3-tr-voltar-casa
+        type: translate
+        tag: a2.por.para
+        from: es
+        source: "Quiero volver a casa temprano."
+        answers: ["Quero voltar para casa cedo.", "Eu quero voltar para casa cedo."]
+        dims: {prep: para, uso: destino}
+        errors:
+          - {answer: "Quero voltar a casa cedo.", rule: "En Brasil, con *voltar* + *casa* se usa la preposición de destino."}
+          - {answer: "Quero voltar por casa cedo.", rule: "Aquí *casa* es el destino final, no un lugar de paso."}
+        reviewed: true
+
+      - id: a2t7-3-se-finalidade
+        type: spot-error
+        tag: a2.por.para
+        prompt: "Comentário do Martín na aula. Há um erro."
+        prompt_es: "Comentario del Martín en clase. Hay un error."
+        tokens: ["Eu", "leio", "notícias", "por", "aprender", "português."]
+        wrong: 3
+        corrections: ["para"]
+        rule: "La finalidad o el objetivo de una acción se introduce con la preposición de meta."
+        dims: {prep: para, uso: finalidade}
+        reviewed: true
+
+      - id: a2t7-3-tr-preco-pessoa
+        type: translate
+        tag: a2.por.para
+        from: es
+        source: "Cuesta veinte reales por persona."
+        answers: ["Custa vinte reais por pessoa."]
+        dims: {prep: por, uso: troca}
+        errors:
+          - {answer: "Custa vinte reais para pessoa.", rule: "Los precios unitarios usan la preposición de intercambio."}
+        reviewed: true
+
+      - id: a2t7-3-se-duracao
+        type: spot-error
+        tag: a2.por.para
+        prompt: "Nota do Tom sobre o atraso do voo. Há um erro."
+        prompt_es: "Nota del Tom sobre el atraso del vuelo. Hay un error."
+        tokens: ["Esperamos", "no", "aeroporto", "para", "duas", "horas."]
+        wrong: 3
+        corrections: ["por"]
+        rule: "La duración de una espera se expresa con la preposición de tiempo y trayecto."
+        dims: {prep: por, uso: duracao}
+        reviewed: true
+
+      # Reserva
+      - id: a2t7-3-tr-para-mim
+        type: translate
+        tag: a2.por.para
+        reserve: true
+        from: es
+        source: "Para mí, el café está genial."
+        answers: ["Para mim, o café está ótimo.", "Para mim o café está ótimo."]
+        dims: {prep: para, uso: opiniao}
+        errors:
+          - {answer: "Por mim, o café está ótimo.", rule: "Las opiniones personales se introducen con la preposición de perspectiva."}
+        reviewed: true
+
+      - id: a2t7-3-se-destinatario
+        type: spot-error
+        tag: a2.por.para
+        reserve: true
+        prompt: "Etiqueta de um presente na recepção. Há um erro."
+        prompt_es: "Etiqueta de un regalo en recepción. Hay un error."
+        tokens: ["Esse", "livro", "novo", "é", "por", "você."]
+        wrong: 4
+        corrections: ["para"]
+        rule: "El destinatario de un objeto se indica con la preposición de destino."
+        dims: {prep: para, uso: destinatario}
+        reviewed: true
+
+      - id: a2t7-3-tr-passar-ponte
+        type: translate
+        tag: a2.por.para
+        reserve: true
+        from: es
+        source: "Pasamos por el puente hoy."
+        answers: ["Passamos pela ponte hoje.", "Nós passamos pela ponte hoje."]
+        dims: {prep: contracao, uso: trajeto}
+        errors:
+          - {answer: "Passamos pelo ponte hoje.", rule: "*ponte* es femenino en portugués (*a ponte*)."}
+          - {answer: "Passamos por a ponte hoje.", rule: "La preposición y el artículo femenino se contraen obligatoriamente."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Coordenação no escritório", context: "Quarta · 11:00 · você atende ligações, combina entregas e fecha prazos no Rio", context_es: "Miércoles · 11:00 · atendés llamadas, coordinás entregas y cerrás plazos en Río"}
+    field: trabalho
+    exercises:
+      - id: a2t7-4-sit-entrega
+        type: situation
+        scene: {title: "Na recepção do escritório", context: "11:05 · você recebe uma encomenda com a Lea", context_es: "11:05 · recibís una encomienda con la Lea"}
+        bubbles:
+          - {who: them, text: "Chegou uma caixa grande na portaria. Você sabe quem vai receber?"}
+          - {who: me, text: "Sim! Essa caixa é ___ (destinatário) a Ana. Obrigada ___ (por + o) aviso, Lea!"}
+        gaps:
+          - tag: a2.por.para
+            answers: ["para"]
+            dims: {prep: para, uso: destinatario}
+            errors:
+              - {answer: "por", rule: "El destinatario lleva la preposición de destino."}
+          - tag: a2.por.para
+            answers: ["pelo"]
+            dims: {prep: contracao, uso: causa}
+            errors:
+              - {answer: "por o", rule: "La contracción con el artículo masculino singular es obligatoria."}
+              - {answer: "pela", rule: "*aviso* es masculino."}
+        reviewed: true
+
+      - id: a2t7-4-tf-pela-avenida
+        type: transform
+        tag: a2.por.para
+        source: "Nós vamos para a avenida."
+        instruction: "Troque *vamos* por *passamos* e ajuste a preposição indicando lugar de passagem."
+        answers: ["Nós passamos pela avenida.", "Passamos pela avenida."]
+        dims: {prep: contracao, uso: trajeto}
+        reviewed: true
+
+      - id: a2t7-4-sit-ligacao
+        type: situation
+        scene: {title: "Ligação de um cliente", context: "11:30 · o Rafa pergunta sobre o contato com o fornecedor", context_es: "11:30 · el Rafa pregunta por el contacto con el proveedor"}
+        bubbles:
+          - {who: them, text: "Você já falou com o fornecedor sobre o prazo da entrega?"}
+          - {who: me, text: "Ainda não, vou ligar ___ (ligação) o Leo agora e mandar o contrato ___ (meio) e-mail."}
+        gaps:
+          - tag: a2.por.para
+            answers: ["para"]
+            dims: {prep: para, uso: destino}
+            errors:
+              - {answer: "a", rule: "En Brasil, *ligar* se usa con la preposición de destinatario."}
+          - tag: a2.por.para
+            answers: ["por"]
+            dims: {prep: por, uso: meio}
+            errors:
+              - {answer: "para", rule: "Los medios de envío usan la preposición de canal."}
+        reviewed: true
+
+      - id: a2t7-4-gap-causa
+        type: gap
+        tag: a2.por.para
+        context: "Explique o motivo do atraso da entrega."
+        context_es: "Explicá el motivo del atraso de la entrega."
+        text: "O caminhão atrasou ___ causa do trânsito."
+        answers: ["por"]
+        dims: {prep: por, uso: causa}
+        errors:
+          - {answer: "para", rule: "En la locución fija de motivo se usa la preposición de causa."}
+          - {answer: "pela", rule: "Delante de *causa* aquí no va artículo, así que no se contrae."}
+        reviewed: true
+
+      - id: a2t7-4-sit-prazo
+        type: situation
+        scene: {title: "Reunião de equipe", context: "14:00 · o Tom define a agenda da semana", context_es: "14:00 · el Tom define la agenda de la semana"}
+        bubbles:
+          - {who: them, text: "Quando precisamos entregar a apresentação? E quanto tempo vamos discutir hoje?"}
+          - {who: me, text: "A apresentação é ___ (prazo) quinta-feira. Hoje podemos conversar ___ (duração) uma hora."}
+        gaps:
+          - tag: a2.por.para
+            answers: ["para"]
+            dims: {prep: para, uso: prazo}
+            errors:
+              - {answer: "por", rule: "Las fechas límite usan la preposición de plazo."}
+          - tag: a2.por.para
+            answers: ["por"]
+            dims: {prep: por, uso: duracao}
+            errors:
+              - {answer: "para", rule: "La duración de una actividad usa la preposición de tiempo y trayecto."}
+        reviewed: true
+
+      - id: a2t7-4-tf-ligar-rafa
+        type: transform
+        tag: a2.por.para
+        source: "Eu mandei uma mensagem para o Rafa."
+        instruction: "Reescreva usando *liguei* no lugar de *mandei uma mensagem*."
+        answers: ["Eu liguei para o Rafa.", "Liguei para o Rafa."]
+        dims: {prep: para, uso: destino}
+        reviewed: true
+
+      - id: a2t7-4-gap-pelas-escadas
+        type: gap
+        tag: a2.por.para
+        context: "Complete o trajeto quando o elevador quebra (contração feminina plural)."
+        context_es: "Completá el recorrido cuando se rompe el ascensor (contracción femenina plural)."
+        text: "Hoje subimos ___ escadas até o terceiro andar."
+        answers: ["pelas"]
+        dims: {prep: contracao, uso: trajeto}
+        errors:
+          - {answer: "por as", rule: "La contracción con el artículo femenino plural es obligatoria."}
+          - {answer: "pelos", rule: "*escadas* es femenino plural."}
+        reviewed: true
+
+      - id: a2t7-4-sit-almoco-equipe
+        type: situation
+        scene: {title: "Planejando o almoço", context: "12:30 · você combina o restaurante com o Martín", context_es: "12:30 · arreglás el restaurante con el Martín"}
+        bubbles:
+          - {who: them, text: "O restaurante novo perto da praça é caro? Você acha que vale a pena ir lá?"}
+          - {who: me, text: "___ (opinião) mim, vale muito a pena! O prato do dia custa vinte e cinco reais ___ (preço) pessoa."}
+        gaps:
+          - tag: a2.por.para
+            answers: ["Para"]
+            dims: {prep: para, uso: opiniao}
+            errors:
+              - {answer: "Por", rule: "Las opiniones personales se expresan con la preposición de perspectiva."}
+          - tag: a2.por.para
+            answers: ["por"]
+            dims: {prep: por, uso: troca}
+            errors:
+              - {answer: "para", rule: "El precio individual lleva la preposición de intercambio."}
+        reviewed: true
+
+      - id: a2t7-4-gap-finalidade
+        type: gap
+        tag: a2.por.para
+        context: "Indique o objetivo da viagem ao Rio."
+        context_es: "Indicá el objetivo del viaje a Río."
+        text: "O Martín veio ao Rio ___ trabalhar no novo escritório."
+        answers: ["para"]
+        dims: {prep: para, uso: finalidade}
+        errors:
+          - {answer: "por", rule: "El objetivo o finalidad delante de un infinitivo usa la preposición de meta."}
+        reviewed: true
+
+      - id: a2t7-4-dict-pelo-parque
+        type: dictation
+        tag: a2.por.para
+        text: "Obrigado pela ajuda, agora vou voltar para casa pelo parque."
+        dims: {prep: contracao, uso: trajeto}
+        reviewed: true
+
+      # Reserva
+      - id: a2t7-4-tf-pelos-arquivos
+        type: transform
+        tag: a2.por.para
+        reserve: true
+        source: "Obrigado pelo arquivo."
+        instruction: "Passe *arquivo* para o plural e ajuste a contração."
+        answers: ["Obrigado pelos arquivos."]
+        dims: {prep: contracao, uso: causa}
+        reviewed: true
+
+      - id: a2t7-4-gap-troca
+        type: gap
+        tag: a2.por.para
+        reserve: true
+        context: "Indique a troca de turno no trabalho."
+        context_es: "Indicá el cambio de turno en el trabajo."
+        text: "A Ana trocou o turno da manhã ___ um turno à tarde."
+        answers: ["por"]
+        dims: {prep: por, uso: troca}
+        errors:
+          - {answer: "para", rule: "Los intercambios se expresan con la preposición de cambio."}
+        reviewed: true
+
+      - id: a2t7-4-dict-prazo
+        type: dictation
+        tag: a2.por.para
+        reserve: true
+        text: "O projeto é para sexta-feira, então vou ligar para a Ana hoje."
+        dims: {prep: para, uso: prazo}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Mensagens do dia", context: "Quinta · 17:00 · você envia recados de trabalho e combina planos no Rio", context_es: "Jueves · 17:00 · mandás recados de trabajo y arreglás planes en Río"}
+    exercises:
+      - id: a2t7-5-wg-entrega
+        type: writing-guided
+        topic: a2.t7
+        prompt: "Escreva um recado curto à equipe explicando uma entrega, o caminho usado e o prazo do próximo projeto."
+        prompt_es: "Escribí un mensaje corto al equipo explicando una entrega, el camino usado y el plazo del próximo proyecto."
+        constraints:
+          - "Usá al menos dos contracciones de *por* (*pelo*, *pela*, *pelos* o *pelas*)."
+          - "Incluí un plazo y un destinatario con *para*."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Nunca escribas *por o* ni *por a*: siempre *pelo / pela*."
+          - "Podés agradecer al cierre con *Obrigado/a pela ajuda*."
+        checklist:
+          - "Contraíste *por* + artículo en todas las frases donde correspondía."
+          - "Usaste *para* en el plazo y en el destinatario."
+          - "El recado es claro y natural para un equipo de trabajo."
+        model: "Oi, equipe! Hoje passei pela ponte nova e cheguei ao escritório no horário. O pacote grande é para o cliente do centro e já confirmei tudo por telefone. O relatório final ficou para sexta-feira à tarde. Obrigado pela ajuda com as caixas!"
+        reviewed: true
+
+      - id: a2t7-5-wg-ligacao
+        type: writing-guided
+        topic: a2.t7
+        prompt: "Mande uma mensagem ao Leo agradecendo algo, avisando que você vai telefonar e propondo um passeio no fim de semana."
+        prompt_es: "Mandale un mensaje al Leo agradeciendo algo, avisando que lo vas a llamar y proponiendo un paseo el fin de semana."
+        constraints:
+          - "Usá *ligar para* en al menos una oración."
+          - "Incluí un destino con *para* y un trayecto o motivo con *pelo / pela*."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Recordá: en Brasil se dice *ligar para o Leo*, nunca *ligar ao Leo*."
+          - "Podés sumar tu opinión con *Para mim,...*."
+        checklist:
+          - "Usaste *ligar para* correctamente."
+          - "Diferenciaste destino (*para*) de trayecto o agradecimiento (*pelo / pela*)."
+          - "Tiene saludo y cierre natural."
+        model: "Oi, Leo! Obrigado pelo café de ontem. Hoje à noite eu vou ligar para você para combinar o sábado. Para mim, podemos ir para a praia cedo e caminhar pelo calçadão depois do almoço. Me avisa por mensagem se esse plano funciona!"
+        reviewed: true
+
+      - id: a2t7-5-wf-rotina-rio
+        type: writing-free
+        topic: a2.t7
+        prompt: "Conte como foi o seu dia no Rio: o trajeto até o trabalho ou curso, como você se comunicou com as pessoas, um prazo importante e sua opinião sobre a semana."
+        prompt_es: "Contá cómo fue tu día en Río: el recorrido hasta el trabajo o curso, cómo te comunicaste con las personas, un plazo importante y tu opinión sobre la semana."
+        tips:
+          - "Combiná *por / pelo / pela* (causa, trayecto, medio, duración) con *para* (destino, finalidad, plazo, opinión)."
+          - "Revisá si escribiste *por causa de* (sin contracción) o *pelo / pela* (con artículo)."
+        checklist:
+          - "Usaste tanto *por* (y sus contracciones) como *para* con sentido claro."
+          - "No quedó ningún *por o* ni *por a* sin contraer."
+          - "El texto fluye de principio a fin."
+        model: "Hoje de manhã eu saí cedo de casa para ir para o escritório. O ônibus atrasou um pouco por causa da chuva, mas depois passou pela avenida principal bem rápido. Resolvi quase tudo por e-mail e conversei com a Ana por meia hora sobre o projeto que é para sexta-feira. Para mim, a semana foi corrida, mas muito produtiva. Agora vou caminhar pelo parque para descansar um pouco!"
+        reviewed: true

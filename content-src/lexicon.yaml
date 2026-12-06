@@ -188,6 +188,214 @@
 - {lemma: dividir, pos: verb, es: "dividir, compartir", field: verbos, freq: 2, level: A1}
 - {lemma: assistir, pos: verb, es: "mirar (tele, una película)", field: verbos, freq: 2, level: A1}
 - {lemma: decidir, pos: verb, es: "decidir", field: verbos, freq: 2, level: A1}
-- {lemma: ter, pos: verb, es: "tener", field: verbos, freq: 1, level: A1, irregular: {eu: tenho, ele: tem, nos: temos, eles: têm}}
+- {lemma: ter, pos: verb, es: "tener, haber", field: verbos, freq: 1, level: A1, irregular: {eu: tenho, ele: tem, nos: temos, eles: têm}}
 - {lemma: ir, pos: verb, es: "ir", field: verbos, freq: 1, level: A1, irregular: {eu: vou, ele: vai, nos: vamos, eles: vão}}
 - {lemma: fazer, pos: verb, es: "hacer", field: verbos, freq: 1, level: A1, irregular: {eu: faço, ele: faz, nos: fazemos, eles: fazem}}
+- {lemma: poder, pos: verb, es: "poder", field: verbos, freq: 1, level: A1, irregular: {eu: posso, ele: pode, nos: podemos, eles: podem}}
+- {lemma: querer, pos: verb, es: "querer", field: verbos, freq: 1, level: A1, irregular: {eu: quero, ele: quer, nos: queremos, eles: querem}}
+- {lemma: saber, pos: verb, es: "saber", field: verbos, freq: 1, level: A1, irregular: {eu: sei, ele: sabe, nos: sabemos, eles: sabem}}
+- {lemma: vir, pos: verb, es: "venir", field: verbos, freq: 1, level: A1, irregular: {eu: venho, ele: vem, nos: vimos, eles: vêm}}
+- {lemma: dar, pos: verb, es: "dar", field: verbos, freq: 1, level: A1, irregular: {eu: dou, ele: dá, nos: damos, eles: dão}}
+- {lemma: viajar, pos: verb, es: "viajar", field: verbos, freq: 1, level: A1}
+- {lemma: visitar, pos: verb, es: "visitar", field: verbos, freq: 1, level: A1}
+- {lemma: descansar, pos: verb, es: "descansar", field: verbos, freq: 2, level: A1}
+- {lemma: nadar, pos: verb, es: "nadar", field: verbos, freq: 2, level: A1}
+- {lemma: caminhar, pos: verb, es: "caminar", field: verbos, freq: 2, level: A1}
+- {lemma: esperar, pos: verb, es: "esperar", field: verbos, freq: 1, level: A1}
+- {lemma: preparar, pos: verb, es: "preparar", field: verbos, freq: 2, level: A1}
+- {lemma: ligar, pos: verb, es: "llamar (por teléfono), prender", field: verbos, freq: 1, level: A1}
+- {lemma: chover, pos: verb, es: "llover", field: verbos, freq: 2, level: A1, impersonal: true}
+- {lemma: dormir, pos: verb, es: "dormir", field: verbos, freq: 1, level: A1, irregular: {eu: durmo, ele: dorme, nos: dormimos, eles: dormem}}
+- {lemma: sair, pos: verb, es: "salir", field: verbos, freq: 1, level: A1, irregular: {eu: saio, ele: sai, nos: saímos, eles: saem}}
+- {lemma: ler, pos: verb, es: "leer", field: verbos, freq: 1, level: A1, irregular: {eu: leio, ele: lê, nos: lemos, eles: leem}}
+- {lemma: ver, pos: verb, es: "ver", field: verbos, freq: 1, level: A1, irregular: {eu: vejo, ele: vê, nos: vemos, eles: veem}}
+- {lemma: pedir, pos: verb, es: "pedir", field: verbos, freq: 1, level: A1, irregular: {eu: peço, ele: pede, nos: pedimos, eles: pedem}}
+
+# ── cidade (salidas, transporte, rutina diaria) ──
+- {lemma: rua, pos: noun, article: a, plural: ruas, es: "calle", field: cidade, freq: 1, level: A1}
+- {lemma: centro, pos: noun, article: o, plural: centros, es: "centro", field: cidade, freq: 1, level: A1}
+- {lemma: metrô, pos: noun, article: o, plural: metrôs, es: "subte, metro", field: cidade, freq: 2, level: A1}
+- {lemma: estação, pos: noun, article: a, plural: estações, es: "estación", field: cidade, freq: 2, level: A1}
+- {lemma: parque, pos: noun, article: o, plural: parques, es: "parque", field: cidade, freq: 2, level: A1}
+- {lemma: restaurante, pos: noun, article: o, plural: restaurantes, es: "restaurante", field: cidade, freq: 1, level: A1}
+- {lemma: cinema, pos: noun, article: o, plural: cinemas, es: "cine", field: cidade, freq: 2, level: A1}
+- {lemma: ingresso, pos: noun, article: o, plural: ingressos, es: "entrada, boleto", field: cidade, freq: 2, level: A1}
+- {lemma: endereço, pos: noun, article: o, plural: endereços, es: "dirección", field: cidade, freq: 2, level: A1}
+- {lemma: horário, pos: noun, article: o, plural: horários, es: "horario", field: cidade, freq: 2, level: A1}
+- {lemma: mapa, pos: noun, article: o, plural: mapas, es: "mapa", field: cidade, freq: 2, level: A1}
+- {lemma: festa, pos: noun, article: a, plural: festas, es: "fiesta", field: cidade, freq: 1, level: A1}
+- {lemma: filme, pos: noun, article: o, plural: filmes, es: "película", field: cidade, freq: 1, level: A1}
+- {lemma: tempo, pos: noun, article: o, plural: tempos, es: "tiempo", field: cidade, freq: 1, level: A1}
+- {lemma: hora, pos: noun, article: a, plural: horas, es: "hora", field: cidade, freq: 1, level: A1}
+- {lemma: dia, pos: noun, article: o, plural: dias, es: "día", field: cidade, freq: 1, level: A1}
+- {lemma: semana, pos: noun, article: a, plural: semanas, es: "semana", field: cidade, freq: 1, level: A1}
+- {lemma: trabalho, pos: noun, article: o, plural: trabalhos, es: "trabajo", field: cidade, freq: 1, level: A1}
+- {lemma: aula, pos: noun, article: a, plural: aulas, es: "clase", field: cidade, freq: 1, level: A1}
+- {lemma: bar, pos: noun, article: o, plural: bares, es: "bar", field: cidade, freq: 1, level: A1}
+
+# ── roupa (ropa, accesorios, objetos personales) ──
+- {lemma: roupa, pos: noun, article: a, plural: roupas, es: "ropa", field: roupa, freq: 1, level: A1}
+- {lemma: camisa, pos: noun, article: a, plural: camisas, es: "camisa", field: roupa, freq: 2, level: A1}
+- {lemma: camiseta, pos: noun, article: a, plural: camisetas, es: "remera, camiseta", field: roupa, freq: 2, level: A1}
+- {lemma: calça, pos: noun, article: a, plural: calças, es: "pantalón", field: roupa, freq: 2, level: A1}
+- {lemma: sapato, pos: noun, article: o, plural: sapatos, es: "zapato", field: roupa, freq: 2, level: A1}
+- {lemma: tênis, pos: noun, article: o, plural: tênis, es: "zapatilla", field: roupa, freq: 2, level: A1}
+- {lemma: vestido, pos: noun, article: o, plural: vestidos, es: "vestido", field: roupa, freq: 2, level: A1}
+- {lemma: casaco, pos: noun, article: o, plural: casacos, es: "abrigo, campera", field: roupa, freq: 2, level: A1}
+- {lemma: jaqueta, pos: noun, article: a, plural: jaquetas, es: "campera, chaqueta", field: roupa, freq: 3, level: A1}
+- {lemma: chapéu, pos: noun, article: o, plural: chapéus, es: "sombrero", field: roupa, freq: 3, level: A1}
+- {lemma: meia, pos: noun, article: a, plural: meias, es: "media, calcetín", field: roupa, freq: 2, level: A1}
+- {lemma: guarda-chuva, pos: noun, article: o, plural: guarda-chuvas, es: "paraguas", field: roupa, freq: 3, level: A1}
+- {lemma: blusa, pos: noun, article: a, plural: blusas, es: "blusa, remera", field: roupa, freq: 2, level: A1}
+- {lemma: loja, pos: noun, article: a, plural: lojas, es: "tienda, negocio", field: roupa, freq: 1, level: A1}
+- {lemma: presente, pos: noun, article: o, plural: presentes, es: "regalo", field: roupa, freq: 1, level: A1}
+- {lemma: foto, pos: noun, article: a, plural: fotos, es: "foto", field: roupa, freq: 1, level: A1}
+- {lemma: livro, pos: noun, article: o, plural: livros, es: "libro", field: roupa, freq: 1, level: A1}
+- {lemma: caderno, pos: noun, article: o, plural: cadernos, es: "cuaderno", field: roupa, freq: 2, level: A1}
+- {lemma: caneta, pos: noun, article: a, plural: canetas, es: "lapicera, bolígrafo", field: roupa, freq: 2, level: A1}
+
+# ── viagem (paseos, planes de fin de semana, clima) ──
+- {lemma: barco, pos: noun, article: o, plural: barcos, es: "barco, lancha", field: viagem, freq: 2, level: A1}
+- {lemma: ilha, pos: noun, article: a, plural: ilhas, es: "isla", field: viagem, freq: 2, level: A1}
+- {lemma: passagem, pos: noun, article: a, plural: passagens, es: "pasaje, boleto", field: viagem, freq: 2, level: A1, trap: genero}
+- {lemma: trilha, pos: noun, article: a, plural: trilhas, es: "sendero", field: viagem, freq: 3, level: A1}
+- {lemma: cachoeira, pos: noun, article: a, plural: cachoeiras, es: "cascada", field: viagem, freq: 3, level: A1}
+- {lemma: montanha, pos: noun, article: a, plural: montanhas, es: "montaña", field: viagem, freq: 2, level: A1}
+- {lemma: passeio, pos: noun, article: o, plural: passeios, es: "paseo", field: viagem, freq: 2, level: A1}
+- {lemma: plano, pos: noun, article: o, plural: planos, es: "plan", field: viagem, freq: 1, level: A1}
+- {lemma: feriado, pos: noun, article: o, plural: feriados, es: "feriado", field: viagem, freq: 2, level: A1}
+- {lemma: estrada, pos: noun, article: a, plural: estradas, es: "ruta, carretera", field: viagem, freq: 2, level: A1}
+- {lemma: almoço, pos: noun, article: o, plural: almoços, es: "almuerzo", field: viagem, freq: 1, level: A1}
+- {lemma: sol, pos: noun, article: o, plural: sóis, es: "sol", field: viagem, freq: 1, level: A1}
+- {lemma: chuva, pos: noun, article: a, plural: chuvas, es: "lluvia", field: viagem, freq: 1, level: A1}
+- {lemma: mar, pos: noun, article: o, plural: mares, es: "mar", field: viagem, freq: 1, level: A1}
+- {lemma: areia, pos: noun, article: a, plural: areias, es: "arena", field: viagem, freq: 2, level: A1}
+
+# ── tempo (calendario, momentos del día, agenda) ──
+- {lemma: manhã, pos: noun, article: a, plural: manhãs, es: "mañana (parte del día)", field: tempo, freq: 1, level: A1}
+- {lemma: tarde, pos: noun, article: a, plural: tardes, es: "tarde", field: tempo, freq: 1, level: A1}
+- {lemma: mês, pos: noun, article: o, plural: meses, es: "mes", field: tempo, freq: 1, level: A1}
+- {lemma: ano, pos: noun, article: o, plural: anos, es: "año", field: tempo, freq: 1, level: A1}
+- {lemma: minuto, pos: noun, article: o, plural: minutos, es: "minuto", field: tempo, freq: 1, level: A1}
+- {lemma: data, pos: noun, article: a, plural: datas, es: "fecha", field: tempo, freq: 2, level: A1}
+- {lemma: aniversário, pos: noun, article: o, plural: aniversários, es: "cumpleaños", field: tempo, freq: 2, level: A1}
+- {lemma: agenda, pos: noun, article: a, plural: agendas, es: "agenda", field: tempo, freq: 2, level: A1}
+- {lemma: encontro, pos: noun, article: o, plural: encontros, es: "encuentro, cita", field: tempo, freq: 2, level: A1}
+- {lemma: começo, pos: noun, article: o, plural: começos, es: "comienzo", field: tempo, freq: 2, level: A1}
+- {lemma: fim, pos: noun, article: o, plural: fins, es: "fin, final", field: tempo, freq: 1, level: A1}
+- {lemma: esquina, pos: noun, article: a, plural: esquinas, es: "esquina", field: tempo, freq: 2, level: A1}
+- {lemma: ponte, pos: noun, article: a, plural: pontes, es: "puente", field: tempo, freq: 2, level: A1, trap: genero}
+- {lemma: praça, pos: noun, article: a, plural: praças, es: "plaza", field: tempo, freq: 1, level: A1}
+- {lemma: banco, pos: noun, article: o, plural: bancos, es: "banco", field: tempo, freq: 1, level: A1}
+
+# ── A2 · saude (cuerpo, bienestar, consultas) ──
+- {lemma: saúde, pos: noun, article: a, plural: null, es: "salud", field: saude, freq: 1, level: A2}
+- {lemma: dor, pos: noun, article: a, plural: dores, es: "dolor", field: saude, freq: 1, level: A2, trap: genero}
+- {lemma: cabeça, pos: noun, article: a, plural: cabeças, es: "cabeza", field: saude, freq: 1, level: A2}
+- {lemma: remédio, pos: noun, article: o, plural: remédios, es: "remedio, medicamento", field: saude, freq: 2, level: A2}
+- {lemma: consulta, pos: noun, article: a, plural: consultas, es: "consulta médica", field: saude, freq: 2, level: A2}
+- {lemma: hospital, pos: noun, article: o, plural: hospitais, es: "hospital", field: saude, freq: 1, level: A2}
+- {lemma: febre, pos: noun, article: a, plural: febres, es: "fiebre", field: saude, freq: 2, level: A2}
+- {lemma: descanso, pos: noun, article: o, plural: descansos, es: "descanso", field: saude, freq: 2, level: A2}
+- {lemma: sono, pos: noun, article: o, plural: null, es: "sueño", field: saude, freq: 1, level: A2}
+- {lemma: fome, pos: noun, article: a, plural: null, es: "hambre", field: saude, freq: 1, level: A2}
+- {lemma: sede, pos: noun, article: a, plural: null, es: "sed", field: saude, freq: 2, level: A2}
+- {lemma: corpo, pos: noun, article: o, plural: corpos, es: "cuerpo", field: saude, freq: 1, level: A2}
+
+# ── A2 · trabalho (oficina, estudios, proyectos) ──
+- {lemma: escritório, pos: noun, article: o, plural: escritórios, es: "oficina", field: trabalho, freq: 2, level: A2}
+- {lemma: reunião, pos: noun, article: a, plural: reuniões, es: "reunión", field: trabalho, freq: 1, level: A2}
+- {lemma: empresa, pos: noun, article: a, plural: empresas, es: "empresa", field: trabalho, freq: 1, level: A2}
+- {lemma: colega, pos: noun, article: o, plural: colegas, es: "compañero, colega", field: trabalho, freq: 1, level: A2}
+- {lemma: chefe, pos: noun, article: o, plural: chefes, es: "jefe", field: trabalho, freq: 1, level: A2}
+- {lemma: projeto, pos: noun, article: o, plural: projetos, es: "proyecto", field: trabalho, freq: 1, level: A2}
+- {lemma: prazo, pos: noun, article: o, plural: prazos, es: "plazo, fecha límite", field: trabalho, freq: 2, level: A2}
+- {lemma: tarefa, pos: noun, article: a, plural: tarefas, es: "tarea", field: trabalho, freq: 2, level: A2}
+- {lemma: prova, pos: noun, article: a, plural: provas, es: "examen, prueba", field: trabalho, freq: 1, level: A2}
+- {lemma: curso, pos: noun, article: o, plural: cursos, es: "curso", field: trabalho, freq: 1, level: A2}
+- {lemma: salário, pos: noun, article: o, plural: salários, es: "sueldo, salario", field: trabalho, freq: 2, level: A2}
+- {lemma: férias, pos: noun, article: a, plural: férias, es: "vacaciones", field: trabalho, freq: 1, level: A2}
+
+# ── A2 · lazer (tiempo libre, cultura, deporte) ──
+- {lemma: música, pos: noun, article: a, plural: músicas, es: "música, canción", field: lazer, freq: 1, level: A2}
+- {lemma: teatro, pos: noun, article: o, plural: teatros, es: "teatro", field: lazer, freq: 2, level: A2}
+- {lemma: museu, pos: noun, article: o, plural: museus, es: "museo", field: lazer, freq: 2, level: A2}
+- {lemma: esporte, pos: noun, article: o, plural: esportes, es: "deporte", field: lazer, freq: 2, level: A2}
+- {lemma: jogo, pos: noun, article: o, plural: jogos, es: "partido, juego", field: lazer, freq: 1, level: A2}
+- {lemma: show, pos: noun, article: o, plural: shows, es: "recital, concierto", field: lazer, freq: 2, level: A2}
+- {lemma: série, pos: noun, article: a, plural: séries, es: "serie", field: lazer, freq: 1, level: A2}
+- {lemma: história, pos: noun, article: a, plural: histórias, es: "historia", field: lazer, freq: 1, level: A2}
+- {lemma: memória, pos: noun, article: a, plural: memórias, es: "recuerdo, memoria", field: lazer, freq: 2, level: A2}
+- {lemma: infância, pos: noun, article: a, plural: infâncias, es: "infancia", field: lazer, freq: 2, level: A2}
+- {lemma: conselho, pos: noun, article: o, plural: conselhos, es: "consejo", field: lazer, freq: 2, level: A2}
+- {lemma: receita, pos: noun, article: a, plural: receitas, es: "receta", field: lazer, freq: 2, level: A2}
+
+# ── A2 · verbos clave ──
+- {lemma: dizer, pos: verb, es: "decir", field: verbos, freq: 1, level: A2, irregular: {eu: digo, ele: diz, nos: dizemos, eles: dizem}}
+- {lemma: trazer, pos: verb, es: "traer", field: verbos, freq: 1, level: A2, irregular: {eu: trago, ele: traz, nos: trazemos, eles: trazem}}
+- {lemma: pôr, pos: verb, es: "poner", field: verbos, freq: 1, level: A2, irregular: {eu: ponho, ele: põe, nos: pomos, eles: põem}}
+- {lemma: ouvir, pos: verb, es: "oír, escuchar", field: verbos, freq: 1, level: A2, irregular: {eu: ouço, ele: ouve, nos: ouvimos, eles: ouvem}}
+- {lemma: sentir, pos: verb, es: "sentir", field: verbos, freq: 1, level: A2, irregular: {eu: sinto, ele: sente, nos: sentimos, eles: sentem}}
+- {lemma: lembrar, pos: verb, es: "recordar, acordarse", field: verbos, freq: 1, level: A2}
+- {lemma: esquecer, pos: verb, es: "olvidar", field: verbos, freq: 1, level: A2, irregular: {eu: esqueço}}
+- {lemma: levantar, pos: verb, es: "levantar(se)", field: verbos, freq: 1, level: A2}
+- {lemma: sentar, pos: verb, es: "sentar(se)", field: verbos, freq: 1, level: A2}
+- {lemma: encontrar, pos: verb, es: "encontrar(se)", field: verbos, freq: 1, level: A2}
+- {lemma: ajudar, pos: verb, es: "ayudar", field: verbos, freq: 1, level: A2}
+- {lemma: avisar, pos: verb, es: "avisar", field: verbos, freq: 2, level: A2}
+
+# ── B1 · sociedade (noticias, ciudad, debate) ──
+- {lemma: notícia, pos: noun, article: a, plural: notícias, es: "noticia", field: sociedade, freq: 1, level: B1}
+- {lemma: entrevista, pos: noun, article: a, plural: entrevistas, es: "entrevista", field: sociedade, freq: 2, level: B1}
+- {lemma: artigo, pos: noun, article: o, plural: artigos, es: "artículo", field: sociedade, freq: 2, level: B1}
+- {lemma: pesquisa, pos: noun, article: a, plural: pesquisas, es: "investigación, encuesta", field: sociedade, freq: 1, level: B1}
+- {lemma: opinião, pos: noun, article: a, plural: opiniões, es: "opinión", field: sociedade, freq: 1, level: B1}
+- {lemma: decisão, pos: noun, article: a, plural: decisões, es: "decisión", field: sociedade, freq: 1, level: B1}
+- {lemma: mudança, pos: noun, article: a, plural: mudanças, es: "cambio", field: sociedade, freq: 1, level: B1}
+- {lemma: problema, pos: noun, article: o, plural: problemas, es: "problema", field: sociedade, freq: 1, level: B1}
+- {lemma: solução, pos: noun, article: a, plural: soluções, es: "solución", field: sociedade, freq: 1, level: B1}
+- {lemma: direito, pos: noun, article: o, plural: direitos, es: "derecho", field: sociedade, freq: 1, level: B1}
+- {lemma: ambiente, pos: noun, article: o, plural: ambientes, es: "ambiente, entorno", field: sociedade, freq: 2, level: B1}
+- {lemma: transporte, pos: noun, article: o, plural: transportes, es: "transporte", field: sociedade, freq: 2, level: B1}
+
+# ── B1 · cultura (arte, libros, eventos) ──
+- {lemma: exposição, pos: noun, article: a, plural: exposições, es: "exposición", field: cultura, freq: 2, level: B1}
+- {lemma: obra, pos: noun, article: a, plural: obras, es: "obra", field: cultura, freq: 1, level: B1}
+- {lemma: autor, pos: noun, article: o, plural: autores, es: "autor", field: cultura, freq: 2, level: B1}
+- {lemma: personagem, pos: noun, article: o, plural: personagens, es: "personaje", field: cultura, freq: 2, level: B1}
+- {lemma: texto, pos: noun, article: o, plural: textos, es: "texto", field: cultura, freq: 1, level: B1}
+- {lemma: palestra, pos: noun, article: a, plural: palestras, es: "charla, conferencia", field: cultura, freq: 2, level: B1}
+- {lemma: evento, pos: noun, article: o, plural: eventos, es: "evento", field: cultura, freq: 1, level: B1}
+- {lemma: público, pos: noun, article: o, plural: públicos, es: "público", field: cultura, freq: 1, level: B1}
+- {lemma: sucesso, pos: noun, article: o, plural: sucessos, es: "éxito", field: cultura, freq: 1, level: B1}
+- {lemma: língua, pos: noun, article: a, plural: línguas, es: "lengua, idioma", field: cultura, freq: 1, level: B1}
+- {lemma: cultura, pos: noun, article: a, plural: culturas, es: "cultura", field: cultura, freq: 1, level: B1}
+- {lemma: hábito, pos: noun, article: o, plural: hábitos, es: "hábito, costumbre", field: cultura, freq: 2, level: B1}
+
+# ── B2/C1 · academico (ensayos, informes, normas) ──
+- {lemma: relatório, pos: noun, article: o, plural: relatórios, es: "informe, reporte", field: academico, freq: 2, level: B2}
+- {lemma: proposta, pos: noun, article: a, plural: propostas, es: "propuesta", field: academico, freq: 1, level: B2}
+- {lemma: análise, pos: noun, article: a, plural: análises, es: "análisis", field: academico, freq: 1, level: B2, trap: genero}
+- {lemma: argumento, pos: noun, article: o, plural: argumentos, es: "argumento", field: academico, freq: 2, level: B2}
+- {lemma: debate, pos: noun, article: o, plural: debates, es: "debate", field: academico, freq: 2, level: B2}
+- {lemma: resultado, pos: noun, article: o, plural: resultados, es: "resultado", field: academico, freq: 1, level: B2}
+- {lemma: critério, pos: noun, article: o, plural: critérios, es: "criterio", field: academico, freq: 2, level: B2}
+- {lemma: impacto, pos: noun, article: o, plural: impactos, es: "impacto", field: academico, freq: 2, level: B2}
+- {lemma: medida, pos: noun, article: a, plural: medidas, es: "medida", field: academico, freq: 1, level: B2}
+- {lemma: recurso, pos: noun, article: o, plural: recursos, es: "recurso", field: academico, freq: 1, level: B2}
+- {lemma: hipótese, pos: noun, article: a, plural: hipóteses, es: "hipótesis", field: academico, freq: 2, level: C1}
+- {lemma: síntese, pos: noun, article: a, plural: sínteses, es: "síntesis", field: academico, freq: 3, level: C1}
+
+# ── B2/C1 · midia (prensa, comunicación, Celpe-Bras) ──
+- {lemma: matéria, pos: noun, article: a, plural: matérias, es: "nota periodística, artículo", field: midia, freq: 1, level: B2}
+- {lemma: redação, pos: noun, article: a, plural: redações, es: "redacción", field: midia, freq: 2, level: B2}
+- {lemma: leitor, pos: noun, article: o, plural: leitores, es: "lector", field: midia, freq: 2, level: B2}
+- {lemma: comunicado, pos: noun, article: o, plural: comunicados, es: "comunicado", field: midia, freq: 2, level: B2}
+- {lemma: ofício, pos: noun, article: o, plural: ofícios, es: "oficio, nota formal", field: midia, freq: 3, level: C1}
+- {lemma: resenha, pos: noun, article: a, plural: resenhas, es: "reseña", field: midia, freq: 3, level: C1}
+- {lemma: campanha, pos: noun, article: a, plural: campanhas, es: "campaña", field: midia, freq: 1, level: B2}
+- {lemma: instituição, pos: noun, article: a, plural: instituições, es: "institución", field: midia, freq: 1, level: B2}
+- {lemma: comunidade, pos: noun, article: a, plural: comunidades, es: "comunidad", field: midia, freq: 1, level: B2}
+- {lemma: cidadão, pos: noun, article: o, plural: cidadãos, es: "ciudadano", field: midia, freq: 1, level: B2}
+- {lemma: serviço, pos: noun, article: o, plural: serviços, es: "servicio", field: midia, freq: 1, level: B2}
+- {lemma: demanda, pos: noun, article: a, plural: demandas, es: "demanda, reclamo", field: midia, freq: 2, level: C1}

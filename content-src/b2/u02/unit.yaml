@@ -1,0 +1,6 @@
+id: b2.u02
+level: B2
+title: "Registro e uso real"
+topics:
+  - {id: b2.t4, file: t4-registro.yaml}
+  - {id: b2.t5, file: t5-participios-duplos.yaml}

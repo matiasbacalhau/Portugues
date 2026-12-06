@@ -197,7 +197,7 @@ steps:
         tag: a1.presente.regular
         prompt: "Conte o horário do jantar na pousada."
         prompt_es: "Contás a qué hora cenan en la pousada."
-        chunks: ["às oito", "a gente", "janta"]
+        chunks: ["janta", "às oito", "a gente"]
         answers: [["a gente", "janta", "às oito"], ["às oito", "a gente", "janta"]]
         dims: {person: ele}
         reviewed: true
@@ -320,7 +320,7 @@ steps:
         tag: a1.presente.regular
         prompt: "Conte o que o Tom toma no café da manhã."
         prompt_es: "Contás qué toma el Tom en el desayuno."
-        chunks: ["o Tom", "bebe", "suco de laranja"]
+        chunks: ["suco de laranja", "bebe", "o Tom"]
         answers: [["o Tom", "bebe", "suco de laranja"]]
         dims: {person: ele}
         reviewed: true

@@ -272,3 +272,9 @@ test('suggestNext acepta un arreglo de unidades y avanza a la siguiente unidad',
   const unit2 = {id: 'a1.u02', topics: [{topic: 'a1.u2.t1', tags: ['a1.presente.irregular'], steps: [step(1, ['u2a'])]}]};
   assert.deepEqual(suggestNext([unit, unit2], prog({...t1, ...t2}), NOW, noMastery), {topic: 'a1.u2.t1', step: 1});
 });
+
+test('recordAttempt no marca como vistos los ejercicios no respondidos', () => {
+  const exs = [gap('a'), gap('b')];
+  const p = recordAttempt(empty, grp(exs, [ok('a')]), NOW);
+  assert.deepEqual(p.steps['a1.u1.t1/2'].seen, {a: NOW});
+});

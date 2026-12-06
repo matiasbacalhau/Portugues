@@ -1,0 +1,774 @@
+# B2 · Unidade 1 · Tema 3: Relativos variáveis (o qual, cujo, quem, onde/aonde).
+# Escena: redacción cultural, reseñas literarias y artículos académicos en Río de Janeiro (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.form: qual | cujo | quem | onde; dims.prep: simples | contracao | posse | lugar.
+# Trampas para hispanohablantes:
+# - *cujo/cuja/cujos/cujas* concuerda con lo poseído (el sustantivo siguiente) y NUNCA lleva artículo detrás (*cujo livro*, nunca *cujo o livro*).
+# - *o qual / a qual / os quais / as quais* se contrae con preposiciones (*no qual, da qual, pelo qual, à qual*).
+# - *quem* con antecedente humano expreso exige siempre una preposición delante (*o editor com quem falei*).
+# - *onde* y *aonde* se reservan en registro culto para lugares físicos (*onde* = ubicación fija; *aonde* = movimiento con verbos que rigen *a*).
+topic: b2.t3
+tags: [b2.relativos]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En portugués culto, *o qual / a qual / os quais / as quais* concuerda en género y número con el antecedente, evita ambigüedades y se contrae con preposiciones: *no qual*, *da qual*, *pelo qual*, *à qual*."
+    - "*cujo / cuja / cujos / cujas* expresa posesión ('cuyo/a'), concuerda con el sustantivo que viene **después** y **nunca** lleva artículo detrás: *a autora cujo livro li*, nunca ~~cujo o livro~~."
+    - "*quem* se refiere solo a personas y, cuando tiene antecedente expreso, lleva siempre una preposición delante: *o editor com quem conversei*, *a pesquisadora de quem falamos*."
+    - "*onde* y *aonde* se usan únicamente para **lugares físicos** (*onde* = posición fija; *aonde* = movimiento con verbos que rigen *a*). Para textos, épocas o ideas, usá *em que* o *no qual / na qual*."
+  table:
+    head: ["Relativo", "Uso principal", "Regla clave", "Ejemplo"]
+    rows:
+      - ["o qual / a qual / os quais / as quais", "Tras preposiciones o para evitar ambigüedad", "Concuerda con el antecedente; contrae con *em, de, por, a*", "A revista na qual publiquei o ensaio."]
+      - ["cujo / cuja / cujos / cujas", "Posesión ('del cual')", "Concuerda con el sustantivo siguiente; sin artículo", "O autor cuja obra venceu o prêmio."]
+      - ["quem", "Personas con preposición", "Exige preposición con antecedente expreso", "A jornalista com quem conversei ontem."]
+      - ["onde / aonde", "Solo lugares físicos", "*onde* = estático; *aonde* = movimiento (*ir, chegar, levar*)", "A livraria aonde fomos fica em Botafogo."]
+  more:
+    - "Contracciones de *o qual*: *em* → *no qual / na qual / nos quais / nas quais*; *de* → *do qual / da qual / dos quais / das quais*; *por* → *pelo qual / pela qual*; *a* → *ao qual / à qual* (con crase en femenino)."
+    - "Si el verbo o el sustantivo pide preposición antes de *cujo*, esta va delante: *a pesquisadora de cujos dados partimos*, *o jornal em cujas páginas o texto saiu*."
+    - "Usar *onde* para cosas abstractas (~~o artigo onde ele explica~~) es un error frecuente en textos formales; reemplazalo siempre por *no qual / na qual* o *em que*."
+    - "Tras preposiciones más largas (*sobre, para, sem, contra, durante, segundo*), el portugués formal prefiere *o qual / a qual* antes que *que*: *o tema sobre o qual escrevi*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Reunião de pauta na redação", context: "Segunda · 10:00 · a Ana e o Leo revisam resenhas de livros e artigos no Rio", context_es: "Lunes · 10:00 · la Ana y el Leo revisan reseñas de libros y artículos en Río"}
+    exercises:
+      - id: b2t3-1-det-qual
+        type: detective
+        tag: b2.relativos
+        sentences:
+          - {pt: "O periódico no qual publiquei a resenha fica no Rio.", highlight: "no qual"}
+          - {pt: "A revista na qual a Ana trabalha lançou um caderno novo.", highlight: "na qual"}
+          - {pt: "Os livros dos quais tirei as citações estão na estante.", highlight: "dos quais"}
+          - {pt: "As fontes pelas quais o Leo checou os dados são públicas.", highlight: "pelas quais"}
+          - {pt: "A obra sobre a qual escrevi ganhou o prêmio literário.", highlight: "sobre a qual"}
+        rules:
+          - {text: "El relativo variable concuerda en género y número con su antecedente y se contrae con preposiciones como *em*, *de* y *por*.", correct: true}
+          - {text: "El relativo variable queda siempre en singular y nunca se contrae con preposiciones."}
+          - {text: "El relativo variable concuerda con el sujeto de la segunda oración, no con el antecedente."}
+        apply:
+          - {text: "O ensaio ___ (em + relativo variável) o Rafa citou o poema saiu ontem.", answers: ["no qual"], dims: {form: qual, prep: contracao}}
+          - {text: "A pesquisa ___ (de + relativo variável) a Lea extraiu o gráfico foi elogiada.", answers: ["da qual"], dims: {form: qual, prep: contracao}}
+          - {text: "Os debates ___ (sobre + relativo variável) o Tom escreveu lotaram o salão.", answers: ["sobre os quais"], dims: {form: qual, prep: simples}}
+        curiosities: ["En textos académicos y periodísticos, este relativo evita ambigüedades cuando hay dos sustantivos de distinto género antes."]
+        reviewed: true
+
+      - id: b2t3-1-det-cujo-onde
+        type: detective
+        tag: b2.relativos
+        sentences:
+          - {pt: "A escritora cujo romance resenhei mora em Santa Teresa.", highlight: "cujo romance"}
+          - {pt: "O jornalista cuja reportagem venceu o prêmio é amigo do Leo.", highlight: "cuja reportagem"}
+          - {pt: "A pesquisadora cujos artigos citamos deu aula na UFRJ.", highlight: "cujos artigos"}
+          - {pt: "O editor com quem conversei aprovou o texto da Ana.", highlight: "com quem"}
+          - {pt: "A livraria aonde fomos ontem tem um acervo raro.", highlight: "aonde"}
+        rules:
+          - {text: "El posesivo concuerda con el sustantivo siguiente sin artículo; el de persona lleva preposición y el direccional se usa con verbos de movimiento hacia un lugar físico.", correct: true}
+          - {text: "El posesivo concuerda con el poseedor anterior y siempre exige artículo definido detrás."}
+          - {text: "El relativo direccional sirve tanto para lugares físicos como para momentos o textos abstractos."}
+        apply:
+          - {text: "O autor ___ (relativo possessivo) livro a Ana traduziu visita o Rio.", answers: ["cujo"], dims: {form: cujo, prep: posse}}
+          - {text: "A editora ___ (relativo possessivo) publicações o Tom analisa completou cem anos.", answers: ["cujas"], dims: {form: cujo, prep: posse}}
+          - {text: "A livraria ___ (relativo de lugar) o grupo foi ontem fica no centro.", answers: ["aonde"], dims: {form: onde, prep: lugar}}
+        reviewed: true
+
+      - id: b2t3-1-ch-cujo-artigo
+        type: choice
+        tag: b2.relativos
+        prompt: "A Ana revisa uma resenha sobre um romancista carioca. Qual frase está correta?"
+        prompt_es: "La Ana revisa una reseña sobre un novelista carioca. ¿Qué frase está bien?"
+        options:
+          - {text: "O romancista cuja obra analisamos nasceu em Botafogo.", correct: true}
+          - {text: "O romancista cuja a obra analisamos nasceu em Botafogo.", rule: "Nunca se coloca artículo definido después del relativo posesivo."}
+          - {text: "O romancista cujo obra analisamos nasceu em Botafogo.", rule: "El relativo posesivo concuerda en género con el sustantivo que lo sigue, no con el poseedor."}
+          - {text: "O romancista que a obra analisamos nasceu em Botafogo.", rule: "Para expresar posesión en registro culto se usa el relativo posesivo correspondiente."}
+        dims: {form: cujo, prep: posse}
+        reviewed: true
+
+      - id: b2t3-1-ch-onde-abstrato
+        type: choice
+        tag: b2.relativos
+        prompt: "O Leo edita um artigo acadêmico sobre mídia. Qual frase respeita a norma culta?"
+        prompt_es: "El Leo edita un artículo académico sobre medios. ¿Qué frase respeta la norma culta?"
+        options:
+          - {text: "O estudo no qual o autor compara os jornais foi publicado hoje.", correct: true}
+          - {text: "O estudo onde o autor compara os jornais foi publicado hoje.", rule: "El relativo espacial se reserva para lugares físicos, nunca para textos o conceptos abstractos."}
+          - {text: "O estudo na qual o autor compara os jornais foi publicado hoje.", rule: "El relativo variable debe concordar en género masculino con su antecedente."}
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      # Reserva
+      - id: b2t3-1-det-quem-prep
+        type: detective
+        tag: b2.relativos
+        reserve: true
+        sentences:
+          - {pt: "O repórter com quem a Ana trabalhou ganhou uma bolsa.", highlight: "com quem"}
+          - {pt: "A professora de quem o Leo falou lançou um ensaio.", highlight: "de quem"}
+          - {pt: "O escritor a quem dediquei a crítica respondeu por carta.", highlight: "a quem"}
+          - {pt: "A revisora para quem enviei o texto sugeriu cortes.", highlight: "para quem"}
+        rules:
+          - {text: "Con antecedente humano expreso, este relativo exige siempre una preposición delante.", correct: true}
+          - {text: "Este relativo puede sustituir libremente a *que* sin preposición para cualquier objeto."}
+          - {text: "Este relativo cambia de terminación cuando el antecedente está en plural."}
+        apply:
+          - {text: "O crítico com ___ (relativo de pessoa) debati ontem assina a coluna.", answers: ["quem"], dims: {form: quem, prep: simples}}
+          - {text: "A historiadora de ___ (relativo de pessoa) o Martín falou escreveu o prefácio.", answers: ["quem"], dims: {form: quem, prep: simples}}
+        reviewed: true
+
+      - id: b2t3-1-ch-aonde
+        type: choice
+        tag: b2.relativos
+        reserve: true
+        prompt: "A Lea conta a visita à biblioteca nacional. Qual frase usa o relativo de lugar corretamente?"
+        prompt_es: "La Lea cuenta la visita a la biblioteca nacional. ¿Qué frase usa bien el relativo de lugar?"
+        options:
+          - {text: "A biblioteca aonde fomos ontem guarda jornais do século XIX.", correct: true}
+          - {text: "A biblioteca onde fomos ontem guarda jornais do século XIX.", rule: "Con verbos de desplazamiento hacia un destino físico, la norma culta exige la forma direccional."}
+          - {text: "A biblioteca aonde trabalho fica perto do teatro.", rule: "Con verbos de ubicación estática no se usa la forma direccional."}
+        dims: {form: onde, prep: lugar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Mesa de revisão", context: "Terça · 14:30 · o grupo corrige provas de texto para a edição semanal", context_es: "Martes · 14:30 · el grupo corrige pruebas de texto para la edición semanal"}
+    exercises:
+      - id: b2t3-2-gap-no-qual
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a contração certa (em + relativo variável)."
+        context_es: "Completá con la contracción correcta (em + relativo variable)."
+        text: "O caderno cultural ___ publiquei a crônica circula aos domingos."
+        answers: ["no qual"]
+        dims: {form: qual, prep: contracao}
+        errors:
+          - {answer: "na qual", rule: "El antecedente es masculino singular."}
+          - {answer: "onde", rule: "Una publicación no es un lugar físico: usá la contracción de *em* con el relativo variable."}
+        reviewed: true
+
+      - id: b2t3-2-gap-na-qual
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a contração certa (em + relativo variável)."
+        context_es: "Completá con la contracción correcta (em + relativo variable)."
+        text: "A revista ___ a Lea escreve tem leitores em todo o país."
+        answers: ["na qual"]
+        dims: {form: qual, prep: contracao}
+        errors:
+          - {answer: "no qual", rule: "El antecedente es femenino singular."}
+          - {answer: "onde", rule: "Una publicación no es un lugar físico."}
+        reviewed: true
+
+      - id: b2t3-2-gap-dos-quais
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a contração certa (de + relativo variável)."
+        context_es: "Completá con la contracción correcta (de + relativo variable)."
+        text: "Os arquivos ___ o Leo retirou as fotos pertencem ao museu."
+        answers: ["dos quais"]
+        dims: {form: qual, prep: contracao}
+        errors:
+          - {answer: "do qual", rule: "El antecedente está en plural."}
+          - {answer: "das quais", rule: "El antecedente es masculino plural."}
+        reviewed: true
+
+      - id: b2t3-2-gap-pela-qual
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a contração certa (por + relativo variável)."
+        context_es: "Completá con la contracción correcta (por + relativo variable)."
+        text: "A razão ___ a editora adiou o lançamento foi técnica."
+        answers: ["pela qual"]
+        dims: {form: qual, prep: contracao}
+        errors:
+          - {answer: "pelo qual", rule: "El antecedente es femenino singular."}
+          - {answer: "por a qual", rule: "La preposición *por* siempre se contrae con el artículo femenino."}
+        reviewed: true
+
+      - id: b2t3-2-gap-cujo
+        type: gap
+        tag: b2.relativos
+        context: "Complete com o relativo possessivo adequado."
+        context_es: "Completá con el relativo posesivo adecuado."
+        text: "A jornalista ___ artigo viralizou deu entrevista na rádio."
+        answers: ["cujo"]
+        dims: {form: cujo, prep: posse}
+        errors:
+          - {answer: "cuja", rule: "Concuerda en género masculino con el sustantivo que viene después, no con el poseedor."}
+          - {answer: "cujo o", rule: "Nunca lleva artículo definido detrás."}
+        reviewed: true
+
+      - id: b2t3-2-gap-cujas
+        type: gap
+        tag: b2.relativos
+        context: "Complete com o relativo possessivo adequado."
+        context_es: "Completá con el relativo posesivo adecuado."
+        text: "O escritor ___ crônicas lemos na aula nasceu em Niterói."
+        answers: ["cujas"]
+        dims: {form: cujo, prep: posse}
+        errors:
+          - {answer: "cujos", rule: "Concuerda en género femenino plural con el sustantivo siguiente."}
+          - {answer: "cujas as", rule: "Nunca lleva artículo definido detrás."}
+        reviewed: true
+
+      - id: b2t3-2-gap-com-quem
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a preposição *com* e o relativo de pessoa."
+        context_es: "Completá con la preposición *com* y el relativo de persona."
+        text: "A tradutora ___ a Ana almoçou mora em Laranjeiras."
+        answers: ["com quem"]
+        dims: {form: quem, prep: simples}
+        errors:
+          - {answer: "com que", rule: "Con antecedente humano expreso y preposición se usa el relativo específico de persona."}
+        reviewed: true
+
+      - id: b2t3-2-gap-aonde
+        type: gap
+        tag: b2.relativos
+        context: "Complete com o relativo de lugar adequado ao verbo."
+        context_es: "Completá con el relativo de lugar adecuado al verbo."
+        text: "O auditório ___ os palestrantes se dirigiram já estava cheio."
+        answers: ["aonde"]
+        dims: {form: onde, prep: lugar}
+        errors:
+          - {answer: "onde", rule: "El verbo expresa movimiento hacia un destino físico: corresponde la forma direccional."}
+        reviewed: true
+
+      - id: b2t3-2-se-cujo-genero
+        type: spot-error
+        tag: b2.relativos
+        prompt: "Trecho de resenha do Tom. Há um erro de concordância."
+        prompt_es: "Fragmento de reseña del Tom. Hay un error de concordancia."
+        tokens: ["A", "autora", "cuja", "livro", "resenhei", "mora", "no", "Rio."]
+        wrong: 2
+        corrections: ["cujo"]
+        rule: "El relativo posesivo concuerda en género y número con el sustantivo que viene después, no con el poseedor."
+        dims: {form: cujo, prep: posse}
+        reviewed: true
+
+      - id: b2t3-2-ord-sobre-o-qual
+        type: order
+        tag: b2.relativos
+        prompt: "Ordene a frase sobre o tema do debate acadêmico."
+        prompt_es: "Ordená la frase sobre el tema del debate académico."
+        chunks: ["sobre o qual", "o tema", "é atual.", "escrevemos"]
+        answers: [["o tema", "sobre o qual", "escrevemos", "é atual."]]
+        dims: {form: qual, prep: simples}
+        reviewed: true
+
+      - id: b2t3-2-se-onde-static
+        type: spot-error
+        tag: b2.relativos
+        prompt: "Nota do Martín sobre a redação. Há um erro no relativo de lugar."
+        prompt_es: "Nota del Martín sobre la redacción. Hay un error en el relativo de lugar."
+        tokens: ["O", "prédio", "aonde", "o", "jornal", "funciona", "é", "histórico."]
+        wrong: 2
+        corrections: ["onde"]
+        rule: "Con verbos de ubicación estática se usa el relativo espacial sin idea de desplazamiento."
+        dims: {form: onde, prep: lugar}
+        reviewed: true
+
+      - id: b2t3-2-ord-cuja-obra
+        type: order
+        tag: b2.relativos
+        prompt: "Ordene a frase sobre a biógrafa premiada."
+        prompt_es: "Ordená la frase sobre la biógrafa premiada."
+        chunks: ["citamos", "a biógrafa", "chegou hoje.", "cuja obra"]
+        answers: [["a biógrafa", "cuja obra", "citamos", "chegou hoje."]]
+        dims: {form: cujo, prep: posse}
+        reviewed: true
+
+      - id: b2t3-2-ch-ao-qual
+        type: choice
+        tag: b2.relativos
+        prompt: "O Rafa revisa uma frase com o verbo *referir-se* (exige preposição *a*). Qual opção está certa?"
+        prompt_es: "El Rafa revisa una frase con el verbo *referir-se* (rige preposición *a*). ¿Qué opción está bien?"
+        options:
+          - {text: "A tese à qual o artigo se refere foi defendida em maio.", correct: true}
+          - {text: "A tese ao qual o artigo se refere foi defendida em maio.", rule: "El antecedente es femenino, por lo que la contracción con *a* lleva crase."}
+          - {text: "A tese a qual o artigo se refere foi defendida em maio.", rule: "La preposición *a* exigida por el verbo se fusiona con el artículo femenino con acento grave."}
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      - id: b2t3-2-ord-com-quem
+        type: order
+        tag: b2.relativos
+        prompt: "Ordene a frase sobre o entrevistado da manhã."
+        prompt_es: "Ordená la frase sobre el entrevistado de la mañana."
+        chunks: ["falei ontem", "o editor", "aprovou a pauta.", "com quem"]
+        answers: [["o editor", "com quem", "falei ontem", "aprovou a pauta."]]
+        dims: {form: quem, prep: simples}
+        reviewed: true
+
+      # Reserva
+      - id: b2t3-2-se-quais-plural
+        type: spot-error
+        tag: b2.relativos
+        reserve: true
+        prompt: "Frase de um artigo da Lea. Há um erro de número."
+        prompt_es: "Frase de un artículo de la Lea. Hay un error de número."
+        tokens: ["Os", "ensaios", "sobre", "os", "qual", "debati", "são", "clássicos."]
+        wrong: 4
+        corrections: ["quais"]
+        rule: "El relativo variable concuerda en número con el antecedente plural."
+        dims: {form: qual, prep: simples}
+        reviewed: true
+
+      - id: b2t3-2-ord-na-qual
+        type: order
+        tag: b2.relativos
+        reserve: true
+        prompt: "Ordene a frase sobre a coluna semanal da Ana."
+        prompt_es: "Ordená la frase sobre la columna semanal de la Ana."
+        chunks: ["a Ana", "a coluna", "sai domingo.", "na qual", "escreve"]
+        answers: [["a coluna", "na qual", "a Ana", "escreve", "sai domingo."]]
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      - id: b2t3-2-se-cujos-plural
+        type: spot-error
+        tag: b2.relativos
+        reserve: true
+        prompt: "Resumo bibliográfico do Leo. Há um erro de gênero."
+        prompt_es: "Resumen bibliográfico del Leo. Hay un error de género."
+        tokens: ["O", "pesquisador", "cujas", "dados", "citamos", "veio", "ao", "Rio."]
+        wrong: 2
+        corrections: ["cujos"]
+        rule: "El relativo posesivo debe concordar en género masculino plural con el sustantivo siguiente."
+        dims: {form: cujo, prep: posse}
+        reviewed: true
+
+      - id: b2t3-2-ord-aonde-fomos
+        type: order
+        tag: b2.relativos
+        reserve: true
+        prompt: "Ordene a frase sobre a visita à livraria."
+        prompt_es: "Ordená la frase sobre la visita a la librería."
+        chunks: ["fomos ontem", "a livraria", "abre às dez.", "aonde"]
+        answers: [["a livraria", "aonde", "fomos ontem", "abre às dez."]]
+        dims: {form: onde, prep: lugar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Resenha da semana", context: "Quarta · 16:00 · a Ana publica uma resenha literária e o grupo analisa o texto", context_es: "Miércoles · 16:00 · la Ana publica una reseña literaria y el grupo analiza el texto"}
+    exercises:
+      - id: b2t3-3-read-resenha
+        type: reading
+        title: "Crônicas de uma cidade em movimento"
+        text: |
+          Na última quinta-feira, visitei a livraria no centro do Rio aonde costumo ir quando procuro edições independentes. Lá encontrei o novo livro de Marina Lemos, uma jornalista cujas reportagens sobre a zona portuária acompanho há anos.
+          A obra reúne doze ensaios nos quais a autora cruza memória urbana e pesquisa histórica. O capítulo ao qual dediquei mais atenção trata dos antigos jornais cariocas, fontes das quais ela extraiu relatos inéditos de leitores do século passado.
+          No lançamento, conversei com o historiador com quem Marina dividiu o prefácio. Ele destacou a biblioteca onde ambos passaram meses consultando microfilmes. É uma leitura precisa e envolvente, recomendada a qualquer leitor interessado na história cultural da cidade.
+        questions:
+          - tag: b2.relativos
+            prompt: "O que a autora da resenha encontrou na livraria do centro?"
+            options:
+              - {text: "O novo livro da jornalista Marina Lemos.", correct: true}
+              - {text: "Uma coleção de jornais antigos à venda.", rule: "Os jornais antigos são tema de um capítulo, não o que ela comprou.", content: true}
+              - {text: "Um ensaio escrito apenas pelo historiador.", rule: "O historiador dividiu o prefácio com Marina.", content: true}
+            dims: {form: cujo, prep: posse}
+          - tag: b2.relativos
+            prompt: "Qual é o foco do capítulo ao qual a resenhista dedicou mais atenção?"
+            options:
+              - {text: "Os antigos jornais cariocas e relatos inéditos de leitores.", correct: true}
+              - {text: "A rotina atual das livrarias independentes do Rio.", rule: "A livraria aparece apenas no início, como local da compra.", content: true}
+              - {text: "A infância de Marina Lemos na zona portuária.", rule: "O texto fala de reportagens sobre a zona portuária, não da infância dela.", content: true}
+            dims: {form: qual, prep: contracao}
+          - tag: b2.relativos
+            prompt: "Com quem a resenhista conversou no lançamento?"
+            options:
+              - {text: "Com o historiador que dividiu o prefácio com Marina.", correct: true}
+              - {text: "Com o diretor da biblioteca do centro.", rule: "A biblioteca é citada pelo historiador como local de pesquisa.", content: true}
+              - {text: "Com um leitor citado nos microfilmes.", rule: "Os relatos são de leitores do século passado.", content: true}
+            dims: {form: quem, prep: simples}
+          - tag: b2.relativos
+            prompt: "Por que o texto usa *nos quais* para falar dos ensaios, mas *onde* para a biblioteca?"
+            options:
+              - {text: "Porque a biblioteca é um lugar físico e os ensaios são textos.", correct: true}
+              - {text: "Porque *onde* só se usa no singular.", rule: "A diferença não é de número, mas de natureza física ou abstrata.", content: true}
+              - {text: "Porque *nos quais* só se aplica a livros de história.", rule: "Esse relativo serve para qualquer antecedente masculino plural.", content: true}
+            dims: {form: onde, prep: lugar}
+        reviewed: true
+
+      - id: b2t3-3-tr-cuja-obra
+        type: translate
+        tag: b2.relativos
+        from: es
+        source: "El escritor cuya obra leímos vive en Río."
+        answers: ["O escritor cuja obra lemos mora no Rio.", "O escritor cuja obra lemos vive no Rio."]
+        dims: {form: cujo, prep: posse}
+        errors:
+          - {answer: "O escritor cuja a obra lemos mora no Rio.", rule: "Nunca se coloca artículo definido después del relativo posesivo."}
+          - {answer: "O escritor cujo obra lemos mora no Rio.", rule: "El relativo posesivo concuerda en género femenino con el sustantivo siguiente."}
+        reviewed: true
+
+      - id: b2t3-3-se-revista-no-qual
+        type: spot-error
+        tag: b2.relativos
+        prompt: "Parágrafo da reportagem do Leo. Há um erro de gênero."
+        prompt_es: "Párrafo del reportaje del Leo. Hay un error de género."
+        tokens: ["A", "revista", "no", "qual", "a", "entrevista", "saiu", "esgotou."]
+        wrong: 2
+        corrections: ["na"]
+        rule: "La contracción de *em* con el relativo variable debe concordar en femenino con el antecedente."
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      - id: b2t3-3-tr-com-quem
+        type: translate
+        tag: b2.relativos
+        from: es
+        source: "La periodista con quien hablé escribió la reseña."
+        answers: ["A jornalista com quem falei escreveu a resenha.", "A jornalista com quem conversei escreveu a resenha."]
+        dims: {form: quem, prep: simples}
+        errors:
+          - {answer: "A jornalista com que falei escreveu a resenha.", rule: "Con antecedente humano y preposición se usa el relativo específico de persona."}
+        reviewed: true
+
+      - id: b2t3-3-se-estudo-da-qual
+        type: spot-error
+        tag: b2.relativos
+        prompt: "Anotação acadêmica da Ana. Há um erro de gênero."
+        prompt_es: "Anotación académica de la Ana. Hay un error de género."
+        tokens: ["O", "artigo", "da", "qual", "falamos", "ontem", "é", "recente."]
+        wrong: 2
+        corrections: ["do"]
+        rule: "La contracción de *de* con el relativo variable debe concordar en masculino con el antecedente."
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      - id: b2t3-3-tr-no-qual
+        type: translate
+        tag: b2.relativos
+        from: es
+        source: "El artículo en el cual cité los datos salió ayer."
+        answers: ["O artigo no qual citei os dados saiu ontem."]
+        dims: {form: qual, prep: contracao}
+        errors:
+          - {answer: "O artigo onde citei os dados saiu ontem.", rule: "Para textos o ideas abstractas se usa la contracción de *em* con el relativo variable, nunca el espacial."}
+          - {answer: "O artigo em o qual citei os dados saiu ontem.", rule: "La preposición *em* siempre se contrae con el artículo del relativo variable."}
+        reviewed: true
+
+      - id: b2t3-3-se-tese-ao-qual
+        type: spot-error
+        tag: b2.relativos
+        prompt: "Nota de rodapé da Lea. Há um erro de gênero e crase."
+        prompt_es: "Nota al pie de la Lea. Hay un error de género y crase."
+        tokens: ["A", "tese", "ao", "qual", "o", "ensaio", "se", "refere", "é", "inovadora."]
+        wrong: 2
+        corrections: ["à"]
+        rule: "Con antecedente femenino y verbo que rige preposición *a*, corresponde la forma femenina con acento grave."
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      - id: b2t3-3-tr-aonde
+        type: translate
+        tag: b2.relativos
+        from: es
+        source: "La librería adonde fuimos ayer cerró temprano."
+        answers: ["A livraria aonde fomos ontem fechou cedo."]
+        dims: {form: onde, prep: lugar}
+        errors:
+          - {answer: "A livraria onde fomos ontem fechou cedo.", rule: "Con verbos de movimiento hacia un destino físico se usa la forma direccional."}
+        reviewed: true
+
+      - id: b2t3-3-se-jornal-pela-qual
+        type: spot-error
+        tag: b2.relativos
+        prompt: "Linha do texto do Tom. Há um erro de gênero."
+        prompt_es: "Línea del texto del Tom. Hay un error de género."
+        tokens: ["O", "jornal", "pela", "qual", "o", "repórter", "viajou", "premiou", "a", "série."]
+        wrong: 2
+        corrections: ["pelo"]
+        rule: "La contracción de *por* con el relativo variable debe concordar en masculino con el antecedente."
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      # Reserva
+      - id: b2t3-3-tr-cujos-livros
+        type: translate
+        tag: b2.relativos
+        reserve: true
+        from: es
+        source: "La autora cuyos libros vendemos vino al debate."
+        answers: ["A autora cujos livros vendemos veio ao debate."]
+        dims: {form: cujo, prep: posse}
+        errors:
+          - {answer: "A autora cujas livros vendemos veio ao debate.", rule: "El posesivo concuerda en género masculino plural con el sustantivo que lo sigue."}
+          - {answer: "A autora cujos os livros vendemos veio ao debate.", rule: "Nunca se pone artículo detrás del relativo posesivo."}
+        reviewed: true
+
+      - id: b2t3-3-se-livraria-onde-ir
+        type: spot-error
+        tag: b2.relativos
+        reserve: true
+        prompt: "Comentário do Martín sobre o evento. Há um erro no relativo de lugar."
+        prompt_es: "Comentario del Martín sobre el evento. Hay un error en el relativo de lugar."
+        tokens: ["O", "teatro", "onde", "fomos", "para", "a", "palestra", "estava", "lotado."]
+        wrong: 2
+        corrections: ["aonde"]
+        rule: "Con verbos de desplazamiento hacia un lugar físico se usa la forma direccional."
+        dims: {form: onde, prep: lugar}
+        reviewed: true
+
+      - id: b2t3-3-tr-pela-qual
+        type: translate
+        tag: b2.relativos
+        reserve: true
+        from: es
+        source: "La razón por la cual reescribí la nota es clara."
+        answers: ["A razão pela qual reescrevi a nota é clara."]
+        dims: {form: qual, prep: contracao}
+        errors:
+          - {answer: "A razão pelo qual reescrevi a nota é clara.", rule: "La contracción de *por* concuerda en género con el antecedente."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "No lançamento do livro", context: "Quinta · 19:00 · você conversa com editores e jornalistas na livraria em Botafogo", context_es: "Jueves · 19:00 · charlás con editores y periodistas en la librería en Botafogo"}
+    field: midia
+    exercises:
+      - id: b2t3-4-sit-editora
+        type: situation
+        scene: {title: "Com a editora da revista", context: "19:10 · a Ana apresenta você à editora-chefe", context_es: "19:10 · la Ana te presenta a la editora en jefe"}
+        bubbles:
+          - {who: them, text: "Li sua resenha hoje! Gostei muito da forma como você apresentou o autor."}
+          - {who: me, text: "Obrigado! Ele é um escritor ___ (relativo possessivo) estilo admiro muito, e a revista ___ (em + relativo variável) o texto saiu me deu total liberdade."}
+        gaps:
+          - tag: b2.relativos
+            answers: ["cujo"]
+            dims: {form: cujo, prep: posse}
+            errors:
+              - {answer: "cuja", rule: "Concuerda en masculino singular con el sustantivo que viene después."}
+              - {answer: "cujo o", rule: "Nunca lleva artículo detrás."}
+          - tag: b2.relativos
+            answers: ["na qual"]
+            dims: {form: qual, prep: contracao}
+            errors:
+              - {answer: "no qual", rule: "El antecedente es femenino singular."}
+              - {answer: "onde", rule: "Una publicación no es un lugar físico."}
+        reviewed: true
+
+      - id: b2t3-4-tf-unir-sobre
+        type: transform
+        tag: b2.relativos
+        source: "O ensaio é brilhante. Escrevi uma resenha sobre o ensaio."
+        instruction: "Una as duas frases começando com *O ensaio* e usando *sobre* + relativo variável."
+        answers: ["O ensaio sobre o qual escrevi uma resenha é brilhante."]
+        dims: {form: qual, prep: simples}
+        reviewed: true
+
+      - id: b2t3-4-sit-entrevista
+        type: situation
+        scene: {title: "Planejando a entrevista", context: "19:25 · você e o Leo combinam as perguntas para o podcast literário", context_es: "19:25 · vos y el Leo coordinan las preguntas para el podcast literario"}
+        bubbles:
+          - {who: them, text: "Você já falou com a pesquisadora que assina o prefácio?"}
+          - {who: me, text: "Sim, ela é a especialista ___ (com + relativo de pessoa) gravei ontem. Ela citou arquivos ___ (de + relativo variável) ninguém tinha falado ainda."}
+        gaps:
+          - tag: b2.relativos
+            answers: ["com quem"]
+            dims: {form: quem, prep: simples}
+            errors:
+              - {answer: "com que", rule: "Con antecedente humano expreso y preposición se usa el relativo específico de persona."}
+          - tag: b2.relativos
+            answers: ["dos quais"]
+            dims: {form: qual, prep: contracao}
+            errors:
+              - {answer: "do qual", rule: "El antecedente está en plural."}
+              - {answer: "das quais", rule: "El antecedente es masculino plural."}
+        reviewed: true
+
+      - id: b2t3-4-gap-de-cujo
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a preposição *de* + relativo possessivo."
+        context_es: "Completá con la preposición *de* + relativo posesivo."
+        text: "A autora ___ trabalho falamos na aula acaba de lançar outro livro."
+        answers: ["de cujo"]
+        dims: {form: cujo, prep: posse}
+        errors:
+          - {answer: "de cuja", rule: "Concuerda en género masculino con el sustantivo que viene después."}
+          - {answer: "cujo", rule: "El verbo *falar* exige la preposición *de* delante del relativo posesivo."}
+        reviewed: true
+
+      - id: b2t3-4-sit-biblioteca
+        type: situation
+        scene: {title: "Dicas de pesquisa", context: "19:40 · o Martín pergunta sobre os arquivos históricos do Rio", context_es: "19:40 · el Martín pregunta por los archivos históricos de Río"}
+        bubbles:
+          - {who: them, text: "Você recomenda algum lugar bom para consultar jornais antigos aqui no Rio?"}
+          - {who: me, text: "A biblioteca ___ (relativo de lugar) eu pesquiso fica no centro. Amanhã posso te mostrar o arquivo ___ (relativo de lugar) irei buscar as edições de 1950."}
+        gaps:
+          - tag: b2.relativos
+            answers: ["onde"]
+            dims: {form: onde, prep: lugar}
+            errors:
+              - {answer: "aonde", rule: "El verbo expresa ubicación estática, no desplazamiento."}
+          - tag: b2.relativos
+            answers: ["aonde"]
+            dims: {form: onde, prep: lugar}
+            errors:
+              - {answer: "onde", rule: "El verbo de movimiento hacia un destino físico pide la forma direccional."}
+        reviewed: true
+
+      - id: b2t3-4-tf-unir-cujo
+        type: transform
+        tag: b2.relativos
+        source: "O livro venceu o prêmio. A capa do livro foi desenhada pela Lea."
+        instruction: "Una as duas frases começando com *O livro* e usando o relativo possessivo."
+        answers: ["O livro cuja capa foi desenhada pela Lea venceu o prêmio."]
+        dims: {form: cujo, prep: posse}
+        reviewed: true
+
+      - id: b2t3-4-gap-pelo-qual
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a contração certa (por + relativo variável)."
+        context_es: "Completá con la contracción correcta (por + relativo variable)."
+        text: "O motivo ___ a redação mudou o título foi a clareza."
+        answers: ["pelo qual"]
+        dims: {form: qual, prep: contracao}
+        errors:
+          - {answer: "pela qual", rule: "El antecedente es masculino singular."}
+          - {answer: "por o qual", rule: "La preposición *por* siempre se contrae con el artículo masculino."}
+        reviewed: true
+
+      - id: b2t3-4-sit-banca
+        type: situation
+        scene: {title: "Com o professor da banca", context: "20:00 · você comenta seu artigo com o orientador", context_es: "20:00 · comentás tu artículo con el director de tesis"}
+        bubbles:
+          - {who: them, text: "O periódico já confirmou a data de publicação do seu artigo?"}
+          - {who: me, text: "Ainda não: o critério ___ (a + relativo variável) o conselho se referiu depende da revisão final, e as fontes ___ (por + relativo variável) checamos os dados já foram aprovadas."}
+        gaps:
+          - tag: b2.relativos
+            answers: ["ao qual"]
+            dims: {form: qual, prep: contracao}
+            errors:
+              - {answer: "à qual", rule: "El antecedente es masculino singular."}
+              - {answer: "a o qual", rule: "La preposición *a* se contrae con el artículo masculino."}
+          - tag: b2.relativos
+            answers: ["pelas quais"]
+            dims: {form: qual, prep: contracao}
+            errors:
+              - {answer: "pelos quais", rule: "El antecedente es femenino plural."}
+              - {answer: "pela qual", rule: "El antecedente está en plural."}
+        reviewed: true
+
+      - id: b2t3-4-gap-a-quem
+        type: gap
+        tag: b2.relativos
+        context: "Complete com a preposição *a* + relativo de pessoa."
+        context_es: "Completá con la preposición *a* + relativo de persona."
+        text: "O revisor ___ enviei o manuscrito respondeu na mesma tarde."
+        answers: ["a quem"]
+        dims: {form: quem, prep: simples}
+        errors:
+          - {answer: "a que", rule: "Con antecedente humano expreso y preposición se usa el relativo específico de persona."}
+          - {answer: "ao quem", rule: "Este relativo no admite artículo delante."}
+        reviewed: true
+
+      - id: b2t3-4-dict-resenha
+        type: dictation
+        tag: b2.relativos
+        text: "A jornalista cuja reportagem venceu o prêmio deu uma palestra na livraria."
+        dims: {form: cujo, prep: posse}
+        reviewed: true
+
+      # Reserva
+      - id: b2t3-4-tf-unir-na-qual
+        type: transform
+        tag: b2.relativos
+        reserve: true
+        source: "A revista fechou em junho. A Ana publicava crônicas nessa revista."
+        instruction: "Una as duas frases começando com *A revista* e usando *em* + relativo variável."
+        answers: ["A revista na qual a Ana publicava crônicas fechou em junho."]
+        dims: {form: qual, prep: contracao}
+        reviewed: true
+
+      - id: b2t3-4-gap-em-cujas
+        type: gap
+        tag: b2.relativos
+        reserve: true
+        context: "Complete com a preposição *em* + relativo possessivo."
+        context_es: "Completá con la preposición *em* + relativo posesivo."
+        text: "O jornal ___ páginas o artigo saiu tem edição digital gratuita."
+        answers: ["em cujas"]
+        dims: {form: cujo, prep: posse}
+        errors:
+          - {answer: "em cujos", rule: "Concuerda en género femenino plural con el sustantivo que viene después."}
+          - {answer: "em cujas as", rule: "Nunca lleva artículo detrás."}
+        reviewed: true
+
+      - id: b2t3-4-dict-livraria
+        type: dictation
+        tag: b2.relativos
+        reserve: true
+        text: "A livraria aonde fomos ontem tem os livros dos quais preciso."
+        dims: {form: onde, prep: lugar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Coluna cultural do fim de semana", context: "Sexta · 11:00 · você redige textos curtos para a revista cultural do Rio", context_es: "Viernes · 11:00 · redactás textos cortos para la revista cultural de Río"}
+    exercises:
+      - id: b2t3-5-wg-resenha
+        type: writing-guided
+        topic: b2.t3
+        prompt: "Escreva uma resenha curta de um livro, filme ou artigo que você recomendaria aos leitores da revista."
+        prompt_es: "Escribí una reseña corta de un libro, película o artículo que recomendarías a los lectores de la revista."
+        constraints:
+          - "Usá al menos una vez *cujo / cuja / cujos / cujas* (sin artículo detrás)."
+          - "Incluí al menos una contracción de *o qual* (*no qual, na qual, do qual, pelo qual, ao qual*)."
+          - "Usá *quem* con preposición para mencionar al autor, director o entrevistado."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Recordá que *cujo* concuerda con el sustantivo siguiente: *o autor cuja obra*, *a cineasta cujo filme*."
+          - "Evitá *onde* para hablar del libro o del artículo: usá *no qual / na qual*."
+        checklist:
+          - "Ningún *cujo/cuja* lleva artículo definido detrás."
+          - "Cada contracción de *o qual* concuerda en género y número con su antecedente."
+          - "Incluiste al menos un relativo de persona con preposición (*com quem, de quem, a quem*)."
+        model: "Acabo de ler um ensaio histórico sobre o porto do Rio, um tema sobre o qual pouco se escreve fora da universidade. A obra foi assinada por uma historiadora cuja pesquisa reúne cartas inéditas de imigrantes do século XIX. Os arquivos dos quais ela extraiu os documentos permaneceram fechados durante décadas. O capítulo no qual a autora analisa os jornais de bairro é o mais envolvente do volume. Na semana passada, conversei com o editor com quem ela revisou o manuscrito, e ele confirmou uma segunda tiragem para breve. Recomendo a leitura a qualquer pessoa interessada na memória urbana carioca."
+        reviewed: true
+
+      - id: b2t3-5-wg-entrevista
+        type: writing-guided
+        topic: b2.t3
+        prompt: "Redija uma nota jornalística apresentando uma palestra ou um lançamento de livro na biblioteca do Rio."
+        prompt_es: "Redactá una nota periodística presentando una charla o lanzamiento de libro en una librería o biblioteca de Río."
+        constraints:
+          - "Contrastá *onde* (lugar estático) y *aonde* (movimiento hacia un lugar físico)."
+          - "Incluí al menos una forma de *o qual* con preposición (*sobre o qual, na qual, pelo qual*)."
+          - "Incluí al menos un relativo posesivo (*cujo/cuja/cujos/cujas*)."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Usá *aonde* con verbos como *ir, chegar, dirigir-se*."
+          - "Para el evento o el debate, usá *no qual* en vez de *onde*."
+        checklist:
+          - "*onde* y *aonde* se refieren exclusivamente a espacios físicos."
+          - "El relativo posesivo concuerda con el sustantivo siguiente y no lleva artículo."
+          - "El tono suena periodístico y natural."
+        model: "Na próxima sexta-feira, a biblioteca onde funciona o acervo de imprensa antiga receberá o lançamento do novo livro de crônicas de Leo Mendes. O auditório aonde os leitores deverão se dirigir abre as portas às seis da tarde. O evento contará com um debate no qual dois críticos cariocas comentarão a trajetória do escritor. Mendes é um cronista cujos textos acompanham há vinte anos as transformações culturais da cidade. A razão pela qual a editora escolheu esse espaço histórico foi a ligação direta do livro com os antigos jornais do centro. A entrada é gratuita e haverá sessão de autógrafos após a conversa."
+        reviewed: true
+
+      - id: b2t3-5-wf-artigo
+        type: writing-free
+        topic: b2.t3
+        prompt: "Escreva um comentário crítico sobre um tema atual de cultura, mídia ou educação que chame sua atenção, citando autores, fontes e espaços culturais."
+        prompt_es: "Escribí un comentario crítico sobre un tema actual de cultura, medios o educación que te llame la atención, citando autores, fuentes y espacios culturales."
+        tips:
+          - "Combiná relativos variados (*no qual, pelo qual, cujo, com quem, onde/aonde*) para evitar repetir *que*."
+          - "Revisá si algún verbo exige preposición antes del relativo (*referir-se a, depender de, concordar com*)."
+        checklist:
+          - "Usaste al menos tres tipos distintos de relativos vistos en el tema."
+          - "No usaste *onde* para antecedentes abstractos ni artículo después de *cujo*."
+          - "El texto desarrolla una postura clara con ejemplos concretos."
+        model: "O debate sobre a leitura de jornais impressos ganhou novo fôlego nas universidades brasileiras neste ano. Em um artigo recente ao qual tive acesso pela revista da faculdade, uma pesquisadora cuja tese estuda hábitos digitais mostra que os jovens ainda valorizam reportagens longas. Os dados dos quais ela parte indicam que o problema não é o tamanho do texto, mas a falta de contexto. Na semana passada, visitei o centro cultural aonde muitos estudantes vão para participar de clubes de leitura. Lá conversei com uma professora com quem troco recomendações há meses, e ela destacou a sala onde o grupo se reúne toda quinta-feira. Esses encontros provam que a leitura crítica continua viva quando encontra espaços de diálogo."
+        reviewed: true

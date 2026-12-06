@@ -11,10 +11,10 @@ export function render(ex, el, { submit, onNoAudio }) {
   const listen = ex.mode === 'listen';
   const speaker = listen ? listenButton(word.lemma) : null;
   const prompt = listen
-    ? [h('p', { class: 'muted' }, ex.rung === 1 ? 'Ouça e escolha o significado.' : 'Ouça e escreva com o artigo.'), speaker]
+    ? [h('p', { class: 'muted', lang: 'pt-BR' }, ex.rung === 1 ? 'Ouça e escolha o significado.' : 'Ouça e escreva com o artigo.'), speaker]
     : ex.rung === 1
-      ? [h('p', { class: 'muted' }, 'O que significa?'), h('p', { class: 'sentence', lang: 'pt-BR' }, word.article ? `${word.article} ${word.lemma}` : word.lemma)]
-      : [h('p', { class: 'muted' }, 'Escreva em português; substantivos com o artigo.'), wordPicture(word, 'card'), h('p', { class: 'sentence', lang: 'es' }, word.es)];
+      ? [h('p', { class: 'muted', lang: 'pt-BR' }, 'O que significa?'), h('p', { class: 'sentence', lang: 'pt-BR' }, word.article ? `${word.article} ${word.lemma}` : word.lemma)]
+      : [h('p', { class: 'muted', lang: 'pt-BR' }, 'Escreva em português; substantivos com o artigo.'), wordPicture(word, 'card'), h('p', { class: 'sentence', lang: 'es' }, word.es)];
   // listenButton() es null sin síntesis de voz: no se agrega.
   el.append(...prompt.filter(Boolean));
 

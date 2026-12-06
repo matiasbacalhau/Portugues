@@ -1,0 +1,3758 @@
+{
+ "id": "a1.u02",
+ "level": "A1",
+ "title": "No dia a dia",
+ "topics": [
+  {
+   "topic": "a1.u2.t1",
+   "tags": [
+    "a1.presente.irregular"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Los cinco verbos irregulares más frecuentes en el día a día son *ter*, *ir*, *fazer*, *poder* y *querer*.",
+     "*poder* y *querer* nunca llevan diptongo en portugués: *posso / pode / podemos / podem* y *quero / quer / queremos / querem* (nunca *puedo* ni *quiero*).",
+     "*ter* cambia en *eu* (*tenho*), en *você/ele/a gente* (*tem*) y lleva acento circunflejo en el plural (*vocês/eles têm*). Además funciona como *haber*: *Tem café na cozinha* ('Hay café en la cocina').",
+     "*ir* es completamente irregular: *vou*, *vai*, *vamos*, *vão*. *fazer* lleva *ç* en *eu* (*faço*) y *z* en el resto (*faz*, *fazemos*, *fazem*)."
+    ],
+    "table": {
+     "head": [
+      "",
+      "ter",
+      "ir",
+      "fazer",
+      "poder",
+      "querer"
+     ],
+     "rows": [
+      [
+       "eu",
+       "tenho",
+       "vou",
+       "faço",
+       "posso",
+       "quero"
+      ],
+      [
+       "você · ele · ela · a gente",
+       "tem",
+       "vai",
+       "faz",
+       "pode",
+       "quer"
+      ],
+      [
+       "nós",
+       "temos",
+       "vamos",
+       "fazemos",
+       "podemos",
+       "queremos"
+      ],
+      [
+       "vocês · eles · elas",
+       "têm",
+       "vão",
+       "fazem",
+       "podem",
+       "querem"
+      ]
+     ]
+    },
+    "more": [
+     "*tem* y *têm*: al hablar suenan prácticamente igual en casi todo Brasil; al escribir, el acento circunflejo marca que el sujeto es plural (*Eles têm dois cachorros*).",
+     "*ter* existencial: en Brasil, para decir 'hay' en la lengua hablada y escrita cotidiana se usa *tem* (siempre en singular): *Tem um bar na esquina*, *Tem muita gente na praia*. *Há* existe pero suena formal.",
+     "*ir* + destino: para un paseo corto se usa *ir a* (*vou ao cinema*, *vou à praia*) o *ir para* (*vou para o centro*); en la charla brasileña *ir pra* es omnipresente.",
+     "*fazer* en *eu* se escribe *faço* con cedilla (*ç*) para mantener el sonido de *s* antes de *o*; en *ele faz* no lleva *-e* final, igual que *ele quer*.",
+     "Como en los regulares, *você* y *a gente* siguen yendo con la tercera del singular: *você vai*, *a gente faz*, *você pode*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Planos de sábado",
+      "context": "Sábado · 9:30 · mesa do café da manhã na varanda",
+      "context_es": "Sábado · 9:30 · mesa del desayuno en la varanda"
+     },
+     "exercises": [
+      {
+       "id": "u2t1-1-det-ter-ir",
+       "type": "detective",
+       "tag": "a1.presente.irregular",
+       "sentences": [
+        {
+         "pt": "Eu tenho dois ingressos para o cinema.",
+         "highlight": "tenho"
+        },
+        {
+         "pt": "A Mia tem o mapa do metrô.",
+         "highlight": "tem"
+        },
+        {
+         "pt": "O Tom e a Lea têm muita energia.",
+         "highlight": "têm"
+        },
+        {
+         "pt": "Eu vou ao centro de metrô.",
+         "highlight": "vou"
+        },
+        {
+         "pt": "Eles vão à praia de ônibus.",
+         "highlight": "vão"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*ter* e *ir* cambian de raíz y de terminación según la persona; en *ter*, el plural lleva acento circunflejo para distinguirlo del singular.",
+         "correct": true
+        },
+        {
+         "text": "*ter* e *ir* siguen exactamente las mismas terminaciones que *comer* y *abrir*."
+        },
+        {
+         "text": "El plural de *ter* se escribe igual que el singular."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A gente ___ (ir) de metrô hoje.",
+         "answers": [
+          "vai"
+         ],
+         "dims": {
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Vocês ___ (ter) tempo à tarde?",
+         "answers": [
+          "têm"
+         ],
+         "dims": {
+          "person": "eles"
+         }
+        },
+        {
+         "text": "Nós ___ (ir) ao parque depois do almoço.",
+         "answers": [
+          "vamos"
+         ],
+         "dims": {
+          "person": "nos"
+         }
+        }
+       ],
+       "curiosities": [
+        "En *têm*, el circunflejo no cambia mucho el sonido: es una marca escrita del plural."
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "ônibus",
+        "ter",
+        "ir",
+        "centro",
+        "metrô",
+        "parque",
+        "cinema",
+        "ingresso",
+        "mapa",
+        "tempo",
+        "almoço",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u2t1-1-det-fazer-poder-querer",
+       "type": "detective",
+       "tag": "a1.presente.irregular",
+       "sentences": [
+        {
+         "pt": "Eu faço o café hoje.",
+         "highlight": "faço"
+        },
+        {
+         "pt": "O Rafa faz um bolo ótimo.",
+         "highlight": "faz"
+        },
+        {
+         "pt": "Eu posso chegar às seis.",
+         "highlight": "posso"
+        },
+        {
+         "pt": "A Ana pode ajudar agora.",
+         "highlight": "pode"
+        },
+        {
+         "pt": "Eu quero ir ao cinema e o Leo quer ir ao parque.",
+         "highlight": "quero"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En *poder* y *querer* no hay diptongo (*ue/ie*), y en *eu* aparecen formas propias (*faço*, *posso*, *quero*); en tercera del singular *fazer* y *querer* pierden la *-e* final.",
+         "correct": true
+        },
+        {
+         "text": "En portugués *poder* y *querer* cambian la vocal por *ue* y *ie*, igual que en español."
+        },
+        {
+         "text": "Todos los verbos terminan en *-e* en la forma de *ele*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Eu ___ (poder) pagar no cartão?",
+         "answers": [
+          "posso"
+         ],
+         "dims": {
+          "person": "eu"
+         }
+        },
+        {
+         "text": "Ela ___ (querer) um suco de laranja.",
+         "answers": [
+          "quer"
+         ],
+         "dims": {
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Eles ___ (fazer) a reserva pela internet.",
+         "answers": [
+          "fazem"
+         ],
+         "dims": {
+          "person": "eles"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "reserva",
+        "laranja",
+        "bolo",
+        "café",
+        "suco",
+        "cartão",
+        "chegar",
+        "ir",
+        "fazer",
+        "poder",
+        "querer",
+        "parque",
+        "cinema",
+        "ajudar"
+       ]
+      },
+      {
+       "id": "u2t1-1-ch-tem-existencial",
+       "type": "choice",
+       "tag": "a1.presente.irregular",
+       "prompt": "O Leo pergunta na recepção se existe café pronto na cozinha. Como se diz isso no Brasil?",
+       "prompt_es": "El Leo pregunta en recepción si hay café listo en la cocina. ¿Cómo se dice en Brasil?",
+       "options": [
+        {
+         "text": "Tem café na cozinha?",
+         "correct": true
+        },
+        {
+         "text": "Hay café na cozinha?",
+         "rule": "*hay* es del español: en Brasil el verbo existencial cotidiano es *ter* en tercera del singular."
+        },
+        {
+         "text": "Têm café na cozinha?",
+         "rule": "Cuando *ter* significa 'haber', va siempre en singular."
+        },
+        {
+         "text": "Tenho café na cozinha?",
+         "rule": "Esa forma es la de *eu*; acá preguntás si hay café, no si es tuyo."
+        }
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "cozinha",
+        "café"
+       ]
+      },
+      {
+       "id": "u2t1-1-ch-querer",
+       "type": "choice",
+       "tag": "a1.presente.irregular",
+       "prompt": "A Mia convida o Tom para jantar fora. Qual frase está certa?",
+       "prompt_es": "La Mia invita al Tom a cenar afuera. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Você quer ir a um restaurante hoje?",
+         "correct": true
+        },
+        {
+         "text": "Você quiere ir a um restaurante hoje?",
+         "rule": "En portugués *querer* nunca diptonga y pierde la *-e* final en tercera del singular."
+        },
+        {
+         "text": "Você queres ir a um restaurante hoje?",
+         "rule": "*você* conjuga en tercera persona, sin *-s* final."
+        },
+        {
+         "text": "Você quero ir a um restaurante hoje?",
+         "rule": "Esa forma es la de *eu*; acá el sujeto es *você*."
+        }
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "ir",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "u2t1-1-det-nos",
+       "type": "detective",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Nós temos aula às seis.",
+         "highlight": "temos"
+        },
+        {
+         "pt": "Nós vamos juntos ao centro.",
+         "highlight": "vamos"
+        },
+        {
+         "pt": "Nós fazemos o jantar na sexta.",
+         "highlight": "fazemos"
+        },
+        {
+         "pt": "Nós podemos caminhar até o parque.",
+         "highlight": "podemos"
+        },
+        {
+         "pt": "Nós queremos conhecer o centro.",
+         "highlight": "queremos"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La forma de *nós* conserva la raíz del infinitivo en casi todos estos verbos, salvo *ir*.",
+         "correct": true
+        },
+        {
+         "text": "La forma de *nós* es completamente irregular en los cinco verbos."
+        },
+        {
+         "text": "En *nós* los verbos no llevan *-mos*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Nós ___ (ter) muito tempo hoje.",
+         "answers": [
+          "temos"
+         ],
+         "dims": {
+          "person": "nos"
+         }
+        },
+        {
+         "text": "Nós ___ (poder) dividir a conta.",
+         "answers": [
+          "podemos"
+         ],
+         "dims": {
+          "person": "nos"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jantar",
+        "dividir",
+        "ter",
+        "poder",
+        "caminhar",
+        "centro",
+        "parque",
+        "tempo",
+        "aula"
+       ]
+      },
+      {
+       "id": "u2t1-1-ch-fazer",
+       "type": "choice",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "prompt": "A Ana conta o que prepara no domingo. Qual frase está certa?",
+       "prompt_es": "La Ana cuenta qué prepara el domingo. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu faço pão de queijo todo domingo.",
+         "correct": true
+        },
+        {
+         "text": "Eu fago pão de queijo todo domingo.",
+         "rule": "Esa forma calca el español *hago*: en portugués *fazer* lleva *ç* en la primera persona."
+        },
+        {
+         "text": "Eu faz pão de queijo todo domingo.",
+         "rule": "Esa es la forma de *você/ele*; el sujeto acá es *eu*."
+        }
+       ],
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "pão",
+        "queijo"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "No grupo da pousada",
+      "context": "Sábado · 11:00 · mensagens rápidas para combinar a saída",
+      "context_es": "Sábado · 11:00 · mensajes rápidos para coordinar la salida"
+     },
+     "exercises": [
+      {
+       "id": "u2t1-2-se-puedo",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Mensagem do Leo no grupo. Há um erro.",
+       "prompt_es": "Mensaje del Leo en el grupo. Hay un error.",
+       "tokens": [
+        "Eu",
+        "puedo",
+        "chegar",
+        "às",
+        "sete",
+        "no",
+        "bar."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "posso"
+       ],
+       "rule": "En portugués *poder* no diptonga: la primera persona es irregular y se escribe con doble *s*.",
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "bar"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-vou",
+       "type": "order",
+       "tag": "a1.presente.irregular",
+       "prompt": "Avise no grupo como você se desloca até o centro.",
+       "prompt_es": "Avisás en el grupo cómo llegás al centro.",
+       "chunks": [
+        "eu",
+        "de metrô",
+        "vou",
+        "ao centro"
+       ],
+       "answers": [
+        [
+         "eu",
+         "vou",
+         "ao centro",
+         "de metrô"
+        ],
+        [
+         "eu",
+         "vou",
+         "de metrô",
+         "ao centro"
+        ]
+       ],
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "centro",
+        "metrô"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-eles-tem",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Mensagem da Ana sobre o Tom e a Lea. Há um erro.",
+       "prompt_es": "Mensaje de la Ana sobre el Tom y la Lea. Hay un error.",
+       "tokens": [
+        "Eles",
+        "tem",
+        "dois",
+        "ingressos",
+        "para",
+        "o",
+        "filme."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "têm"
+       ],
+       "rule": "El sujeto es plural: en *ter*, la tercera del plural lleva acento circunflejo.",
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "ingresso",
+        "filme"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-queremos",
+       "type": "order",
+       "tag": "a1.presente.irregular",
+       "prompt": "Conte o programa do grupo para a noite.",
+       "prompt_es": "Contás el plan del grupo para la noche.",
+       "chunks": [
+        "nós",
+        "assistir",
+        "queremos",
+        "a um filme"
+       ],
+       "answers": [
+        [
+         "nós",
+         "queremos",
+         "assistir",
+         "a um filme"
+        ]
+       ],
+       "dims": {
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "assistir",
+        "filme"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-van",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Recado do Martín na recepção. Há um erro.",
+       "prompt_es": "Nota del Martín en recepción. Hay un error.",
+       "tokens": [
+        "A",
+        "Mia",
+        "e",
+        "o",
+        "Tom",
+        "van",
+        "ao",
+        "parque."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "vão"
+       ],
+       "rule": "La tercera del plural de *ir* en portugués lleva diptongo nasal con tilde, nunca *-n* del español.",
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "parque"
+       ]
+      },
+      {
+       "id": "u2t1-2-ch-a-gente-ir",
+       "type": "choice",
+       "tag": "a1.presente.irregular",
+       "prompt": "O grupo escolhe o transporte. Qual frase está certa com *a gente*?",
+       "prompt_es": "El grupo elige el transporte. ¿Qué frase está bien con *a gente*?",
+       "options": [
+        {
+         "text": "A gente vai de ônibus para a praia.",
+         "correct": true
+        },
+        {
+         "text": "A gente vamos de ônibus para a praia.",
+         "rule": "*a gente* conjuga en tercera del singular, no con la forma de *nós*."
+        },
+        {
+         "text": "A gente vão de ônibus para a praia.",
+         "rule": "*a gente* es gramaticalmente singular, no plural."
+        }
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "ônibus"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-hago",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Mensagem do Leo sobre o jantar. Há um erro.",
+       "prompt_es": "Mensaje del Leo sobre la cena. Hay un error.",
+       "tokens": [
+        "Hoje",
+        "eu",
+        "hago",
+        "o",
+        "jantar",
+        "na",
+        "pousada."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "faço"
+       ],
+       "rule": "Esa forma es del español: en portugués la primera persona de *fazer* se escribe con *f* y *ç*.",
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "jantar"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-faz",
+       "type": "order",
+       "tag": "a1.presente.irregular",
+       "prompt": "Conte quem prepara o café da manhã.",
+       "prompt_es": "Contás quién prepara el desayuno.",
+       "chunks": [
+        "a Ana",
+        "o café da manhã",
+        "todo dia",
+        "faz"
+       ],
+       "answers": [
+        [
+         "a Ana",
+         "faz",
+         "o café da manhã",
+         "todo dia"
+        ],
+        [
+         "todo dia",
+         "a Ana",
+         "faz",
+         "o café da manhã"
+        ]
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "café da manhã",
+        "café",
+        "dia",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-quiere",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Mensagem da Lea sobre o Tom. Há um erro.",
+       "prompt_es": "Mensaje de la Lea sobre el Tom. Hay un error.",
+       "tokens": [
+        "O",
+        "Tom",
+        "quiere",
+        "comprar",
+        "um",
+        "mapa",
+        "novo."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "quer"
+       ],
+       "rule": "En portugués *querer* no diptonga y la tercera del singular termina en *-r*, sin *-e*.",
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "comprar",
+        "mapa"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-tem-restaurante",
+       "type": "order",
+       "tag": "a1.presente.irregular",
+       "prompt": "Indique que existe um restaurante bom na esquina.",
+       "prompt_es": "Indicás que hay un buen restaurante en la esquina.",
+       "chunks": [
+        "na esquina",
+        "um restaurante",
+        "tem",
+        "muito bom"
+       ],
+       "answers": [
+        [
+         "tem",
+         "um restaurante",
+         "muito bom",
+         "na esquina"
+        ],
+        [
+         "na esquina",
+         "tem",
+         "um restaurante",
+         "muito bom"
+        ]
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "restaurante",
+        "esquina"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-poden",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Aviso do Rafa para os alunos. Há um erro.",
+       "prompt_es": "Aviso del Rafa para los alumnos. Hay un error.",
+       "tokens": [
+        "Vocês",
+        "poden",
+        "trazer",
+        "as",
+        "dúvidas",
+        "para",
+        "a",
+        "aula."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "podem"
+       ],
+       "rule": "En portugués la tercera del plural termina en *-m*, nunca en *-n*.",
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "aula",
+        "trazer"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-tenho",
+       "type": "order",
+       "tag": "a1.presente.irregular",
+       "prompt": "Diga que hoje o seu dia está livre.",
+       "prompt_es": "Decís que hoy tenés tiempo a la tarde.",
+       "chunks": [
+        "eu",
+        "tempo",
+        "à tarde",
+        "tenho"
+       ],
+       "answers": [
+        [
+         "eu",
+         "tenho",
+         "tempo",
+         "à tarde"
+        ],
+        [
+         "à tarde",
+         "eu",
+         "tenho",
+         "tempo"
+        ]
+       ],
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u2t1-2-ch-fazem",
+       "type": "choice",
+       "tag": "a1.presente.irregular",
+       "prompt": "Você pergunta para o Tom e a Lea os planos do fim de semana. Qual frase está certa?",
+       "prompt_es": "Le preguntás al Tom y a la Lea qué planes tienen el fin de semana. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O que vocês fazem no domingo?",
+         "correct": true
+        },
+        {
+         "text": "O que vocês faz no domingo?",
+         "rule": "*vocês* es plural: el verbo va en la forma de plural."
+        },
+        {
+         "text": "O que vocês fazen no domingo?",
+         "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+        }
+       ],
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-2-ord-pode",
+       "type": "order",
+       "tag": "a1.presente.irregular",
+       "prompt": "Peça um favor na recepção.",
+       "prompt_es": "Pedís un favor en recepción.",
+       "chunks": [
+        "anotar",
+        "você",
+        "o endereço",
+        "pode"
+       ],
+       "answers": [
+        [
+         "você",
+         "pode",
+         "anotar",
+         "o endereço"
+        ]
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "endereço"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-tengo",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "prompt": "Mensagem da Mia no grupo. Há um erro.",
+       "prompt_es": "Mensaje de la Mia en el grupo. Hay un error.",
+       "tokens": [
+        "Eu",
+        "tengo",
+        "o",
+        "endereço",
+        "do",
+        "restaurante",
+        "aqui."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "tenho"
+       ],
+       "rule": "Esa forma es del español: en portugués la primera persona de *ter* lleva *nh*.",
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "restaurante",
+        "endereço"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-voy",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "prompt": "Mensagem do Leo para a Ana. Há um erro.",
+       "prompt_es": "Mensaje del Leo a la Ana. Hay un error.",
+       "tokens": [
+        "Hoje",
+        "eu",
+        "voy",
+        "ao",
+        "cinema",
+        "com",
+        "o",
+        "Tom."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "vou"
+       ],
+       "rule": "Esa forma es del español: en portugués la primera persona de *ir* termina en *-ou*.",
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "cinema"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-vao",
+       "type": "order",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "prompt": "Conte o plano da Mia e da Lea.",
+       "prompt_es": "Contás adónde van la Mia y la Lea.",
+       "chunks": [
+        "elas",
+        "hoje",
+        "à festa",
+        "vão"
+       ],
+       "answers": [
+        [
+         "elas",
+         "vão",
+         "à festa",
+         "hoje"
+        ],
+        [
+         "hoje",
+         "elas",
+         "vão",
+         "à festa"
+        ]
+       ],
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "festa"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-queremos-pl",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "prompt": "Comentário no grupo sobre o bar novo. Há um erro.",
+       "prompt_es": "Comentario en el grupo sobre el bar nuevo. Hay un error.",
+       "tokens": [
+        "O",
+        "Leo",
+        "e",
+        "o",
+        "Tom",
+        "queren",
+        "ir",
+        "ao",
+        "bar."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "querem"
+       ],
+       "rule": "La tercera del plural termina en *-m*, nunca en *-n*.",
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "ir",
+        "bar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Guia de sábado no Rio",
+      "context": "Sábado · 13:00 · o Rafa manda um roteiro para o grupo no chat",
+      "context_es": "Sábado · 13:00 · el Rafa manda un itinerario para el grupo por chat"
+     },
+     "generated": 3,
+     "exercises": [
+      {
+       "id": "u2t1-3-read-roteiro",
+       "type": "reading",
+       "title": "Roteiro de sábado",
+       "text": "Oi, pessoal! Hoje tem feira de comida no parque e um filme brasileiro no cinema do centro às oito.\nEu vou ao parque às três com a Ana. A gente faz um passeio tranquilo e depois come lá. Quem quer vir junto?\nO Tom e a Lea têm ingressos para o cinema, então eles vão direto para o centro de metrô. A Mia ainda trabalha até as cinco, mas ela pode encontrar o grupo no bar depois do filme.\nRafa\n",
+       "questions": [
+        {
+         "tag": "a1.presente.irregular",
+         "prompt": "O que acontece no parque hoje?",
+         "options": [
+          {
+           "text": "Tem feira de comida.",
+           "correct": true
+          },
+          {
+           "text": "Tem um filme brasileiro às oito.",
+           "rule": "La película es en el cine del centro, no en el parque.",
+           "content": true
+          },
+          {
+           "text": "Têm feira de comida.",
+           "rule": "Cuando *ter* significa 'haber', va siempre en singular."
+          }
+         ],
+         "dims": {
+          "person": "ele"
+         }
+        },
+        {
+         "tag": "a1.presente.irregular",
+         "prompt": "Como o Tom e a Lea chegam ao centro?",
+         "options": [
+          {
+           "text": "Eles vão de metrô.",
+           "correct": true
+          },
+          {
+           "text": "Eles vão com a Ana às três.",
+           "rule": "Al parque a las tres va el Rafa con la Ana.",
+           "content": true
+          },
+          {
+           "text": "Eles van de metrô.",
+           "rule": "La tercera del plural de *ir* termina en *-ão*, nunca en *-n*."
+          }
+         ],
+         "dims": {
+          "person": "eles"
+         }
+        },
+        {
+         "tag": "a1.presente.irregular",
+         "prompt": "Quando a Mia consegue encontrar o grupo?",
+         "options": [
+          {
+           "text": "Ela pode ir ao bar depois do filme.",
+           "correct": true
+          },
+          {
+           "text": "Ela vai ao parque às três.",
+           "rule": "La Mia trabaja hasta las cinco.",
+           "content": true
+          },
+          {
+           "text": "Ela puede ir depois do filme.",
+           "rule": "*poder* no diptonga en portugués."
+          }
+         ],
+         "dims": {
+          "person": "ele"
+         }
+        },
+        {
+         "tag": "a1.presente.irregular",
+         "prompt": "O que o Rafa e a Ana planejam no parque?",
+         "options": [
+          {
+           "text": "Eles fazem um passeio e comem lá.",
+           "correct": true
+          },
+          {
+           "text": "Eles assistem a um filme lá.",
+           "rule": "El cine está en el centro, no en el parque.",
+           "content": true
+          },
+          {
+           "text": "Eles faz um passeio lá.",
+           "rule": "Con *eles* (plural), el verbo va en plural."
+          }
+         ],
+         "dims": {
+          "person": "eles"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "ir",
+        "vir",
+        "centro",
+        "metrô",
+        "parque",
+        "cinema",
+        "ingresso",
+        "filme",
+        "bar",
+        "passeio",
+        "encontrar"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-posso",
+       "type": "translate",
+       "tag": "a1.presente.irregular",
+       "from": "es",
+       "source": "Yo puedo ir al centro hoy.",
+       "answers": [
+        "Eu posso ir ao centro hoje.",
+        "Posso ir ao centro hoje.",
+        "Eu posso ir para o centro hoje.",
+        "Posso ir para o centro hoje."
+       ],
+       "dims": {
+        "person": "eu"
+       },
+       "errors": [
+        {
+         "answer": "Eu puedo ir ao centro hoje.",
+         "rule": "En portugués *poder* no diptonga: la forma de *eu* es irregular con doble *s*."
+        },
+        {
+         "answer": "Eu pode ir ao centro hoje.",
+         "rule": "Esa forma es la de *você* y *ele*; el sujeto acá es *eu*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "centro"
+       ]
+      },
+      {
+       "id": "u2t1-3-se-a-gente-temos",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Mensagem da Mia para o grupo. Há um erro.",
+       "prompt_es": "Mensaje de la Mia para el grupo. Hay un error.",
+       "tokens": [
+        "A",
+        "gente",
+        "temos",
+        "que",
+        "sair",
+        "às",
+        "sete!"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tem"
+       ],
+       "rule": "*a gente* significa *nosotros*, pero conjuga siempre en tercera del singular.",
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "sair"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-tem-cafe",
+       "type": "translate",
+       "tag": "a1.presente.irregular",
+       "from": "es",
+       "source": "Hay un restaurante muy bueno en esta calle.",
+       "answers": [
+        "Tem um restaurante muito bom nesta rua.",
+        "Tem um restaurante muito bom nessa rua.",
+        "Há um restaurante muito bom nesta rua."
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "Hay um restaurante muito bom nesta rua.",
+         "rule": "*hay* es del español: en Brasil se usa *ter* en tercera del singular."
+        },
+        {
+         "answer": "Têm um restaurante muito bom nesta rua.",
+         "rule": "En uso existencial ('hay'), *ter* va en singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "rua",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "u2t1-3-se-ele-faze",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Nota da Ana no quadro da cozinha. Há um erro.",
+       "prompt_es": "Nota de la Ana en el pizarrón de la cocina. Hay un error.",
+       "tokens": [
+        "Hoje",
+        "o",
+        "Rafa",
+        "faze",
+        "o",
+        "almoço",
+        "para",
+        "todos."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "faz"
+       ],
+       "rule": "La tercera del singular de *fazer* termina en *-z*, sin *-e* final.",
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "almoço"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-eles-querem",
+       "type": "translate",
+       "tag": "a1.presente.irregular",
+       "from": "es",
+       "source": "Ellos quieren ir al cine.",
+       "answers": [
+        "Eles querem ir ao cinema.",
+        "Eles querem ir para o cinema.",
+        "Querem ir ao cinema."
+       ],
+       "dims": {
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "Eles quieren ir ao cinema.",
+         "rule": "*querer* no diptonga en portugués y la tercera del plural termina en *-m*."
+        },
+        {
+         "answer": "Eles queren ir ao cinema.",
+         "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "cinema"
+       ]
+      },
+      {
+       "id": "u2t1-3-se-voce-vai-s",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "prompt": "Pergunta do Martín no chat. Há um erro.",
+       "prompt_es": "Pregunta del Martín por chat. Hay un error.",
+       "tokens": [
+        "Leo,",
+        "você",
+        "vas",
+        "ao",
+        "bar",
+        "com",
+        "a",
+        "gente?"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "vai"
+       ],
+       "rule": "Esa forma calca el español: en Brasil *você* conjuga en tercera del singular de *ir*.",
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "bar"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-eu-faco",
+       "type": "translate",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "from": "es",
+       "source": "Hoy hago la cena yo.",
+       "answers": [
+        "Hoje eu faço o jantar.",
+        "Hoje faço o jantar.",
+        "Eu faço o jantar hoje."
+       ],
+       "dims": {
+        "person": "eu"
+       },
+       "errors": [
+        {
+         "answer": "Hoje eu fago o jantar.",
+         "rule": "En portugués la primera persona de *fazer* lleva *ç*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jantar"
+       ]
+      },
+      {
+       "id": "u2t1-3-se-nos-podem",
+       "type": "spot-error",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "prompt": "Mensagem da Lea no grupo. Há um erro.",
+       "prompt_es": "Mensaje de la Lea en el grupo. Hay un error.",
+       "tokens": [
+        "Nós",
+        "podem",
+        "pegar",
+        "o",
+        "metrô",
+        "na",
+        "estação",
+        "central."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "podemos"
+       ],
+       "rule": "Esa es la forma de *vocês/eles*; con *nós* el verbo termina en *-mos*.",
+       "dims": {
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "metrô",
+        "estação"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Saindo pelo centro",
+      "context": "Sábado · 15:00 · na porta da pousada antes de sair",
+      "context_es": "Sábado · 15:00 · en la puerta de la pousada antes de salir"
+     },
+     "field": "verbos",
+     "generated": 3,
+     "exercises": [
+      {
+       "id": "u2t1-4-sit-cinema",
+       "type": "situation",
+       "scene": {
+        "title": "Na porta da pousada",
+        "context": "15:00 · você combina o cinema com a Lea",
+        "context_es": "15:00 · coordinás el cine con la Lea"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Oi! Você ___ tempo hoje à noite? A gente vai ao cinema."
+        },
+        {
+         "who": "me",
+         "text": "Sim! Eu ___ ir às oito. Vocês já compraram os ingressos?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "tem"
+         ],
+         "dims": {
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "tenho",
+           "rule": "Esa forma es la de *eu*; el sujeto es *você*."
+          },
+          {
+           "answer": "têm",
+           "rule": "*você* es singular; el acento circunflejo va solo en plural."
+          }
+         ]
+        },
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "posso",
+          "quero",
+          "vou"
+         ],
+         "dims": {
+          "person": "eu"
+         },
+         "errors": [
+          {
+           "answer": "puedo",
+           "rule": "*poder* no diptonga en portugués."
+          },
+          {
+           "answer": "quiero",
+           "rule": "*querer* no diptonga en portugués."
+          },
+          {
+           "answer": "pode",
+           "rule": "Esa es la forma de *você/ele*; el sujeto es *eu*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ir",
+        "cinema",
+        "ingresso",
+        "tempo"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-eles-ter",
+       "type": "transform",
+       "tag": "a1.presente.irregular",
+       "source": "A Mia tem o endereço do bar.",
+       "instruction": "Agora com *a Mia e o Tom*.",
+       "answers": [
+        "A Mia e o Tom têm o endereço do bar.",
+        "Mia e Tom têm o endereço do bar."
+       ],
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "endereço",
+        "bar"
+       ]
+      },
+      {
+       "id": "u2t1-4-sit-jantar",
+       "type": "situation",
+       "scene": {
+        "title": "No metrô",
+        "context": "18:30 · o Tom pergunta pelos planos do jantar",
+        "context_es": "18:30 · el Tom pregunta por los planes de la cena"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O que a gente ___ depois do filme?"
+        },
+        {
+         "who": "me",
+         "text": "Eu ___ comer num restaurante perto da estação."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "faz"
+         ],
+         "dims": {
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "fazemos",
+           "rule": "*a gente* conjuga en tercera del singular, no como *nós*."
+          },
+          {
+           "answer": "faze",
+           "rule": "La tercera del singular de *fazer* no lleva *-e* final."
+          }
+         ]
+        },
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "quero",
+          "vou",
+          "posso"
+         ],
+         "dims": {
+          "person": "eu"
+         },
+         "errors": [
+          {
+           "answer": "quiero",
+           "rule": "*querer* no diptonga en portugués."
+          },
+          {
+           "answer": "quer",
+           "rule": "Esa es la forma de *você/ele*; el sujeto es *eu*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "comer",
+        "estação",
+        "restaurante",
+        "filme"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-eu-fazer",
+       "type": "transform",
+       "tag": "a1.presente.irregular",
+       "source": "O Rafa faz um café ótimo.",
+       "instruction": "Agora com *eu*.",
+       "answers": [
+        "Eu faço um café ótimo.",
+        "Faço um café ótimo."
+       ],
+       "dims": {
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "u2t1-4-gap-metro",
+       "type": "gap",
+       "tag": "a1.presente.irregular",
+       "context": "Você conta para o Martín o plano do Tom e da Lea (verbo *ir*).",
+       "context_es": "Le contás al Martín cómo llegan el Tom y la Lea (verbo *ir*).",
+       "text": "O Tom e a Lea ___ ao centro de metrô.",
+       "answers": [
+        "vão"
+       ],
+       "dims": {
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "van",
+         "rule": "En portugués la tercera del plural de *ir* lleva diptongo nasal con tilde."
+        },
+        {
+         "answer": "vai",
+         "rule": "El sujeto es plural (el Tom y la Lea)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "centro",
+        "metrô",
+        "plano"
+       ]
+      },
+      {
+       "id": "u2t1-4-sit-festa",
+       "type": "situation",
+       "scene": {
+        "title": "No bar",
+        "context": "22:30 · o Rafa fala sobre a festa de domingo",
+        "context_es": "22:30 · el Rafa cuenta de la fiesta del domingo"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Amanhã ___ música ao vivo no parque! Vocês vão?"
+        },
+        {
+         "who": "me",
+         "text": "Claro! Nós ___ bem cedo."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "tem"
+         ],
+         "dims": {
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "hay",
+           "rule": "En Brasil 'hay' se dice con *ter* en tercera del singular."
+          },
+          {
+           "answer": "têm",
+           "rule": "En uso existencial, *ter* va siempre en singular."
+          }
+         ]
+        },
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "vamos"
+         ],
+         "dims": {
+          "person": "nos"
+         },
+         "errors": [
+          {
+           "answer": "vão",
+           "rule": "Esa es la forma de *vocês/eles*; el sujeto es *nós*."
+          },
+          {
+           "answer": "vai",
+           "rule": "Esa es la forma de *ele/a gente*; acá el sujeto es *nós*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "parque",
+        "música"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-a-gente-ir",
+       "type": "transform",
+       "tag": "a1.presente.irregular",
+       "source": "Nós vamos ao parque de bicicleta.",
+       "instruction": "Agora com *a gente*.",
+       "answers": [
+        "A gente vai ao parque de bicicleta."
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "bicicleta",
+        "parque"
+       ]
+      },
+      {
+       "id": "u2t1-4-gap-poder",
+       "type": "gap",
+       "tag": "a1.presente.irregular",
+       "context": "No cinema, vocês procuram lugares juntos (verbo *poder*).",
+       "context_es": "En el cine buscan asientos juntos (verbo *poder*).",
+       "text": "Nós ___ sentar na fila da frente.",
+       "answers": [
+        "podemos"
+       ],
+       "dims": {
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "podem",
+         "rule": "Esa es la forma de *vocês/eles*; el sujeto es *nós*."
+        },
+        {
+         "answer": "puedo",
+         "rule": "*poder* no diptonga en portugués y el sujeto es *nós*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "poder",
+        "cinema",
+        "sentar"
+       ]
+      },
+      {
+       "id": "u2t1-4-sit-mapa",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Na estação",
+        "context": "16:00 · vocês conferem o horário do metrô",
+        "context_es": "16:00 · revisan el horario del subte"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês ___ o mapa do metrô no celular?"
+        },
+        {
+         "who": "me",
+         "text": "Eu ___! Olha, a estação central fica perto."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "têm"
+         ],
+         "dims": {
+          "person": "eles"
+         },
+         "errors": [
+          {
+           "answer": "tem",
+           "rule": "*vocês* es plural: en *ter*, el plural lleva acento circunflejo."
+          }
+         ]
+        },
+        {
+         "tag": "a1.presente.irregular",
+         "answers": [
+          "tenho"
+         ],
+         "dims": {
+          "person": "eu"
+         },
+         "errors": [
+          {
+           "answer": "tengo",
+           "rule": "Esa forma es del español: en portugués lleva *nh*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "celular",
+        "metrô",
+        "estação",
+        "mapa"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-eles-fazer",
+       "type": "transform",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "source": "Eu faço um passeio no domingo.",
+       "instruction": "Agora com *eles*.",
+       "answers": [
+        "Eles fazem um passeio no domingo."
+       ],
+       "dims": {
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "passeio"
+       ]
+      },
+      {
+       "id": "u2t1-4-gap-querer",
+       "type": "gap",
+       "tag": "a1.presente.irregular",
+       "reserve": true,
+       "context": "No restaurante, o garçom pergunta o pedido da Mia (verbo *querer*).",
+       "context_es": "En el restaurante el mozo toma el pedido de la Mia (verbo *querer*).",
+       "text": "A Mia ___ um prato de peixe com arroz.",
+       "answers": [
+        "quer"
+       ],
+       "dims": {
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "quiere",
+         "rule": "*querer* no diptonga en portugués y termina en *-r*."
+        },
+        {
+         "answer": "quero",
+         "rule": "Esa es la forma de *eu*; el sujeto es *a Mia*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "prato",
+        "peixe",
+        "arroz",
+        "querer",
+        "restaurante"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Fim de semana no Rio",
+      "context": "Domingo · você manda um resumo dos seus planos no grupo",
+      "context_es": "Domingo · mandás un resumen de tus planes en el grupo"
+     },
+     "exercises": [
+      {
+       "id": "u2t1-5-wg-sabado",
+       "type": "writing-guided",
+       "topic": "a1.u2.t1",
+       "prompt": "Conte o seu plano para o sábado: aonde você vai, o que você quer fazer, com quem você vai e a que horas você pode sair.",
+       "prompt_es": "Contá tu plan para el sábado: adónde vas, qué querés hacer, con quién vas y a qué hora podés salir.",
+       "constraints": [
+        "Usá al menos 4 de los 5 verbos (*ter*, *ir*, *fazer*, *poder*, *querer*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Recordá: *posso/pode* y *quero/quer* sin diptongo.",
+        "*Eu faço* lleva *ç*; *eles têm* lleva acento circunflejo.",
+        "*Tem* sirve para decir 'hay': *Tem música no parque*."
+       ],
+       "checklist": [
+        "Usaste al menos 4 verbos irregulares del tema.",
+        "No se coló ningún diptongo del español (*puedo*, *quiero*).",
+        "Todas las terceras del plural terminan en *-m* o *-ão*."
+       ],
+       "model": "No sábado eu tenho tempo livre. De manhã eu vou ao parque com a Mia e nós fazemos uma caminhada. De tarde eu quero ir ao cinema no centro. Eu posso sair às sete e depois a gente vai a um restaurante.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-5-wg-grupo",
+       "type": "writing-guided",
+       "topic": "a1.u2.t1",
+       "prompt": "Escreva sobre os planos dos outros hóspedes da pousada: o que o Tom e a Lea fazem, aonde a Ana vai e o que tem de bom no bairro.",
+       "prompt_es": "Escribí sobre los planes de los otros huéspedes de la pousada: qué hacen el Tom y la Lea, adónde va la Ana y qué hay de bueno en el barrio.",
+       "constraints": [
+        "Incluí una frase con *tem* ('hay') y al menos una en plural (*eles* o *vocês*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "*eles têm*, *eles vão*, *eles fazem*, *eles podem*, *eles querem*.",
+        "*a gente* va con la forma de *ele*: *a gente vai*, *a gente faz*."
+       ],
+       "checklist": [
+        "Usaste *tem* existencial en singular.",
+        "Usaste correctamente el plural (*têm*, *vão*, *fazem*…).",
+        "El texto se lee natural de principio a fin."
+       ],
+       "model": "O Tom e a Lea têm ingressos para o cinema hoje. Eles vão ao centro de metrô e querem jantar lá. A Ana faz um bolo na cozinha e depois vai à praia. No bairro tem bares ótimos e muita música.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-5-wf-convite",
+       "type": "writing-free",
+       "topic": "a1.u2.t1",
+       "prompt": "Mande uma mensagem para um amigo convidando para sair hoje à noite: diga o que tem na cidade, aonde vocês podem ir e o que você quer fazer.",
+       "prompt_es": "Mandale un mensaje a un amigo invitándolo a salir hoy a la noche: contá qué hay en la ciudad, adónde pueden ir y qué querés hacer.",
+       "tips": [
+        "Usá *você* (tercera del singular) para hablarle y *nós* o *a gente* para el plan juntos."
+       ],
+       "checklist": [
+        "Tiene saludo, propuesta concreta y horario.",
+        "Usaste verbos irregulares en distintas personas.",
+        "Sin palabras ni conjugaciones del español."
+       ],
+       "model": "Oi, Rafa! Você tem tempo hoje à noite? Tem um filme brasileiro muito bom no cinema do centro às oito. A gente pode ir de metrô e depois eu quero jantar num restaurante perto da estação. Você pode ir comigo? Até mais!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a1.u2.t2",
+   "tags": [
+    "a1.interrog"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "En portugués las preguntas llevan solo el signo de cierre (*?*), nunca *¿* al principio. Las preguntas de sí/no tienen el mismo orden que una afirmación: cambia solo la entonación (*Você mora aqui?*).",
+     "En Brasil, una pregunta de sí/no se responde repitiendo el verbo: *— Você fala português? — Falo.* (o *Falo, sim.*). Responder solo *Sim* suena seco.",
+     "Para negar se pone *não* antes del verbo (*Eu não sei*). Con *nada*, *ninguém* o *nunca* después del verbo, *não* se mantiene (*Não tem nada*, *Não conheço ninguém*). En la charla cotidiana también se repite al final para suavizar: *Não sei, não.*",
+     "Palabras de pregunta: *o que* (qué; *o quê?* al final), *onde* (dónde; *cadê?* informal), *quem* (quién), *quando* (cuándo), *como* (cómo), *qual / quais* (cuál / cuáles), *quanto/a/os/as* (cuánto), *por que* (por qué, separado en pregunta; *porque* junto en respuesta)."
+    ],
+    "table": {
+     "head": [
+      "Español",
+      "Portugués",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "¿Qué?",
+       "O que …? / … o quê?",
+       "O que você faz? · Você faz o quê?"
+      ],
+      [
+       "¿Dónde?",
+       "Onde …? / Cadê …?",
+       "Onde fica o metrô? · Cadê a chave?"
+      ],
+      [
+       "¿Quién?",
+       "Quem …?",
+       "Quem é o professor?"
+      ],
+      [
+       "¿Cuándo? / ¿Cómo?",
+       "Quando …? / Como …?",
+       "Quando abre a loja? · Como você vai?"
+      ],
+      [
+       "¿Cuál / Cuáles?",
+       "Qual / Quais …?",
+       "Qual é o endereço?"
+      ],
+      [
+       "¿Por qué? / Porque",
+       "Por que …? / Porque …",
+       "Por que você não vai? · Porque trabalho."
+      ],
+      [
+       "No / nada / nadie",
+       "não … / não … nada / ninguém",
+       "Eu não sei. · Não tem ninguém aqui."
+      ]
+     ]
+    },
+    "more": [
+     "*é que* en preguntas: en Brasil es muy común reforzar la palabra interrogativa con *é que* (*Onde é que você mora?*, *O que é que tem para comer?*). No cambia el sentido y suena muy natural.",
+     "*Cadê?* viene de *que é de* y reemplaza a *Onde está?* en la lengua hablada: *Cadê o meu celular?*, *Cadê a Ana?*. No lleva verbo detrás.",
+     "*Por que* vs *porque*: igual que en español, separado en pregunta (*Por que você não vem?*) y junto en respuesta (*Porque eu trabalho*).",
+     "Negación suave al final (*Não vou, não* / *Não gosto, não*): no equivale a una doble negación lógica; al contrario, hace que el rechazo suene más amable."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Na estação de metrô",
+      "context": "Segunda · 9:00 · o Leo e a Mia procuram o caminho para o centro",
+      "context_es": "Lunes · 9:00 · el Leo y la Mia buscan el camino hacia el centro"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-1-det-respostas",
+       "type": "detective",
+       "tag": "a1.interrog",
+       "sentences": [
+        {
+         "pt": "— Você mora aqui no bairro? — Moro, sim.",
+         "highlight": "Moro"
+        },
+        {
+         "pt": "— Vocês falam português? — Falamos!",
+         "highlight": "Falamos"
+        },
+        {
+         "pt": "— Tem metrô perto da pousada? — Tem.",
+         "highlight": "Tem"
+        },
+        {
+         "pt": "— Você vai ao cinema hoje? — Vou!",
+         "highlight": "Vou"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En Brasil, las preguntas de sí/no se responden repitiendo el verbo conjugado en la persona del que contesta.",
+         "correct": true
+        },
+        {
+         "text": "En Brasil siempre se contesta con una sola palabra invariable sin verbo."
+        },
+        {
+         "text": "En la respuesta el verbo queda siempre en infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "— Você gosta de café? — ___, sim!",
+         "answers": [
+          "Gosto"
+         ],
+         "dims": {
+          "kind": "resposta"
+         }
+        },
+        {
+         "text": "— Você trabalha hoje? — ___!",
+         "answers": [
+          "Trabalho"
+         ],
+         "dims": {
+          "kind": "resposta"
+         }
+        },
+        {
+         "text": "— Vocês têm o mapa? — ___!",
+         "answers": [
+          "Temos"
+         ],
+         "dims": {
+          "kind": "resposta"
+         }
+        }
+       ],
+       "curiosities": [
+        "En Brasil responder solo *Sim* a *Você trabalha aqui?* suena cortante; repetir el verbo (*Trabalho*) es la forma natural."
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "café",
+        "metrô",
+        "cinema",
+        "mapa",
+        "trabalho"
+       ]
+      },
+      {
+       "id": "u2t2-1-det-negacao",
+       "type": "detective",
+       "tag": "a1.interrog",
+       "sentences": [
+        {
+         "pt": "Eu não sei o endereço.",
+         "highlight": "não"
+        },
+        {
+         "pt": "Hoje não tem aula.",
+         "highlight": "não"
+        },
+        {
+         "pt": "Não conheço ninguém neste bairro.",
+         "highlight": "ninguém"
+        },
+        {
+         "pt": "Eu não bebo nada de álcool.",
+         "highlight": "nada"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La partícula negativa va antes del verbo y convive con *nada*, *ninguém* o *nunca* después del verbo.",
+         "correct": true
+        },
+        {
+         "text": "Cuando aparece *nada* o *ninguém*, desaparece la palabra negativa antes del verbo."
+        },
+        {
+         "text": "La partícula negativa va siempre al final de la oración."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Desculpe, eu ___ sei o horário do ônibus.",
+         "answers": [
+          "não"
+         ],
+         "dims": {
+          "kind": "neg"
+         }
+        },
+        {
+         "text": "Na sala ___ tem ninguém agora.",
+         "answers": [
+          "não"
+         ],
+         "dims": {
+          "kind": "neg"
+         }
+        },
+        {
+         "text": "Hoje nós ___ podemos ir ao centro.",
+         "answers": [
+          "não"
+         ],
+         "dims": {
+          "kind": "neg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "sala",
+        "ir",
+        "centro",
+        "endereço",
+        "horário",
+        "aula"
+       ]
+      },
+      {
+       "id": "u2t2-1-ch-onde",
+       "type": "choice",
+       "tag": "a1.interrog",
+       "prompt": "Você sai da pousada e procura a estação de metrô. Qual pergunta está certa?",
+       "prompt_es": "Salís de la pousada y buscás la estación de subte. ¿Qué pregunta está bien?",
+       "options": [
+        {
+         "text": "Onde fica a estação de metrô?",
+         "correct": true
+        },
+        {
+         "text": "Dónde fica a estação de metrô?",
+         "rule": "Esa palabra es del español: en portugués la palabra de lugar empieza sin *d-* y no lleva tilde."
+        },
+        {
+         "text": "¿Onde fica a estação de metrô?",
+         "rule": "En portugués nunca se usa el signo de apertura de pregunta."
+        },
+        {
+         "text": "Quando fica a estação de metrô?",
+         "rule": "Esa palabra pregunta por el tiempo, no por el lugar."
+        }
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "metrô",
+        "estação"
+       ]
+      },
+      {
+       "id": "u2t2-1-ch-cade",
+       "type": "choice",
+       "tag": "a1.interrog",
+       "prompt": "Na cozinha, o Leo procura a chave do quarto de jeito informal. Qual frase é natural no Brasil?",
+       "prompt_es": "En la cocina, el Leo busca la llave del cuarto de modo informal. ¿Qué frase es natural en Brasil?",
+       "options": [
+        {
+         "text": "Gente, cadê a chave do quarto?",
+         "correct": true
+        },
+        {
+         "text": "Gente, cadê está a chave do quarto?",
+         "rule": "*cadê* ya incluye el verbo *está*: nunca va seguido de *está*."
+        },
+        {
+         "text": "Gente, ¿cadê a chave do quarto?",
+         "rule": "En portugués nunca se escribe el signo de apertura."
+        }
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "chave"
+       ]
+      },
+      {
+       "id": "u2t2-1-det-interrogativas",
+       "type": "detective",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Quem é o professor de português?",
+         "highlight": "Quem"
+        },
+        {
+         "pt": "Quando abre o mercado?",
+         "highlight": "Quando"
+        },
+        {
+         "pt": "Qual é o endereço da pousada?",
+         "highlight": "Qual"
+        },
+        {
+         "pt": "Como você vai para o trabalho?",
+         "highlight": "Como"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Las palabras interrogativas abren la pregunta y nunca llevan tilde gráfica en portugués (ni signo de apertura).",
+         "correct": true
+        },
+        {
+         "text": "Todas las palabras interrogativas llevan tilde gráfica, igual que en español."
+        },
+        {
+         "text": "Las palabras interrogativas van siempre al final de la pregunta."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ é o seu nome?",
+         "answers": [
+          "Qual"
+         ],
+         "dims": {
+          "kind": "wh"
+         }
+        },
+        {
+         "text": "___ fica o parque mais perto?",
+         "answers": [
+          "Onde"
+         ],
+         "dims": {
+          "kind": "wh"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "mercado",
+        "professor",
+        "parque",
+        "endereço",
+        "trabalho"
+       ]
+      },
+      {
+       "id": "u2t2-1-ch-por-que",
+       "type": "choice",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "prompt": "A Mia pergunta o motivo de o Tom faltar ao cinema. Qual pergunta está certa?",
+       "prompt_es": "La Mia pregunta el motivo por el cual el Tom falta al cine. ¿Qué pregunta está bien?",
+       "options": [
+        {
+         "text": "Por que você não vai ao cinema?",
+         "correct": true
+        },
+        {
+         "text": "Porque você não vai ao cinema?",
+         "rule": "En una pregunta, las dos palabras van separadas; juntas se usan para responder."
+        },
+        {
+         "text": "Por que você no vai ao cinema?",
+         "rule": "La negación en portugués lleva tilde nasal, no la forma del español."
+        }
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "cinema"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Pedindo informações na rua",
+      "context": "Segunda · 10:30 · perguntas rápidas perto da estação central",
+      "context_es": "Lunes · 10:30 · preguntas rápidas cerca de la estación central"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-2-se-donde",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Mensagem do Leo para a Ana. Há um erro.",
+       "prompt_es": "Mensaje del Leo para la Ana. Hay un error.",
+       "tokens": [
+        "Ana,",
+        "dónde",
+        "fica",
+        "a",
+        "padaria",
+        "boa",
+        "do",
+        "bairro?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "onde"
+       ],
+       "rule": "Esa palabra es del español: en portugués empieza sin *d-* y no lleva tilde.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "padaria"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-nao-sei",
+       "type": "order",
+       "tag": "a1.interrog",
+       "prompt": "Diga com sinceridade que você desconhece o endereço.",
+       "prompt_es": "Decís que no sabés la dirección.",
+       "chunks": [
+        "eu",
+        "o endereço",
+        "não",
+        "sei"
+       ],
+       "answers": [
+        [
+         "eu",
+         "não",
+         "sei",
+         "o endereço"
+        ]
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": [
+        "endereço"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-no-falo",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Frase do Tom no balcão da estação. Há um erro.",
+       "prompt_es": "Frase del Tom en la ventanilla de la estación. Hay un error.",
+       "tokens": [
+        "Desculpe,",
+        "eu",
+        "no",
+        "entendo",
+        "muito",
+        "bem."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "não"
+       ],
+       "rule": "*no* en portugués significa 'en el': la negación es otra palabra con tilde nasal.",
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-ord-onde-fica",
+       "type": "order",
+       "tag": "a1.interrog",
+       "prompt": "Pergunte a localização da estação de metrô.",
+       "prompt_es": "Preguntás la ubicación de la estación de subte.",
+       "chunks": [
+        "a estação",
+        "onde",
+        "de metrô?",
+        "fica"
+       ],
+       "answers": [
+        [
+         "onde",
+         "fica",
+         "a estação",
+         "de metrô?"
+        ]
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "metrô",
+        "estação"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-quien",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Pergunta da Mia no chat. Há um erro.",
+       "prompt_es": "Pregunta de la Mia en el chat. Hay un error.",
+       "tokens": [
+        "Quien",
+        "vai",
+        "ao",
+        "parque",
+        "hoje",
+        "à",
+        "tarde?"
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Quem"
+       ],
+       "rule": "Esa palabra es del español: en portugués termina en *-em* y no lleva *i*.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "parque",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-o-que",
+       "type": "order",
+       "tag": "a1.interrog",
+       "prompt": "Pergunte ao Rafa os planos dele para o domingo.",
+       "prompt_es": "Le preguntás al Rafa qué planes tiene el domingo.",
+       "chunks": [
+        "o que",
+        "no domingo?",
+        "faz",
+        "você"
+       ],
+       "answers": [
+        [
+         "o que",
+         "você",
+         "faz",
+         "no domingo?"
+        ]
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-ch-resposta-neg",
+       "type": "choice",
+       "tag": "a1.interrog",
+       "prompt": "Alguém pergunta «Você conhece o centro?». Você responde de jeito natural no Brasil.",
+       "prompt_es": "Alguien te pregunta «Você conhece o centro?». Respondés de forma natural en Brasil.",
+       "options": [
+        {
+         "text": "Ainda não conheço, não.",
+         "correct": true
+        },
+        {
+         "text": "Ainda no conheço.",
+         "rule": "*no* en portugués significa 'en el', no sirve para negar."
+        },
+        {
+         "text": "Não conheço sim.",
+         "rule": "La negación suave al final repite la negación, nunca *sim*."
+        }
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-se-cuando",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Pergunta na bilheteria do cinema. Há um erro.",
+       "prompt_es": "Pregunta en la boletería del cine. Hay un error.",
+       "tokens": [
+        "Cuando",
+        "começa",
+        "o",
+        "filme",
+        "brasileiro?"
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Quando"
+       ],
+       "rule": "En portugués las palabras interrogativas de tiempo y cantidad se escriben con *qu-*, no con *cu-*.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "filme"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-nao-tem-ninguem",
+       "type": "order",
+       "tag": "a1.interrog",
+       "prompt": "Avise que a recepção está vazia agora.",
+       "prompt_es": "Avisás que la recepción está vacía ahora.",
+       "chunks": [
+        "não",
+        "na recepção",
+        "tem",
+        "ninguém"
+       ],
+       "answers": [
+        [
+         "não",
+         "tem",
+         "ninguém",
+         "na recepção"
+        ],
+        [
+         "na recepção",
+         "não",
+         "tem",
+         "ninguém"
+        ]
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": [
+        "recepção"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-cual",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Pergunta do Martín para o Rafa. Há um erro.",
+       "prompt_es": "Pregunta del Martín al Rafa. Hay un error.",
+       "tokens": [
+        "Cual",
+        "é",
+        "o",
+        "horário",
+        "da",
+        "aula",
+        "amanhã?"
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Qual"
+       ],
+       "rule": "En portugués se escribe con *qu-* y sin tilde gráfica.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "horário",
+        "aula"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-quanto",
+       "type": "order",
+       "tag": "a1.interrog",
+       "prompt": "Pergunte o preço do ingresso na bilheteria.",
+       "prompt_es": "Preguntás el precio de la entrada en la boletería.",
+       "chunks": [
+        "custa",
+        "quanto",
+        "o ingresso?"
+       ],
+       "answers": [
+        [
+         "quanto",
+         "custa",
+         "o ingresso?"
+        ]
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "ingresso"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-nada-sin-nao",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Frase do Tom sobre o bar fechado. Há um erro.",
+       "prompt_es": "Frase del Tom sobre el bar cerrado. Hay un error.",
+       "tokens": [
+        "Aqui",
+        "no",
+        "tem",
+        "nada",
+        "aberto",
+        "à",
+        "noite."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "não"
+       ],
+       "rule": "*no* es una contracción ('en el'): la negación en portugués lleva tilde nasal.",
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": [
+        "noite"
+       ]
+      },
+      {
+       "id": "u2t2-2-ch-resposta-sim",
+       "type": "choice",
+       "tag": "a1.interrog",
+       "prompt": "A Ana pergunta: «Você gosta de pão de queijo?». Qual resposta soa mais brasileira?",
+       "prompt_es": "La Ana pregunta: «Você gosta de pão de queijo?». ¿Qué respuesta suena más brasileña?",
+       "options": [
+        {
+         "text": "Gosto, sim!",
+         "correct": true
+        },
+        {
+         "text": "Gosta, sim!",
+         "rule": "En la respuesta el verbo cambia a la persona del que contesta (*eu*)."
+        },
+        {
+         "text": "Gostar, sim!",
+         "rule": "En la respuesta se conjuga el verbo, nunca queda en infinitivo."
+        }
+       ],
+       "dims": {
+        "kind": "resposta"
+       },
+       "reviewed": true,
+       "words": [
+        "gostar"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-por-que",
+       "type": "order",
+       "tag": "a1.interrog",
+       "prompt": "Pergunte ao Leo o motivo de faltar à festa.",
+       "prompt_es": "Le preguntás al Leo por qué falta a la fiesta.",
+       "chunks": [
+        "você",
+        "por que",
+        "à festa?",
+        "não vai"
+       ],
+       "answers": [
+        [
+         "por que",
+         "você",
+         "não vai",
+         "à festa?"
+        ]
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "festa"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-cuanto",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "prompt": "Pergunta na feira. Há um erro.",
+       "prompt_es": "Pregunta en la feria. Hay un error.",
+       "tokens": [
+        "Cuanto",
+        "custa",
+        "o",
+        "suco",
+        "de",
+        "laranja?"
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Quanto"
+       ],
+       "rule": "En portugués se escribe con *qu-*, no con *cu-*.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "laranja",
+        "suco"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-cade",
+       "type": "order",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "prompt": "Pergunte de jeito informal pelo mapa da cidade.",
+       "prompt_es": "Preguntás de modo informal dónde está el mapa de la ciudad.",
+       "chunks": [
+        "o mapa",
+        "da cidade?",
+        "cadê"
+       ],
+       "answers": [
+        [
+         "cadê",
+         "o mapa",
+         "da cidade?"
+        ]
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "mapa"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-nadie",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "prompt": "Mensagem da Lea na porta da pousada. Há um erro.",
+       "prompt_es": "Mensaje de la Lea en la puerta de la pousada. Hay un error.",
+       "tokens": [
+        "Não",
+        "tem",
+        "nadie",
+        "na",
+        "varanda",
+        "hoje."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "ninguém"
+       ],
+       "rule": "Esa palabra es del español: en portugués 'nadie' es otra palabra terminada en *-ém*.",
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": [
+        "varanda"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-como-voce",
+       "type": "order",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "prompt": "Pergunte ao Tom o meio de transporte que ele usa.",
+       "prompt_es": "Le preguntás al Tom cómo llega al trabajo.",
+       "chunks": [
+        "para o trabalho?",
+        "você",
+        "como",
+        "vai"
+       ],
+       "answers": [
+        [
+         "como",
+         "você",
+         "vai",
+         "para o trabalho?"
+        ]
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "trabalho"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "No balcão de informações",
+      "context": "Terça · 11:00 · diálogo gravado na estação de metrô",
+      "context_es": "Martes · 11:00 · diálogo en el mostrador de la estación de subte"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-3-read-estacao",
+       "type": "reading",
+       "title": "Na estação central",
+       "text": "— Bom dia! Onde fica a linha para o centro?\n— Fica na plataforma dois, lá embaixo.\n— E quanto custa o bilhete?\n— Custa sete reais. Você tem cartão ou dinheiro?\n— Tenho cartão. O metrô fecha cedo hoje?\n— Fecha não! Hoje funciona até meia-noite. Mas depois das dez não tem ônibus para Santa Teresa.\n— Entendi, obrigado!\n",
+       "questions": [
+        {
+         "tag": "a1.interrog",
+         "prompt": "Qual é a resposta do atendente sobre o metrô fechar cedo?",
+         "options": [
+          {
+           "text": "Ele repete o verbo com negação: «Fecha não!».",
+           "correct": true
+          },
+          {
+           "text": "Ele diz que o metrô fecha às dez.",
+           "rule": "Lo que se corta a las diez es el colectivo a Santa Teresa.",
+           "content": true
+          },
+          {
+           "text": "Ele diz «No fecha».",
+           "rule": "En portugués no se niega con *no*."
+          }
+         ],
+         "dims": {
+          "kind": "neg"
+         }
+        },
+        {
+         "tag": "a1.interrog",
+         "prompt": "Como o passageiro responde à pergunta «Você tem cartão ou dinheiro?»?",
+         "options": [
+          {
+           "text": "Ele repete o verbo: «Tenho cartão».",
+           "correct": true
+          },
+          {
+           "text": "Ele responde que não tem dinheiro nem cartão.",
+           "rule": "En el texto dice claramente que lleva tarjeta.",
+           "content": true
+          },
+          {
+           "text": "Ele responde «Tem cartão».",
+           "rule": "En primera persona el verbo cambia a *eu*."
+          }
+         ],
+         "dims": {
+          "kind": "resposta"
+         }
+        },
+        {
+         "tag": "a1.interrog",
+         "prompt": "O que acaba depois das dez da noite?",
+         "options": [
+          {
+           "text": "Não tem mais ônibus para Santa Teresa.",
+           "correct": true
+          },
+          {
+           "text": "Não tem mais metrô para o centro.",
+           "rule": "El subte funciona hasta medianoche.",
+           "content": true
+          },
+          {
+           "text": "Não tem ninguém na plataforma dois.",
+           "rule": "El texto no dice eso: buscá la frase con *depois das dez*.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "neg"
+         }
+        },
+        {
+         "tag": "a1.interrog",
+         "prompt": "Que palavra o passageiro usa para saber o preço?",
+         "options": [
+          {
+           "text": "Ele pergunta com *quanto*.",
+           "correct": true
+          },
+          {
+           "text": "Ele pergunta com *quando*.",
+           "rule": "*quando* pregunta por el momento, no por el precio.",
+           "content": true
+          },
+          {
+           "text": "Ele pergunta com *cuanto*.",
+           "rule": "En portugués se escribe con *qu-*."
+          }
+         ],
+         "dims": {
+          "kind": "wh"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ônibus",
+        "real",
+        "dinheiro",
+        "cartão",
+        "centro",
+        "metrô",
+        "dia",
+        "meia"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-onde-mora",
+       "type": "translate",
+       "tag": "a1.interrog",
+       "from": "es",
+       "source": "¿Dónde vivís?",
+       "answers": [
+        "Onde você mora?",
+        "Onde mora?",
+        "Onde é que você mora?"
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "errors": [
+        {
+         "answer": "Dónde você mora?",
+         "rule": "En portugués la palabra de lugar va sin *d-* y sin tilde."
+        },
+        {
+         "answer": "¿Onde você mora?",
+         "rule": "En portugués nunca se usa el signo de apertura *¿*."
+        },
+        {
+         "answer": "Onde você vive?",
+         "rule": "Para preguntar dónde está la casa de alguien, se usa *morar*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-3-se-porque-pregunta",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Mensagem da Ana para o Leo. Há um erro.",
+       "prompt_es": "Mensaje de la Ana al Leo. Hay un error.",
+       "tokens": [
+        "Porque",
+        "você",
+        "não",
+        "come",
+        "nada",
+        "hoje?"
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Por que"
+       ],
+       "rule": "En una pregunta se escriben dos palabras separadas; juntas se usan para dar la causa.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-3-tr-nao-gosto",
+       "type": "translate",
+       "tag": "a1.interrog",
+       "from": "es",
+       "source": "No me gusta el café con azúcar.",
+       "answers": [
+        "Eu não gosto de café com açúcar.",
+        "Não gosto de café com açúcar.",
+        "Eu não gosto de café com açúcar, não.",
+        "Não gosto de café com açúcar, não."
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "errors": [
+        {
+         "answer": "No gosto de café com açúcar.",
+         "rule": "*no* significa 'en el': la negación en portugués lleva tilde nasal."
+        },
+        {
+         "answer": "Não me gusta café com açúcar.",
+         "rule": "En portugués la persona es el sujeto y se usa *gostar de*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "açúcar",
+        "café"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-que-final",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Pergunta do Rafa na aula. Há um erro.",
+       "prompt_es": "Pregunta del Rafa en clase. Hay un error.",
+       "tokens": [
+        "O",
+        "que",
+        "vocês",
+        "falan",
+        "nessa",
+        "situação?"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "falam"
+       ],
+       "rule": "La tercera del plural termina en *-m*, nunca en *-n*.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-3-tr-quem-e",
+       "type": "translate",
+       "tag": "a1.interrog",
+       "from": "es",
+       "source": "¿Quién es el profesor?",
+       "answers": [
+        "Quem é o professor?",
+        "Quem é o professor"
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "errors": [
+        {
+         "answer": "Quien é o professor?",
+         "rule": "En portugués termina en *-em* y no lleva *i*."
+        },
+        {
+         "answer": "¿Quem é o professor?",
+         "rule": "En portugués nunca se usa el signo de apertura *¿*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "professor"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-no-tenho-nada",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Resposta do Tom sobre o domingo. Há um erro.",
+       "prompt_es": "Respuesta del Tom sobre el domingo. Hay un error.",
+       "tokens": [
+        "Domingo",
+        "eu",
+        "no",
+        "faço",
+        "nada",
+        "de",
+        "especial."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "não"
+       ],
+       "rule": "*no* es una contracción ('en el'): la negación lleva tilde nasal.",
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-3-tr-quanto-custa",
+       "type": "translate",
+       "tag": "a1.interrog",
+       "from": "es",
+       "source": "¿Cuánto cuesta el mapa?",
+       "answers": [
+        "Quanto custa o mapa?",
+        "Quanto é o mapa?"
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "errors": [
+        {
+         "answer": "Cuanto custa o mapa?",
+         "rule": "En portugués se escribe con *qu-*, no con *cu-*."
+        },
+        {
+         "answer": "¿Quanto custa o mapa?",
+         "rule": "En portugués nunca se usa el signo de apertura *¿*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mapa"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-cade-esta",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "prompt": "Pergunta do Leo na cozinha. Há um erro.",
+       "prompt_es": "Pregunta del Leo en la cocina. Hay un error.",
+       "tokens": [
+        "Ana,",
+        "donde",
+        "está",
+        "a",
+        "minha",
+        "mochila?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "onde"
+       ],
+       "rule": "Esa palabra es del español: en portugués empieza sin *d-*.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "mochila"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-nao-tem-ninguem",
+       "type": "translate",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "from": "es",
+       "source": "No hay nadie en el parque.",
+       "answers": [
+        "Não tem ninguém no parque.",
+        "Não há ninguém no parque."
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "errors": [
+        {
+         "answer": "Não tem nadie no parque.",
+         "rule": "*nadie* es del español: en portugués es otra palabra terminada en *-ém*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "parque"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-quais-hora",
+       "type": "spot-error",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "prompt": "Mensagem da Mia para a recepção. Há um erro.",
+       "prompt_es": "Mensaje de la Mia a recepción. Hay un error.",
+       "tokens": [
+        "Cual",
+        "é",
+        "o",
+        "endereço",
+        "do",
+        "restaurante?"
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Qual"
+       ],
+       "rule": "En portugués se escribe con *qu-* y sin tilde gráfica.",
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "restaurante",
+        "endereço"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-quando-abre",
+       "type": "translate",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "from": "es",
+       "source": "¿Cuándo abre el restaurante?",
+       "answers": [
+        "Quando abre o restaurante?",
+        "Quando o restaurante abre?"
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "errors": [
+        {
+         "answer": "Cuando abre o restaurante?",
+         "rule": "En portugués se escribe con *qu-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "No café da esquina",
+      "context": "Quarta · 17:00 · você conversa com um vizinho da rua",
+      "context_es": "Miércoles · 17:00 · charlás con un vecino de la calle"
+     },
+     "field": "cidade",
+     "exercises": [
+      {
+       "id": "u2t2-4-sit-vizinho",
+       "type": "situation",
+       "scene": {
+        "title": "No café",
+        "context": "17:00 · um vizinho puxa papo com você",
+        "context_es": "17:00 · un vecino te saca charla"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Oi! Você mora aqui na rua?"
+        },
+        {
+         "who": "me",
+         "text": "___, sim! Na Pousada Maré. E você, ___ você trabalha?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "Moro"
+         ],
+         "dims": {
+          "kind": "resposta"
+         },
+         "errors": [
+          {
+           "answer": "Mora",
+           "rule": "En la respuesta el verbo cambia a primera persona (*eu*)."
+          },
+          {
+           "answer": "Sim",
+           "rule": "En Brasil antes de *, sim* se repite el verbo de la pregunta."
+          }
+         ]
+        },
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "onde",
+          "onde é que"
+         ],
+         "dims": {
+          "kind": "wh"
+         },
+         "errors": [
+          {
+           "answer": "dónde",
+           "rule": "En portugués la palabra de lugar va sin *d-* y sin tilde."
+          },
+          {
+           "answer": "donde",
+           "rule": "En portugués la palabra de lugar va sin *d-*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "rua"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-negar-cafe",
+       "type": "transform",
+       "tag": "a1.interrog",
+       "source": "Eu bebo café à noite.",
+       "instruction": "Passe para a forma negativa.",
+       "answers": [
+        "Eu não bebo café à noite.",
+        "Não bebo café à noite.",
+        "Eu não bebo café à noite, não.",
+        "Não bebo café à noite, não."
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": [
+        "noite",
+        "café"
+       ]
+      },
+      {
+       "id": "u2t2-4-sit-cinema",
+       "type": "situation",
+       "scene": {
+        "title": "No café",
+        "context": "17:10 · o vizinho dá dicas do bairro",
+        "context_es": "17:10 · el vecino te da recomendaciones del barrio"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você conhece o cinema do centro?"
+        },
+        {
+         "who": "me",
+         "text": "Ainda ___ conheço, não. ___ custa o ingresso lá?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "não"
+         ],
+         "dims": {
+          "kind": "neg"
+         },
+         "errors": [
+          {
+           "answer": "no",
+           "rule": "*no* significa 'en el': la negación lleva tilde nasal."
+          }
+         ]
+        },
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "Quanto"
+         ],
+         "dims": {
+          "kind": "wh"
+         },
+         "errors": [
+          {
+           "answer": "Cuanto",
+           "rule": "En portugués se escribe con *qu-*."
+          },
+          {
+           "answer": "Quando",
+           "rule": "*quando* pregunta por el momento, no por el precio."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "centro",
+        "cinema",
+        "ingresso"
+       ]
+      },
+      {
+       "id": "u2t2-4-gap-cade",
+       "type": "gap",
+       "tag": "a1.interrog",
+       "context": "Você procura o seu celular na mesa e pergunta de jeito informal.",
+       "context_es": "Buscás tu celular sobre la mesa y preguntás de forma informal.",
+       "text": "Gente, ___ o meu celular?",
+       "answers": [
+        "cadê"
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "errors": [
+        {
+         "answer": "onde",
+         "rule": "Sin verbo *está* detrás, en Brasil se usa la palabra informal que ya lo incluye."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "celular"
+       ]
+      },
+      {
+       "id": "u2t2-4-sit-horario",
+       "type": "situation",
+       "scene": {
+        "title": "Na bilheteria",
+        "context": "17:30 · você faz perguntas sobre o parque",
+        "context_es": "17:30 · hacés preguntas sobre el parque"
+       },
+       "bubbles": [
+        {
+         "who": "me",
+         "text": "Com licença, ___ abre o parque no domingo?"
+        },
+        {
+         "who": "them",
+         "text": "Abre às oito da manhã."
+        },
+        {
+         "who": "me",
+         "text": "E ___ é o endereço da entrada principal?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "quando",
+          "a que horas"
+         ],
+         "dims": {
+          "kind": "wh"
+         },
+         "errors": [
+          {
+           "answer": "cuando",
+           "rule": "En portugués se escribe con *qu-*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "qual"
+         ],
+         "dims": {
+          "kind": "wh"
+         },
+         "errors": [
+          {
+           "answer": "cual",
+           "rule": "En portugués se escribe con *qu-*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "parque",
+        "endereço",
+        "hora",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-negar-ninguem",
+       "type": "transform",
+       "tag": "a1.interrog",
+       "source": "Eu conheço alguém neste bairro.",
+       "instruction": "Passe para a forma negativa (troque *alguém* pelo contrário).",
+       "answers": [
+        "Eu não conheço ninguém neste bairro.",
+        "Não conheço ninguém neste bairro."
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-4-gap-resposta-falar",
+       "type": "gap",
+       "tag": "a1.interrog",
+       "context": "O atendente pergunta: «Você fala português?». Responda afirmando do jeito brasileiro.",
+       "context_es": "El empleado pregunta: «Você fala português?». Respondé afirmativamente al estilo brasileño.",
+       "text": "___, um pouco!",
+       "answers": [
+        "Falo"
+       ],
+       "dims": {
+        "kind": "resposta"
+       },
+       "errors": [
+        {
+         "answer": "Fala",
+         "rule": "En la respuesta el verbo va en primera persona (*eu*)."
+        },
+        {
+         "answer": "Sim",
+         "rule": "Practicá responder repitiendo el verbo conjugado."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-4-sit-festa",
+       "type": "situation",
+       "scene": {
+        "title": "Na pousada",
+        "context": "19:00 · o Tom pergunta sobre a festa de sábado",
+        "context_es": "19:00 · el Tom pregunta sobre la fiesta del sábado"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "___ vai à festa com a gente?"
+        },
+        {
+         "who": "me",
+         "text": "A Mia e o Rafa! O Martín disse que ___ pode ir porque trabalha."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "Quem"
+         ],
+         "dims": {
+          "kind": "wh"
+         },
+         "errors": [
+          {
+           "answer": "Quien",
+           "rule": "En portugués termina en *-em* y no lleva *i*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "não"
+         ],
+         "dims": {
+          "kind": "neg"
+         },
+         "errors": [
+          {
+           "answer": "no",
+           "rule": "*no* significa 'en el': la negación lleva tilde nasal."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "festa"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-porque",
+       "type": "transform",
+       "tag": "a1.interrog",
+       "source": "Você vai ao bar hoje.",
+       "instruction": "Transforme em pergunta negativa usando o interrogativo de razão ou motivo.",
+       "answers": [
+        "Por que você não vai ao bar hoje?"
+       ],
+       "dims": {
+        "kind": "wh"
+       },
+       "reviewed": true,
+       "words": [
+        "bar"
+       ]
+      },
+      {
+       "id": "u2t2-4-gap-nada",
+       "type": "gap",
+       "tag": "a1.interrog",
+       "context": "Domingo chuvoso: você conta que o dia está completamente livre.",
+       "context_es": "Domingo lluvioso: contás que hoy no hacés nada.",
+       "text": "Hoje eu não faço ___.",
+       "answers": [
+        "nada"
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "errors": [
+        {
+         "answer": "ninguém",
+         "rule": "*ninguém* se usa para personas ('nadie'), no para cosas."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "u2t2-4-sit-onibus",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "No ponto de ônibus",
+        "context": "18:00 · você pergunta para uma senhora",
+        "context_es": "18:00 · le preguntás a una señora en la parada"
+       },
+       "bubbles": [
+        {
+         "who": "me",
+         "text": "Com licença, ___ eu chego à estação de metrô?"
+        },
+        {
+         "who": "them",
+         "text": "É bem perto, você pode ir a pé."
+        },
+        {
+         "who": "me",
+         "text": "Ah, ótimo! E ___ custa o ônibus para o centro?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "como"
+         ],
+         "dims": {
+          "kind": "wh"
+         }
+        },
+        {
+         "tag": "a1.interrog",
+         "answers": [
+          "quanto"
+         ],
+         "dims": {
+          "kind": "wh"
+         },
+         "errors": [
+          {
+           "answer": "cuanto",
+           "rule": "En portugués se escribe con *qu-*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "ir",
+        "centro",
+        "metrô",
+        "estação"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-negar-tem",
+       "type": "transform",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "source": "Tem ônibus depois da meia-noite.",
+       "instruction": "Passe para a forma negativa.",
+       "answers": [
+        "Não tem ônibus depois da meia-noite."
+       ],
+       "dims": {
+        "kind": "neg"
+       },
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ônibus",
+        "meia"
+       ]
+      },
+      {
+       "id": "u2t2-4-gap-resposta-ter",
+       "type": "gap",
+       "tag": "a1.interrog",
+       "reserve": true,
+       "context": "A Mia pergunta: «Você tem o endereço do restaurante?». Responda afirmando com o verbo.",
+       "context_es": "La Mia pregunta: «Você tem o endereço do restaurante?». Respondé afirmativamente repitiendo el verbo.",
+       "text": "___, está aqui no celular!",
+       "answers": [
+        "Tenho"
+       ],
+       "dims": {
+        "kind": "resposta"
+       },
+       "errors": [
+        {
+         "answer": "Tem",
+         "rule": "En la respuesta el verbo cambia a primera persona (*eu*)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "celular",
+        "restaurante",
+        "endereço"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Mensagens do dia a dia",
+      "context": "Quinta · você combina passeios e faz perguntas para o pessoal",
+      "context_es": "Jueves · coordinás salidas y hacés consultas con la gente de la pousada"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-5-wg-duvidas",
+       "type": "writing-guided",
+       "topic": "a1.u2.t2",
+       "prompt": "Escreva para a Ana fazendo quatro perguntas sobre um restaurante novo no bairro: onde fica, qual é o horário, quanto custa e quem vai junto.",
+       "prompt_es": "Escribile a la Ana haciéndole cuatro preguntas sobre un restaurante nuevo en el barrio: dónde queda, cuál es el horario, cuánto cuesta y quién va.",
+       "constraints": [
+        "Usá al menos 4 palabras interrogativas distintas (*onde*, *qual*, *quanto*, *quem*, *quando*, *como*).",
+        "Sin signo de apertura *¿*."
+       ],
+       "tips": [
+        "Recordá: *onde* (sin *d-*), *qual* y *quanto* (con *qu-*), *quem* (terminado en *-em*).",
+        "Solo el signo *?* al final de cada pregunta."
+       ],
+       "checklist": [
+        "Hiciste al menos 4 preguntas con interrogativos distintos.",
+        "Ninguna pregunta lleva *¿*.",
+        "Las palabras interrogativas están bien escritas en portugués."
+       ],
+       "model": "Oi, Ana! Onde fica o restaurante novo do bairro? Qual é o horário de funcionamento? Quanto custa o jantar lá? Quem vai com a gente na sexta?",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-5-wg-recusar",
+       "type": "writing-guided",
+       "topic": "a1.u2.t2",
+       "prompt": "O Tom convidou você para uma festa hoje à noite, mas você está sem tempo. Recuse de jeito educado explicando o motivo e dizendo duas coisas que você não faz hoje.",
+       "prompt_es": "El Tom te invitó a una fiesta hoy a la noche, pero no tenés tiempo. Rechazá amablemente explicando el motivo y diciendo dos cosas que hoy no hacés.",
+       "constraints": [
+        "Usá al menos dos frases negativas con *não* (podés sumar *nada*, *ninguém* o *não* al final).",
+        "Explicá el motivo con *porque*."
+       ],
+       "tips": [
+        "En la respuesta, *porque* va junto; en pregunta, *por que* separado.",
+        "Para suavizar el no: *Hoje eu não posso ir, não.*"
+       ],
+       "checklist": [
+        "Usaste *não* (nunca *no* del español).",
+        "Explicaste el motivo con *porque*.",
+        "El tono suena educado y natural."
+       ],
+       "model": "Oi, Tom! Obrigado pelo convite, mas hoje eu não posso ir, não. Porque eu tenho aula cedo amanhã e não tenho tempo livre. Hoje eu não saio de casa e não faço nada à noite. A gente vai no sábado!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-5-wf-dialogo",
+       "type": "writing-free",
+       "topic": "a1.u2.t2",
+       "prompt": "Escreva um diálogo curto (4 a 6 falas) entre você e um funcionário da estação de metrô: pergunte o caminho, o preço e o horário, e responda a uma pergunta dele repetindo o verbo.",
+       "prompt_es": "Escribí un diálogo corto (4 a 6 intervenciones) entre vos y un empleado de la estación de subte: preguntá el camino, el precio y el horario, y respondé una pregunta suya repitiendo el verbo.",
+       "tips": [
+        "Al responder una pregunta de sí/no, repetí el verbo (*Tenho*, *Vou*, *Moro*).",
+        "Podés incluir *não sei* o *não tem* en alguna respuesta."
+       ],
+       "checklist": [
+        "Hay preguntas de lugar, precio u horario sin *¿*.",
+        "Al menos una respuesta repite el verbo de la pregunta.",
+        "Las negaciones usan *não*."
+       ],
+       "model": "Oi, bom dia! Onde fica o trem para o centro? Fica na plataforma dois. Quanto custa o ingresso? Custa sete reais. Você tem cartão? Tenho, sim! O metrô fecha cedo hoje? Não, funciona até meia-noite.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

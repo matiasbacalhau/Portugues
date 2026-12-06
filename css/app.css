@@ -1,4 +1,4 @@
-/* Hallmark · built: 2026-11-25 · polished: 2026-11-27 · genre: playful · scope: app · shape: app screen · theme: Sticker (sticker: sheet, colourway Bandeira by request: green acts, yellow marks, blue holds the stage) · signature: the A1 map as a sticker album · reference: bakeoff/c1-bandeira.html */
+/* Hallmark · built: 2026-11-25 · polished: 2026-12-05 · genre: playful · scope: app · shape: app screen · theme: Sticker (sticker: sheet, colourway Bandeira by request: green acts, yellow marks, blue holds the stage) · signature: the A1-C1 map as a sticker album · reference: bakeoff/c1-bandeira.html */
 /* Hallmark · pre-emit critique: P4 H4 E5 S5 R4 V4 · weakest: E, no photographs exist, so the fills and the die-cut surfaces carry the screens */
 @font-face { font-family: "Bowlby One SC"; font-weight: 400; font-display: swap; src: url("../fonts/BowlbyOneSC-400.woff2") format("woff2"); }
 @font-face { font-family: "Sofia Sans"; font-weight: 1 1000; font-display: swap; src: url("../fonts/SofiaSans-variable.woff2") format("woff2"); }
@@ -103,7 +103,7 @@ main {
 }
 
 h1 { font-family: var(--display); font-size: 1.6rem; font-weight: 400; line-height: 1.02; letter-spacing: 0.005em; margin: 0 0 16px; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
-h2 { font-family: var(--display); font-size: 1.05rem; font-weight: 400; line-height: 1.1; letter-spacing: 0.005em; margin: 24px 0 8px; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+h2 { font-family: var(--display); font-size: 1.15rem; font-weight: 400; line-height: 1.1; letter-spacing: 0.005em; margin: 24px 0 8px; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
 p { margin: 0 0 12px; }
 a { color: var(--text); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 a, button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
@@ -211,6 +211,8 @@ button.secondary:not(:disabled):active, .button.secondary:active { translate: 0 
 }
 
 .banner[hidden] { display: none; }
+@media (hover: hover) { .banner:not(:disabled):hover { background: var(--mark); filter: brightness(0.95); translate: 0 -1px; } }
+.banner:not(:disabled):active { translate: 0 2px; box-shadow: var(--shadow-small); }
 
 .notice {
   background: var(--mark-tint);
@@ -258,6 +260,8 @@ button.secondary:not(:disabled):active, .button.secondary:active { translate: 0 
   min-height: 44px;
   padding: 8px 0;
   border-top: 1px solid var(--hair);
+  color: var(--text);
+  text-decoration: none;
 }
 .map-topic:first-child { border-top: 0; }
 .map-topic::after { white-space: nowrap; flex-shrink: 0; margin-left: 12px; font-size: 0.8rem; border-radius: var(--pill); padding: 4px 12px; color: var(--muted); }
@@ -285,12 +289,12 @@ button.secondary:not(:disabled):active, .button.secondary:active { translate: 0 
 }
 .answer textarea { min-height: 120px; resize: vertical; }
 .answer input:focus, .answer textarea:focus { outline: 3px solid var(--focus); outline-offset: 2px; }
-.umlauts { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 8px; }
+.diacritics { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 8px; }
 /* Dictado: parlante y 1× en una línea */
 .listen-row { display: flex; align-items: center; gap: 8px; }
-.umlauts button { flex: 1; width: auto; min-width: 44px; margin: 0; padding: 0; background: var(--surface); color: var(--text); font-weight: 700; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 2px var(--text); }
-@media (hover: hover) { .umlauts button:not(:disabled):hover { background: var(--ground-2); } }
-.umlauts button:not(:disabled):active { translate: 0 1px; box-shadow: inset 0 0 0 2px var(--text); }
+.diacritics button { flex: 1; width: auto; min-width: 44px; margin: 0; padding: 0; background: var(--surface); color: var(--text); font-weight: 700; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 2px var(--text); }
+@media (hover: hover) { .diacritics button:not(:disabled):hover { background: var(--ground-2); } }
+.diacritics button:not(:disabled):active { translate: 0 1px; box-shadow: inset 0 0 0 2px var(--text); }
 
 input[type="file"] { width: 100%; font: inherit; margin: 8px 0; }
 .card input[type="text"], .card input[type="password"] { display: block; width: 100%; min-height: 48px; padding: 12px 16px; margin: 8px 0; font: inherit; color: var(--text); background: var(--ground); border: 2px solid var(--muted); border-radius: var(--radius-sm); }
@@ -306,11 +310,13 @@ select { display: block; width: 100%; min-height: 48px; margin: 8px 0; padding: 
 .group-title { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
 .group-title .muted { font-variant-numeric: tabular-nums; }
 button.listen { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; min-height: 44px; margin: 0; padding: 0; vertical-align: middle; background: transparent; color: var(--text); border: 1.5px solid var(--muted); box-shadow: none; }
+@media (hover: hover) { button.listen:not(:disabled):hover { background: var(--ground-2); translate: 0 -1px; } }
+button.listen:not(:disabled):active { translate: 0 1px; box-shadow: none; }
 button.small, .button.small { width: auto; min-height: 44px; padding: 8px 16px; margin: 0; font-size: 0.9rem; }
 .pill.small { min-height: 0; padding: 4px 12px; font-size: 0.85rem; margin-bottom: 8px; }
 .scene { color: var(--muted); font-size: 0.95rem; }
 .sentence { font-size: 1.15rem; }
-button.option { text-align: left; font-weight: 500; }
+button.option { text-align: left; font-weight: 500; border-radius: var(--radius); }
 button.option[aria-pressed="true"] { background: var(--strong); color: var(--strong-ink); box-shadow: inset 0 0 0 2px var(--strong); }
 @media (hover: hover) { button.option[aria-pressed="true"]:not(:disabled):hover { background: var(--strong); color: var(--strong-ink); box-shadow: inset 0 0 0 2px var(--strong); } }
 .chat { margin: 12px 0 16px; display: flex; flex-direction: column; }
@@ -396,5 +402,4 @@ span.pic-gl:empty { background: none; }
 .map-step > span:last-child { flex-shrink: 0; white-space: nowrap; }
 .map-step[data-status="reforzar"] > span:last-child { color: var(--negative); }
 .map-step[data-status="superado"] > span:last-child { color: var(--accent-text); font-weight: 700; }
-.map-topic { color: var(--text); text-decoration: none; }
 .no-audio { margin-top: 12px; }

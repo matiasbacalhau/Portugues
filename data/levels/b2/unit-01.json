@@ -1,0 +1,5730 @@
+{
+ "id": "b2.u01",
+ "level": "B2",
+ "title": "Precisão e nuances",
+ "topics": [
+  {
+   "topic": "b2.t1",
+   "tags": [
+    "b2.subj.adverbial"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "En portugués, las conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) exigen **siempre subjuntivo**, incluso para hechos reales: *Embora o prazo seja curto, entregaremos a proposta*.",
+     "Las condicionales *caso*, *contanto que*, *desde que*, *a menos que* y *sem que* rigen presente o imperfeito do subjuntivo. Ojo con *caso*: **nunca** lleva futuro do subjuntivo (*Caso haja atraso*, nunca ~~Caso houver atraso~~), a diferencia de *se* (*Se houver atraso*).",
+     "*antes que* y *a fim de que* exigen siempre subjuntivo; *até que* lleva subjuntivo cuando el límite temporal todavía no ocurrió o es incierto (*Ficaremos aqui até que o voo chegue*).",
+     "Concordancia de tiempos: si la oración principal está en presente, futuro o imperativo, la subordinada va en **presente do subjuntivo**; si está en pasado o futuro do pretérito (condicional), va en **imperfeito do subjuntivo**."
+    ],
+    "table": {
+     "head": [
+      "Valor",
+      "Conjunções",
+      "Tempo do subjuntivo",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Condição",
+       "caso, contanto que, desde que, a menos que, sem que",
+       "Presente / Imperfeito",
+       "Caso haja atraso, avisaremos o grupo."
+      ],
+      [
+       "Concessão",
+       "embora, ainda que, mesmo que, por mais que",
+       "Presente / Imperfeito",
+       "Embora o orçamento seja curto, o plano avança."
+      ],
+      [
+       "Tempo",
+       "antes que, até que",
+       "Presente / Imperfeito",
+       "Enviamos a ata antes que o prazo termine."
+      ],
+      [
+       "Finalidade",
+       "a fim de que",
+       "Presente / Imperfeito",
+       "Ampliamos o debate a fim de que todos participem."
+      ]
+     ]
+    },
+    "more": [
+     "Trampa clásica con *embora*: en español decís *Aunque llueve, salimos*, pero en portugués *embora* jamás admite indicativo (*Embora chova, saímos*).",
+     "*Caso* frente a *se*: *se* pide futuro do subjuntivo para condiciones posibles (*Se você precisar, ligue*), mientras que *caso* pide presente do subjuntivo (*Caso você precise, ligue*). En hipótesis irreales, ambos usan imperfeito do subjuntivo (*Se/Caso houvesse verba*).",
+     "*Desde que* tiene dos valores: con subjuntivo expresa condición ('siempre y cuando': *Aprovamos o plano, desde que reduzam os custos*); con indicativo marca un punto de inicio en el pasado (*Desde que chegou ao Rio, mora na Glória*).",
+     "*Sem que* exige subjuntivo cuando hay cambio de sujeto (*Mudaram a data sem que o conselho soubesse*); con el mismo sujeto se prefiere *sem* + infinitivo (*Saímos sem avisar*)."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Negociação no escritório do Rio",
+      "context": "Segunda · 10:00 · Ana, Leo e Rafa revisam um projeto urbano no centro",
+      "context_es": "Lunes · 10:00 · Ana, Leo y Rafa revisan un proyecto urbano en el centro"
+     },
+     "exercises": [
+      {
+       "id": "b2t1-1-det-concessao",
+       "type": "detective",
+       "tag": "b2.subj.adverbial",
+       "sentences": [
+        {
+         "pt": "Embora faça calor no centro, a equipe acompanha o projeto.",
+         "highlight": "Embora faça"
+        },
+        {
+         "pt": "Ainda que existam dúvidas, o relatório fica pronto hoje.",
+         "highlight": "Ainda que existam"
+        },
+        {
+         "pt": "Mesmo que o voo atrase, mantemos a reunião da tarde.",
+         "highlight": "Mesmo que o voo atrase"
+        },
+        {
+         "pt": "Por mais que tentem reduzir custos, a reforma exige verba.",
+         "highlight": "Por mais que tentem"
+        },
+        {
+         "pt": "Embora seja um bairro antigo, a infraestrutura funciona bem.",
+         "highlight": "Embora seja"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Las conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) exigen siempre modo subjuntivo en portugués, incluso para hechos reales.",
+         "correct": true
+        },
+        {
+         "text": "Con hechos reales, *embora* se construye con presente de indicativo igual que *aunque* en español."
+        },
+        {
+         "text": "Después de *ainda que* y *mesmo que* el verbo queda siempre en infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Embora o prazo ___ curto, entregaremos a proposta. (ser)",
+         "answers": [
+          "seja"
+         ],
+         "dims": {
+          "clause": "conc",
+          "tense": "pres"
+         }
+        },
+        {
+         "text": "Ainda que ___ chuva no fim do dia, o evento segue de pé. (haver)",
+         "answers": [
+          "haja"
+         ],
+         "dims": {
+          "clause": "conc",
+          "tense": "pres"
+         }
+        },
+        {
+         "text": "Por mais que eles ___ o orçamento, o projeto vale a pena. (discutir)",
+         "answers": [
+          "discutam"
+         ],
+         "dims": {
+          "clause": "conc",
+          "tense": "pres"
+         }
+        }
+       ],
+       "curiosities": [
+        "A diferencia del español (*aunque es caro*), en portugués *embora* nunca admite indicativo."
+       ],
+       "reviewed": true,
+       "words": [
+        "ser",
+        "centro",
+        "dia",
+        "chuva",
+        "tarde",
+        "fim",
+        "reunião",
+        "projeto",
+        "prazo",
+        "evento",
+        "relatório",
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t1-1-det-condicao-caso",
+       "type": "detective",
+       "tag": "b2.subj.adverbial",
+       "sentences": [
+        {
+         "pt": "Caso falte equipamento, alugamos outra câmera na hora.",
+         "highlight": "Caso falte"
+        },
+        {
+         "pt": "Aprovamos a viagem, contanto que o hotel fique perto do metrô.",
+         "highlight": "contanto que o hotel fique"
+        },
+        {
+         "pt": "Aceitamos o contrato, desde que a equipe tenha autonomia.",
+         "highlight": "desde que a equipe tenha"
+        },
+        {
+         "pt": "O trem sai às oito, a menos que ocorra algum imprevisto.",
+         "highlight": "a menos que ocorra"
+        },
+        {
+         "pt": "Não alteramos o cronograma sem que a diretoria aprove.",
+         "highlight": "sem que a diretoria aprove"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*caso*, *contanto que*, *desde que*, *a menos que* y *sem que* exigen subjuntivo; a diferencia de *se*, *caso* nunca usa futuro do subjuntivo.",
+         "correct": true
+        },
+        {
+         "text": "*caso* funciona igual que *se* y se combina con el futuro do subjuntivo."
+        },
+        {
+         "text": "*desde que* y *contanto que* van siempre con presente de indicativo cuando expresan condición."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Caso você ___ de apoio na apresentação, avise o Leo. (precisar)",
+         "answers": [
+          "precise"
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "pres"
+         }
+        },
+        {
+         "text": "Assinamos o acordo, contanto que a prefeitura ___ os dados. (publicar)",
+         "answers": [
+          "publique"
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "pres"
+         }
+        },
+        {
+         "text": "O ônibus parte no horário, a menos que ___ um bloqueio na via. (surgir)",
+         "answers": [
+          "surja"
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "pres"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "ônibus",
+        "precisar",
+        "metrô",
+        "horário",
+        "hora"
+       ]
+      },
+      {
+       "id": "b2t1-1-ch-caso-vs-se",
+       "type": "choice",
+       "tag": "b2.subj.adverbial",
+       "prompt": "O Rafa quer propor um plano B na reunião. Qual frase está gramaticalmente correta?",
+       "prompt_es": "Rafa quiere proponer un plan B en la reunión. ¿Qué frase es gramaticalmente correcta?",
+       "options": [
+        {
+         "text": "Caso o cliente peça mudanças, ajustamos o cronograma.",
+         "correct": true
+        },
+        {
+         "text": "Caso o cliente pedir mudanças, ajustamos o cronograma.",
+         "rule": "Con *caso* nunca se usa el futuro do subjuntivo; esa forma corresponde a *se*."
+        },
+        {
+         "text": "Caso o cliente pede mudanças, ajustamos o cronograma.",
+         "rule": "Las oraciones condicionales introducidas por *caso* exigen modo subjuntivo, no indicativo."
+        },
+        {
+         "text": "Se o cliente peça mudanças, ajustamos o cronograma.",
+         "rule": "La conjunción *se* no se combina con el presente do subjuntivo en condiciones posibles."
+        }
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "pedir",
+        "mudança"
+       ]
+      },
+      {
+       "id": "b2t1-1-ch-embora",
+       "type": "choice",
+       "tag": "b2.subj.adverbial",
+       "prompt": "A Ana comenta um obstáculo real do projeto de mobilidade. Qual frase está correta em português?",
+       "prompt_es": "Ana comenta un obstáculo real del proyecto de movilidad. ¿Qué frase es correcta en portugués?",
+       "options": [
+        {
+         "text": "Embora a obra custe caro, ela beneficia milhares de passageiros.",
+         "correct": true
+        },
+        {
+         "text": "Embora a obra custa caro, ela beneficia milhares de passageiros.",
+         "rule": "En portugués, *embora* exige siempre modo subjuntivo, incluso al hablar de hechos reales."
+        },
+        {
+         "text": "Embora a obra custar caro, ela beneficia milhares de passageiros.",
+         "rule": "*embora* no se combina con infinitivo ni con futuro do subjuntivo."
+        }
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "obra"
+       ]
+      },
+      {
+       "id": "b2t1-1-det-tempo-fin",
+       "type": "detective",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Enviamos os documentos antes que o sistema feche.",
+         "highlight": "antes que o sistema feche"
+        },
+        {
+         "pt": "Esperaremos na sala até que o diretor chegue.",
+         "highlight": "até que o diretor chegue"
+        },
+        {
+         "pt": "Simplificamos o edital a fim de que pequenas empresas participem.",
+         "highlight": "a fim de que pequenas empresas participem"
+        },
+        {
+         "pt": "A Lea revisou o mapa antes que o grupo embarcasse.",
+         "highlight": "antes que o grupo embarcasse"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*antes que*, *até que* (prospectivo) y *a fim de que* piden presente do subjuntivo si la principal está en presente o futuro, e imperfeito do subjuntivo si está en pasado.",
+         "correct": true
+        },
+        {
+         "text": "Con *antes que* y *a fim de que* el verbo subordinado va siempre en presente de indicativo."
+        },
+        {
+         "text": "El tiempo de la oración principal no influye en la elección entre presente e imperfeito do subjuntivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Reservem os bilhetes antes que as tarifas ___. (subir)",
+         "answers": [
+          "subam"
+         ],
+         "dims": {
+          "clause": "temp",
+          "tense": "pres"
+         }
+        },
+        {
+         "text": "O Tom explicou as metas a fim de que todos ___ o plano. (entender)",
+         "answers": [
+          "entendessem"
+         ],
+         "dims": {
+          "clause": "fin",
+          "tense": "imp"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento",
+        "sala",
+        "entender",
+        "mapa",
+        "plano",
+        "fim",
+        "empresa"
+       ]
+      },
+      {
+       "id": "b2t1-1-ch-imperfeito",
+       "type": "choice",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "prompt": "A Lea relata uma negociação da semana passada. Qual opção respeita a concordância verbal?",
+       "prompt_es": "Lea relata una negociación de la semana pasada. ¿Qué opción respeta la concordancia verbal?",
+       "options": [
+        {
+         "text": "Aceitamos o acordo, contanto que eles mantivessem o prazo original.",
+         "correct": true
+        },
+        {
+         "text": "Aceitamos o acordo, contanto que eles mantenham o prazo original.",
+         "rule": "Si la acción principal ocurrió en pasado, la subordinada exige imperfeito do subjuntivo."
+        },
+        {
+         "text": "Aceitamos o acordo, contanto que eles mantiveram o prazo original.",
+         "rule": "*contanto que* rige modo subjuntivo, no pretérito perfeito do indicativo."
+        }
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "imp"
+       },
+       "reviewed": true,
+       "words": [
+        "prazo"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Ajustes de proposta e logística",
+      "context": "Terça · 14:30 · a equipe revisa cláusulas de contrato e roteiros no Rio",
+      "context_es": "Martes · 14:30 · el equipo revisa cláusulas de contrato y recorridos en Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t1-2-gap-caso-haver",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete no presente do subjuntivo (haver).",
+       "context_es": "Completá en presente del subjuntivo (haver).",
+       "text": "Caso ___ algum problema técnico, transferimos a palestra para o auditório.",
+       "answers": [
+        "haja"
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "houver",
+         "rule": "*caso* no admite futuro do subjuntivo; pide presente do subjuntivo en condiciones posibles."
+        },
+        {
+         "answer": "há",
+         "rule": "Después de *caso* el verbo va en subjuntivo, no en indicativo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente",
+        "problema",
+        "palestra"
+       ]
+      },
+      {
+       "id": "b2t1-2-gap-embora-ter",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete a oração concessiva no presente do subjuntivo (ter).",
+       "context_es": "Completá la oración concesiva en presente del subjuntivo (ter).",
+       "text": "Embora o bairro ___ poucas linhas de ônibus, o comércio local cresce.",
+       "answers": [
+        "tenha"
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "tem",
+         "rule": "En portugués, *embora* exige siempre subjuntivo, incluso con hechos reales."
+        },
+        {
+         "answer": "tiver",
+         "rule": "*embora* no se combina con futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "ter",
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t1-2-gap-desde-que-cumprir",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete a condição no presente do subjuntivo (cumprir).",
+       "context_es": "Completá la condición en presente del subjuntivo (cumprir).",
+       "text": "A prefeitura libera a verba, desde que os gestores ___ todas as metas.",
+       "answers": [
+        "cumpram"
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "cumprem",
+         "rule": "Cuando expresa condición, *desde que* exige subjuntivo."
+        },
+        {
+         "answer": "cumprirem",
+         "rule": "Después de *desde que* condicional se usa presente do subjuntivo, no futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t1-2-gap-antes-que-fechar",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete o limite temporal no presente do subjuntivo (fechar).",
+       "context_es": "Completá el límite temporal en presente del subjuntivo (fechar).",
+       "text": "Precisamos enviar o formulário antes que o edital ___ na sexta-feira.",
+       "answers": [
+        "feche"
+       ],
+       "dims": {
+        "clause": "temp",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "fecha",
+         "rule": "*antes que* exige siempre modo subjuntivo."
+        },
+        {
+         "answer": "fechar",
+         "rule": "Con *antes que* el verbo va conjugado en subjuntivo, no en infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t1-2-gap-sem-que-saber",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete no imperfeito do subjuntivo (saber).",
+       "context_es": "Completá en imperfecto del subjuntivo (saber).",
+       "text": "Eles mudaram o local da reunião sem que o Martín ___.",
+       "answers": [
+        "soubesse"
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "imp"
+       },
+       "errors": [
+        {
+         "answer": "sabia",
+         "rule": "*sem que* exige modo subjuntivo, nunca indicativo."
+        },
+        {
+         "answer": "saiba",
+         "rule": "Como la oración principal está en pasado, corresponde el imperfeito do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "saber",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b2t1-2-gap-a-fim-de-que-poder",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete a finalidade no presente do subjuntivo (poder).",
+       "context_es": "Completá la finalidad en presente del subjuntivo (poder).",
+       "text": "Organizamos o transporte a fim de que os convidados ___ chegar sem atraso.",
+       "answers": [
+        "possam"
+       ],
+       "dims": {
+        "clause": "fin",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "podem",
+         "rule": "*a fim de que* rige siempre modo subjuntivo."
+        },
+        {
+         "answer": "puderem",
+         "rule": "No se usa futuro do subjuntivo después de *a fim de que*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "poder",
+        "presente",
+        "fim",
+        "transporte"
+       ]
+      },
+      {
+       "id": "b2t1-2-gap-mesmo-que-ser",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete a concessão no imperfeito do subjuntivo (ser).",
+       "context_es": "Completá la concesión en imperfecto del subjuntivo (ser).",
+       "text": "O Leo defenderia a proposta, mesmo que o debate ___ tenso.",
+       "answers": [
+        "fosse"
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "imp"
+       },
+       "errors": [
+        {
+         "answer": "seja",
+         "rule": "Con futuro do pretérito en la principal, la subordinada va en imperfeito do subjuntivo."
+        },
+        {
+         "answer": "era",
+         "rule": "*mesmo que* exige siempre modo subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ser",
+        "proposta",
+        "debate"
+       ]
+      },
+      {
+       "id": "b2t1-2-gap-ate-que-chegar",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete o limite temporal no presente do subjuntivo (chegar).",
+       "context_es": "Completá el límite temporal en presente del subjuntivo (chegar).",
+       "text": "Ficaremos no saguão do aeroporto até que o voo da Lea ___.",
+       "answers": [
+        "chegue"
+       ],
+       "dims": {
+        "clause": "temp",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "chega",
+         "rule": "Cuando el límite temporal aún no ocurrió, *até que* pide presente do subjuntivo."
+        },
+        {
+         "answer": "chegar",
+         "rule": "Después de *até que* con sujeto explícito y hecho futuro, se conjuga en subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t1-2-se-caso-futuro",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Aviso do Rafa no e-mail da equipe. Há um erro.",
+       "prompt_es": "Aviso de Rafa en el correo del equipo. Hay un error.",
+       "tokens": [
+        "Caso",
+        "você",
+        "precisar",
+        "da",
+        "planilha,",
+        "avise",
+        "a",
+        "Ana."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "precise"
+       ],
+       "rule": "*caso* no admite futuro do subjuntivo; exige presente do subjuntivo en condiciones posibles.",
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "precisar"
+       ]
+      },
+      {
+       "id": "b2t1-2-ord-contanto-que",
+       "type": "order",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Monte a frase sobre a condição para aprovar a viagem.",
+       "prompt_es": "Armá la frase sobre la condición para aprobar el viaje.",
+       "chunks": [
+        "o orçamento",
+        "aprovamos a viagem,",
+        "seja respeitado",
+        "contanto que"
+       ],
+       "answers": [
+        [
+         "aprovamos a viagem,",
+         "contanto que",
+         "o orçamento",
+         "seja respeitado"
+        ]
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "viagem"
+       ]
+      },
+      {
+       "id": "b2t1-2-se-embora-ind",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Comentário do Martín sobre o transporte público. Há um erro.",
+       "prompt_es": "Comentario de Martín sobre el transporte público. Hay un error.",
+       "tokens": [
+        "Embora",
+        "o",
+        "metrô",
+        "funciona",
+        "bem,",
+        "os",
+        "ônibus",
+        "atrasam."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "funcione"
+       ],
+       "rule": "En portugués, *embora* exige siempre modo subjuntivo, nunca indicativo.",
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "metrô"
+       ]
+      },
+      {
+       "id": "b2t1-2-ord-antes-que",
+       "type": "order",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Ordene o aviso sobre o envio da proposta.",
+       "prompt_es": "Ordená el aviso sobre el envío de la propuesta.",
+       "chunks": [
+        "o prazo acabe",
+        "antes que",
+        "enviem o relatório"
+       ],
+       "answers": [
+        [
+         "enviem o relatório",
+         "antes que",
+         "o prazo acabe"
+        ]
+       ],
+       "dims": {
+        "clause": "temp",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "prazo",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t1-2-ch-a-menos-que",
+       "type": "choice",
+       "tag": "b2.subj.adverbial",
+       "prompt": "A Ana confirma o horário da visita técnica. Qual frase está correta?",
+       "prompt_es": "Ana confirma el horario de la visita técnica. ¿Qué frase es correcta?",
+       "options": [
+        {
+         "text": "Saímos às oito, a menos que chova forte pela manhã.",
+         "correct": true
+        },
+        {
+         "text": "Saímos às oito, a menos que chove forte pela manhã.",
+         "rule": "*a menos que* exige siempre modo subjuntivo, no indicativo."
+        },
+        {
+         "text": "Saímos às oito, a menos que chover forte pela manhã.",
+         "rule": "*a menos que* no se construye con futuro do subjuntivo."
+        }
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "chover",
+        "manhã"
+       ]
+      },
+      {
+       "id": "b2t1-2-ord-por-mais-que",
+       "type": "order",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Monte a frase concessiva sobre a negociação.",
+       "prompt_es": "Armá la frase concesiva sobre la negociación.",
+       "chunks": [
+        "o grupo",
+        "manteve a calma",
+        "insistissem,",
+        "por mais que"
+       ],
+       "answers": [
+        [
+         "por mais que",
+         "insistissem,",
+         "o grupo",
+         "manteve a calma"
+        ]
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "imp"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-2-se-sem-que-ind",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "prompt": "Nota do Tom sobre o contrato. Há um erro.",
+       "prompt_es": "Nota de Tom sobre el contrato. Hay un error.",
+       "tokens": [
+        "Assinaram",
+        "o",
+        "texto",
+        "sem",
+        "que",
+        "o",
+        "jurídico",
+        "revisou",
+        "as",
+        "cláusulas."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "revisasse"
+       ],
+       "rule": "*sem que* rige modo subjuntivo; con la principal en pasado, pide imperfeito do subjuntivo.",
+       "dims": {
+        "clause": "cond",
+        "tense": "imp"
+       },
+       "reviewed": true,
+       "words": [
+        "texto"
+       ]
+      },
+      {
+       "id": "b2t1-2-ord-a-fim-de-que",
+       "type": "order",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "prompt": "Ordene a frase sobre o objetivo da audiência pública.",
+       "prompt_es": "Ordená la frase sobre el objetivo de la audiencia pública.",
+       "chunks": [
+        "os moradores",
+        "a fim de que",
+        "abrimos o debate",
+        "opinem"
+       ],
+       "answers": [
+        [
+         "abrimos o debate",
+         "a fim de que",
+         "os moradores",
+         "opinem"
+        ]
+       ],
+       "dims": {
+        "clause": "fin",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "fim",
+        "debate"
+       ]
+      },
+      {
+       "id": "b2t1-2-se-ainda-que-ind",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "prompt": "Mensagem da Lea sobre a viagem. Há um erro.",
+       "prompt_es": "Mensaje de Lea sobre el viaje. Hay un error.",
+       "tokens": [
+        "Ainda",
+        "que",
+        "o",
+        "hotel",
+        "fica",
+        "longe,",
+        "o",
+        "preço",
+        "compensa."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "fique"
+       ],
+       "rule": "*ainda que* exige siempre modo subjuntivo, nunca indicativo.",
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "preço"
+       ]
+      },
+      {
+       "id": "b2t1-2-ord-caso-houvesse",
+       "type": "order",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "prompt": "Monte a hipótese sobre um atraso na obra.",
+       "prompt_es": "Armá la hipótesis sobre un atraso en la obra.",
+       "chunks": [
+        "o calendário",
+        "caso houvesse",
+        "ajustaríamos",
+        "atraso,"
+       ],
+       "answers": [
+        [
+         "caso houvesse",
+         "atraso,",
+         "ajustaríamos",
+         "o calendário"
+        ]
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "imp"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Memorando da política de ciclovias",
+      "context": "Quarta · 11:00 · Ana e Tom analisam um memorando oficial sobre mobilidade no Rio",
+      "context_es": "Miércoles · 11:00 · Ana y Tom analizan un memorando oficial sobre movilidad en Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t1-3-read-ciclovias",
+       "type": "reading",
+       "title": "Memorando interno: expansão das ciclovias",
+       "text": "Prezados colegas,\nEncaminho o resumo da reunião de ontem com a secretaria de transportes sobre o novo corredor cicloviário da Zona Sul.\nEmbora o orçamento anual seja limitado, a prefeitura concordou em iniciar a primeira etapa em março, desde que apresentemos o estudo técnico até o fim do mês. O comitê pediu que concluamos a pesquisa de fluxo antes que comece o período de chuvas fortes.\nTambém propusemos sinalização bilíngue e bicicletários integrados ao metrô, a fim de que mais moradores adotem a bicicleta no trajeto diário. Caso surjam objeções dos comerciantes da avenida, o Rafa e o Leo farão audiências nos bairros até que haja consenso sobre as vagas de carga e descarga.\nPor mais que o cronograma pareça apertado, a equipe segue confiante.\nAtenciosamente,\nAna\n",
+       "questions": [
+        {
+         "tag": "b2.subj.adverbial",
+         "prompt": "Qual é a condição da prefeitura para iniciar a obra em março?",
+         "options": [
+          {
+           "text": "A equipe apresentar o estudo técnico até o fim do mês.",
+           "correct": true
+          },
+          {
+           "text": "Os comerciantes aprovarem o orçamento anual.",
+           "rule": "La condición con *desde que* se refiere al estudio técnico.",
+           "content": true
+          },
+          {
+           "text": "O período de chuvas fortes terminar antes da reunião.",
+           "rule": "Las lluvias aparecen como límite temporal para la pesquisa de fluxo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "pres"
+         }
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "prompt": "Por que a equipe propôs sinalização bilíngue e bicicletários integrados ao metrô?",
+         "options": [
+          {
+           "text": "Para incentivar mais moradores a usar a bicicleta todos os dias.",
+           "correct": true
+          },
+          {
+           "text": "Para reduzir o custo da primeira etapa da obra.",
+           "rule": "La cláusula con *a fim de que* expresa el objetivo de la medida.",
+           "content": true
+          },
+          {
+           "text": "Para evitar audiências nos bairros com os comerciantes.",
+           "rule": "Las audiencias están previstas si surgen objeciones.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "clause": "fin",
+          "tense": "pres"
+         }
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "prompt": "O que o Rafa e o Leo farão se os comerciantes apresentarem objeções?",
+         "options": [
+          {
+           "text": "Realizarão audiências nos bairros até alcançar um consenso.",
+           "correct": true
+          },
+          {
+           "text": "Suspenderão o projeto até o próximo orçamento anual.",
+           "rule": "El texto indica que el proyecto sigue y que dialogarán con los comerciantes.",
+           "content": true
+          },
+          {
+           "text": "Transferirão a ciclovia para outro bairro do centro.",
+           "rule": "No se menciona trasladar el corredor al centro.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "pres"
+         }
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "prompt": "Qual é a postura da equipe diante do cronograma apertado?",
+         "options": [
+          {
+           "text": "Mantém a confiança, apesar da dificuldade do prazo.",
+           "correct": true
+          },
+          {
+           "text": "Desistiu de concluir a pesquisa de fluxo este mês.",
+           "rule": "*Por mais que* introduce una concesión, pero la principal afirma que siguen confiados.",
+           "content": true
+          },
+          {
+           "text": "Decidiu adiar a primeira etapa para o segundo semestre.",
+           "rule": "La primera etapa sigue prevista para marzo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "clause": "conc",
+          "tense": "pres"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "bicicleta",
+        "centro",
+        "metrô",
+        "dia",
+        "chuva",
+        "mês",
+        "fim",
+        "reunião",
+        "colega",
+        "projeto",
+        "prazo",
+        "pesquisa",
+        "transporte",
+        "obra"
+       ]
+      },
+      {
+       "id": "b2t1-3-tr-embora",
+       "type": "translate",
+       "tag": "b2.subj.adverbial",
+       "from": "es",
+       "source": "Aunque el presupuesto es corto, entregaremos el informe.",
+       "answers": [
+        "Embora o orçamento seja curto, entregaremos o relatório.",
+        "Ainda que o orçamento seja curto, entregaremos o relatório.",
+        "Mesmo que o orçamento seja curto, entregaremos o relatório."
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "Embora o orçamento é curto, entregaremos o relatório.",
+         "rule": "En portugués, *embora* exige siempre presente do subjuntivo, nunca indicativo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t1-3-se-desde-que-fut",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Trecho de ata redigida pelo Leo. Há um erro.",
+       "prompt_es": "Fragmento de acta redactada por Leo. Hay un error.",
+       "tokens": [
+        "Aprovamos",
+        "a",
+        "verba,",
+        "desde",
+        "que",
+        "a",
+        "equipe",
+        "entregar",
+        "os",
+        "dados",
+        "hoje."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "entregue"
+       ],
+       "rule": "*desde que* condicional rige presente do subjuntivo, nunca futuro do subjuntivo.",
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-3-tr-caso",
+       "type": "translate",
+       "tag": "b2.subj.adverbial",
+       "from": "es",
+       "source": "En caso de que haya retraso, avisaremos al grupo.",
+       "answers": [
+        "Caso haja atraso, avisaremos o grupo.",
+        "Caso haja atraso, avisaremos ao grupo."
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "Caso houver atraso, avisaremos o grupo.",
+         "rule": "Con *caso* se usa presente do subjuntivo, nunca futuro do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-3-se-antes-que-ind",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Recado da Lea sobre a reserva do hotel. Há um erro.",
+       "prompt_es": "Mensaje de Lea sobre la reserva del hotel. Hay un error.",
+       "tokens": [
+        "Confirmem",
+        "os",
+        "quartos",
+        "antes",
+        "que",
+        "os",
+        "preços",
+        "sobem",
+        "no",
+        "feriado."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "subam"
+       ],
+       "rule": "*antes que* exige siempre modo subjuntivo, nunca indicativo.",
+       "dims": {
+        "clause": "temp",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "preço",
+        "feriado"
+       ]
+      },
+      {
+       "id": "b2t1-3-tr-antes-que",
+       "type": "translate",
+       "tag": "b2.subj.adverbial",
+       "from": "es",
+       "source": "Salimos temprano antes de que cerrara la estación.",
+       "answers": [
+        "Saímos cedo antes que a estação fechasse.",
+        "Saímos cedo antes que fechasse a estação."
+       ],
+       "dims": {
+        "clause": "temp",
+        "tense": "imp"
+       },
+       "errors": [
+        {
+         "answer": "Saímos cedo antes que a estação feche.",
+         "rule": "Con la oración principal en pasado, la subordinada pide imperfeito do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estação"
+       ]
+      },
+      {
+       "id": "b2t1-3-se-mesmo-que-tempo",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Comentário do Tom sobre a negociação de ontem. Há um erro.",
+       "prompt_es": "Comentario de Tom sobre la negociación de ayer. Hay un error.",
+       "tokens": [
+        "Nós",
+        "manteríamos",
+        "o",
+        "acordo,",
+        "mesmo",
+        "que",
+        "surja",
+        "outra",
+        "proposta."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "surgisse"
+       ],
+       "rule": "Con futuro do pretérito en la oración principal, la subordinada concesiva va en imperfeito do subjuntivo.",
+       "dims": {
+        "clause": "conc",
+        "tense": "imp"
+       },
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t1-3-tr-a-fim-de-que",
+       "type": "translate",
+       "tag": "b2.subj.adverbial",
+       "from": "es",
+       "source": "Publicamos los datos a fin de que todos participen.",
+       "answers": [
+        "Publicamos os dados a fim de que todos participem."
+       ],
+       "dims": {
+        "clause": "fin",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "Publicamos os dados a fim de que todos participam.",
+         "rule": "*a fim de que* rige siempre modo subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fim"
+       ]
+      },
+      {
+       "id": "b2t1-3-se-contanto-que-ind",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Mensagem do Rafa sobre a agenda do congresso. Há um erro.",
+       "prompt_es": "Mensaje de Rafa sobre la agenda del congreso. Hay un error.",
+       "tokens": [
+        "Aceito",
+        "coordenar",
+        "o",
+        "painel,",
+        "contanto",
+        "que",
+        "vocês",
+        "enviam",
+        "o",
+        "roteiro",
+        "hoje."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "enviem"
+       ],
+       "rule": "*contanto que* introduce una condición y exige siempre modo subjuntivo.",
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-3-tr-sem-que",
+       "type": "translate",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "from": "es",
+       "source": "Cambiaron el horario antes de que nosotros lo supiéramos.",
+       "answers": [
+        "Mudaram o horário antes que nós soubéssemos.",
+        "Alteraram o horário antes que nós soubéssemos.",
+        "Mudaram o horário antes que soubéssemos."
+       ],
+       "dims": {
+        "clause": "temp",
+        "tense": "imp"
+       },
+       "errors": [
+        {
+         "answer": "Mudaram o horário antes que nós sabíamos.",
+         "rule": "*antes que* exige imperfeito do subjuntivo cuando la principal está en pasado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "horário"
+       ]
+      },
+      {
+       "id": "b2t1-3-se-por-mais-que-ind",
+       "type": "spot-error",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "prompt": "Frase do Martín sobre o trânsito carioca. Há um erro.",
+       "prompt_es": "Frase de Martín sobre el tránsito carioca. Hay un error.",
+       "tokens": [
+        "Por",
+        "mais",
+        "que",
+        "tentamos",
+        "sair",
+        "cedo,",
+        "o",
+        "túnel",
+        "congestiona."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "tentemos"
+       ],
+       "rule": "*por mais que* rige siempre modo subjuntivo, nunca indicativo.",
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "sair"
+       ]
+      },
+      {
+       "id": "b2t1-3-tr-a-menos-que",
+       "type": "translate",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "from": "es",
+       "source": "El vuelo sale a las nueve, a menos que haya niebla.",
+       "answers": [
+        "O voo sai às nove, a menos que haja neblina.",
+        "O voo parte às nove, a menos que haja neblina."
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "O voo sai às nove, a menos que há neblina.",
+         "rule": "*a menos que* exige siempre presente do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Mesa de negociação no Rio",
+      "context": "Quinta · 15:00 · você negocia prazos, políticas públicas e logística com a equipe",
+      "context_es": "Jueves · 15:00 · negociás plazos, políticas públicas y logística con el equipo"
+     },
+     "field": "academico",
+     "exercises": [
+      {
+       "id": "b2t1-4-sit-contrato",
+       "type": "situation",
+       "scene": {
+        "title": "Revisão do contrato",
+        "context": "15:10 · você negocia condições de entrega com a Ana",
+        "context_es": "15:10 · negociás condiciones de entrega con Ana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O cliente quer assinar hoje, mas pediu uma garantia sobre os prazos de revisão."
+        },
+        {
+         "who": "me",
+         "text": "Fechamos hoje, contanto que eles ___ (enviar) os dados até segunda. Caso ___ (surgir) algum imprevisto, avisamos com antecedência."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "enviem"
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "pres"
+         },
+         "errors": [
+          {
+           "answer": "enviam",
+           "rule": "*contanto que* exige presente do subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "surja"
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "pres"
+         },
+         "errors": [
+          {
+           "answer": "surgir",
+           "rule": "Con *caso* nunca se usa futuro do subjuntivo; va presente do subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "prazo"
+       ]
+      },
+      {
+       "id": "b2t1-4-tf-se-para-caso",
+       "type": "transform",
+       "tag": "b2.subj.adverbial",
+       "source": "Se o relatório ficar pronto hoje, enviaremos a proposta.",
+       "instruction": "Reescreva trocando *Se* por *Caso* e ajustando o verbo.",
+       "answers": [
+        "Caso o relatório fique pronto hoje, enviaremos a proposta."
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "ficar",
+        "relatório",
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t1-4-sit-politica",
+       "type": "situation",
+       "scene": {
+        "title": "Audiência sobre saneamento",
+        "context": "16:00 · você responde ao Leo sobre uma proposta municipal",
+        "context_es": "16:00 · le respondés a Leo sobre una propuesta municipal"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Os vereadores disseram que o projeto é caro, mas a população apoia muito a medida."
+        },
+        {
+         "who": "me",
+         "text": "Embora o custo inicial ___ (parecer) alto, o retorno social compensa. Vamos detalhar os números a fim de que o conselho ___ (aprovar) a primeira fase."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "pareça"
+         ],
+         "dims": {
+          "clause": "conc",
+          "tense": "pres"
+         },
+         "errors": [
+          {
+           "answer": "parece",
+           "rule": "*embora* exige siempre modo subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "aprove"
+         ],
+         "dims": {
+          "clause": "fin",
+          "tense": "pres"
+         },
+         "errors": [
+          {
+           "answer": "aprova",
+           "rule": "*a fim de que* rige presente do subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fim",
+        "projeto",
+        "conselho",
+        "medida"
+       ]
+      },
+      {
+       "id": "b2t1-4-gap-sem-que-perceber",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete no presente do subjuntivo (perceber).",
+       "context_es": "Completá en presente del subjuntivo (perceber).",
+       "text": "Não podemos alterar o orçamento sem que a diretoria ___ o impacto.",
+       "answers": [
+        "perceba"
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "percebe",
+         "rule": "*sem que* exige modo subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente",
+        "impacto"
+       ]
+      },
+      {
+       "id": "b2t1-4-sit-viagem",
+       "type": "situation",
+       "scene": {
+        "title": "Logística do congresso",
+        "context": "16:45 · você organiza o traslado do grupo com a Lea",
+        "context_es": "16:45 · organizás el traslado del grupo con Lea"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O voo do Martín chega às sete da noite no Galeão, justamente na hora do trânsito pesado."
+        },
+        {
+         "who": "me",
+         "text": "Vou sair do escritório antes que a avenida ___ (ficar) parada. Assim espero no terminal até que ele ___ (desembarcar)."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "fique"
+         ],
+         "dims": {
+          "clause": "temp",
+          "tense": "pres"
+         },
+         "errors": [
+          {
+           "answer": "fica",
+           "rule": "*antes que* rige presente do subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "desembarque"
+         ],
+         "dims": {
+          "clause": "temp",
+          "tense": "pres"
+         },
+         "errors": [
+          {
+           "answer": "desembarca",
+           "rule": "*até que* con hecho aún no ocurrido exige subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ficar",
+        "sair",
+        "hora",
+        "escritório"
+       ]
+      },
+      {
+       "id": "b2t1-4-tf-passado",
+       "type": "transform",
+       "tag": "b2.subj.adverbial",
+       "source": "Aceitamos o prazo, desde que eles reduzam os custos.",
+       "instruction": "Passe a frase para o passado trocando *Aceitamos* por *Aceitaríamos*.",
+       "answers": [
+        "Aceitaríamos o prazo, desde que eles reduzissem os custos."
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "imp"
+       },
+       "reviewed": true,
+       "words": [
+        "prazo"
+       ]
+      },
+      {
+       "id": "b2t1-4-gap-ainda-que-haver",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete no imperfeito do subjuntivo (haver).",
+       "context_es": "Completá en imperfecto del subjuntivo (haver).",
+       "text": "O Tom manteria a visita técnica, ainda que ___ greve nos trens.",
+       "answers": [
+        "houvesse"
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "imp"
+       },
+       "errors": [
+        {
+         "answer": "haja",
+         "rule": "Con futuro do pretérito en la principal, la subordinada exige imperfeito do subjuntivo."
+        },
+        {
+         "answer": "havia",
+         "rule": "*ainda que* rige siempre modo subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-4-sit-retrospectiva",
+       "type": "situation",
+       "scene": {
+        "title": "Balanço da negociação",
+        "context": "17:30 · você conta ao Rafa como foi a reunião anterior",
+        "context_es": "17:30 · le contás a Rafa cómo fue la reunión anterior"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Os representantes aceitaram o cronograma revisado na terça-feira?"
+        },
+        {
+         "who": "me",
+         "text": "Sim! Mesmo que a discussão ___ (ser) longa, fechamos o acordo sem que ninguém ___ (perder) o prazo final."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "fosse"
+         ],
+         "dims": {
+          "clause": "conc",
+          "tense": "imp"
+         },
+         "errors": [
+          {
+           "answer": "seja",
+           "rule": "Con la oración principal en pasado, va imperfeito do subjuntivo."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "perdesse"
+         ],
+         "dims": {
+          "clause": "cond",
+          "tense": "imp"
+         },
+         "errors": [
+          {
+           "answer": "perdeu",
+           "rule": "*sem que* exige modo subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "ser",
+        "prazo"
+       ]
+      },
+      {
+       "id": "b2t1-4-gap-por-mais-que-tentar",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "context": "Complete no presente do subjuntivo (tentar).",
+       "context_es": "Completá en presente del subjuntivo (tentar).",
+       "text": "Por mais que ___ antecipar o embarque, o voo só abre às seis.",
+       "answers": [
+        "tentemos"
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "tentamos",
+         "rule": "*por mais que* exige siempre modo subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t1-4-dict-caso",
+       "type": "dictation",
+       "tag": "b2.subj.adverbial",
+       "text": "Embora o prazo seja curto, concluiremos a proposta antes que o edital feche.",
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "prazo",
+        "proposta"
+       ]
+      },
+      {
+       "id": "b2t1-4-tf-mas-para-embora",
+       "type": "transform",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "source": "O transporte é caro, mas a equipe visita todos os bairros.",
+       "instruction": "Reescreva usando uma oração concessiva no início.",
+       "answers": [
+        "Embora o transporte seja caro, a equipe visita todos os bairros."
+       ],
+       "dims": {
+        "clause": "conc",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "transporte"
+       ]
+      },
+      {
+       "id": "b2t1-4-gap-a-menos-que-ocorrer",
+       "type": "gap",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "context": "Complete no presente do subjuntivo (ocorrer).",
+       "context_es": "Completá en presente del subjuntivo (ocorrer).",
+       "text": "A conferência começa às nove, a menos que ___ alguma falha na rede.",
+       "answers": [
+        "ocorra"
+       ],
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "errors": [
+        {
+         "answer": "ocorre",
+         "rule": "*a menos que* exige modo subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t1-4-dict-condicao",
+       "type": "dictation",
+       "tag": "b2.subj.adverbial",
+       "reserve": true,
+       "text": "Aprovamos a viagem, contanto que o orçamento fique dentro do limite.",
+       "dims": {
+        "clause": "cond",
+        "tense": "pres"
+       },
+       "reviewed": true,
+       "words": [
+        "viagem"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Proposta formal no Rio",
+      "context": "Sexta · 16:00 · você redige mensagens e propostas com condições, concessões e prazos",
+      "context_es": "Viernes · 16:00 · redactás mensajes y propuestas con condiciones, concesiones y plazos"
+     },
+     "exercises": [
+      {
+       "id": "b2t1-5-wg-proposta-projeto",
+       "type": "writing-guided",
+       "topic": "b2.t1",
+       "prompt": "Escreva um e-mail para a Ana negociando a entrega de um projeto de trabalho no Rio: aceite o desafio, estabeleça condições claras e proponha um plano B.",
+       "prompt_es": "Escribí un correo a Ana negociando la entrega de un proyecto laboral en Río: aceptá el desafío, fijá condiciones claras y proponé un plan B.",
+       "constraints": [
+        "Usá al menos una conjunción concesiva (*embora*, *ainda que* o *mesmo que* + subjuntivo).",
+        "Incluí dos condicionales distintas (*caso*, *contanto que*, *desde que* o *a menos que* + subjuntivo).",
+        "Sumá un límite temporal (*antes que* o *até que* + subjuntivo).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Recordá que *caso* nunca va con futuro do subjuntivo: *caso surja*, *caso precisem*.",
+        "Con *embora*, el verbo va siempre en subjuntivo incluso al describir un hecho real."
+       ],
+       "checklist": [
+        "Todas las conjunciones adverbiales rigen subjuntivo.",
+        "La concordancia temporal entre oración principal y subordinada es coherente.",
+        "El tono es profesional y propone condiciones concretas."
+       ],
+       "model": "Oi, Ana! Embora o cronograma deste mês seja bastante apertado, nossa equipe topa conduzir a nova fase do projeto. Assinamos o termo hoje, desde que o cliente envie os arquivos atualizados até terça-feira. Caso surja alguma alteração no escopo, ajustaremos as datas antes que o trimestre termine. Também deixaremos um relatório semanal aberto a fim de que todos acompanhem o andamento. Aguardo sua confirmação para iniciarmos os trabalhos.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-5-wg-politica-publica",
+       "type": "writing-guided",
+       "topic": "b2.t1",
+       "prompt": "Redija uma breve nota técnica defendendo uma proposta de melhoria urbana no Rio (transporte, parques ou saneamento) diante de possíveis críticas.",
+       "prompt_es": "Redactá una breve nota técnica defendiendo una propuesta de mejora urbana en Río (transporte, parques o saneamiento) frente a posibles críticas.",
+       "constraints": [
+        "Usá *por mais que* o *ainda que* para reconocer una objeción.",
+        "Incluí *a fim de que* para explicar el objetivo de la medida.",
+        "Usá al menos una oración con imperfeito do subjuntivo (*caso houvesse*, *mesmo que fosse* o *sem que* en pasado).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Mantené la concordancia: principal en futuro do pretérito (*seria*, *reduziria*) combina con imperfeito do subjuntivo (*fosse*, *houvesse*).",
+        "Evitá *embora* con indicativo: usá *embora exija*, *embora custe*."
+       ],
+       "checklist": [
+        "Incluiste una concesión, una finalidad con *a fim de que* y un imperfeito do subjuntivo.",
+        "Los verbos subordinados están conjugados en subjuntivo.",
+        "La argumentación es clara y en registro formal."
+       ],
+       "model": "A ampliação das faixas exclusivas de ônibus é urgente para a mobilidade carioca. Por mais que a medida gere resistência inicial entre motoristas, ela reduz o tempo de deslocamento de milhares de trabalhadores. Propomos implantar o corredor em etapas, a fim de que o comércio local se adapte sem prejuízos. Mesmo que houvesse custos extras de sinalização, o ganho ambiental compensaria o investimento em poucos meses. A comissão seguirá aberta ao diálogo até que todos os bairros sejam ouvidos.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-5-wf-logistica-viagem",
+       "type": "writing-free",
+       "topic": "b2.t1",
+       "prompt": "Escreva uma mensagem para o grupo (Leo, Lea, Tom, Rafa e Martín) organizando a logística de uma viagem de trabalho no Rio: horários, imprevistos possíveis e acordos do grupo.",
+       "prompt_es": "Escribí un mensaje para el grupo (Leo, Lea, Tom, Rafa y Martín) organizando la logística de un viaje de trabajo en Río: horarios, imprevistos posibles y acuerdos del grupo.",
+       "tips": [
+        "Combiná conjunciones de condición (*caso*, *a menos que*, *contanto que*), tiempo (*antes que*, *até que*) y concesión (*embora*, *mesmo que*).",
+        "Revisá que *sem que* lleve subjuntivo cuando cambia el sujeto (*sem que o grupo fique esperando*)."
+       ],
+       "checklist": [
+        "Usaste al menos cuatro conjunciones adverbiales distintas con subjuntivo.",
+        "No mezclaste *caso* con futuro do subjuntivo ni *embora* con indicativo.",
+        "El mensaje resuelve horarios, plan B y acuerdos de forma natural."
+       ],
+       "model": "Pessoal, segue o plano para a nossa viagem ao congresso no Rio. Vamos sair para o aeroporto às seis, antes que o trânsito da Linha Vermelha fique congestionado. A menos que haja alteração no voo do Martín, todos nos encontraremos no hotel às onze. Embora a agenda da tarde seja corrida, reservamos um intervalo de almoço a fim de que o grupo revise os slides com calma. Caso alguém precise trocar o horário do traslado, avise no grupo sem que a recepção fique sem notícia. Até amanhã cedo!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "b2.t2",
+   "tags": [
+    "b2.subj.compostos"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Los tres tiempos compuestos del subjuntivo en portugués se arman siempre con el auxiliar **ter** (nunca *haver*, a diferencia del español *haber*) + **particípio invariable**: *Espero que você **tenha terminado***, *Se nós **tivéssemos revisado***, *Quando eles **tiverem enviado***.",
+     "**Pretérito perfeito composto** (*tenha, tenhamos, tenham* + particípio): expresa un hecho concluido evaluado desde el presente, con duda, deseo o concesión (*Duvido que ela tenha recebido o e-mail*; *Embora tenhamos trabalhado muito*).",
+     "**Mais-que-perfeito composto** (*tivesse, tivéssemos, tivessem* + particípio): expresa hipótesis irreales en el pasado o deseos no realizados (*Se tivéssemos reservado a sala antes, ninguém teria ficado de fora*).",
+     "**Futuro composto** (*tiver, tivermos, tiverem* + particípio): principal trampa para hispanohablantes. Donde el español usa *cuando hayas terminado*, el portugués exige futuro composto: *Quando você **tiver terminado***."
+    ],
+    "table": {
+     "head": [
+      "Tiempo compuesto",
+      "Auxiliar *ter* (eu / ele / nós / eles)",
+      "Uso principal",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "Pretérito perfeito composto",
+       "tenha / tenha / tenhamos / tenham",
+       "Hecho concluido con duda, deseo o concesión en el presente",
+       "Espero que a Ana tenha enviado o relatório."
+      ],
+      [
+       "Mais-que-perfeito composto",
+       "tivesse / tivesse / tivéssemos / tivessem",
+       "Condición irreal en el pasado (con *se*) o lamento",
+       "Se tivéssemos revisado os dados, evitaríamos o erro."
+      ],
+      [
+       "Futuro composto",
+       "tiver / tiver / tivermos / tiverem",
+       "Acción futura anterior a otra (con *quando, assim que, se*)",
+       "Assim que eles tiverem fechado o orçamento, avisaremos o grupo."
+      ],
+      [
+       "Trampa del español",
+       "nunca *haya / hubiera* ni *tenha* tras *quando*",
+       "Se usa *ter* (no *haver*) y *tiver* para anterioridad futura",
+       "Quando você tiver lido (no ~~haya lido~~ ni ~~tenha lido~~)."
+      ]
+     ]
+    },
+    "more": [
+     "Con el auxiliar *ter*, el participio es siempre **invariable** (masculino singular), sin importar el sujeto ni el complemento: *Espero que **elas** tenham **terminado** as tarefas* (nunca ~~terminadas~~).",
+     "Los participios irregulares más frecuentes se combinan igual con *ter*: *feito* (*fazer*), *visto* (*ver*), *dito* (*dizer*), *escrito* (*escrever*), *aberto* (*abrir*), *posto* (*pôr*), *vindo* (*vir*).",
+     "Cuidá la tilde aguda en la primera persona del plural del mais-que-perfeito: *nós **tivéssemos*** (esdrújula, siempre acentuada).",
+     "En condicionales irreales del pasado, el mais-que-perfeito composto del subjuntivo suele combinarse con el futuro do pretérito composto: *Se o Leo **tivesse avisado**, nós **teríamos esperado***."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Balanço do festival no Rio",
+      "context": "Segunda-feira · 10:00 · a equipe analisa os resultados do encontro cultural na pousada",
+      "context_es": "Lunes · 10:00 · el equipo analiza los resultados del encuentro cultural en la pousada"
+     },
+     "exercises": [
+      {
+       "id": "b2t2-1-det-perfeito-mqp",
+       "type": "detective",
+       "tag": "b2.subj.compostos",
+       "sentences": [
+        {
+         "pt": "Espero que a Ana tenha enviado o relatório final.",
+         "highlight": "tenha enviado"
+        },
+        {
+         "pt": "Duvido que eles tenham esquecido o horário da reunião.",
+         "highlight": "tenham esquecido"
+        },
+        {
+         "pt": "Embora tenhamos enfrentado atrasos, o público gostou muito.",
+         "highlight": "tenhamos enfrentado"
+        },
+        {
+         "pt": "Se nós tivéssemos reservado o salão maior, todos teriam entrado.",
+         "highlight": "tivéssemos reservado"
+        },
+        {
+         "pt": "Tomara que o Leo tivesse avisado antes da mudança.",
+         "highlight": "tivesse avisado"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los tiempos compuestos del subjuntivo usan el auxiliar *ter* (no *haver*) + participio invariable: *tenha/tenhamos/tenham* para hechos evaluados desde el presente y *tivesse/tivéssemos/tivessem* para hipótesis irreales en el pasado.",
+         "correct": true
+        },
+        {
+         "text": "En portugués brasileño, el auxiliar obligatorio del subjuntivo compuesto es *haver*, igual que en español."
+        },
+        {
+         "text": "El participio concuerda en género y número con el sujeto de la oración."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Espero que o Rafa ___ confirmado a reserva do auditório. (ter — perfeito composto do subjuntivo)",
+         "answers": [
+          "tenha"
+         ],
+         "dims": {
+          "tense": "perfeito",
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Se nós ___ revisado o cronograma ontem, não haveria atraso. (ter — mais-que-perfeito composto do subjuntivo)",
+         "answers": [
+          "tivéssemos"
+         ],
+         "dims": {
+          "tense": "mqp",
+          "person": "nos"
+         }
+        },
+        {
+         "text": "Duvido que eles ___ ignorado a mensagem da Ana. (ter — perfeito composto do subjuntivo)",
+         "answers": [
+          "tenham"
+         ],
+         "dims": {
+          "tense": "perfeito",
+          "person": "eles"
+         }
+        }
+       ],
+       "curiosities": [
+        "En portugués brasileño, *ter* reemplazó a *haver* en los tiempos compuestos del subjuntivo: *tenha feito*, *tivesse visto*, *tivermos fechado*."
+       ],
+       "reviewed": true,
+       "words": [
+        "reserva",
+        "mensagem",
+        "ter",
+        "horário",
+        "reunião",
+        "mudança",
+        "público",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t2-1-det-futuro-comp",
+       "type": "detective",
+       "tag": "b2.subj.compostos",
+       "sentences": [
+        {
+         "pt": "Quando você tiver terminado a planilha, mande no grupo.",
+         "highlight": "tiver terminado"
+        },
+        {
+         "pt": "Assim que nós tivermos fechado o orçamento, abriremos as inscrições.",
+         "highlight": "tivermos fechado"
+        },
+        {
+         "pt": "Logo que eles tiverem revisado o texto, podemos publicar.",
+         "highlight": "tiverem revisado"
+        },
+        {
+         "pt": "Se eu tiver concluído a ata até as cinco, envio hoje mesmo.",
+         "highlight": "tiver concluído"
+        },
+        {
+         "pt": "Quando a Lea tiver organizado as fotos, faremos a postagem.",
+         "highlight": "tiver organizado"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Para una acción futura concluida antes de otra (con *quando, assim que, logo que, se*), el portugués usa el futuro composto del subjuntivo (*tiver / tivermos / tiverem* + participio), nunca *tenha*.",
+         "correct": true
+        },
+        {
+         "text": "Después de *quando* y *assim que*, el portugués usa *tenha* + participio, exactamente como el español *haya*."
+        },
+        {
+         "text": "El futuro composto del subjuntivo solo existe en la tercera persona del singular."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Quando o Tom ___ enviado os arquivos, avise a equipe. (ter — futuro comp. subj.)",
+         "answers": [
+          "tiver"
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Assim que nós ___ definido a nova data, publicaremos o convite. (ter — futuro comp. subj.)",
+         "answers": [
+          "tivermos"
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "nos"
+         }
+        },
+        {
+         "text": "Logo que vocês ___ aprovado o orçamento, o projeto começa. (ter — futuro comp. subj.)",
+         "answers": [
+          "tiverem"
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "eles"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "foto",
+        "data",
+        "projeto",
+        "texto"
+       ]
+      },
+      {
+       "id": "b2t2-1-ch-espero-tenha",
+       "type": "choice",
+       "tag": "b2.subj.compostos",
+       "prompt": "A Ana quer saber se o Leo recebeu a planilha final do encontro. Qual frase soa natural e correta em português brasileiro?",
+       "prompt_es": "La Ana quiere expresar que espera que el Leo haya recibido la planilla final del encuentro. ¿Qué frase suena natural y correcta en portugués brasileño?",
+       "options": [
+        {
+         "text": "Espero que o Leo tenha recebido a planilha final.",
+         "correct": true
+        },
+        {
+         "text": "Espero que o Leo haja recebido a planilha final.",
+         "rule": "En portugués brasileño moderno, el auxiliar de los tiempos compuestos del subjuntivo es *ter*, no *haver*."
+        },
+        {
+         "text": "Espero que o Leo tenha recebida a planilha final.",
+         "rule": "Con el auxiliar *ter*, el participio es siempre invariable en género y número."
+        },
+        {
+         "text": "Espero que o Leo tiver recebido a planilha final.",
+         "rule": "Después de *espero que* se usa el pretérito perfeito composto, no el futuro composto."
+        }
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-1-ch-quando-tiver",
+       "type": "choice",
+       "tag": "b2.subj.compostos",
+       "prompt": "O Rafa pede ao Martín que avise assim que finalizar o orçamento da oficina. Qual opção está certa?",
+       "prompt_es": "El Rafa le pide al Martín que avise apenas termine el presupuesto del taller. ¿Qué opción está bien?",
+       "options": [
+        {
+         "text": "Avise a equipe quando você tiver fechado o orçamento.",
+         "correct": true
+        },
+        {
+         "text": "Avise a equipe quando você tenha fechado o orçamento.",
+         "rule": "Con *quando* referido a una acción futura anterior a otra, el portugués exige el futuro composto del subjuntivo, no el pretérito perfeito composto."
+        },
+        {
+         "text": "Avise a equipe quando você tivesse fechado o orçamento.",
+         "rule": "El mais-que-perfeito composto expresa hipótesis pasadas irreales, no una condición futura."
+        }
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-1-det-invariavel",
+       "type": "detective",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Ainda bem que a Ana tenha feito a lista de convidados.",
+         "highlight": "tenha feito"
+        },
+        {
+         "pt": "Se elas tivessem visto o aviso, não teriam atrasado.",
+         "highlight": "tivessem visto"
+        },
+        {
+         "pt": "Quando vocês tiverem escrito o resumo, enviem por e-mail.",
+         "highlight": "tiverem escrito"
+        },
+        {
+         "pt": "Espero que o Martín tenha aberto a pasta compartilhada.",
+         "highlight": "tenha aberto"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Tanto los participios regulares como los irregulares (*feito, visto, escrito, aberto*) permanecen invariables después del auxiliar *ter*.",
+         "correct": true
+        },
+        {
+         "text": "Los participios irregulares cambian al femenino cuando el sujeto es femenino."
+        },
+        {
+         "text": "Con *ter*, no se pueden usar participios irregulares como *feito* o *visto*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Ainda bem que o Tom tenha ___ o relatório ontem. (fazer)",
+         "answers": [
+          "feito"
+         ],
+         "dims": {
+          "tense": "perfeito",
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Quando a Lea tiver ___ todas as mensagens, ela responde. (ler)",
+         "answers": [
+          "lido"
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "ele"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mensagem",
+        "lista",
+        "fazer",
+        "ler",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t2-1-ch-se-tivessem",
+       "type": "choice",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "prompt": "O grupo lamenta não ter reservado o salão com antecedência. Qual frase expressa essa hipótese irreal no passado?",
+       "prompt_es": "El grupo lamenta no haber reservado el salón con anticipación. ¿Qué frase expresa esa hipótesis irreal en el pasado?",
+       "options": [
+        {
+         "text": "Se eles tivessem reservado o salão antes, o evento teria sido maior.",
+         "correct": true
+        },
+        {
+         "text": "Se eles tenham reservado o salão antes, o evento teria sido maior.",
+         "rule": "Para una condición irreal en el pasado con *se*, hace falta el mais-que-perfeito composto del subjuntivo."
+        },
+        {
+         "text": "Se eles tiverem reservado o salão antes, o evento teria sido maior.",
+         "rule": "El futuro composto sirve para condiciones futuras posibles, no para hechos pasados que no ocurrieron."
+        }
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "evento"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Revisão das etapas do projeto",
+      "context": "Segunda-feira · 11:30 · cada pessoa confere prazos e decisões da equipe",
+      "context_es": "Lunes · 11:30 · cada persona revisa plazos y decisiones del equipo"
+     },
+     "exercises": [
+      {
+       "id": "b2t2-2-gap-perf-eu-enviar",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o pretérito perfeito composto do subjuntivo (ter + enviar).",
+       "context_es": "Completá con el pretérito perfeito composto del subjuntivo (ter + enviar).",
+       "text": "Duvido que eu ___ o arquivo errado ontem.",
+       "answers": [
+        "tenha enviado"
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "eu"
+       },
+       "errors": [
+        {
+         "answer": "haja enviado",
+         "rule": "En portugués brasileño se usa el auxiliar *ter*, no *haver*."
+        },
+        {
+         "answer": "tiver enviado",
+         "rule": "Después de *duvido que* corresponde el pretérito perfeito composto, no el futuro composto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t2-2-gap-perf-nos-decidir",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o pretérito perfeito composto do subjuntivo (ter + decidir).",
+       "context_es": "Completá con el pretérito perfeito composto del subjuntivo (ter + decidir).",
+       "text": "Que bom que nós ___ mudar a data do encontro!",
+       "answers": [
+        "tenhamos decidido"
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "tivéssemos decidido",
+         "rule": "Después de *que bom que* evaluando un hecho real del pasado, se usa el pretérito perfeito composto."
+        },
+        {
+         "answer": "hajamos decidido",
+         "rule": "El auxiliar habitual en portugués brasileño es *ter*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "decidir",
+        "ter",
+        "data",
+        "encontro"
+       ]
+      },
+      {
+       "id": "b2t2-2-gap-perf-eles-fazer",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o pretérito perfeito composto do subjuntivo (ter + fazer).",
+       "context_es": "Completá con el pretérito perfeito composto del subjuntivo (ter + fazer).",
+       "text": "Espero que eles ___ todas as correções no texto.",
+       "answers": [
+        "tenham feito"
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "tenham fazido",
+         "rule": "El verbo *fazer* tiene participio irregular."
+        },
+        {
+         "answer": "tenham feitas",
+         "rule": "Con el auxiliar *ter*, el participio es siempre invariable."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "fazer",
+        "texto"
+       ]
+      },
+      {
+       "id": "b2t2-2-gap-mqp-ele-avisar",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o mais-que-perfeito composto do subjuntivo (ter + avisar).",
+       "context_es": "Completá con el mais-que-perfeito composto del subjuntivo (ter + avisar).",
+       "text": "Se o Leo ___ mais cedo, teríamos mudado a sala.",
+       "answers": [
+        "tivesse avisado"
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "tenha avisado",
+         "rule": "En una condición irreal del pasado con *se*, hace falta el mais-que-perfeito composto."
+        },
+        {
+         "answer": "houvesse avisado",
+         "rule": "En portugués brasileño actual se prefiere el auxiliar *ter*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sala",
+        "ter",
+        "avisar"
+       ]
+      },
+      {
+       "id": "b2t2-2-gap-mqp-nos-revisar",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o mais-que-perfeito composto do subjuntivo (ter + revisar).",
+       "context_es": "Completá con el mais-que-perfeito composto del subjuntivo (ter + revisar).",
+       "text": "Se nós ___ os números ontem, evitaríamos o atraso.",
+       "answers": [
+        "tivéssemos revisado"
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "tenhamos revisado",
+         "rule": "Para una hipótesis pasada irreal con *se*, se usa el mais-que-perfeito composto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t2-2-gap-mqp-eles-abrir",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o mais-que-perfeito composto do subjuntivo (ter + abrir).",
+       "context_es": "Completá con el mais-que-perfeito composto del subjuntivo (ter + abrir).",
+       "text": "Tomara que eles ___ o formulário antes do prazo.",
+       "answers": [
+        "tivessem aberto"
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "tivessem abrido",
+         "rule": "El verbo *abrir* tiene participio irregular."
+        },
+        {
+         "answer": "tenham aberto",
+         "rule": "Aquí se pide el mais-que-perfeito composto para un deseo pasado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "abrir",
+        "ter",
+        "prazo"
+       ]
+      },
+      {
+       "id": "b2t2-2-gap-fut-voce-terminar",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o futuro composto do subjuntivo (ter + terminar).",
+       "context_es": "Completá con el futuro composto del subjuntivo (ter + terminar).",
+       "text": "Quando você ___ a apresentação, compartilhe o link com o grupo.",
+       "answers": [
+        "tiver terminado"
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "tenha terminado",
+         "rule": "Con *quando* para anterioridad futura, el portugués exige el futuro composto, no el pretérito perfeito composto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t2-2-gap-fut-nos-fechar",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o futuro composto do subjuntivo (ter + fechar).",
+       "context_es": "Completá con el futuro composto del subjuntivo (ter + fechar).",
+       "text": "Assim que nós ___ o contrato, começaremos a divulgação.",
+       "answers": [
+        "tivermos fechado"
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "tenhamos fechado",
+         "rule": "Después de *assim que* en sentido futuro, va el futuro composto del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t2-2-se-haja",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "prompt": "Mensagem do Martín sobre a sala do encontro. Há um erro de auxiliar.",
+       "prompt_es": "Mensaje del Martín sobre la sala del encuentro. Hay un error de auxiliar.",
+       "tokens": [
+        "Espero",
+        "que",
+        "o",
+        "Rafa",
+        "haja",
+        "confirmado",
+        "a",
+        "reserva",
+        "da",
+        "sala."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "tenha"
+       ],
+       "rule": "En portugués brasileño, los tiempos compostos del subjuntivo usan el auxiliar *ter* (no *haver*).",
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "reserva",
+        "sala"
+       ]
+      },
+      {
+       "id": "b2t2-2-ord-espero-tenha",
+       "type": "order",
+       "tag": "b2.subj.compostos",
+       "prompt": "Expresse a esperança de que a Ana já mandou o documento.",
+       "prompt_es": "Expresá la esperanza de que la Ana ya haya mandado el documento.",
+       "chunks": [
+        "o relatório",
+        "enviado",
+        "tenha",
+        "espero que",
+        "a Ana"
+       ],
+       "answers": [
+        [
+         "espero que",
+         "a Ana",
+         "tenha",
+         "enviado",
+         "o relatório"
+        ]
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t2-2-se-quando-tenha",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "prompt": "Instrução da Ana no grupo do projeto. Há um erro de tempo verbal.",
+       "prompt_es": "Instrucción de la Ana en el grupo del proyecto. Hay un error de tiempo verbal.",
+       "tokens": [
+        "Quando",
+        "vocês",
+        "tenham",
+        "revisado",
+        "os",
+        "slides,",
+        "enviem",
+        "para",
+        "a",
+        "Ana."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tiverem"
+       ],
+       "rule": "Con *quando* referido a una acción futura anterior a otra, el portugués usa el futuro composto del subjuntivo.",
+       "dims": {
+        "tense": "futuro",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-2-ord-se-tivessemos",
+       "type": "order",
+       "tag": "b2.subj.compostos",
+       "prompt": "Monte a condição irreal no passado sobre a decisão do grupo.",
+       "prompt_es": "Armá la condición irreal en el pasado sobre la decisión del grupo.",
+       "chunks": [
+        "a tempo",
+        "tivéssemos",
+        "se",
+        "decidido",
+        "nós"
+       ],
+       "answers": [
+        [
+         "se",
+         "nós",
+         "tivéssemos",
+         "decidido",
+         "a tempo"
+        ]
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      },
+      {
+       "id": "b2t2-2-ch-part-invariavel",
+       "type": "choice",
+       "tag": "b2.subj.compostos",
+       "prompt": "O Tom comenta sobre as anotações da Ana e da Lea. Qual frase está correta?",
+       "prompt_es": "El Tom comenta sobre las anotaciones de la Ana y la Lea. ¿Qué frase está correcta?",
+       "options": [
+        {
+         "text": "Acredito que a Ana e a Lea já tenham concluído as anotações.",
+         "correct": true
+        },
+        {
+         "text": "Acredito que a Ana e a Lea já tenham concluídas as anotações.",
+         "rule": "Con el auxiliar *ter*, el participio permanece siempre invariable."
+        },
+        {
+         "text": "Acredito que a Ana e a Lea já tiverem concluído as anotações.",
+         "rule": "Con *acredito que* no corresponde el futuro composto, sino el pretérito perfeito composto."
+        }
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-2-ord-quando-tiver",
+       "type": "order",
+       "tag": "b2.subj.compostos",
+       "prompt": "Monte a condição futura sobre a redação do texto.",
+       "prompt_es": "Armá la condición futura sobre la redacción del texto.",
+       "chunks": [
+        "tiver",
+        "o texto",
+        "quando",
+        "você",
+        "escrito"
+       ],
+       "answers": [
+        [
+         "quando",
+         "você",
+         "tiver",
+         "escrito",
+         "o texto"
+        ]
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "texto"
+       ]
+      },
+      {
+       "id": "b2t2-2-se-tivessemos-sem-acento",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "prompt": "Comentário do Leo sobre o conselho do Tom. Há um erro de acentuação.",
+       "prompt_es": "Comentario del Leo sobre el consejo del Tom. Hay un error de acentuación.",
+       "tokens": [
+        "Se",
+        "nós",
+        "tivessemos",
+        "ouvido",
+        "o",
+        "Tom,",
+        "o",
+        "evento",
+        "teria",
+        "sido",
+        "melhor."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tivéssemos"
+       ],
+       "rule": "La primera persona del plural del mais-que-perfeito del subjuntivo es esdrújula y lleva tilde aguda obligatoria.",
+       "dims": {
+        "tense": "mqp",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "evento"
+       ]
+      },
+      {
+       "id": "b2t2-2-ord-assim-tiverem",
+       "type": "order",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "prompt": "Monte a oração sobre o cumprimento do prazo.",
+       "prompt_es": "Armá la oración sobre el cumplimiento del plazo.",
+       "chunks": [
+        "tiverem",
+        "o prazo",
+        "assim que",
+        "cumprido",
+        "eles"
+       ],
+       "answers": [
+        [
+         "assim que",
+         "eles",
+         "tiverem",
+         "cumprido",
+         "o prazo"
+        ]
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "prazo"
+       ]
+      },
+      {
+       "id": "b2t2-2-se-part-feminino",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "prompt": "Nota do Rafa sobre a lista de convidados. Há um erro de concordância.",
+       "prompt_es": "Nota del Rafa sobre la lista de invitados. Hay un error de concordancia.",
+       "tokens": [
+        "Duvido",
+        "que",
+        "ela",
+        "tenha",
+        "enviada",
+        "a",
+        "lista",
+        "para",
+        "todos."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "enviado"
+       ],
+       "rule": "El participio acompañado del auxiliar *ter* es siempre invariable (masculino singular).",
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "lista"
+       ]
+      },
+      {
+       "id": "b2t2-2-ord-embora-tenham",
+       "type": "order",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "prompt": "Monte a oração concessiva sobre o esforço da equipe.",
+       "prompt_es": "Armá la oración concesiva sobre el esfuerzo del equipo.",
+       "chunks": [
+        "muito",
+        "trabalhado",
+        "embora",
+        "tenham",
+        "eles"
+       ],
+       "answers": [
+        [
+         "embora",
+         "eles",
+         "tenham",
+         "trabalhado",
+         "muito"
+        ]
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Ata da reunião de avaliação",
+      "context": "Terça-feira · 09:30 · a Ana manda o resumo oficial do projeto no e-mail da equipe",
+      "context_es": "Martes · 09:30 · la Ana manda el resumen oficial del proyecto por correo al equipo"
+     },
+     "exercises": [
+      {
+       "id": "b2t2-3-read-ata",
+       "type": "reading",
+       "title": "Balanço do Encontro Cultural no Rio",
+       "text": "Pessoal, bom dia!\nSegue o resumo da nossa reunião de avaliação sobre o Encontro Cultural na pousada.\nEmbora tenhamos enfrentado alguns imprevistos com o som na sexta-feira, espero que todos tenham ficado satisfeitos com o resultado geral. Mais de oitenta pessoas participaram das oficinas.\nNo balanço técnico, ficou claro que, se tivéssemos confirmado o equipamento com uma semana de antecedência, não teríamos perdido tempo na abertura. Também concordamos que, caso o Martín tivesse chegado na quinta-feira, a tradução do material teria ficado pronta antes da primeira palestra.\nPara a próxima edição, combinamos dois prazos: assim que vocês tiverem revisado o relatório de atividades, vamos enviá-lo aos parceiros; e quando o Rafa tiver fechado as contas do trimestre, abriremos a agenda de novembro.\nUm abraço,\nAna\n",
+       "questions": [
+        {
+         "tag": "b2.subj.compostos",
+         "prompt": "Qual problema teria sido evitado com mais antecedência, segundo a ata?",
+         "options": [
+          {
+           "text": "A perda de tempo na abertura por causa do equipamento de som.",
+           "correct": true
+          },
+          {
+           "text": "A baixa participação do público nas oficinas.",
+           "rule": "El texto dice que más de ochenta personas participaron.",
+           "content": true
+          },
+          {
+           "text": "O cancelamento da agenda de novembro.",
+           "rule": "La agenda de novembro sigue en pie para la próxima edición.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "tense": "mqp",
+          "person": "nos"
+         }
+        },
+        {
+         "tag": "b2.subj.compostos",
+         "prompt": "O que acontecerá quando o Rafa concluir o fechamento das contas?",
+         "options": [
+          {
+           "text": "A equipe abrirá a agenda de novembro.",
+           "correct": true
+          },
+          {
+           "text": "O Martín traduzirá o material da palestra.",
+           "rule": "La traducción era de la edición pasada.",
+           "content": true
+          },
+          {
+           "text": "O relatório será descartado.",
+           "rule": "El informe se enviará a los socios.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "ele"
+         }
+        },
+        {
+         "tag": "b2.subj.compostos",
+         "prompt": "Por que a Ana escreveu «assim que vocês tiverem revisado» em vez de «tenham revisado»?",
+         "options": [
+          {
+           "text": "Porque indica uma ação futura que precisa terminar antes do envio aos parceiros.",
+           "correct": true
+          },
+          {
+           "text": "Porque expressa uma hipótese irreal sobre o passado.",
+           "rule": "Las hipótesis irreales del pasado usan el mais-que-perfeito composto.",
+           "content": true
+          },
+          {
+           "text": "Porque «assim que» nunca aceita o auxiliar *ter*.",
+           "rule": "El futuro composto se construye justamente con *ter*.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "eles"
+         }
+        },
+        {
+         "tag": "b2.subj.compostos",
+         "prompt": "Que valor tem a expressão «Embora tenhamos enfrentado alguns imprevistos»?",
+         "options": [
+          {
+           "text": "Concessão sobre um fato já ocorrido que não impediu o bom resultado.",
+           "correct": true
+          },
+          {
+           "text": "Condição futura que ainda depende de aprovação.",
+           "rule": "Los imprevistos ya ocurrieron el viernes.",
+           "content": true
+          },
+          {
+           "text": "Lamento sobre algo que nunca aconteceu.",
+           "rule": "El texto afirma que los imprevistos sí ocurrieron.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "tense": "perfeito",
+          "person": "nos"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "feira",
+        "ter",
+        "tempo",
+        "dia",
+        "semana",
+        "agenda",
+        "encontro",
+        "reunião",
+        "prazo",
+        "palestra",
+        "público",
+        "relatório",
+        "resultado",
+        "hipótese"
+       ]
+      },
+      {
+       "id": "b2t2-3-tr-espero-tenha",
+       "type": "translate",
+       "tag": "b2.subj.compostos",
+       "from": "es",
+       "source": "Espero que Ana haya enviado el informe.",
+       "answers": [
+        "Espero que a Ana tenha enviado o relatório.",
+        "Espero que Ana tenha enviado o relatório."
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "Espero que a Ana haja enviado o relatório.",
+         "rule": "En portugués brasileño se usa el auxiliar *ter*, no *haver*."
+        },
+        {
+         "answer": "Espero que a Ana tiver enviado o relatório.",
+         "rule": "Después de *espero que* corresponde el pretérito perfeito composto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t2-3-se-haja-dito",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "prompt": "Comentário da Lea sobre a reunião. Há um erro de auxiliar.",
+       "prompt_es": "Comentario de la Lea sobre la reunión. Hay un error de auxiliar.",
+       "tokens": [
+        "Não",
+        "acredito",
+        "que",
+        "o",
+        "Tom",
+        "haja",
+        "dito",
+        "isso",
+        "na",
+        "reunião."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "tenha"
+       ],
+       "rule": "En portugués brasileño moderno, el auxiliar del subjuntivo compuesto es *ter*, no *haver*.",
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "reunião"
+       ]
+      },
+      {
+       "id": "b2t2-3-tr-se-tivessemos",
+       "type": "translate",
+       "tag": "b2.subj.compostos",
+       "from": "es",
+       "source": "Si hubiéramos revisado el contrato, habríamos evitado el error.",
+       "answers": [
+        "Se tivéssemos revisado o contrato, teríamos evitado o erro.",
+        "Se nós tivéssemos revisado o contrato, teríamos evitado o erro."
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "Se houvéssemos revisado o contrato, teríamos evitado o erro.",
+         "rule": "En portugués brasileño habitual se emplea el auxiliar *ter*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-3-se-se-tenham-chegado",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "prompt": "Observação do Rafa sobre a abertura do evento. Há um erro de tempo verbal.",
+       "prompt_es": "Observación del Rafa sobre la apertura del evento. Hay un error de tiempo verbal.",
+       "tokens": [
+        "Se",
+        "eles",
+        "tenham",
+        "chegado",
+        "mais",
+        "cedo,",
+        "teriam",
+        "visto",
+        "a",
+        "abertura."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tivessem"
+       ],
+       "rule": "En una condición irreal del pasado con *se*, hace falta el mais-que-perfeito composto del subjuntivo.",
+       "dims": {
+        "tense": "mqp",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-3-tr-quando-tiver",
+       "type": "translate",
+       "tag": "b2.subj.compostos",
+       "from": "es",
+       "source": "Cuando hayas terminado el texto, avisa al grupo.",
+       "answers": [
+        "Quando você tiver terminado o texto, avise o grupo.",
+        "Quando tiver terminado o texto, avise o grupo."
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "Quando você tenha terminado o texto, avise o grupo.",
+         "rule": "Con *quando* para una acción futura anterior a otra, el portugués exige el futuro composto del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "texto"
+       ]
+      },
+      {
+       "id": "b2t2-3-se-assim-tenhamos",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "prompt": "Aviso do Leo no grupo das fotos. Há um erro de tempo verbal.",
+       "prompt_es": "Aviso del Leo en el grupo de fotos. Hay un error de tiempo verbal.",
+       "tokens": [
+        "Assim",
+        "que",
+        "nós",
+        "tenhamos",
+        "organizado",
+        "as",
+        "fotos,",
+        "publicaremos",
+        "o",
+        "álbum."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "tivermos"
+       ],
+       "rule": "Después de *assim que* con valor futuro, corresponde el futuro composto del subjuntivo.",
+       "dims": {
+        "tense": "futuro",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "foto"
+       ]
+      },
+      {
+       "id": "b2t2-3-tr-duvido-tenham",
+       "type": "translate",
+       "tag": "b2.subj.compostos",
+       "from": "es",
+       "source": "Dudo que ellos hayan visto el mensaje.",
+       "answers": [
+        "Duvido que eles tenham visto a mensagem.",
+        "Duvido de que eles tenham visto a mensagem."
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "Duvido que eles hajam visto a mensagem.",
+         "rule": "En portugués brasileño el auxiliar es *ter*, no *haver*."
+        },
+        {
+         "answer": "Duvido que eles tenham vista a mensagem.",
+         "rule": "El participio con *ter* es siempre invariable."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mensagem"
+       ]
+      },
+      {
+       "id": "b2t2-3-se-part-plural",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "prompt": "Elogio da Ana ao grupo de estudos. Há um erro de concordância.",
+       "prompt_es": "Elogio de la Ana al grupo de estudios. Hay un error de concordancia.",
+       "tokens": [
+        "Que",
+        "bom",
+        "que",
+        "vocês",
+        "tenham",
+        "escolhidos",
+        "um",
+        "tema",
+        "tão",
+        "relevante!"
+       ],
+       "wrong": 5,
+       "corrections": [
+        "escolhido"
+       ],
+       "rule": "Con el auxiliar *ter*, el participio no varía en plural.",
+       "dims": {
+        "tense": "perfeito",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-3-tr-assim-tiverem",
+       "type": "translate",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "from": "es",
+       "source": "En cuanto hayan cerrado el presupuesto, empezaremos.",
+       "answers": [
+        "Assim que tiverem fechado o orçamento, começaremos.",
+        "Assim que eles tiverem fechado o orçamento, começaremos.",
+        "Assim que vocês tiverem fechado o orçamento, começaremos."
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "Assim que tenham fechado o orçamento, começaremos.",
+         "rule": "Con *assim que* en futuro, el portugués usa el futuro composto del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-3-se-tiver-ontem",
+       "type": "spot-error",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "prompt": "Comentário do Tom sobre o e-mail de ontem. Há um erro de tempo verbal.",
+       "prompt_es": "Comentario del Tom sobre el correo de ayer. Hay un error de tiempo verbal.",
+       "tokens": [
+        "Se",
+        "a",
+        "Lea",
+        "tiver",
+        "aberto",
+        "o",
+        "e-mail",
+        "ontem,",
+        "saberia",
+        "da",
+        "mudança."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "tivesse"
+       ],
+       "rule": "Una hipótesis irreal sobre el pasado (*ontem*, *saberia*) exige el mais-que-perfeito composto del subjuntivo.",
+       "dims": {
+        "tense": "mqp",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "mudança"
+       ]
+      },
+      {
+       "id": "b2t2-3-tr-embora-tenhamos",
+       "type": "translate",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "from": "es",
+       "source": "Aunque hayamos trabajado mucho, faltan algunos detalles.",
+       "answers": [
+        "Embora tenhamos trabalhado muito, faltam alguns detalhes.",
+        "Embora nós tenhamos trabalhado muito, faltam alguns detalhes."
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "Embora tivermos trabalhado muito, faltam alguns detalhes.",
+         "rule": "Después de *embora* para un hecho ya realizado, va el pretérito perfeito composto."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Reunião de encerramento do trimestre",
+      "context": "Quarta-feira · 14:00 · o grupo discute metas, aprendizados e próximos passos na sala de estudos",
+      "context_es": "Miércoles · 14:00 · el grupo discute metas, aprendizajes y próximos pasos en la sala de estudios"
+     },
+     "field": "academico",
+     "exercises": [
+      {
+       "id": "b2t2-4-sit-relatorio",
+       "type": "situation",
+       "scene": {
+        "title": "Os gráficos da pesquisa",
+        "context": "14:05 · a Ana pergunta sobre o envio dos dados",
+        "context_es": "14:05 · la Ana pregunta por el envío de los datos"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você já viu se o Leo e o Tom mandaram os gráficos da pesquisa?"
+        },
+        {
+         "who": "me",
+         "text": "Ainda não olhei o e-mail, mas espero que eles ___ (ter + enviar) tudo ontem. Assim que eu ___ (ter + revisar) os dados, mando o documento final."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tenham enviado"
+         ],
+         "dims": {
+          "tense": "perfeito",
+          "person": "eles"
+         },
+         "errors": [
+          {
+           "answer": "hajam enviado",
+           "rule": "En portugués brasileño se usa el auxiliar *ter*, no *haver*."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tiver revisado"
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "eu"
+         },
+         "errors": [
+          {
+           "answer": "tenha revisado",
+           "rule": "Después de *assim que* con valor futuro, corresponde el futuro composto del subjuntivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento",
+        "ter",
+        "pesquisa"
+       ]
+      },
+      {
+       "id": "b2t2-4-tf-mqp-condicional",
+       "type": "transform",
+       "tag": "b2.subj.compostos",
+       "source": "Nós não confirmamos o horário com o auditório e o evento atrasou.",
+       "instruction": "Reescreva como uma hipótese irreal no passado iniciando com *Se nós...* (use o mais-que-perfeito composto do subjuntivo).",
+       "answers": [
+        "Se nós tivéssemos confirmado o horário com o auditório, o evento não teria atrasado.",
+        "Se nós tivéssemos confirmado o horário com o auditório, o evento não atrasaria."
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "horário",
+        "evento"
+       ]
+      },
+      {
+       "id": "b2t2-4-sit-atraso",
+       "type": "situation",
+       "scene": {
+        "title": "Divulgação do seminário",
+        "context": "14:15 · o Rafa avalia o alcance do evento",
+        "context_es": "14:15 · el Rafa evalúa el alcance del evento"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "A divulgação do seminário começou tarde demais, né?"
+        },
+        {
+         "who": "me",
+         "text": "Concordo. Se a equipe ___ (ter + publicar) o convite duas semanas antes, mais pessoas teriam participado. Mesmo assim, fico feliz que o público ___ (ter + gostar) das palestras."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tivesse publicado"
+         ],
+         "dims": {
+          "tense": "mqp",
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "tenha publicado",
+           "rule": "Para una condición irreal del pasado con *se*, hace falta el mais-que-perfeito composto."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tenha gostado"
+         ],
+         "dims": {
+          "tense": "perfeito",
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "tiver gostado",
+           "rule": "Después de *fico feliz que* evaluando un hecho ocurrido, va el pretérito perfeito composto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gostar",
+        "ter",
+        "semana",
+        "tarde",
+        "palestra",
+        "público"
+       ]
+      },
+      {
+       "id": "b2t2-4-gap-fut-tiverem",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o futuro composto do subjuntivo (ter + concluir).",
+       "context_es": "Completá con el futuro composto del subjuntivo (ter + concluir).",
+       "text": "Os certificados serão enviados assim que os participantes ___ todas as atividades.",
+       "answers": [
+        "tiverem concluído"
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "tenham concluído",
+         "rule": "Con *assim que* en sentido futuro, el portugués usa el futuro composto del subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t2-4-sit-prazos",
+       "type": "situation",
+       "scene": {
+        "title": "Próxima oficina",
+        "context": "14:25 · a Lea pergunta sobre o calendário",
+        "context_es": "14:25 · la Lea pregunta por el calendario"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Quando podemos abrir as inscrições para a próxima oficina?"
+        },
+        {
+         "who": "me",
+         "text": "Só quando nós ___ (ter + definir) o calendário completo. Se o Rafa ___ (ter + fechar) a parceria com a biblioteca até sexta, já divulgamos na segunda."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tivermos definido"
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "nos"
+         },
+         "errors": [
+          {
+           "answer": "tenhamos definido",
+           "rule": "Con *quando* para una acción futura anterior a otra, se usa el futuro composto."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tiver fechado"
+         ],
+         "dims": {
+          "tense": "futuro",
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "tivesse fechado",
+           "rule": "Aquí se trata de una condición futura posible, no de una hipótesis irreal del pasado."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "abrir",
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t2-4-tf-fut-comp",
+       "type": "transform",
+       "tag": "b2.subj.compostos",
+       "source": "Você termina a leitura do artigo e depois escreve o resumo.",
+       "instruction": "Una as duas ações iniciando com *Quando você...* (use o futuro composto do subjuntivo).",
+       "answers": [
+        "Quando você tiver terminado a leitura do artigo, escreva o resumo.",
+        "Quando você tiver terminado a leitura do artigo, escreve o resumo.",
+        "Quando você tiver terminado a leitura do artigo, você escreve o resumo."
+       ],
+       "dims": {
+        "tense": "futuro",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "artigo"
+       ]
+      },
+      {
+       "id": "b2t2-4-gap-perf-tenhamos",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o pretérito perfeito composto do subjuntivo (ter + cometer).",
+       "context_es": "Completá con el pretérito perfeito composto del subjuntivo (ter + cometer).",
+       "text": "Embora nós ___ alguns erros no começo, o balanço final foi muito positivo.",
+       "answers": [
+        "tenhamos cometido"
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "tivermos cometido",
+         "rule": "Después de *embora* referido a un hecho pasado real, va el pretérito perfeito composto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "começo"
+       ]
+      },
+      {
+       "id": "b2t2-4-sit-balanco",
+       "type": "situation",
+       "scene": {
+        "title": "A tradução do programa",
+        "context": "14:35 · o Tom pergunta sobre o arquivo do Martín",
+        "context_es": "14:35 · el Tom pregunta por el archivo del Martín"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O Martín conseguiu entregar a tradução do programa antes da palestra?"
+        },
+        {
+         "who": "me",
+         "text": "Conseguiu, sim! Ainda bem que ele ___ (ter + fazer) uma cópia de segurança, porque o computador travou. Se ele não ___ (ter + guardar) o arquivo na nuvem, teríamos perdido tudo."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tenha feito"
+         ],
+         "dims": {
+          "tense": "perfeito",
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "tenha fazido",
+           "rule": "El verbo *fazer* tiene participio irregular."
+          }
+         ]
+        },
+        {
+         "tag": "b2.subj.compostos",
+         "answers": [
+          "tivesse guardado"
+         ],
+         "dims": {
+          "tense": "mqp",
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "tenha guardado",
+           "rule": "En una condición irreal del pasado con *se*, corresponde el mais-que-perfeito composto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "computador",
+        "ter",
+        "fazer",
+        "palestra"
+       ]
+      },
+      {
+       "id": "b2t2-4-gap-mqp-tivessem",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "context": "Complete com o mais-que-perfeito composto do subjuntivo (ter + planejar).",
+       "context_es": "Completá con el mais-que-perfeito composto del subjuntivo (ter + planejar).",
+       "text": "Se eles ___ o orçamento com mais calma, não faltaria verba agora.",
+       "answers": [
+        "tivessem planejado"
+       ],
+       "dims": {
+        "tense": "mqp",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "tenham planejado",
+         "rule": "Para una hipótesis pasada no realizada con *se*, se usa el mais-que-perfeito composto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter"
+       ]
+      },
+      {
+       "id": "b2t2-4-dict-reuniao",
+       "type": "dictation",
+       "tag": "b2.subj.compostos",
+       "text": "Espero que eles tenham enviado o relatório, e quando você tiver lido tudo, conversaremos.",
+       "dims": {
+        "tense": "perfeito",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t2-4-tf-perf-comp",
+       "type": "transform",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "source": "A Lea já escreveu a ata da reunião.",
+       "instruction": "Reescreva expressando esperança com *Espero que...* (use o pretérito perfeito composto do subjuntivo).",
+       "answers": [
+        "Espero que a Lea já tenha escrito a ata da reunião.",
+        "Espero que a Lea tenha escrito a ata da reunião."
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "reunião"
+       ]
+      },
+      {
+       "id": "b2t2-4-gap-perf-tenha-visto",
+       "type": "gap",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "context": "Complete com o pretérito perfeito composto do subjuntivo (ter + ver).",
+       "context_es": "Completá con el pretérito perfeito composto del subjuntivo (ter + ver).",
+       "text": "Duvido que o Tom ___ a última versão da planilha.",
+       "answers": [
+        "tenha visto"
+       ],
+       "dims": {
+        "tense": "perfeito",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "tenha vido",
+         "rule": "El verbo *ver* tiene participio irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "ver"
+       ]
+      },
+      {
+       "id": "b2t2-4-dict-balanco",
+       "type": "dictation",
+       "tag": "b2.subj.compostos",
+       "reserve": true,
+       "text": "Se tivéssemos reservado a sala maior, todos teriam participado do debate.",
+       "dims": {
+        "tense": "mqp",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "sala",
+        "debate"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Relatório final do projeto",
+      "context": "Quinta-feira · 17:00 · hora de registrar aprendizados e próximos passos por escrito",
+      "context_es": "Jueves · 17:00 · hora de registrar aprendizajes y próximos pasos por escrito"
+     },
+     "exercises": [
+      {
+       "id": "b2t2-5-wg-balanco",
+       "type": "writing-guided",
+       "topic": "b2.t2",
+       "prompt": "Escreva um e-mail curto para a Ana fazendo o balanço de um evento ou projeto que sua equipe organizou recentemente.",
+       "prompt_es": "Escribí un correo breve a la Ana haciendo el balance de un evento o proyecto que tu equipo organizó recientemente.",
+       "constraints": [
+        "Usá al menos un *pretérito perfeito composto do subjuntivo* (*espero que tenham...*, *embora tenhamos...*).",
+        "Usá al menos un *mais-que-perfeito composto do subjuntivo* (*se tivéssemos...*).",
+        "Usá al menos un *futuro composto do subjuntivo* (*quando tivermos...* o *assim que você tiver...*).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Recordá usar siempre *ter* como auxiliar (nunca *haver*) y mantener el participio invariable.",
+        "Poné tilde aguda en *tivéssemos*."
+       ],
+       "checklist": [
+        "Incluiste los tres tiempos compostos del subjuntivo.",
+        "Usaste *tiver / tivermos / tiverem* (y no *tenha*) después de *quando* o *assim que* en futuro.",
+        "Todos los participios están en masculino singular invariable."
+       ],
+       "model": "Oi, Ana! Embora tenhamos enfrentado alguns atrasos na preparação do encontro, espero que toda a equipe tenha ficado satisfeita com o resultado. O público participou bastante e os debates renderam boas ideias. Ainda assim, se tivéssemos confirmado o equipamento de som com mais antecedência, a abertura teria começado no horário exato. Para a próxima edição, assim que nós tivermos fechado o orçamento, já vamos reservar o auditório. Quando você tiver revisado a ata final, podemos enviá-la aos parceiros.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-5-wg-decisao",
+       "type": "writing-guided",
+       "topic": "b2.t2",
+       "prompt": "Conte para o Rafa sobre uma decisão importante que você tomou nos estudos ou no trabalho, refletindo sobre o que teria acontecido de outro modo e quais são seus próximos passos.",
+       "prompt_es": "Contale al Rafa sobre una decisión importante que tomaste en tus estudios o trabajo, reflexionando sobre qué habría pasado de otro modo y cuáles son tus próximos pasos.",
+       "constraints": [
+        "Incluí dos hipótesis irreales en el pasado con *se* + *mais-que-perfeito composto*.",
+        "Incluí un plazo o meta futura con *quando* o *assim que* + *futuro composto*.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Combiná *se eu tivesse + particípio* con *teria + particípio*.",
+        "Usá participios irregulares si encajan (*feito, visto, escrito, aberto*)."
+       ],
+       "checklist": [
+        "Usaste *tivesse / tivéssemos* para las hipótesis irreales.",
+        "Usaste *tiver* para la condición futura anterior.",
+        "El texto fluye con claridad y coherencia."
+       ],
+       "model": "Oi, Rafa! Estava pensando na decisão de mudar de área no ano passado. Embora eu tenha sentido insegurança no início, hoje vejo que foi a melhor escolha. Se eu não tivesse feito aquele curso intensivo no Rio, não teria conseguido entrar no projeto atual. Além disso, se nós não tivéssemos aberto espaço para trocar experiências no grupo, eu teria desistido no primeiro mês. Agora meu objetivo é entregar a pesquisa do semestre; assim que eu tiver concluído a revisão final, quero tirar uma semana de descanso.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t2-5-wf-cronica",
+       "type": "writing-free",
+       "topic": "b2.t2",
+       "prompt": "Escreva um texto de balanço pessoal ou profissional sobre uma meta marcante: avalie o que já foi conquistado, imagine o que teria mudado com outras escolhas e defina o que fará assim que concluir a etapa atual.",
+       "prompt_es": "Escribí un texto de balance personal o profesional sobre una meta importante: evaluá lo que ya se logró, imaginá qué habría cambiado con otras elecciones y definí qué vas a hacer apenas concluyas la etapa actual.",
+       "tips": [
+        "Alterná los tres tiempos compostos del subjuntivo para mostrar matices de duda, concesión, hipótesis pasada y anterioridad futura.",
+        "Revisá que no se cuele ningún *haya* o *hubiera* del español ni concordancias indebidas en el participio."
+       ],
+       "checklist": [
+        "Usaste el auxiliar *ter* en todas las formas compuestas.",
+        "Distinguiste bien *tenha* (presente/pasado reciente), *tivesse* (hipótesis irreal) y *tiver* (futuro anterior).",
+        "El registro es natural para nivel B2 en portugués brasileño."
+       ],
+       "model": "Chegar ao final deste trimestre no Rio foi um marco importante para o nosso grupo. Embora tenhamos começado o projeto com recursos limitados, espero que todos tenham percebido o quanto evoluímos desde o primeiro encontro. Olhando para trás, percebo que várias escolhas pequenas fizeram diferença: se não tivéssemos escutado as críticas dos participantes na primeira oficina, talvez tivéssemos repetido os mesmos erros de organização. Também duvido que a divulgação tenha alcançado tanta gente apenas por acaso, pois a equipe trabalhou com muita constância. Agora estamos na fase de documentar cada aprendizado. Assim que tivermos publicado o relatório completo, vamos celebrar juntos e planejar os desafios do próximo semestre.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "b2.t3",
+   "tags": [
+    "b2.relativos"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "En portugués culto, *o qual / a qual / os quais / as quais* concuerda en género y número con el antecedente, evita ambigüedades y se contrae con preposiciones: *no qual*, *da qual*, *pelo qual*, *à qual*.",
+     "*cujo / cuja / cujos / cujas* expresa posesión ('cuyo/a'), concuerda con el sustantivo que viene **después** y **nunca** lleva artículo detrás: *a autora cujo livro li*, nunca ~~cujo o livro~~.",
+     "*quem* se refiere solo a personas y, cuando tiene antecedente expreso, lleva siempre una preposición delante: *o editor com quem conversei*, *a pesquisadora de quem falamos*.",
+     "*onde* y *aonde* se usan únicamente para **lugares físicos** (*onde* = posición fija; *aonde* = movimiento con verbos que rigen *a*). Para textos, épocas o ideas, usá *em que* o *no qual / na qual*."
+    ],
+    "table": {
+     "head": [
+      "Relativo",
+      "Uso principal",
+      "Regla clave",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "o qual / a qual / os quais / as quais",
+       "Tras preposiciones o para evitar ambigüedad",
+       "Concuerda con el antecedente; contrae con *em, de, por, a*",
+       "A revista na qual publiquei o ensaio."
+      ],
+      [
+       "cujo / cuja / cujos / cujas",
+       "Posesión ('del cual')",
+       "Concuerda con el sustantivo siguiente; sin artículo",
+       "O autor cuja obra venceu o prêmio."
+      ],
+      [
+       "quem",
+       "Personas con preposición",
+       "Exige preposición con antecedente expreso",
+       "A jornalista com quem conversei ontem."
+      ],
+      [
+       "onde / aonde",
+       "Solo lugares físicos",
+       "*onde* = estático; *aonde* = movimiento (*ir, chegar, levar*)",
+       "A livraria aonde fomos fica em Botafogo."
+      ]
+     ]
+    },
+    "more": [
+     "Contracciones de *o qual*: *em* → *no qual / na qual / nos quais / nas quais*; *de* → *do qual / da qual / dos quais / das quais*; *por* → *pelo qual / pela qual*; *a* → *ao qual / à qual* (con crase en femenino).",
+     "Si el verbo o el sustantivo pide preposición antes de *cujo*, esta va delante: *a pesquisadora de cujos dados partimos*, *o jornal em cujas páginas o texto saiu*.",
+     "Usar *onde* para cosas abstractas (~~o artigo onde ele explica~~) es un error frecuente en textos formales; reemplazalo siempre por *no qual / na qual* o *em que*.",
+     "Tras preposiciones más largas (*sobre, para, sem, contra, durante, segundo*), el portugués formal prefiere *o qual / a qual* antes que *que*: *o tema sobre o qual escrevi*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Reunião de pauta na redação",
+      "context": "Segunda · 10:00 · a Ana e o Leo revisam resenhas de livros e artigos no Rio",
+      "context_es": "Lunes · 10:00 · la Ana y el Leo revisan reseñas de libros y artículos en Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t3-1-det-qual",
+       "type": "detective",
+       "tag": "b2.relativos",
+       "sentences": [
+        {
+         "pt": "O periódico no qual publiquei a resenha fica no Rio.",
+         "highlight": "no qual"
+        },
+        {
+         "pt": "A revista na qual a Ana trabalha lançou um caderno novo.",
+         "highlight": "na qual"
+        },
+        {
+         "pt": "Os livros dos quais tirei as citações estão na estante.",
+         "highlight": "dos quais"
+        },
+        {
+         "pt": "As fontes pelas quais o Leo checou os dados são públicas.",
+         "highlight": "pelas quais"
+        },
+        {
+         "pt": "A obra sobre a qual escrevi ganhou o prêmio literário.",
+         "highlight": "sobre a qual"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El relativo variable concuerda en género y número con su antecedente y se contrae con preposiciones como *em*, *de* y *por*.",
+         "correct": true
+        },
+        {
+         "text": "El relativo variable queda siempre en singular y nunca se contrae con preposiciones."
+        },
+        {
+         "text": "El relativo variable concuerda con el sujeto de la segunda oración, no con el antecedente."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O ensaio ___ (em + relativo variável) o Rafa citou o poema saiu ontem.",
+         "answers": [
+          "no qual"
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "contracao"
+         }
+        },
+        {
+         "text": "A pesquisa ___ (de + relativo variável) a Lea extraiu o gráfico foi elogiada.",
+         "answers": [
+          "da qual"
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "contracao"
+         }
+        },
+        {
+         "text": "Os debates ___ (sobre + relativo variável) o Tom escreveu lotaram o salão.",
+         "answers": [
+          "sobre os quais"
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "simples"
+         }
+        }
+       ],
+       "curiosities": [
+        "En textos académicos y periodísticos, este relativo evita ambigüedades cuando hay dos sustantivos de distinto género antes."
+       ],
+       "reviewed": true,
+       "words": [
+        "livro",
+        "caderno",
+        "pesquisa",
+        "obra",
+        "debate",
+        "resenha"
+       ]
+      },
+      {
+       "id": "b2t3-1-det-cujo-onde",
+       "type": "detective",
+       "tag": "b2.relativos",
+       "sentences": [
+        {
+         "pt": "A escritora cujo romance resenhei mora em Santa Teresa.",
+         "highlight": "cujo romance"
+        },
+        {
+         "pt": "O jornalista cuja reportagem venceu o prêmio é amigo do Leo.",
+         "highlight": "cuja reportagem"
+        },
+        {
+         "pt": "A pesquisadora cujos artigos citamos deu aula na UFRJ.",
+         "highlight": "cujos artigos"
+        },
+        {
+         "pt": "O editor com quem conversei aprovou o texto da Ana.",
+         "highlight": "com quem"
+        },
+        {
+         "pt": "A livraria aonde fomos ontem tem um acervo raro.",
+         "highlight": "aonde"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El posesivo concuerda con el sustantivo siguiente sin artículo; el de persona lleva preposición y el direccional se usa con verbos de movimiento hacia un lugar físico.",
+         "correct": true
+        },
+        {
+         "text": "El posesivo concuerda con el poseedor anterior y siempre exige artículo definido detrás."
+        },
+        {
+         "text": "El relativo direccional sirve tanto para lugares físicos como para momentos o textos abstractos."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O autor ___ (relativo possessivo) livro a Ana traduziu visita o Rio.",
+         "answers": [
+          "cujo"
+         ],
+         "dims": {
+          "form": "cujo",
+          "prep": "posse"
+         }
+        },
+        {
+         "text": "A editora ___ (relativo possessivo) publicações o Tom analisa completou cem anos.",
+         "answers": [
+          "cujas"
+         ],
+         "dims": {
+          "form": "cujo",
+          "prep": "posse"
+         }
+        },
+        {
+         "text": "A livraria ___ (relativo de lugar) o grupo foi ontem fica no centro.",
+         "answers": [
+          "aonde"
+         ],
+         "dims": {
+          "form": "onde",
+          "prep": "lugar"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "amigo",
+        "centro",
+        "aula",
+        "livro",
+        "ano",
+        "artigo",
+        "autor",
+        "texto"
+       ]
+      },
+      {
+       "id": "b2t3-1-ch-cujo-artigo",
+       "type": "choice",
+       "tag": "b2.relativos",
+       "prompt": "A Ana revisa uma resenha sobre um romancista carioca. Qual frase está correta?",
+       "prompt_es": "La Ana revisa una reseña sobre un novelista carioca. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O romancista cuja obra analisamos nasceu em Botafogo.",
+         "correct": true
+        },
+        {
+         "text": "O romancista cuja a obra analisamos nasceu em Botafogo.",
+         "rule": "Nunca se coloca artículo definido después del relativo posesivo."
+        },
+        {
+         "text": "O romancista cujo obra analisamos nasceu em Botafogo.",
+         "rule": "El relativo posesivo concuerda en género con el sustantivo que lo sigue, no con el poseedor."
+        },
+        {
+         "text": "O romancista que a obra analisamos nasceu em Botafogo.",
+         "rule": "Para expresar posesión en registro culto se usa el relativo posesivo correspondiente."
+        }
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "reviewed": true,
+       "words": [
+        "obra"
+       ]
+      },
+      {
+       "id": "b2t3-1-ch-onde-abstrato",
+       "type": "choice",
+       "tag": "b2.relativos",
+       "prompt": "O Leo edita um artigo acadêmico sobre mídia. Qual frase respeita a norma culta?",
+       "prompt_es": "El Leo edita un artículo académico sobre medios. ¿Qué frase respeta la norma culta?",
+       "options": [
+        {
+         "text": "O estudo no qual o autor compara os jornais foi publicado hoje.",
+         "correct": true
+        },
+        {
+         "text": "O estudo onde o autor compara os jornais foi publicado hoje.",
+         "rule": "El relativo espacial se reserva para lugares físicos, nunca para textos o conceptos abstractos."
+        },
+        {
+         "text": "O estudo na qual o autor compara os jornais foi publicado hoje.",
+         "rule": "El relativo variable debe concordar en género masculino con su antecedente."
+        }
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "autor"
+       ]
+      },
+      {
+       "id": "b2t3-1-det-quem-prep",
+       "type": "detective",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "O repórter com quem a Ana trabalhou ganhou uma bolsa.",
+         "highlight": "com quem"
+        },
+        {
+         "pt": "A professora de quem o Leo falou lançou um ensaio.",
+         "highlight": "de quem"
+        },
+        {
+         "pt": "O escritor a quem dediquei a crítica respondeu por carta.",
+         "highlight": "a quem"
+        },
+        {
+         "pt": "A revisora para quem enviei o texto sugeriu cortes.",
+         "highlight": "para quem"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Con antecedente humano expreso, este relativo exige siempre una preposición delante.",
+         "correct": true
+        },
+        {
+         "text": "Este relativo puede sustituir libremente a *que* sin preposición para cualquier objeto."
+        },
+        {
+         "text": "Este relativo cambia de terminación cuando el antecedente está en plural."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O crítico com ___ (relativo de pessoa) debati ontem assina a coluna.",
+         "answers": [
+          "quem"
+         ],
+         "dims": {
+          "form": "quem",
+          "prep": "simples"
+         }
+        },
+        {
+         "text": "A historiadora de ___ (relativo de pessoa) o Martín falou escreveu o prefácio.",
+         "answers": [
+          "quem"
+         ],
+         "dims": {
+          "form": "quem",
+          "prep": "simples"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "bolsa",
+        "texto"
+       ]
+      },
+      {
+       "id": "b2t3-1-ch-aonde",
+       "type": "choice",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "prompt": "A Lea conta a visita à biblioteca nacional. Qual frase usa o relativo de lugar corretamente?",
+       "prompt_es": "La Lea cuenta la visita a la biblioteca nacional. ¿Qué frase usa bien el relativo de lugar?",
+       "options": [
+        {
+         "text": "A biblioteca aonde fomos ontem guarda jornais do século XIX.",
+         "correct": true
+        },
+        {
+         "text": "A biblioteca onde fomos ontem guarda jornais do século XIX.",
+         "rule": "Con verbos de desplazamiento hacia un destino físico, la norma culta exige la forma direccional."
+        },
+        {
+         "text": "A biblioteca aonde trabalho fica perto do teatro.",
+         "rule": "Con verbos de ubicación estática no se usa la forma direccional."
+        }
+       ],
+       "dims": {
+        "form": "onde",
+        "prep": "lugar"
+       },
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "trabalho",
+        "teatro"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Mesa de revisão",
+      "context": "Terça · 14:30 · o grupo corrige provas de texto para a edição semanal",
+      "context_es": "Martes · 14:30 · el grupo corrige pruebas de texto para la edición semanal"
+     },
+     "exercises": [
+      {
+       "id": "b2t3-2-gap-no-qual",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a contração certa (em + relativo variável).",
+       "context_es": "Completá con la contracción correcta (em + relativo variable).",
+       "text": "O caderno cultural ___ publiquei a crônica circula aos domingos.",
+       "answers": [
+        "no qual"
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "na qual",
+         "rule": "El antecedente es masculino singular."
+        },
+        {
+         "answer": "onde",
+         "rule": "Una publicación no es un lugar físico: usá la contracción de *em* con el relativo variable."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "caderno"
+       ]
+      },
+      {
+       "id": "b2t3-2-gap-na-qual",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a contração certa (em + relativo variável).",
+       "context_es": "Completá con la contracción correcta (em + relativo variable).",
+       "text": "A revista ___ a Lea escreve tem leitores em todo o país.",
+       "answers": [
+        "na qual"
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "no qual",
+         "rule": "El antecedente es femenino singular."
+        },
+        {
+         "answer": "onde",
+         "rule": "Una publicación no es un lugar físico."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "leitor"
+       ]
+      },
+      {
+       "id": "b2t3-2-gap-dos-quais",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a contração certa (de + relativo variável).",
+       "context_es": "Completá con la contracción correcta (de + relativo variable).",
+       "text": "Os arquivos ___ o Leo retirou as fotos pertencem ao museu.",
+       "answers": [
+        "dos quais"
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "do qual",
+         "rule": "El antecedente está en plural."
+        },
+        {
+         "answer": "das quais",
+         "rule": "El antecedente es masculino plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "foto",
+        "museu"
+       ]
+      },
+      {
+       "id": "b2t3-2-gap-pela-qual",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a contração certa (por + relativo variável).",
+       "context_es": "Completá con la contracción correcta (por + relativo variable).",
+       "text": "A razão ___ a editora adiou o lançamento foi técnica.",
+       "answers": [
+        "pela qual"
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "pelo qual",
+         "rule": "El antecedente es femenino singular."
+        },
+        {
+         "answer": "por a qual",
+         "rule": "La preposición *por* siempre se contrae con el artículo femenino."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-gap-cujo",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com o relativo possessivo adequado.",
+       "context_es": "Completá con el relativo posesivo adecuado.",
+       "text": "A jornalista ___ artigo viralizou deu entrevista na rádio.",
+       "answers": [
+        "cujo"
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "errors": [
+        {
+         "answer": "cuja",
+         "rule": "Concuerda en género masculino con el sustantivo que viene después, no con el poseedor."
+        },
+        {
+         "answer": "cujo o",
+         "rule": "Nunca lleva artículo definido detrás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "entrevista",
+        "artigo"
+       ]
+      },
+      {
+       "id": "b2t3-2-gap-cujas",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com o relativo possessivo adequado.",
+       "context_es": "Completá con el relativo posesivo adecuado.",
+       "text": "O escritor ___ crônicas lemos na aula nasceu em Niterói.",
+       "answers": [
+        "cujas"
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "errors": [
+        {
+         "answer": "cujos",
+         "rule": "Concuerda en género femenino plural con el sustantivo siguiente."
+        },
+        {
+         "answer": "cujas as",
+         "rule": "Nunca lleva artículo definido detrás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "aula"
+       ]
+      },
+      {
+       "id": "b2t3-2-gap-com-quem",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a preposição *com* e o relativo de pessoa.",
+       "context_es": "Completá con la preposición *com* y el relativo de persona.",
+       "text": "A tradutora ___ a Ana almoçou mora em Laranjeiras.",
+       "answers": [
+        "com quem"
+       ],
+       "dims": {
+        "form": "quem",
+        "prep": "simples"
+       },
+       "errors": [
+        {
+         "answer": "com que",
+         "rule": "Con antecedente humano expreso y preposición se usa el relativo específico de persona."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-gap-aonde",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com o relativo de lugar adequado ao verbo.",
+       "context_es": "Completá con el relativo de lugar adecuado al verbo.",
+       "text": "O auditório ___ os palestrantes se dirigiram já estava cheio.",
+       "answers": [
+        "aonde"
+       ],
+       "dims": {
+        "form": "onde",
+        "prep": "lugar"
+       },
+       "errors": [
+        {
+         "answer": "onde",
+         "rule": "El verbo expresa movimiento hacia un destino físico: corresponde la forma direccional."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-se-cujo-genero",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "prompt": "Trecho de resenha do Tom. Há um erro de concordância.",
+       "prompt_es": "Fragmento de reseña del Tom. Hay un error de concordancia.",
+       "tokens": [
+        "A",
+        "autora",
+        "cuja",
+        "livro",
+        "resenhei",
+        "mora",
+        "no",
+        "Rio."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "cujo"
+       ],
+       "rule": "El relativo posesivo concuerda en género y número con el sustantivo que viene después, no con el poseedor.",
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "b2t3-2-ord-sobre-o-qual",
+       "type": "order",
+       "tag": "b2.relativos",
+       "prompt": "Ordene a frase sobre o tema do debate acadêmico.",
+       "prompt_es": "Ordená la frase sobre el tema del debate académico.",
+       "chunks": [
+        "sobre o qual",
+        "o tema",
+        "é atual.",
+        "escrevemos"
+       ],
+       "answers": [
+        [
+         "o tema",
+         "sobre o qual",
+         "escrevemos",
+         "é atual."
+        ]
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "simples"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-se-onde-static",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "prompt": "Nota do Martín sobre a redação. Há um erro no relativo de lugar.",
+       "prompt_es": "Nota del Martín sobre la redacción. Hay un error en el relativo de lugar.",
+       "tokens": [
+        "O",
+        "prédio",
+        "aonde",
+        "o",
+        "jornal",
+        "funciona",
+        "é",
+        "histórico."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "onde"
+       ],
+       "rule": "Con verbos de ubicación estática se usa el relativo espacial sin idea de desplazamiento.",
+       "dims": {
+        "form": "onde",
+        "prep": "lugar"
+       },
+       "reviewed": true,
+       "words": [
+        "jornal"
+       ]
+      },
+      {
+       "id": "b2t3-2-ord-cuja-obra",
+       "type": "order",
+       "tag": "b2.relativos",
+       "prompt": "Ordene a frase sobre a biógrafa premiada.",
+       "prompt_es": "Ordená la frase sobre la biógrafa premiada.",
+       "chunks": [
+        "citamos",
+        "a biógrafa",
+        "chegou hoje.",
+        "cuja obra"
+       ],
+       "answers": [
+        [
+         "a biógrafa",
+         "cuja obra",
+         "citamos",
+         "chegou hoje."
+        ]
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "reviewed": true,
+       "words": [
+        "obra"
+       ]
+      },
+      {
+       "id": "b2t3-2-ch-ao-qual",
+       "type": "choice",
+       "tag": "b2.relativos",
+       "prompt": "O Rafa revisa uma frase com o verbo *referir-se* (exige preposição *a*). Qual opção está certa?",
+       "prompt_es": "El Rafa revisa una frase con el verbo *referir-se* (rige preposición *a*). ¿Qué opción está bien?",
+       "options": [
+        {
+         "text": "A tese à qual o artigo se refere foi defendida em maio.",
+         "correct": true
+        },
+        {
+         "text": "A tese ao qual o artigo se refere foi defendida em maio.",
+         "rule": "El antecedente es femenino, por lo que la contracción con *a* lleva crase."
+        },
+        {
+         "text": "A tese a qual o artigo se refere foi defendida em maio.",
+         "rule": "La preposición *a* exigida por el verbo se fusiona con el artículo femenino con acento grave."
+        }
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "artigo"
+       ]
+      },
+      {
+       "id": "b2t3-2-ord-com-quem",
+       "type": "order",
+       "tag": "b2.relativos",
+       "prompt": "Ordene a frase sobre o entrevistado da manhã.",
+       "prompt_es": "Ordená la frase sobre el entrevistado de la mañana.",
+       "chunks": [
+        "falei ontem",
+        "o editor",
+        "aprovou a pauta.",
+        "com quem"
+       ],
+       "answers": [
+        [
+         "o editor",
+         "com quem",
+         "falei ontem",
+         "aprovou a pauta."
+        ]
+       ],
+       "dims": {
+        "form": "quem",
+        "prep": "simples"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-se-quais-plural",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "prompt": "Frase de um artigo da Lea. Há um erro de número.",
+       "prompt_es": "Frase de un artículo de la Lea. Hay un error de número.",
+       "tokens": [
+        "Os",
+        "ensaios",
+        "sobre",
+        "os",
+        "qual",
+        "debati",
+        "são",
+        "clássicos."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "quais"
+       ],
+       "rule": "El relativo variable concuerda en número con el antecedente plural.",
+       "dims": {
+        "form": "qual",
+        "prep": "simples"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-ord-na-qual",
+       "type": "order",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "prompt": "Ordene a frase sobre a coluna semanal da Ana.",
+       "prompt_es": "Ordená la frase sobre la columna semanal de la Ana.",
+       "chunks": [
+        "a Ana",
+        "a coluna",
+        "sai domingo.",
+        "na qual",
+        "escreve"
+       ],
+       "answers": [
+        [
+         "a coluna",
+         "na qual",
+         "a Ana",
+         "escreve",
+         "sai domingo."
+        ]
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-se-cujos-plural",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "prompt": "Resumo bibliográfico do Leo. Há um erro de gênero.",
+       "prompt_es": "Resumen bibliográfico del Leo. Hay un error de género.",
+       "tokens": [
+        "O",
+        "pesquisador",
+        "cujas",
+        "dados",
+        "citamos",
+        "veio",
+        "ao",
+        "Rio."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "cujos"
+       ],
+       "rule": "El relativo posesivo debe concordar en género masculino plural con el sustantivo siguiente.",
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-2-ord-aonde-fomos",
+       "type": "order",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "prompt": "Ordene a frase sobre a visita à livraria.",
+       "prompt_es": "Ordená la frase sobre la visita a la librería.",
+       "chunks": [
+        "fomos ontem",
+        "a livraria",
+        "abre às dez.",
+        "aonde"
+       ],
+       "answers": [
+        [
+         "a livraria",
+         "aonde",
+         "fomos ontem",
+         "abre às dez."
+        ]
+       ],
+       "dims": {
+        "form": "onde",
+        "prep": "lugar"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Resenha da semana",
+      "context": "Quarta · 16:00 · a Ana publica uma resenha literária e o grupo analisa o texto",
+      "context_es": "Miércoles · 16:00 · la Ana publica una reseña literaria y el grupo analiza el texto"
+     },
+     "exercises": [
+      {
+       "id": "b2t3-3-read-resenha",
+       "type": "reading",
+       "title": "Crônicas de uma cidade em movimento",
+       "text": "Na última quinta-feira, visitei a livraria no centro do Rio aonde costumo ir quando procuro edições independentes. Lá encontrei o novo livro de Marina Lemos, uma jornalista cujas reportagens sobre a zona portuária acompanho há anos.\nA obra reúne doze ensaios nos quais a autora cruza memória urbana e pesquisa histórica. O capítulo ao qual dediquei mais atenção trata dos antigos jornais cariocas, fontes das quais ela extraiu relatos inéditos de leitores do século passado.\nNo lançamento, conversei com o historiador com quem Marina dividiu o prefácio. Ele destacou a biblioteca onde ambos passaram meses consultando microfilmes. É uma leitura precisa e envolvente, recomendada a qualquer leitor interessado na história cultural da cidade.\n",
+       "questions": [
+        {
+         "tag": "b2.relativos",
+         "prompt": "O que a autora da resenha encontrou na livraria do centro?",
+         "options": [
+          {
+           "text": "O novo livro da jornalista Marina Lemos.",
+           "correct": true
+          },
+          {
+           "text": "Uma coleção de jornais antigos à venda.",
+           "rule": "Os jornais antigos são tema de um capítulo, não o que ela comprou.",
+           "content": true
+          },
+          {
+           "text": "Um ensaio escrito apenas pelo historiador.",
+           "rule": "O historiador dividiu o prefácio com Marina.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "form": "cujo",
+          "prep": "posse"
+         }
+        },
+        {
+         "tag": "b2.relativos",
+         "prompt": "Qual é o foco do capítulo ao qual a resenhista dedicou mais atenção?",
+         "options": [
+          {
+           "text": "Os antigos jornais cariocas e relatos inéditos de leitores.",
+           "correct": true
+          },
+          {
+           "text": "A rotina atual das livrarias independentes do Rio.",
+           "rule": "A livraria aparece apenas no início, como local da compra.",
+           "content": true
+          },
+          {
+           "text": "A infância de Marina Lemos na zona portuária.",
+           "rule": "O texto fala de reportagens sobre a zona portuária, não da infância dela.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "contracao"
+         }
+        },
+        {
+         "tag": "b2.relativos",
+         "prompt": "Com quem a resenhista conversou no lançamento?",
+         "options": [
+          {
+           "text": "Com o historiador que dividiu o prefácio com Marina.",
+           "correct": true
+          },
+          {
+           "text": "Com o diretor da biblioteca do centro.",
+           "rule": "A biblioteca é citada pelo historiador como local de pesquisa.",
+           "content": true
+          },
+          {
+           "text": "Com um leitor citado nos microfilmes.",
+           "rule": "Os relatos são de leitores do século passado.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "form": "quem",
+          "prep": "simples"
+         }
+        },
+        {
+         "tag": "b2.relativos",
+         "prompt": "Por que o texto usa *nos quais* para falar dos ensaios, mas *onde* para a biblioteca?",
+         "options": [
+          {
+           "text": "Porque a biblioteca é um lugar físico e os ensaios são textos.",
+           "correct": true
+          },
+          {
+           "text": "Porque *onde* só se usa no singular.",
+           "rule": "A diferença não é de número, mas de natureza física ou abstrata.",
+           "content": true
+          },
+          {
+           "text": "Porque *nos quais* só se aplica a livros de história.",
+           "rule": "Esse relativo serve para qualquer antecedente masculino plural.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "form": "onde",
+          "prep": "lugar"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "feira",
+        "ir",
+        "centro",
+        "livro",
+        "mês",
+        "ano",
+        "história",
+        "memória",
+        "infância",
+        "pesquisa",
+        "obra",
+        "texto",
+        "leitor"
+       ]
+      },
+      {
+       "id": "b2t3-3-tr-cuja-obra",
+       "type": "translate",
+       "tag": "b2.relativos",
+       "from": "es",
+       "source": "El escritor cuya obra leímos vive en Río.",
+       "answers": [
+        "O escritor cuja obra lemos mora no Rio.",
+        "O escritor cuja obra lemos vive no Rio."
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "errors": [
+        {
+         "answer": "O escritor cuja a obra lemos mora no Rio.",
+         "rule": "Nunca se coloca artículo definido después del relativo posesivo."
+        },
+        {
+         "answer": "O escritor cujo obra lemos mora no Rio.",
+         "rule": "El relativo posesivo concuerda en género femenino con el sustantivo siguiente."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "obra"
+       ]
+      },
+      {
+       "id": "b2t3-3-se-revista-no-qual",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "prompt": "Parágrafo da reportagem do Leo. Há um erro de gênero.",
+       "prompt_es": "Párrafo del reportaje del Leo. Hay un error de género.",
+       "tokens": [
+        "A",
+        "revista",
+        "no",
+        "qual",
+        "a",
+        "entrevista",
+        "saiu",
+        "esgotou."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "na"
+       ],
+       "rule": "La contracción de *em* con el relativo variable debe concordar en femenino con el antecedente.",
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "entrevista"
+       ]
+      },
+      {
+       "id": "b2t3-3-tr-com-quem",
+       "type": "translate",
+       "tag": "b2.relativos",
+       "from": "es",
+       "source": "La periodista con quien hablé escribió la reseña.",
+       "answers": [
+        "A jornalista com quem falei escreveu a resenha.",
+        "A jornalista com quem conversei escreveu a resenha."
+       ],
+       "dims": {
+        "form": "quem",
+        "prep": "simples"
+       },
+       "errors": [
+        {
+         "answer": "A jornalista com que falei escreveu a resenha.",
+         "rule": "Con antecedente humano y preposición se usa el relativo específico de persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "resenha"
+       ]
+      },
+      {
+       "id": "b2t3-3-se-estudo-da-qual",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "prompt": "Anotação acadêmica da Ana. Há um erro de gênero.",
+       "prompt_es": "Anotación académica de la Ana. Hay un error de género.",
+       "tokens": [
+        "O",
+        "artigo",
+        "da",
+        "qual",
+        "falamos",
+        "ontem",
+        "é",
+        "recente."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "do"
+       ],
+       "rule": "La contracción de *de* con el relativo variable debe concordar en masculino con el antecedente.",
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "artigo"
+       ]
+      },
+      {
+       "id": "b2t3-3-tr-no-qual",
+       "type": "translate",
+       "tag": "b2.relativos",
+       "from": "es",
+       "source": "El artículo en el cual cité los datos salió ayer.",
+       "answers": [
+        "O artigo no qual citei os dados saiu ontem."
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "O artigo onde citei os dados saiu ontem.",
+         "rule": "Para textos o ideas abstractas se usa la contracción de *em* con el relativo variable, nunca el espacial."
+        },
+        {
+         "answer": "O artigo em o qual citei os dados saiu ontem.",
+         "rule": "La preposición *em* siempre se contrae con el artículo del relativo variable."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "artigo"
+       ]
+      },
+      {
+       "id": "b2t3-3-se-tese-ao-qual",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "prompt": "Nota de rodapé da Lea. Há um erro de gênero e crase.",
+       "prompt_es": "Nota al pie de la Lea. Hay un error de género y crase.",
+       "tokens": [
+        "A",
+        "tese",
+        "ao",
+        "qual",
+        "o",
+        "ensaio",
+        "se",
+        "refere",
+        "é",
+        "inovadora."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "à"
+       ],
+       "rule": "Con antecedente femenino y verbo que rige preposición *a*, corresponde la forma femenina con acento grave.",
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-3-tr-aonde",
+       "type": "translate",
+       "tag": "b2.relativos",
+       "from": "es",
+       "source": "La librería adonde fuimos ayer cerró temprano.",
+       "answers": [
+        "A livraria aonde fomos ontem fechou cedo."
+       ],
+       "dims": {
+        "form": "onde",
+        "prep": "lugar"
+       },
+       "errors": [
+        {
+         "answer": "A livraria onde fomos ontem fechou cedo.",
+         "rule": "Con verbos de movimiento hacia un destino físico se usa la forma direccional."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-3-se-jornal-pela-qual",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "prompt": "Linha do texto do Tom. Há um erro de gênero.",
+       "prompt_es": "Línea del texto del Tom. Hay un error de género.",
+       "tokens": [
+        "O",
+        "jornal",
+        "pela",
+        "qual",
+        "o",
+        "repórter",
+        "viajou",
+        "premiou",
+        "a",
+        "série."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "pelo"
+       ],
+       "rule": "La contracción de *por* con el relativo variable debe concordar en masculino con el antecedente.",
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "série"
+       ]
+      },
+      {
+       "id": "b2t3-3-tr-cujos-livros",
+       "type": "translate",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "from": "es",
+       "source": "La autora cuyos libros vendemos vino al debate.",
+       "answers": [
+        "A autora cujos livros vendemos veio ao debate."
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "errors": [
+        {
+         "answer": "A autora cujas livros vendemos veio ao debate.",
+         "rule": "El posesivo concuerda en género masculino plural con el sustantivo que lo sigue."
+        },
+        {
+         "answer": "A autora cujos os livros vendemos veio ao debate.",
+         "rule": "Nunca se pone artículo detrás del relativo posesivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "livro",
+        "debate"
+       ]
+      },
+      {
+       "id": "b2t3-3-se-livraria-onde-ir",
+       "type": "spot-error",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "prompt": "Comentário do Martín sobre o evento. Há um erro no relativo de lugar.",
+       "prompt_es": "Comentario del Martín sobre el evento. Hay un error en el relativo de lugar.",
+       "tokens": [
+        "O",
+        "teatro",
+        "onde",
+        "fomos",
+        "para",
+        "a",
+        "palestra",
+        "estava",
+        "lotado."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "aonde"
+       ],
+       "rule": "Con verbos de desplazamiento hacia un lugar físico se usa la forma direccional.",
+       "dims": {
+        "form": "onde",
+        "prep": "lugar"
+       },
+       "reviewed": true,
+       "words": [
+        "teatro",
+        "palestra"
+       ]
+      },
+      {
+       "id": "b2t3-3-tr-pela-qual",
+       "type": "translate",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "from": "es",
+       "source": "La razón por la cual reescribí la nota es clara.",
+       "answers": [
+        "A razão pela qual reescrevi a nota é clara."
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "A razão pelo qual reescrevi a nota é clara.",
+         "rule": "La contracción de *por* concuerda en género con el antecedente."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "No lançamento do livro",
+      "context": "Quinta · 19:00 · você conversa com editores e jornalistas na livraria em Botafogo",
+      "context_es": "Jueves · 19:00 · charlás con editores y periodistas en la librería en Botafogo"
+     },
+     "field": "midia",
+     "exercises": [
+      {
+       "id": "b2t3-4-sit-editora",
+       "type": "situation",
+       "scene": {
+        "title": "Com a editora da revista",
+        "context": "19:10 · a Ana apresenta você à editora-chefe",
+        "context_es": "19:10 · la Ana te presenta a la editora en jefe"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Li sua resenha hoje! Gostei muito da forma como você apresentou o autor."
+        },
+        {
+         "who": "me",
+         "text": "Obrigado! Ele é um escritor ___ (relativo possessivo) estilo admiro muito, e a revista ___ (em + relativo variável) o texto saiu me deu total liberdade."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "cujo"
+         ],
+         "dims": {
+          "form": "cujo",
+          "prep": "posse"
+         },
+         "errors": [
+          {
+           "answer": "cuja",
+           "rule": "Concuerda en masculino singular con el sustantivo que viene después."
+          },
+          {
+           "answer": "cujo o",
+           "rule": "Nunca lleva artículo detrás."
+          }
+         ]
+        },
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "na qual"
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "contracao"
+         },
+         "errors": [
+          {
+           "answer": "no qual",
+           "rule": "El antecedente es femenino singular."
+          },
+          {
+           "answer": "onde",
+           "rule": "Una publicación no es un lugar físico."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "autor",
+        "texto",
+        "resenha"
+       ]
+      },
+      {
+       "id": "b2t3-4-tf-unir-sobre",
+       "type": "transform",
+       "tag": "b2.relativos",
+       "source": "O ensaio é brilhante. Escrevi uma resenha sobre o ensaio.",
+       "instruction": "Una as duas frases começando com *O ensaio* e usando *sobre* + relativo variável.",
+       "answers": [
+        "O ensaio sobre o qual escrevi uma resenha é brilhante."
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "simples"
+       },
+       "reviewed": true,
+       "words": [
+        "resenha"
+       ]
+      },
+      {
+       "id": "b2t3-4-sit-entrevista",
+       "type": "situation",
+       "scene": {
+        "title": "Planejando a entrevista",
+        "context": "19:25 · você e o Leo combinam as perguntas para o podcast literário",
+        "context_es": "19:25 · vos y el Leo coordinan las preguntas para el podcast literario"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você já falou com a pesquisadora que assina o prefácio?"
+        },
+        {
+         "who": "me",
+         "text": "Sim, ela é a especialista ___ (com + relativo de pessoa) gravei ontem. Ela citou arquivos ___ (de + relativo variável) ninguém tinha falado ainda."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "com quem"
+         ],
+         "dims": {
+          "form": "quem",
+          "prep": "simples"
+         },
+         "errors": [
+          {
+           "answer": "com que",
+           "rule": "Con antecedente humano expreso y preposición se usa el relativo específico de persona."
+          }
+         ]
+        },
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "dos quais"
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "contracao"
+         },
+         "errors": [
+          {
+           "answer": "do qual",
+           "rule": "El antecedente está en plural."
+          },
+          {
+           "answer": "das quais",
+           "rule": "El antecedente es masculino plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-4-gap-de-cujo",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a preposição *de* + relativo possessivo.",
+       "context_es": "Completá con la preposición *de* + relativo posesivo.",
+       "text": "A autora ___ trabalho falamos na aula acaba de lançar outro livro.",
+       "answers": [
+        "de cujo"
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "errors": [
+        {
+         "answer": "de cuja",
+         "rule": "Concuerda en género masculino con el sustantivo que viene después."
+        },
+        {
+         "answer": "cujo",
+         "rule": "El verbo *falar* exige la preposición *de* delante del relativo posesivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "trabalho",
+        "aula",
+        "livro"
+       ]
+      },
+      {
+       "id": "b2t3-4-sit-biblioteca",
+       "type": "situation",
+       "scene": {
+        "title": "Dicas de pesquisa",
+        "context": "19:40 · o Martín pergunta sobre os arquivos históricos do Rio",
+        "context_es": "19:40 · el Martín pregunta por los archivos históricos de Río"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você recomenda algum lugar bom para consultar jornais antigos aqui no Rio?"
+        },
+        {
+         "who": "me",
+         "text": "A biblioteca ___ (relativo de lugar) eu pesquiso fica no centro. Amanhã posso te mostrar o arquivo ___ (relativo de lugar) irei buscar as edições de 1950."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "onde"
+         ],
+         "dims": {
+          "form": "onde",
+          "prep": "lugar"
+         },
+         "errors": [
+          {
+           "answer": "aonde",
+           "rule": "El verbo expresa ubicación estática, no desplazamiento."
+          }
+         ]
+        },
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "aonde"
+         ],
+         "dims": {
+          "form": "onde",
+          "prep": "lugar"
+         },
+         "errors": [
+          {
+           "answer": "onde",
+           "rule": "El verbo de movimiento hacia un destino físico pide la forma direccional."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "centro"
+       ]
+      },
+      {
+       "id": "b2t3-4-tf-unir-cujo",
+       "type": "transform",
+       "tag": "b2.relativos",
+       "source": "O livro venceu o prêmio. A capa do livro foi desenhada pela Lea.",
+       "instruction": "Una as duas frases começando com *O livro* e usando o relativo possessivo.",
+       "answers": [
+        "O livro cuja capa foi desenhada pela Lea venceu o prêmio."
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "b2t3-4-gap-pelo-qual",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a contração certa (por + relativo variável).",
+       "context_es": "Completá con la contracción correcta (por + relativo variable).",
+       "text": "O motivo ___ a redação mudou o título foi a clareza.",
+       "answers": [
+        "pelo qual"
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "pela qual",
+         "rule": "El antecedente es masculino singular."
+        },
+        {
+         "answer": "por o qual",
+         "rule": "La preposición *por* siempre se contrae con el artículo masculino."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "redação"
+       ]
+      },
+      {
+       "id": "b2t3-4-sit-banca",
+       "type": "situation",
+       "scene": {
+        "title": "Com o professor da banca",
+        "context": "20:00 · você comenta seu artigo com o orientador",
+        "context_es": "20:00 · comentás tu artículo con el director de tesis"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O periódico já confirmou a data de publicação do seu artigo?"
+        },
+        {
+         "who": "me",
+         "text": "Ainda não: o critério ___ (a + relativo variável) o conselho se referiu depende da revisão final, e as fontes ___ (por + relativo variável) checamos os dados já foram aprovadas."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "ao qual"
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "contracao"
+         },
+         "errors": [
+          {
+           "answer": "à qual",
+           "rule": "El antecedente es masculino singular."
+          },
+          {
+           "answer": "a o qual",
+           "rule": "La preposición *a* se contrae con el artículo masculino."
+          }
+         ]
+        },
+        {
+         "tag": "b2.relativos",
+         "answers": [
+          "pelas quais"
+         ],
+         "dims": {
+          "form": "qual",
+          "prep": "contracao"
+         },
+         "errors": [
+          {
+           "answer": "pelos quais",
+           "rule": "El antecedente es femenino plural."
+          },
+          {
+           "answer": "pela qual",
+           "rule": "El antecedente está en plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "data",
+        "conselho",
+        "artigo",
+        "critério"
+       ]
+      },
+      {
+       "id": "b2t3-4-gap-a-quem",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "context": "Complete com a preposição *a* + relativo de pessoa.",
+       "context_es": "Completá con la preposición *a* + relativo de persona.",
+       "text": "O revisor ___ enviei o manuscrito respondeu na mesma tarde.",
+       "answers": [
+        "a quem"
+       ],
+       "dims": {
+        "form": "quem",
+        "prep": "simples"
+       },
+       "errors": [
+        {
+         "answer": "a que",
+         "rule": "Con antecedente humano expreso y preposición se usa el relativo específico de persona."
+        },
+        {
+         "answer": "ao quem",
+         "rule": "Este relativo no admite artículo delante."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tarde"
+       ]
+      },
+      {
+       "id": "b2t3-4-dict-resenha",
+       "type": "dictation",
+       "tag": "b2.relativos",
+       "text": "A jornalista cuja reportagem venceu o prêmio deu uma palestra na livraria.",
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "reviewed": true,
+       "words": [
+        "palestra"
+       ]
+      },
+      {
+       "id": "b2t3-4-tf-unir-na-qual",
+       "type": "transform",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "source": "A revista fechou em junho. A Ana publicava crônicas nessa revista.",
+       "instruction": "Una as duas frases começando com *A revista* e usando *em* + relativo variável.",
+       "answers": [
+        "A revista na qual a Ana publicava crônicas fechou em junho."
+       ],
+       "dims": {
+        "form": "qual",
+        "prep": "contracao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-4-gap-em-cujas",
+       "type": "gap",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "context": "Complete com a preposição *em* + relativo possessivo.",
+       "context_es": "Completá con la preposición *em* + relativo posesivo.",
+       "text": "O jornal ___ páginas o artigo saiu tem edição digital gratuita.",
+       "answers": [
+        "em cujas"
+       ],
+       "dims": {
+        "form": "cujo",
+        "prep": "posse"
+       },
+       "errors": [
+        {
+         "answer": "em cujos",
+         "rule": "Concuerda en género femenino plural con el sustantivo que viene después."
+        },
+        {
+         "answer": "em cujas as",
+         "rule": "Nunca lleva artículo detrás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "artigo"
+       ]
+      },
+      {
+       "id": "b2t3-4-dict-livraria",
+       "type": "dictation",
+       "tag": "b2.relativos",
+       "reserve": true,
+       "text": "A livraria aonde fomos ontem tem os livros dos quais preciso.",
+       "dims": {
+        "form": "onde",
+        "prep": "lugar"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Coluna cultural do fim de semana",
+      "context": "Sexta · 11:00 · você redige textos curtos para a revista cultural do Rio",
+      "context_es": "Viernes · 11:00 · redactás textos cortos para la revista cultural de Río"
+     },
+     "exercises": [
+      {
+       "id": "b2t3-5-wg-resenha",
+       "type": "writing-guided",
+       "topic": "b2.t3",
+       "prompt": "Escreva uma resenha curta de um livro, filme ou artigo que você recomendaria aos leitores da revista.",
+       "prompt_es": "Escribí una reseña corta de un libro, película o artículo que recomendarías a los lectores de la revista.",
+       "constraints": [
+        "Usá al menos una vez *cujo / cuja / cujos / cujas* (sin artículo detrás).",
+        "Incluí al menos una contracción de *o qual* (*no qual, na qual, do qual, pelo qual, ao qual*).",
+        "Usá *quem* con preposición para mencionar al autor, director o entrevistado.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Recordá que *cujo* concuerda con el sustantivo siguiente: *o autor cuja obra*, *a cineasta cujo filme*.",
+        "Evitá *onde* para hablar del libro o del artículo: usá *no qual / na qual*."
+       ],
+       "checklist": [
+        "Ningún *cujo/cuja* lleva artículo definido detrás.",
+        "Cada contracción de *o qual* concuerda en género y número con su antecedente.",
+        "Incluiste al menos un relativo de persona con preposición (*com quem, de quem, a quem*)."
+       ],
+       "model": "Acabo de ler um ensaio histórico sobre o porto do Rio, um tema sobre o qual pouco se escreve fora da universidade. A obra foi assinada por uma historiadora cuja pesquisa reúne cartas inéditas de imigrantes do século XIX. Os arquivos dos quais ela extraiu os documentos permaneceram fechados durante décadas. O capítulo no qual a autora analisa os jornais de bairro é o mais envolvente do volume. Na semana passada, conversei com o editor com quem ela revisou o manuscrito, e ele confirmou uma segunda tiragem para breve. Recomendo a leitura a qualquer pessoa interessada na memória urbana carioca.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-5-wg-entrevista",
+       "type": "writing-guided",
+       "topic": "b2.t3",
+       "prompt": "Redija uma nota jornalística apresentando uma palestra ou um lançamento de livro na biblioteca do Rio.",
+       "prompt_es": "Redactá una nota periodística presentando una charla o lanzamiento de libro en una librería o biblioteca de Río.",
+       "constraints": [
+        "Contrastá *onde* (lugar estático) y *aonde* (movimiento hacia un lugar físico).",
+        "Incluí al menos una forma de *o qual* con preposición (*sobre o qual, na qual, pelo qual*).",
+        "Incluí al menos un relativo posesivo (*cujo/cuja/cujos/cujas*).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Usá *aonde* con verbos como *ir, chegar, dirigir-se*.",
+        "Para el evento o el debate, usá *no qual* en vez de *onde*."
+       ],
+       "checklist": [
+        "*onde* y *aonde* se refieren exclusivamente a espacios físicos.",
+        "El relativo posesivo concuerda con el sustantivo siguiente y no lleva artículo.",
+        "El tono suena periodístico y natural."
+       ],
+       "model": "Na próxima sexta-feira, a biblioteca onde funciona o acervo de imprensa antiga receberá o lançamento do novo livro de crônicas de Leo Mendes. O auditório aonde os leitores deverão se dirigir abre as portas às seis da tarde. O evento contará com um debate no qual dois críticos cariocas comentarão a trajetória do escritor. Mendes é um cronista cujos textos acompanham há vinte anos as transformações culturais da cidade. A razão pela qual a editora escolheu esse espaço histórico foi a ligação direta do livro com os antigos jornais do centro. A entrada é gratuita e haverá sessão de autógrafos após a conversa.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t3-5-wf-artigo",
+       "type": "writing-free",
+       "topic": "b2.t3",
+       "prompt": "Escreva um comentário crítico sobre um tema atual de cultura, mídia ou educação que chame sua atenção, citando autores, fontes e espaços culturais.",
+       "prompt_es": "Escribí un comentario crítico sobre un tema actual de cultura, medios o educación que te llame la atención, citando autores, fuentes y espacios culturales.",
+       "tips": [
+        "Combiná relativos variados (*no qual, pelo qual, cujo, com quem, onde/aonde*) para evitar repetir *que*.",
+        "Revisá si algún verbo exige preposición antes del relativo (*referir-se a, depender de, concordar com*)."
+       ],
+       "checklist": [
+        "Usaste al menos tres tipos distintos de relativos vistos en el tema.",
+        "No usaste *onde* para antecedentes abstractos ni artículo después de *cujo*.",
+        "El texto desarrolla una postura clara con ejemplos concretos."
+       ],
+       "model": "O debate sobre a leitura de jornais impressos ganhou novo fôlego nas universidades brasileiras neste ano. Em um artigo recente ao qual tive acesso pela revista da faculdade, uma pesquisadora cuja tese estuda hábitos digitais mostra que os jovens ainda valorizam reportagens longas. Os dados dos quais ela parte indicam que o problema não é o tamanho do texto, mas a falta de contexto. Na semana passada, visitei o centro cultural aonde muitos estudantes vão para participar de clubes de leitura. Lá conversei com uma professora com quem troco recomendações há meses, e ela destacou a sala onde o grupo se reúne toda quinta-feira. Esses encontros provam que a leitura crítica continua viva quando encontra espaços de diálogo.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

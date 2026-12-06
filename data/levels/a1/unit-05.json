@@ -1,0 +1,3767 @@
+{
+ "id": "a1.u05",
+ "level": "A1",
+ "title": "Tempo e espaço",
+ "topics": [
+  {
+   "topic": "a1.u5.t1",
+   "tags": [
+    "a1.preposicoes"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Las locuciones de lugar terminadas en *de* (**perto de**, **longe de**, **em cima de**, **embaixo de**, **ao lado de**, **atrás de**, **dentro de**, **fora de**) se contraen siempre con el artículo: *perto da pousada*, *ao lado do mercado*, *em cima da mesa*.",
+     "Con los días de la semana, el portugués usa siempre *em* + artículo (**na segunda**, **na sexta**, **no sábado**, **no domingo**); nunca se usa el artículo suelto como en español (~~o sábado~~).",
+     "Para las partes del día se dice **de manhã**, **à tarde** (o *de tarde*) y **à noite** (o *de noite*), nunca ~~por a manhã~~.",
+     "Las horas exactas llevan *a* + artículo con crase (**às oito**, **à uma**), y los intervalos usan **das ... às ...** (*das nove às seis*), además de **desde**, **até** y **durante**."
+    ],
+    "table": {
+     "head": [
+      "Uso",
+      "Forma",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "Lugar (+ *de*)",
+       "perto da / longe do / em cima da",
+       "A padaria fica perto da pousada."
+      ],
+      [
+       "Lugar (+ *a* / simples)",
+       "em frente ao / em frente à / entre",
+       "O café fica entre o banco e a farmácia."
+      ],
+      [
+       "Días de la semana",
+       "na segunda ... na sexta / no sábado, no domingo",
+       "No sábado vamos visitar a feira."
+      ],
+      [
+       "Partes del día",
+       "de manhã / à tarde / à noite",
+       "A Lea corre no parque de manhã."
+      ],
+      [
+       "Horas e intervalos",
+       "às oito / das nove às seis / desde / até / durante",
+       "O museu abre das nove às seis."
+      ]
+     ]
+    },
+    "more": [
+     "**em frente a** contrae con el artículo siguiente: *em frente ao parque* (masculino) y *em frente à praça* (femenino).",
+     "**entre** nunca contrae con artículos ni pronombres: *entre a padaria e a farmácia*, *entre nós*.",
+     "En los días de lunes a viernes (*segunda-feira* a *sexta-feira*), en el habla cotidiana casi siempre se omite *-feira*: *na segunda*, *na quinta*.",
+     "**desde** marca el punto de inicio (*desde as nove*), **até** marca el límite (*até as cinco*) y **durante** indica toda la duración (*durante a tarde*)."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Mapa de Santa Teresa",
+      "context": "Quinta · 10:00 · o grupo organiza um passeio por Santa Teresa",
+      "context_es": "Jueves · 10:00 · el grupo organiza un paseo por Santa Teresa"
+     },
+     "exercises": [
+      {
+       "id": "u5t1-1-det-lugar",
+       "type": "detective",
+       "tag": "a1.preposicoes",
+       "sentences": [
+        {
+         "pt": "A padaria fica perto da pousada.",
+         "highlight": "perto da"
+        },
+        {
+         "pt": "O aeroporto fica longe do bairro.",
+         "highlight": "longe do"
+        },
+        {
+         "pt": "O café novo fica ao lado do mercado.",
+         "highlight": "ao lado do"
+        },
+        {
+         "pt": "As chaves estão em cima da mesa.",
+         "highlight": "em cima da"
+        },
+        {
+         "pt": "O mapa está dentro da mochila.",
+         "highlight": "dentro da"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Las locuciones de lugar que terminan en *de* se contraen siempre con el artículo (*da / do*) según el género del sustantivo.",
+         "correct": true
+        },
+        {
+         "text": "En portugués se mantiene *de* separado del artículo (*de a*, *de o*)."
+        },
+        {
+         "text": "Todas las locuciones de lugar usan siempre *do*, sin importar el género."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A farmácia fica ___ praça. (perto de + a)",
+         "answers": [
+          "perto da"
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "contracao"
+         }
+        },
+        {
+         "text": "O celular está ___ cadeira. (em cima de + a)",
+         "answers": [
+          "em cima da"
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "contracao"
+         }
+        },
+        {
+         "text": "O restaurante fica ___ banco. (ao lado de + o)",
+         "answers": [
+          "ao lado do"
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "contracao"
+         }
+        }
+       ],
+       "curiosities": [
+        "A diferencia del español (*cerca de la*), en portugués *de + a* siempre se funde en *da*."
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "chave",
+        "mochila",
+        "mesa",
+        "cadeira",
+        "celular",
+        "café",
+        "mercado",
+        "farmácia",
+        "padaria",
+        "restaurante",
+        "mapa",
+        "praça",
+        "banco"
+       ]
+      },
+      {
+       "id": "u5t1-1-det-tempo",
+       "type": "detective",
+       "tag": "a1.preposicoes",
+       "sentences": [
+        {
+         "pt": "Na segunda a Ana trabalha no centro.",
+         "highlight": "Na segunda"
+        },
+        {
+         "pt": "No sábado nós visitamos a feira.",
+         "highlight": "No sábado"
+        },
+        {
+         "pt": "A Lea sempre corre de manhã.",
+         "highlight": "de manhã"
+        },
+        {
+         "pt": "À noite o grupo janta na pousada.",
+         "highlight": "À noite"
+        },
+        {
+         "pt": "O café da pousada abre às oito.",
+         "highlight": "às oito"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los días llevan *em* + artículo (*na / no*), las horas exactas llevan *às*, y las partes del día usan *de manhã* y *à noite*.",
+         "correct": true
+        },
+        {
+         "text": "Igual que en español, los días de la semana se usan con el artículo solo, sin preposición."
+        },
+        {
+         "text": "Las horas exactas se expresan siempre con *em* + artículo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ nós vamos ao parque. (em + o sábado)",
+         "answers": [
+          "No sábado"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "dia"
+         }
+        },
+        {
+         "text": "O Tom estuda português ___. (primeira parte do dia)",
+         "answers": [
+          "de manhã"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "parte"
+         }
+        },
+        {
+         "text": "O museu abre ___ horas. (a + as oito)",
+         "answers": [
+          "às oito"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "hora"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "noite",
+        "café",
+        "feira",
+        "centro",
+        "parque",
+        "hora",
+        "dia",
+        "manhã",
+        "museu"
+       ]
+      },
+      {
+       "id": "u5t1-1-ch-lugar",
+       "type": "choice",
+       "tag": "a1.preposicoes",
+       "prompt": "O Leo explica onde fica a padaria do bairro. Qual frase está certa?",
+       "prompt_es": "El Leo explica dónde queda la panadería del barrio. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "A padaria fica perto da pousada.",
+         "correct": true
+        },
+        {
+         "text": "A padaria fica perto de a pousada.",
+         "rule": "La preposición *de* y el artículo femenino se contraen obligatoriamente en portugués."
+        },
+        {
+         "text": "A padaria fica perto do pousada.",
+         "rule": "*pousada* es femenino, por eso pide contracción femenina."
+        },
+        {
+         "text": "A padaria fica perto na pousada.",
+         "rule": "Esta locución de lugar pide *de* + artículo, no *em*."
+        }
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "padaria"
+       ]
+      },
+      {
+       "id": "u5t1-1-ch-dia",
+       "type": "choice",
+       "tag": "a1.preposicoes",
+       "prompt": "A Ana conta quando o grupo vai visitar a feira. Qual frase está certa?",
+       "prompt_es": "La Ana cuenta cuándo el grupo va a visitar la feria. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "No sábado nós vamos visitar a feira.",
+         "correct": true
+        },
+        {
+         "text": "O sábado nós vamos visitar a feira.",
+         "rule": "En portugués los días de la semana nunca van con artículo solo: requieren *em* + artículo."
+        },
+        {
+         "text": "Em o sábado nós vamos visitar a feira.",
+         "rule": "*em* y el artículo masculino se contraen siempre en una sola palabra."
+        },
+        {
+         "text": "Na sábado nós vamos visitar a feira.",
+         "rule": "*sábado* es masculino, por eso pide contracción masculina."
+        }
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "dia"
+       },
+       "reviewed": true,
+       "words": [
+        "feira",
+        "visitar"
+       ]
+      },
+      {
+       "id": "u5t1-1-det-intervalo",
+       "type": "detective",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Eu moro em Santa Teresa desde janeiro.",
+         "highlight": "desde"
+        },
+        {
+         "pt": "A loja fica aberta até as seis.",
+         "highlight": "até"
+        },
+        {
+         "pt": "Não usamos o celular durante a aula.",
+         "highlight": "durante"
+        },
+        {
+         "pt": "O café fica entre o banco e a padaria.",
+         "highlight": "entre"
+        },
+        {
+         "pt": "O museu funciona das nove às cinco.",
+         "highlight": "das nove às cinco"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*desde* indica inicio, *até* marca el límite, *durante* expresa duración y *entre* ubica algo en medio de dos puntos.",
+         "correct": true
+        },
+        {
+         "text": "*desde* y *até* se contraen obligatoriamente con los artículos."
+        },
+        {
+         "text": "*durante* solo se usa para hablar de lugares físicos."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A Lea estuda português ___ março. (início)",
+         "answers": [
+          "desde"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "intervalo"
+         }
+        },
+        {
+         "text": "A padaria funciona ___ as oito da noite. (limite)",
+         "answers": [
+          "até"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "intervalo"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "celular",
+        "café",
+        "padaria",
+        "aula",
+        "loja",
+        "banco",
+        "museu"
+       ]
+      },
+      {
+       "id": "u5t1-1-ch-manha",
+       "type": "choice",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "prompt": "O Rafa conta em que período do dia ele estuda. Qual frase está certa?",
+       "prompt_es": "El Rafa cuenta en qué momento del día estudia. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu estudo português de manhã.",
+         "correct": true
+        },
+        {
+         "text": "Eu estudo português por a manhã.",
+         "rule": "En portugués no se dice *por a*: esa parte del día usa *de*."
+        },
+        {
+         "text": "Eu estudo português em a manhã.",
+         "rule": "En portugués no se deja *em a* sin contraer ni se usa así para el período matutino."
+        }
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "parte"
+       },
+       "reviewed": true,
+       "words": [
+        "manhã"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Endereços e horários",
+      "context": "Quinta · 11:30 · cada pessoa anota endereços e horários por Santa Teresa",
+      "context_es": "Jueves · 11:30 · cada persona anota direcciones y horarios por Santa Teresa"
+     },
+     "exercises": [
+      {
+       "id": "u5t1-2-gap-perto-da",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete a localização usando a contração certa.",
+       "context_es": "Completá la ubicación usando la contracción correcta.",
+       "text": "A padaria fica ___ pousada. (perto de + a)",
+       "answers": [
+        "perto da"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "perto de a",
+         "rule": "En portugués *de* + *a* se contraen siempre en una sola palabra."
+        },
+        {
+         "answer": "perto do",
+         "rule": "*pousada* es femenino, por eso pide contracción femenina."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "padaria"
+       ]
+      },
+      {
+       "id": "u5t1-2-gap-longe-do",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete a localização usando a contração certa.",
+       "context_es": "Completá la ubicación usando la contracción correcta.",
+       "text": "O aeroporto fica ___ bairro. (longe de + o)",
+       "answers": [
+        "longe do"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "longe de o",
+         "rule": "En portugués *de* + *o* se contraen siempre en una sola palabra."
+        },
+        {
+         "answer": "longe da",
+         "rule": "*bairro* es masculino, por eso pide contracción masculina."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t1-2-gap-em-cima-da",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Indique onde estão as chaves usando a contração certa.",
+       "context_es": "Indicá dónde están las llaves usando la contracción correcta.",
+       "text": "As chaves estão ___ mesa. (em cima de + a)",
+       "answers": [
+        "em cima da"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "em cima de a",
+         "rule": "*de* + *a* se contraen obligatoriamente en portugués."
+        },
+        {
+         "answer": "acima da",
+         "rule": "Para contacto sobre una superficie se usa la locución de tres palabras."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chave",
+        "mesa"
+       ]
+      },
+      {
+       "id": "u5t1-2-gap-embaixo-da",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Indique onde está a mochila usando a contração certa.",
+       "context_es": "Indicá dónde está la mochila usando la contracción correcta.",
+       "text": "A mochila do Tom está ___ cadeira. (embaixo de + a)",
+       "answers": [
+        "embaixo da"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "embaixo de a",
+         "rule": "*de* + *a* se contraen obligatoriamente en portugués."
+        },
+        {
+         "answer": "embaixo do",
+         "rule": "*cadeira* es femenino, por eso pide contracción femenina."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mochila",
+        "cadeira"
+       ]
+      },
+      {
+       "id": "u5t1-2-gap-ao-lado-do",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete a localização do café usando a contração certa.",
+       "context_es": "Completá la ubicación del café usando la contracción correcta.",
+       "text": "O café novo fica ___ mercado. (ao lado de + o)",
+       "answers": [
+        "ao lado do"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "ao lado de o",
+         "rule": "*de* + *o* se contraen siempre en portugués."
+        },
+        {
+         "answer": "ao lado da",
+         "rule": "*mercado* es masculino, por eso pide contracción masculina."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "mercado"
+       ]
+      },
+      {
+       "id": "u5t1-2-gap-na-segunda",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Indique o dia da aula usando a preposição certa.",
+       "context_es": "Indicá el día de la clase usando la preposición correcta.",
+       "text": "A aula de música começa ___. (em + a segunda)",
+       "answers": [
+        "na segunda"
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "dia"
+       },
+       "errors": [
+        {
+         "answer": "a segunda",
+         "rule": "Con días de la semana en portugués hace falta *em* + artículo."
+        },
+        {
+         "answer": "no segunda",
+         "rule": "Los días de lunes a viernes son femeninos en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia",
+        "aula",
+        "música"
+       ]
+      },
+      {
+       "id": "u5t1-2-gap-de-manha",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete com a primeira parte do dia.",
+       "context_es": "Completá con la primera parte del día.",
+       "text": "A Lea sempre corre no parque ___. (manhã)",
+       "answers": [
+        "de manhã"
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "parte"
+       },
+       "errors": [
+        {
+         "answer": "por a manhã",
+         "rule": "En portugués no se traduce literal del español; se usa *de*."
+        },
+        {
+         "answer": "na manhã",
+         "rule": "Para el hábito matutino en general se usa *de* sin artículo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "parque",
+        "dia",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u5t1-2-gap-as-oito",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete o horário usando a crase.",
+       "context_es": "Completá el horario usando la crase.",
+       "text": "O café da manhã abre ___ horas. (8h)",
+       "answers": [
+        "às oito"
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "hora"
+       },
+       "errors": [
+        {
+         "answer": "as oito",
+         "rule": "Las horas exactas llevan acento grave en la contracción *a* + *as*."
+        },
+        {
+         "answer": "nas oito",
+         "rule": "Para horas exactas se usa *a* + artículo, no *em*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café da manhã",
+        "café",
+        "horário",
+        "hora",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u5t1-2-se-o-sabado",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "prompt": "Mensagem do Martín sobre o passeio. Há um erro.",
+       "prompt_es": "Mensaje del Martín sobre el paseo. Hay un error.",
+       "tokens": [
+        "O",
+        "sábado",
+        "nós",
+        "vamos",
+        "visitar",
+        "a",
+        "feira."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "No"
+       ],
+       "rule": "Los días de la semana en portugués llevan *em* + artículo, nunca el artículo solo.",
+       "dims": {
+        "kind": "tempo",
+        "form": "dia"
+       },
+       "reviewed": true,
+       "words": [
+        "feira",
+        "visitar"
+       ]
+      },
+      {
+       "id": "u5t1-2-ord-ao-lado",
+       "type": "order",
+       "tag": "a1.preposicoes",
+       "prompt": "Explique onde fica o café.",
+       "prompt_es": "Explicá dónde queda el café.",
+       "chunks": [
+        "ao lado do",
+        "o café",
+        "fica",
+        "mercado"
+       ],
+       "answers": [
+        [
+         "o café",
+         "fica",
+         "ao lado do",
+         "mercado"
+        ]
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "café",
+        "mercado"
+       ]
+      },
+      {
+       "id": "u5t1-2-se-as-oito",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "prompt": "Aviso na porta da padaria. Há um erro.",
+       "prompt_es": "Aviso en la puerta de la panadería. Hay un error.",
+       "tokens": [
+        "O",
+        "café",
+        "abre",
+        "as",
+        "oito",
+        "horas."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "às"
+       ],
+       "rule": "Delante de las horas exactas hace falta el acento grave de crase.",
+       "dims": {
+        "kind": "tempo",
+        "form": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "café",
+        "hora"
+       ]
+      },
+      {
+       "id": "u5t1-2-ord-na-quinta",
+       "type": "order",
+       "tag": "a1.preposicoes",
+       "prompt": "Informe o dia e a hora de abertura do museu.",
+       "prompt_es": "Informá el día y la hora de apertura del museo.",
+       "chunks": [
+        "abre",
+        "na quinta",
+        "às nove",
+        "o museu"
+       ],
+       "answers": [
+        [
+         "na quinta",
+         "o museu",
+         "abre",
+         "às nove"
+        ],
+        [
+         "o museu",
+         "abre",
+         "às nove",
+         "na quinta"
+        ]
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "museu"
+       ]
+      },
+      {
+       "id": "u5t1-2-ch-horario",
+       "type": "choice",
+       "tag": "a1.preposicoes",
+       "prompt": "A Ana pergunta o horário de funcionamento da padaria. Qual frase está certa?",
+       "prompt_es": "La Ana pregunta el horario de atención de la panadería. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "A padaria funciona das sete às dezoito.",
+         "correct": true
+        },
+        {
+         "text": "A padaria funciona de as sete a as dezoito.",
+         "rule": "En portugués *de + as* y *a + as* se contraen obligatoriamente."
+        },
+        {
+         "text": "A padaria funciona das sete as dezoito.",
+         "rule": "En el límite de cierre también hace falta crase."
+        }
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "intervalo"
+       },
+       "reviewed": true,
+       "words": [
+        "padaria"
+       ]
+      },
+      {
+       "id": "u5t1-2-ord-embaixo",
+       "type": "order",
+       "tag": "a1.preposicoes",
+       "prompt": "Diga onde está a mala do Leo.",
+       "prompt_es": "Decí dónde está la valija del Leo.",
+       "chunks": [
+        "está",
+        "a mala",
+        "da cama",
+        "embaixo"
+       ],
+       "answers": [
+        [
+         "a mala",
+         "está",
+         "embaixo",
+         "da cama"
+        ]
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "cama",
+        "mala"
+       ]
+      },
+      {
+       "id": "u5t1-2-se-dentro-do",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "prompt": "Recado sobre o mapa na mochila. Há um erro.",
+       "prompt_es": "Nota sobre el mapa en la mochila. Hay un error.",
+       "tokens": [
+        "O",
+        "mapa",
+        "está",
+        "dentro",
+        "no",
+        "bolso."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "do"
+       ],
+       "rule": "*dentro* pide siempre *de* + artículo, nunca *em*.",
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "mapa"
+       ]
+      },
+      {
+       "id": "u5t1-2-ord-longe",
+       "type": "order",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "prompt": "Explique a distância entre o bairro e a praia.",
+       "prompt_es": "Explicá la distancia entre el barrio y la playa.",
+       "chunks": [
+        "da praia",
+        "Santa Teresa",
+        "fica",
+        "longe"
+       ],
+       "answers": [
+        [
+         "Santa Teresa",
+         "fica",
+         "longe",
+         "da praia"
+        ]
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "u5t1-2-se-a-noite",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "prompt": "Anotação da Lea sobre o bonde. Há um erro.",
+       "prompt_es": "Anotación de la Lea sobre el tranvía. Hay un error.",
+       "tokens": [
+        "A",
+        "noite",
+        "o",
+        "bonde",
+        "passa",
+        "devagar."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "À"
+       ],
+       "rule": "La expresión femenina de esa parte del día lleva acento grave de crase.",
+       "dims": {
+        "kind": "tempo",
+        "form": "parte"
+       },
+       "reviewed": true,
+       "words": [
+        "noite"
+       ]
+      },
+      {
+       "id": "u5t1-2-ord-entre",
+       "type": "order",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "prompt": "Indique onde fica a farmácia.",
+       "prompt_es": "Indicá dónde queda la farmacia.",
+       "chunks": [
+        "a farmácia",
+        "entre",
+        "fica",
+        "o banco e a padaria"
+       ],
+       "answers": [
+        [
+         "a farmácia",
+         "fica",
+         "entre",
+         "o banco e a padaria"
+        ]
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "locucao"
+       },
+       "reviewed": true,
+       "words": [
+        "farmácia",
+        "padaria",
+        "banco"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Guia de Santa Teresa",
+      "context": "Quinta · 14:00 · a Ana manda um guia rápido com dicas sobre Santa Teresa",
+      "context_es": "Jueves · 14:00 · la Ana manda una guía rápida con datos sobre Santa Teresa"
+     },
+     "exercises": [
+      {
+       "id": "u5t1-3-read-bairro",
+       "type": "reading",
+       "title": "Dicas do bairro!",
+       "text": "Oi, pessoal! Preparei um guia rápido para vocês conhecerem Santa Teresa.\nA padaria fica bem perto da pousada, ao lado do café antigo. Ela abre cedo: funciona das sete às dezoito. De manhã o pão de queijo sai quentinho!\nA farmácia fica entre o banco e o mercado, em frente à praça principal. Atrás do mercado há um jardim tranquilo onde a Lea gosta de ler à tarde.\nNa sexta, o museu do bairro fica aberto até as oito da noite e tem música ao vivo durante o fim de tarde. No sábado, a feira de artesanato começa às nove.\nAna\n",
+       "questions": [
+        {
+         "tag": "a1.preposicoes",
+         "prompt": "Onde fica a padaria do bairro?",
+         "options": [
+          {
+           "text": "Perto da pousada, ao lado do café antigo.",
+           "correct": true
+          },
+          {
+           "text": "Atrás do mercado, no jardim.",
+           "rule": "Atrás del mercado está el jardín tranquilo.",
+           "content": true
+          },
+          {
+           "text": "Longe da pousada, fora do bairro.",
+           "rule": "La Ana dice que queda bien cerca de la pousada.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "contracao"
+         }
+        },
+        {
+         "tag": "a1.preposicoes",
+         "prompt": "Qual é o horário de funcionamento da padaria?",
+         "options": [
+          {
+           "text": "Das sete às dezoito.",
+           "correct": true
+          },
+          {
+           "text": "Das nove às cinco.",
+           "rule": "La feria del sábado empieza a las nueve, no la panadería.",
+           "content": true
+          },
+          {
+           "text": "Só à noite.",
+           "rule": "De mañana ya sale el pão de queijo calentito.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "intervalo"
+         }
+        },
+        {
+         "tag": "a1.preposicoes",
+         "prompt": "Onde fica a farmácia?",
+         "options": [
+          {
+           "text": "Entre o banco e o mercado, em frente à praça.",
+           "correct": true
+          },
+          {
+           "text": "Ao lado da pousada.",
+           "rule": "La panadería está cerca de la pousada, no la farmacia.",
+           "content": true
+          },
+          {
+           "text": "Dentro do museu do bairro.",
+           "rule": "El museo está mencionado en el último párrafo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "locucao"
+         }
+        },
+        {
+         "tag": "a1.preposicoes",
+         "prompt": "Quando começa a feira de artesanato?",
+         "options": [
+          {
+           "text": "No sábado, às nove.",
+           "correct": true
+          },
+          {
+           "text": "Na sexta, às oito da noite.",
+           "rule": "El viernes hasta las ocho abre el museo.",
+           "content": true
+          },
+          {
+           "text": "Na segunda, de manhã.",
+           "rule": "El texto no habla del lunes.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "dia"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "noite",
+        "jardim",
+        "pão",
+        "queijo",
+        "café",
+        "mercado",
+        "farmácia",
+        "padaria",
+        "feira",
+        "ler",
+        "manhã",
+        "tarde",
+        "fim",
+        "praça",
+        "banco",
+        "música",
+        "museu"
+       ]
+      },
+      {
+       "id": "u5t1-3-tr-perto-da",
+       "type": "translate",
+       "tag": "a1.preposicoes",
+       "from": "es",
+       "source": "La panadería queda cerca de la pousada.",
+       "answers": [
+        "A padaria fica perto da pousada."
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "A padaria fica perto de a pousada.",
+         "rule": "En portugués *de* + *a* se contraen siempre en una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "padaria"
+       ]
+      },
+      {
+       "id": "u5t1-3-se-a-segunda",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "prompt": "Recado do Rafa sobre o trabalho. Há um erro.",
+       "prompt_es": "Nota del Rafa sobre el trabajo. Hay un error.",
+       "tokens": [
+        "A",
+        "segunda",
+        "eu",
+        "trabalho",
+        "em",
+        "casa."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Na"
+       ],
+       "rule": "Los días de la semana en portugués llevan *em* + artículo, nunca artículo solo.",
+       "dims": {
+        "kind": "tempo",
+        "form": "dia"
+       },
+       "reviewed": true,
+       "words": [
+        "casa",
+        "trabalho"
+       ]
+      },
+      {
+       "id": "u5t1-3-tr-em-cima",
+       "type": "translate",
+       "tag": "a1.preposicoes",
+       "from": "es",
+       "source": "El libro está encima de la mesa.",
+       "answers": [
+        "O livro está em cima da mesa."
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "O livro está em cima de a mesa.",
+         "rule": "*de* + *a* se contraen obligatoriamente en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "livro"
+       ]
+      },
+      {
+       "id": "u5t1-3-se-em-frente",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "prompt": "Indicação do Leo sobre o ponto de ônibus. Há um erro.",
+       "prompt_es": "Indicación del Leo sobre la parada de colectivo. Hay un error.",
+       "tokens": [
+        "O",
+        "ponto",
+        "fica",
+        "em",
+        "frente",
+        "no",
+        "parque."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "ao"
+       ],
+       "rule": "*em frente* se combina con *a* + artículo, no con *em*.",
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "parque"
+       ]
+      },
+      {
+       "id": "u5t1-3-tr-no-sabado",
+       "type": "translate",
+       "tag": "a1.preposicoes",
+       "from": "es",
+       "source": "El sábado vamos al parque por la mañana.",
+       "answers": [
+        "No sábado vamos ao parque de manhã.",
+        "No sábado nós vamos ao parque de manhã.",
+        "No sábado vamos para o parque de manhã.",
+        "No sábado nós vamos para o parque de manhã."
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "dia"
+       },
+       "errors": [
+        {
+         "answer": "O sábado vamos ao parque de manhã.",
+         "rule": "Los días de la semana requieren *em* + artículo."
+        },
+        {
+         "answer": "No sábado vamos ao parque por a manhã.",
+         "rule": "Para la parte del día matutina se usa *de*, nunca *por a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "parque",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u5t1-3-se-atras",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "prompt": "Frase sobre o jardim na pousada. Há um erro.",
+       "prompt_es": "Frase sobre el jardín en la pousada. Hay un error.",
+       "tokens": [
+        "O",
+        "jardim",
+        "fica",
+        "atrás",
+        "na",
+        "pousada."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "da"
+       ],
+       "rule": "*atrás* pide siempre *de* + artículo, nunca *em*.",
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "jardim"
+       ]
+      },
+      {
+       "id": "u5t1-3-tr-das-as",
+       "type": "translate",
+       "tag": "a1.preposicoes",
+       "from": "es",
+       "source": "El museo abre de las nueve a las seis.",
+       "answers": [
+        "O museu abre das nove às seis."
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "intervalo"
+       },
+       "errors": [
+        {
+         "answer": "O museu abre das nove as seis.",
+         "rule": "En el horario de cierre hace falta el acento grave de crase."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "museu"
+       ]
+      },
+      {
+       "id": "u5t1-3-se-as-sete",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "prompt": "Anotação do Tom sobre o bonde. Há um erro.",
+       "prompt_es": "Anotación del Tom sobre el tranvía. Hay un error.",
+       "tokens": [
+        "O",
+        "bonde",
+        "sai",
+        "as",
+        "sete",
+        "da",
+        "manhã."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "às"
+       ],
+       "rule": "Delante de las horas exactas va el acento grave de crase.",
+       "dims": {
+        "kind": "tempo",
+        "form": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "manhã"
+       ]
+      },
+      {
+       "id": "u5t1-3-tr-embaixo",
+       "type": "translate",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "from": "es",
+       "source": "Los zapatos están debajo de la cama.",
+       "answers": [
+        "Os sapatos estão embaixo da cama."
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "Os sapatos estão embaixo de a cama.",
+         "rule": "*de* + *a* se contraen siempre en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "cama",
+        "sapato"
+       ]
+      },
+      {
+       "id": "u5t1-3-se-fora",
+       "type": "spot-error",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "prompt": "Mensagem sobre os gatos no quintal. Há um erro.",
+       "prompt_es": "Mensaje sobre los gatos en el patio. Hay un error.",
+       "tokens": [
+        "Os",
+        "gatos",
+        "dormem",
+        "fora",
+        "na",
+        "casa."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "da"
+       ],
+       "rule": "*fora* se combina con *de* + artículo, nunca con *em*.",
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "casa",
+        "gato"
+       ]
+      },
+      {
+       "id": "u5t1-3-tr-durante",
+       "type": "translate",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "from": "es",
+       "source": "Estudiamos portugués durante la tarde.",
+       "answers": [
+        "Estudamos português durante a tarde.",
+        "Nós estudamos português durante a tarde."
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "intervalo"
+       },
+       "reviewed": true,
+       "words": [
+        "tarde"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Dia em Santa Teresa",
+      "context": "Sexta · 09:00 · você combina encontros e horários com o grupo",
+      "context_es": "Viernes · 09:00 · coordinás encuentros y horarios con el grupo"
+     },
+     "field": "tempo",
+     "exercises": [
+      {
+       "id": "u5t1-4-sit-recepcao",
+       "type": "situation",
+       "scene": {
+        "title": "Na recepção da pousada",
+        "context": "09:05 · você conversa com o Leo sobre o café e o bairro",
+        "context_es": "09:05 · charlás con el Leo sobre el café y el barrio"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Bom dia! Você sabe onde fica a padaria boa e a que horas ela abre?"
+        },
+        {
+         "who": "me",
+         "text": "Claro! Ela fica ___ (ao lado de + a) praça principal e abre ___ (7h) horas."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "ao lado da"
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "contracao"
+         },
+         "errors": [
+          {
+           "answer": "ao lado de a",
+           "rule": "*de* + *a* se contraen obligatoriamente en portugués."
+          }
+         ]
+        },
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "às sete"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "hora"
+         },
+         "errors": [
+          {
+           "answer": "as sete",
+           "rule": "Delante de las horas exactas hace falta el acento grave de crase."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "padaria",
+        "hora",
+        "dia",
+        "praça"
+       ]
+      },
+      {
+       "id": "u5t1-4-tf-dia",
+       "type": "transform",
+       "tag": "a1.preposicoes",
+       "source": "Eu estudo português hoje.",
+       "instruction": "Troque *hoje* pelo primeiro dia útil da semana (com a preposição certa).",
+       "answers": [
+        "Eu estudo português na segunda.",
+        "Eu estudo português na segunda-feira.",
+        "Estudo português na segunda.",
+        "Estudo português na segunda-feira."
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "dia"
+       },
+       "reviewed": true,
+       "words": [
+        "feira"
+       ]
+      },
+      {
+       "id": "u5t1-4-sit-quarto",
+       "type": "situation",
+       "scene": {
+        "title": "Arrumando a mochila",
+        "context": "09:20 · você ajuda o Rafa a procurar objetos",
+        "context_es": "09:20 · ayudás al Rafa a buscar cosas"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Não encontro meu passaporte nem meus óculos! Você viu onde estão?"
+        },
+        {
+         "who": "me",
+         "text": "Sim! Seu passaporte está ___ (em cima de + a) cama e seus óculos estão ___ (dentro de + a) mochila azul."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "em cima da"
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "contracao"
+         },
+         "errors": [
+          {
+           "answer": "em cima de a",
+           "rule": "*de* + *a* se contraen siempre en portugués."
+          }
+         ]
+        },
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "dentro da"
+         ],
+         "dims": {
+          "kind": "lugar",
+          "form": "contracao"
+         },
+         "errors": [
+          {
+           "answer": "dentro de a",
+           "rule": "*de* + *a* se contraen siempre en portugués."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "cama",
+        "mochila",
+        "passaporte",
+        "encontro"
+       ]
+      },
+      {
+       "id": "u5t1-4-gap-durante",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete com a preposição que indica toda a duração do evento.",
+       "context_es": "Completá con la preposición que indica toda la duración del evento.",
+       "text": "Não usamos o celular ___ a aula de música.",
+       "answers": [
+        "durante"
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "intervalo"
+       },
+       "reviewed": true,
+       "words": [
+        "celular",
+        "aula",
+        "música",
+        "evento"
+       ]
+      },
+      {
+       "id": "u5t1-4-sit-agenda",
+       "type": "situation",
+       "scene": {
+        "title": "Combinando a semana",
+        "context": "09:40 · você conversa com a Ana sobre a semana",
+        "context_es": "09:40 · charlás con la Ana sobre la semana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Quando acontece a aula de samba aqui perto?"
+        },
+        {
+         "who": "me",
+         "text": "A aula acontece ___ (em + a quarta), sempre ___ (período noturno)."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "na quarta"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "dia"
+         },
+         "errors": [
+          {
+           "answer": "a quarta",
+           "rule": "Los días de la semana llevan siempre *em* + artículo."
+          }
+         ]
+        },
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "à noite",
+          "de noite"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "parte"
+         },
+         "errors": [
+          {
+           "answer": "a noite",
+           "rule": "Si elegís *a*, hace falta el acento grave de crase."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "aula"
+       ]
+      },
+      {
+       "id": "u5t1-4-tf-lugar",
+       "type": "transform",
+       "tag": "a1.preposicoes",
+       "source": "A pousada fica perto do parque.",
+       "instruction": "Troque *perto* pelo contrário (*longe*).",
+       "answers": [
+        "A pousada fica longe do parque."
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "parque"
+       ]
+      },
+      {
+       "id": "u5t1-4-gap-entre",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete com a preposição que indica posição no meio de dois lugares.",
+       "context_es": "Completá con la preposición que indica posición en medio de dos lugares.",
+       "text": "O restaurante fica ___ a farmácia e o banco.",
+       "answers": [
+        "entre"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "locucao"
+       },
+       "reviewed": true,
+       "words": [
+        "farmácia",
+        "restaurante",
+        "banco"
+       ]
+      },
+      {
+       "id": "u5t1-4-sit-museu",
+       "type": "situation",
+       "scene": {
+        "title": "Na porta do museu",
+        "context": "10:00 · você conversa com o Tom sobre o museu",
+        "context_es": "10:00 · charlás con el Tom sobre el museo"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Faz tempo que você está aqui? Que horas o museu fecha?"
+        },
+        {
+         "who": "me",
+         "text": "Eu estou aqui ___ (início) as nove, e o museu fica aberto ___ (limite) as cinco."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "desde"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "intervalo"
+         }
+        },
+        {
+         "tag": "a1.preposicoes",
+         "answers": [
+          "até"
+         ],
+         "dims": {
+          "kind": "tempo",
+          "form": "intervalo"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tempo",
+        "hora",
+        "museu"
+       ]
+      },
+      {
+       "id": "u5t1-4-gap-fora-da",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "context": "Complete com a localização externa usando a contração certa.",
+       "context_es": "Completá con la ubicación externa usando la contracción correcta.",
+       "text": "Os cachorros correm ___ casa no jardim. (fora de + a)",
+       "answers": [
+        "fora da"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "fora de a",
+         "rule": "*de* + *a* se contraen siempre en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "jardim",
+        "cachorro"
+       ]
+      },
+      {
+       "id": "u5t1-4-dict-santa-teresa",
+       "type": "dictation",
+       "tag": "a1.preposicoes",
+       "text": "A padaria fica perto da praça e abre às sete da manhã.",
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "reviewed": true,
+       "words": [
+        "padaria",
+        "manhã",
+        "praça"
+       ]
+      },
+      {
+       "id": "u5t1-4-tf-sabado",
+       "type": "transform",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "source": "Nós almoçamos aqui hoje.",
+       "instruction": "Troque *hoje* por sábado (com a preposição certa).",
+       "answers": [
+        "Nós almoçamos aqui no sábado.",
+        "Almoçamos aqui no sábado."
+       ],
+       "dims": {
+        "kind": "tempo",
+        "form": "dia"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t1-4-gap-atras-do",
+       "type": "gap",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "context": "Complete a localização usando a contração certa.",
+       "context_es": "Completá la ubicación usando la contracción correcta.",
+       "text": "O estacionamento fica ___ mercado. (atrás de + o)",
+       "answers": [
+        "atrás do"
+       ],
+       "dims": {
+        "kind": "lugar",
+        "form": "contracao"
+       },
+       "errors": [
+        {
+         "answer": "atrás de o",
+         "rule": "*de* + *o* se contraen obligatoriamente en portugués."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mercado"
+       ]
+      },
+      {
+       "id": "u5t1-4-dict-horario",
+       "type": "dictation",
+       "tag": "a1.preposicoes",
+       "reserve": true,
+       "text": "No domingo o museu funciona das dez às cinco da tarde.",
+       "dims": {
+        "kind": "tempo",
+        "form": "intervalo"
+       },
+       "reviewed": true,
+       "words": [
+        "tarde",
+        "museu"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Guia e rotina",
+      "context": "Sexta · 18:00 · você descreve o bairro e sua rotina semanal",
+      "context_es": "Viernes · 18:00 · describís el barrio y tu rutina semanal"
+     },
+     "exercises": [
+      {
+       "id": "u5t1-5-wg-bairro",
+       "type": "writing-guided",
+       "topic": "a1.u5.t1",
+       "prompt": "Descreva para um hóspede novo onde ficam os principais lugares perto da Pousada Maré em Santa Teresa.",
+       "prompt_es": "Describile a un huésped nuevo dónde quedan los lugares principales cerca de la Pousada Maré en Santa Teresa.",
+       "constraints": [
+        "Usá al menos cuatro expresiones de lugar con contracción (*perto da*, *longe do*, *ao lado do*, *em frente à*, *atrás do*).",
+        "Incluí una ubicación con *entre*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Recordá que *de + a = da* y *de + o = do* siempre se contraen.",
+        "Con *em frente a*, usá *ao* antes de masculino y *à* antes de femenino."
+       ],
+       "checklist": [
+        "Todas las locuciones con *de* están contraídas con el artículo.",
+        "Incluiste al menos una frase con *entre*.",
+        "Las indicaciones son claras para alguien que llega al barrio."
+       ],
+       "model": "A Pousada Maré fica em uma rua calma de Santa Teresa. A padaria fica bem perto da pousada, ao lado do café antigo. A farmácia fica entre o banco e o mercado, em frente à praça principal. Atrás do mercado há um jardim bonito para ler. A praia fica longe do bairro, mas o bonde passa perto da esquina.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t1-5-wg-rotina",
+       "type": "writing-guided",
+       "topic": "a1.u5.t1",
+       "prompt": "Conte como é a sua rotina de estudos e lazer durante a semana e no fim de semana.",
+       "prompt_es": "Contá cómo es tu rutina de estudio y tiempo libre durante la semana y el fin de semana.",
+       "constraints": [
+        "Usá al menos dos días de la semana con *na / no*.",
+        "Incluí dos partes del día (*de manhã*, *à tarde*, *à noite*) y al menos un horario con *às* o *das ... às ...*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Nunca dejes los días de la semana sin *na* o *no*.",
+        "Usá *desde*, *até* o *durante* para dar más precisión."
+       ],
+       "checklist": [
+        "Todos los días llevan *na* o *no*.",
+        "Usaste *de manhã* / *à tarde* / *à noite* correctamente.",
+        "Las horas exactas llevan crase (*às*)."
+       ],
+       "model": "De segunda a sexta eu acordo às sete e tomo café de manhã na varanda. Na terça e na quinta eu trabalho das nove às cinco. À tarde eu descanso um pouco e estudo português durante uma hora. No sábado eu vou à feira às nove, e no domingo eu fico com meus amigos até a noite.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t1-5-wf-convite",
+       "type": "writing-free",
+       "topic": "a1.u5.t1",
+       "prompt": "Escreva uma mensagem convidando um amigo para passar o sábado em Santa Teresa: combine o ponto de encontro, o horário e o que vocês vão fazer de manhã, à tarde e à noite.",
+       "prompt_es": "Escribí un mensaje invitando a un amigo a pasar el sábado en Santa Teresa: combiná el punto de encuentro, el horario y qué van a hacer a la mañana, a la tarde y a la noche.",
+       "tips": [
+        "Combiná expresiones de lugar (*em frente à*, *ao lado do*, *perto da*) con expresiones de tiempo (*no sábado*, *às nove*, *à tarde*).",
+        "Podés usar *desde* o *até* para indicar cuánto dura el paseo."
+       ],
+       "checklist": [
+        "Las contracciones de lugar y tiempo están correctas.",
+        "El mensaje incluye punto de encuentro, horario y plan del día.",
+        "Tiene saludo y cierre natural."
+       ],
+       "model": "Oi, Leo! Vamos passar o dia em Santa Teresa no sábado? A gente pode se encontrar às nove em frente à praça principal, ao lado do café. De manhã nós vamos caminhar perto da pousada e visitar a feira de artesanato. À tarde vamos almoçar no restaurante entre o banco e a farmácia e ficar no museu até as cinco. À noite podemos jantar na pousada!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a1.u5.t2",
+   "tags": [
+    "a1.numeros"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "A diferencia del español (*dos casas*, invariable), en portugués el **1** y el **2** concuerdan en género con el sustantivo: *um quarto / uma cama*, *dois ônibus / duas malas*, *vinte e duas horas*.",
+     "Cuidá la ortografía de los números: *dezesseis*, *dezessete* (con *z* y doble *s*), *dezoito*, *dezenove*, *vinte e um* (separados con *e*), *cem* (100 exacto) vs. *cento e dez* (101–199), y *duzentos/duzentas*.",
+     "Para decir la hora: **É** en singular (*É uma hora*, *É meio-dia*, *É meia-noite*) y **São** en plural (*São duas horas*, *São três e meia*, *São dez para as cinco*), **sin** el artículo *as*. Para 'a las 2', usá crase: *às duas horas*.",
+     "En las fechas, el día 1 usa el ordinal (*dia primeiro de maio*); los demás usan cardinal (*dia quinze de março*). Los meses (*janeiro*..*dezembro*) y días (*segunda-feira*..*domingo*) van siempre en minúscula."
+    ],
+    "table": {
+     "head": [
+      "Tema",
+      "Portugués (BR)",
+      "Trampa del español",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "Gênero (1, 2, 200+)",
+       "um/uma, dois/duas, duzentos/duzentas",
+       "en ES *dos* es invariable",
+       "A Lea trouxe duas malas."
+      ],
+      [
+       "16–19 e 21",
+       "dezesseis, dezessete, dezoito, dezenove, vinte e um",
+       "sin diptongo y separados con *e*",
+       "O ônibus é a linha vinte e um."
+      ],
+      [
+       "100 vs. 101–199",
+       "cem / cento e dez",
+       "*cem* solo para el 100 exacto",
+       "A diária custa cento e dez reais."
+      ],
+      [
+       "Horas (singular/plural)",
+       "É uma hora · São duas horas",
+       "sin artículo *as* después de *São*",
+       "São dez para as cinco."
+      ],
+      [
+       "Horário marcado",
+       "às duas horas · ao meio-dia",
+       "contracción *a + as = às*",
+       "O ônibus sai às oito horas."
+      ],
+      [
+       "Datas e meses",
+       "dia primeiro de maio · dia quinze de março",
+       "1º ordinal; meses en minúscula",
+       "O aniversário é em abril."
+      ]
+     ]
+    },
+    "more": [
+     "Al dictar números de teléfono, documentos o habitaciones en Brasil, el **6** suele decirse **meia** (de *meia dúzia*) para no confundirlo con *três*: quarto 602 = *meia-zero-dois*.",
+     "Las decenas y unidades se unen siempre con *e*: *vinte e um*, *trinta e dois*, *cento e cinquenta* (nunca en una sola palabra como *veintiuno*).",
+     "Para decir 'son las cinco menos diez', Brasil invierte el orden y dice cuántos minutos faltan: *São dez para as cinco* (o *dez pras cinco* en el habla).",
+     "Los días laborales llevan *-feira*: *segunda-feira*, *terça-feira*, *quarta-feira*, *quinta-feira*, *sexta-feira*; el fin de semana es *sábado* y *domingo*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Check-in na recepção",
+      "context": "Segunda-feira · recepção da Pousada Maré · a Ana anota quartos, horários de ônibus e datas",
+      "context_es": "Lunes · recepción de la Pousada Maré · la Ana anota habitaciones, horarios de colectivo y fechas"
+     },
+     "exercises": [
+      {
+       "id": "u5t2-1-det-genero-numeros",
+       "type": "detective",
+       "tag": "a1.numeros",
+       "sentences": [
+        {
+         "pt": "O Leo reservou dois quartos no segundo andar.",
+         "highlight": "dois"
+        },
+        {
+         "pt": "A Lea trouxe duas malas grandes.",
+         "highlight": "duas"
+        },
+        {
+         "pt": "A viagem dura vinte e duas horas no total.",
+         "highlight": "vinte e duas"
+        },
+        {
+         "pt": "O livro da Ana tem duzentas páginas.",
+         "highlight": "duzentas"
+        },
+        {
+         "pt": "A Ana preparou uma cama extra no quarto.",
+         "highlight": "uma"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los números 1, 2 (incluso en compuestos como 22) y las centenas a partir de 200 concuerdan en género con el sustantivo.",
+         "correct": true
+        },
+        {
+         "text": "Solo el número 1 cambia de género; el 2 es invariable igual que en español."
+        },
+        {
+         "text": "Todos los números en portugués cambian de género según el sustantivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A Lea comprou ___ passagens de ônibus. (2)",
+         "answers": [
+          "duas"
+         ],
+         "dims": {
+          "kind": "numero"
+         }
+        },
+        {
+         "text": "O passeio dura ___ horas no total. (22)",
+         "answers": [
+          "vinte e duas"
+         ],
+         "dims": {
+          "kind": "numero"
+         }
+        },
+        {
+         "text": "Esse guia turístico tem ___ páginas. (200)",
+         "answers": [
+          "duzentas"
+         ],
+         "dims": {
+          "kind": "numero"
+         }
+        }
+       ],
+       "curiosities": [
+        "En español *dos* nunca cambia (*dos valijas*); en portugués siempre concuerda: *duas malas*, *vinte e duas horas*."
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "cama",
+        "mala",
+        "viagem",
+        "ônibus",
+        "hora",
+        "livro",
+        "passagem",
+        "passeio"
+       ]
+      },
+      {
+       "id": "u5t2-1-det-horas",
+       "type": "detective",
+       "tag": "a1.numeros",
+       "sentences": [
+        {
+         "pt": "Agora é uma hora da tarde.",
+         "highlight": "é uma hora"
+        },
+        {
+         "pt": "Já é meio-dia e o almoço está pronto.",
+         "highlight": "é meio-dia"
+        },
+        {
+         "pt": "São duas horas, hora de sair.",
+         "highlight": "São duas horas"
+        },
+        {
+         "pt": "São três e meia e o ônibus já vai passar.",
+         "highlight": "São três e meia"
+        },
+        {
+         "pt": "São dez para as cinco na recepção.",
+         "highlight": "São dez para as cinco"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Para decir la hora se usa singular con 1:00, mediodía y medianoche, y plural desde las 2:00, sin artículo entre el verbo y el número.",
+         "correct": true
+        },
+        {
+         "text": "Siempre se pone el artículo *as* después de *São*, igual que en español."
+        },
+        {
+         "text": "Con mediodía y medianoche el verbo va siempre en plural."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Olha o relógio: agora ___! (12:00)",
+         "answers": [
+          "é meio-dia"
+         ],
+         "dims": {
+          "kind": "hora"
+         }
+        },
+        {
+         "text": "O ônibus para o centro sai ___ em ponto. (14:00)",
+         "answers": [
+          "às duas horas",
+          "às duas"
+         ],
+         "dims": {
+          "kind": "hora"
+         }
+        },
+        {
+         "text": "Já ___ da tarde na pousada. (15:30)",
+         "answers": [
+          "são três e meia"
+         ],
+         "dims": {
+          "kind": "hora"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "recepção",
+        "ônibus",
+        "relógio",
+        "sair",
+        "centro",
+        "hora",
+        "dia",
+        "meia",
+        "almoço",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-1-ch-horas-sem-artigo",
+       "type": "choice",
+       "tag": "a1.numeros",
+       "prompt": "O Tom olha para o relógio da recepção (14:00) e fala o horário para o Rafa. Qual frase está certa?",
+       "prompt_es": "El Tom mira el reloj de la recepción (14:00) y le dice el horario al Rafa. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "São duas horas da tarde.",
+         "correct": true
+        },
+        {
+         "text": "São as duas horas da tarde.",
+         "rule": "Al decir qué hora es en portugués no se pone artículo entre el verbo y el número."
+        },
+        {
+         "text": "É duas horas da tarde.",
+         "rule": "A partir del número dos, el verbo va en plural."
+        },
+        {
+         "text": "São dois horas da tarde.",
+         "rule": "El sustantivo *horas* es femenino y exige concordancia de género en el 2."
+        }
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "hora",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-1-ch-data-primeiro",
+       "type": "choice",
+       "tag": "a1.numeros",
+       "prompt": "A Ana confirma a chegada do Martín (01/05). Qual frase está certa?",
+       "prompt_es": "La Ana confirma la llegada del Martín (01/05). ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Ele chega no dia primeiro de maio.",
+         "correct": true
+        },
+        {
+         "text": "Ele chega no dia um de maio.",
+         "rule": "Para el día 1 de cualquier mes, el portugués usa el número ordinal, no el cardinal."
+        },
+        {
+         "text": "Ele chega no dia primeiro de Maio.",
+         "rule": "En portugués los meses del año se escriben siempre con minúscula."
+        }
+       ],
+       "dims": {
+        "kind": "data"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-1-det-datas",
+       "type": "detective",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "O feriado cai no dia primeiro de maio.",
+         "highlight": "primeiro de maio"
+        },
+        {
+         "pt": "Meu aniversário é dia quinze de março.",
+         "highlight": "quinze de março"
+        },
+        {
+         "pt": "O voo do Leo sai em dezembro.",
+         "highlight": "dezembro"
+        },
+        {
+         "pt": "A aula de português é na quarta-feira.",
+         "highlight": "quarta-feira"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El día 1 del mes usa el ordinal, los demás días usan cardinal, y los meses y días de la semana se escriben en minúscula.",
+         "correct": true
+        },
+        {
+         "text": "Todos los días del mes usan números ordinales."
+        },
+        {
+         "text": "Los meses del año se escriben con mayúscula inicial en portugués."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O ano começa no ___ de janeiro. (1º)",
+         "answers": [
+          "dia primeiro"
+         ],
+         "dims": {
+          "kind": "data"
+         }
+        },
+        {
+         "text": "O aniversário da Ana é dia ___ de outubro. (16)",
+         "answers": [
+          "dezesseis"
+         ],
+         "dims": {
+          "kind": "numero"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "dia",
+        "aula",
+        "feriado",
+        "ano",
+        "aniversário"
+       ]
+      },
+      {
+       "id": "u5t2-1-ch-meia-telefone",
+       "type": "choice",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "prompt": "A recepcionista dita o número do quarto 606 por telefone. Como ela lê o dígito 6 no Brasil?",
+       "prompt_es": "La recepcionista dicta el número de habitación 606 por teléfono. ¿Cómo lee el dígito 6 en Brasil?",
+       "options": [
+        {
+         "text": "Meia-zero-meia.",
+         "correct": true
+        },
+        {
+         "text": "Sexto-zero-sexto.",
+         "rule": "Al dictar dígitos por teléfono en Brasil se usa la forma corta de media docena, no el ordinal."
+        },
+        {
+         "text": "Dezesseis-zero-dezesseis.",
+         "rule": "Cada dígito se lee por separado; aquí se trata de un número de una sola cifra."
+        }
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "reviewed": true,
+       "words": [
+        "meia"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Quadro de horários e tarifas",
+      "context": "Segunda-feira · você preenche a tabela da recepção com números, relógios e calendário",
+      "context_es": "Lunes · completás la tabla de la recepción con números, relojes y calendario"
+     },
+     "exercises": [
+      {
+       "id": "u5t2-2-gap-duas-malas",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (2).",
+       "context_es": "Escribí el número con letras (2).",
+       "text": "A Lea trouxe ___ malas para a viagem.",
+       "answers": [
+        "duas"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "dois",
+         "rule": "*malas* es femenino: el número 2 concuerda en género."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mala",
+        "viagem"
+       ]
+      },
+      {
+       "id": "u5t2-2-gap-dezesseis",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (16).",
+       "context_es": "Escribí el número con letras (16).",
+       "text": "O quarto do Tom fica no número ___.",
+       "answers": [
+        "dezesseis"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "dieciséis",
+         "rule": "Esa forma es del español: en portugués se escribe con *z* y doble *s*."
+        },
+        {
+         "answer": "dezeseis",
+         "rule": "Entre vocales hace falta doble *s* para mantener el sonido sordo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto"
+       ]
+      },
+      {
+       "id": "u5t2-2-gap-dezessete",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (17).",
+       "context_es": "Escribí el número con letras (17).",
+       "text": "O voo chega no dia ___ de julho.",
+       "answers": [
+        "dezessete"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "dezesete",
+         "rule": "Entre vocales hace falta doble *s* para mantener el sonido sordo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-2-gap-vinte-e-um",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (21).",
+       "context_es": "Escribí el número con letras (21).",
+       "text": "O ônibus para o centro é a linha ___.",
+       "answers": [
+        "vinte e um"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "vinteum",
+         "rule": "En portugués las decenas y unidades se escriben separadas con la conjunción *e*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "centro"
+       ]
+      },
+      {
+       "id": "u5t2-2-gap-cento-e-dez",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (110).",
+       "context_es": "Escribí el número con letras (110).",
+       "text": "A diária do quarto simples custa ___ reais.",
+       "answers": [
+        "cento e dez"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "cem e dez",
+         "rule": "*cem* solo se usa para el 100 exacto; entre 101 y 199 cambia la forma inicial."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "real"
+       ]
+      },
+      {
+       "id": "u5t2-2-gap-sao-tres",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Diga a hora por extenso (15:00).",
+       "context_es": "Decí la hora con letras (15:00).",
+       "text": "Olha o relógio: já ___ horas.",
+       "answers": [
+        "são três"
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "errors": [
+        {
+         "answer": "são as três",
+         "rule": "En portugués no se pone artículo antes del número al decir qué hora es."
+        },
+        {
+         "answer": "é três",
+         "rule": "A partir del número dos, el verbo va en plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "relógio",
+        "hora"
+       ]
+      },
+      {
+       "id": "u5t2-2-gap-meia-noite",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Diga a hora por extenso (00:00).",
+       "context_es": "Decí la hora con letras (00:00).",
+       "text": "Agora ___: hora de dormir!",
+       "answers": [
+        "é meia-noite"
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "errors": [
+        {
+         "answer": "são meia-noite",
+         "rule": "Con la medianoche el verbo va siempre en singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "dormir",
+        "hora",
+        "meia"
+       ]
+      },
+      {
+       "id": "u5t2-2-gap-dia-primeiro",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Complete a data (01/05).",
+       "context_es": "Completá la fecha (01/05).",
+       "text": "O feriado do trabalho é no ___ de maio.",
+       "answers": [
+        "dia primeiro"
+       ],
+       "dims": {
+        "kind": "data"
+       },
+       "errors": [
+        {
+         "answer": "dia um",
+         "rule": "Para el día 1 de cada mes, el portugués usa el número ordinal, no el cardinal."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia",
+        "trabalho",
+        "feriado",
+        "data"
+       ]
+      },
+      {
+       "id": "u5t2-2-se-dois-horas",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "prompt": "Aviso no quadro da recepção. Há um erro.",
+       "prompt_es": "Aviso en la pizarra de la recepción. Hay un error.",
+       "tokens": [
+        "O",
+        "passeio",
+        "dura",
+        "dois",
+        "horas",
+        "de",
+        "barco."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "duas"
+       ],
+       "rule": "El sustantivo *horas* es femenino y exige concordancia de género en el número 2.",
+       "dims": {
+        "kind": "numero"
+       },
+       "reviewed": true,
+       "words": [
+        "hora",
+        "barco",
+        "passeio"
+       ]
+      },
+      {
+       "id": "u5t2-2-ord-sao-duas",
+       "type": "order",
+       "tag": "a1.numeros",
+       "prompt": "Diga que o relógio marca 14:00.",
+       "prompt_es": "Decí que el reloj marca las 14:00.",
+       "chunks": [
+        "da tarde",
+        "horas",
+        "são",
+        "duas"
+       ],
+       "answers": [
+        [
+         "são",
+         "duas",
+         "horas",
+         "da tarde"
+        ]
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "hora",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-2-se-cem-e-vinte",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "prompt": "Recado do Martín sobre a passagem. Há um erro.",
+       "prompt_es": "Nota del Martín sobre el pasaje. Hay un error.",
+       "tokens": [
+        "A",
+        "passagem",
+        "custa",
+        "cem",
+        "e",
+        "vinte",
+        "reais."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "cento"
+       ],
+       "rule": "Para números entre 101 y 199 no se usa la forma del cien exacto, sino la forma compuesta.",
+       "dims": {
+        "kind": "numero"
+       },
+       "reviewed": true,
+       "words": [
+        "real",
+        "passagem"
+       ]
+      },
+      {
+       "id": "u5t2-2-ord-dez-para-as-cinco",
+       "type": "order",
+       "tag": "a1.numeros",
+       "prompt": "Avise que faltam dez minutos para as 17:00.",
+       "prompt_es": "Avisá que faltan diez minutos para las 17:00.",
+       "chunks": [
+        "as cinco",
+        "dez",
+        "são",
+        "para"
+       ],
+       "answers": [
+        [
+         "são",
+         "dez",
+         "para",
+         "as cinco"
+        ]
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t2-2-ch-dezenove",
+       "type": "choice",
+       "tag": "a1.numeros",
+       "prompt": "Como se escreve o número 19 por extenso em português?",
+       "prompt_es": "¿Cómo se escribe el número 19 con letras en portugués?",
+       "options": [
+        {
+         "text": "Dezenove.",
+         "correct": true
+        },
+        {
+         "text": "Diecinove.",
+         "rule": "En portugués los números del 16 al 19 empiezan con *dez-* sin diptongo."
+        },
+        {
+         "text": "Deznove.",
+         "rule": "Falta la vocal de enlace entre la decena y la unidad."
+        }
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t2-2-ord-primeiro-de-abril",
+       "type": "order",
+       "tag": "a1.numeros",
+       "prompt": "Informe que o aniversário do Leo é em 01/04.",
+       "prompt_es": "Informá que el cumpleaños del Leo es el 01/04.",
+       "chunks": [
+        "de abril",
+        "dia",
+        "é",
+        "primeiro"
+       ],
+       "answers": [
+        [
+         "é",
+         "dia",
+         "primeiro",
+         "de abril"
+        ]
+       ],
+       "dims": {
+        "kind": "data"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-2-se-e-uma",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "prompt": "Mensagem da Lea no almoço. Há um erro.",
+       "prompt_es": "Mensaje de la Lea en el almuerzo. Hay un error.",
+       "tokens": [
+        "Já",
+        "são",
+        "uma",
+        "hora",
+        "da",
+        "tarde."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "é"
+       ],
+       "rule": "Con la 1:00 el verbo va en singular, no en plural.",
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "hora",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-2-ord-meio-dia",
+       "type": "order",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "prompt": "Avise que o almoço começa às 12:00.",
+       "prompt_es": "Avisá que el almuerzo empieza a las 12:00.",
+       "chunks": [
+        "ao",
+        "o almoço",
+        "começa",
+        "meio-dia"
+       ],
+       "answers": [
+        [
+         "o almoço",
+         "começa",
+         "ao",
+         "meio-dia"
+        ]
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "dia",
+        "almoço"
+       ]
+      },
+      {
+       "id": "u5t2-2-se-duzentos-paginas",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "prompt": "Anotação do Tom sobre o guia. Há um erro.",
+       "prompt_es": "Anotación del Tom sobre la guía. Hay un error.",
+       "tokens": [
+        "Esse",
+        "guia",
+        "tem",
+        "duzentos",
+        "páginas",
+        "coloridas."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "duzentas"
+       ],
+       "rule": "A partir del 200, las centenas concuerdan en género con el sustantivo femenino.",
+       "dims": {
+        "kind": "numero"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t2-2-ord-as-oito",
+       "type": "order",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "prompt": "Avise que o café abre às 08:00.",
+       "prompt_es": "Avisá que el desayuno abre a las 08:00.",
+       "chunks": [
+        "às oito",
+        "o café",
+        "abre",
+        "horas"
+       ],
+       "answers": [
+        [
+         "o café",
+         "abre",
+         "às oito",
+         "horas"
+        ]
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "café",
+        "hora"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Quadro de avisos da pousada",
+      "context": "Terça-feira · a Ana pendura os horários da semana e os aniversários no mural",
+      "context_es": "Martes · la Ana cuelga los horarios de la semana y los cumpleaños en el mural"
+     },
+     "exercises": [
+      {
+       "id": "u5t2-3-read-mural",
+       "type": "reading",
+       "title": "Avisos da semana na Pousada Maré",
+       "text": "Olá, pessoal! Aqui estão os horários e datas importantes desta semana:\nO café da manhã abre às sete horas e fecha às dez e meia. Na quarta-feira, dia quinze de março, o ônibus para a praia sai às oito horas em ponto; o retorno é às cinco e meia da tarde.\nLembrete de quartos: a Lea e o Leo ficam no quarto meia-zero-dois e têm duas chaves na recepção. O voo do Tom sai na sexta-feira, às vinte e duas horas.\nPor fim, no dia primeiro de abril é o aniversário da Ana! A festa começa ao meio-dia no jardim.\nRecepção da Pousada Maré\n",
+       "questions": [
+        {
+         "tag": "a1.numeros",
+         "prompt": "A que horas sai o ônibus para a praia na quarta-feira?",
+         "options": [
+          {
+           "text": "Às oito horas em ponto.",
+           "correct": true
+          },
+          {
+           "text": "Às sete horas.",
+           "rule": "A esa hora abre el desayuno, no sale el colectivo.",
+           "content": true
+          },
+          {
+           "text": "Às dez e meia.",
+           "rule": "A esa hora cierra el desayuno.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "hora"
+         }
+        },
+        {
+         "tag": "a1.numeros",
+         "prompt": "Qual é o número do quarto da Lea e do Leo?",
+         "options": [
+          {
+           "text": "602.",
+           "correct": true
+          },
+          {
+           "text": "206.",
+           "rule": "En Brasil *meia* equivale al dígito 6 y aparece al principio del número.",
+           "content": true
+          },
+          {
+           "text": "162.",
+           "rule": "El segundo dígito del número es cero.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "numero"
+         }
+        },
+        {
+         "tag": "a1.numeros",
+         "prompt": "Em que horário sai o voo do Tom na sexta-feira?",
+         "options": [
+          {
+           "text": "Às vinte e duas horas.",
+           "correct": true
+          },
+          {
+           "text": "Às cinco e meia da tarde.",
+           "rule": "Ese es el horario de regreso de la playa.",
+           "content": true
+          },
+          {
+           "text": "Ao meio-dia.",
+           "rule": "A esa hora empieza el festejo de cumpleaños.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "hora"
+         }
+        },
+        {
+         "tag": "a1.numeros",
+         "prompt": "Quando é o aniversário da Ana?",
+         "options": [
+          {
+           "text": "No dia primeiro de abril.",
+           "correct": true
+          },
+          {
+           "text": "No dia quinze de março.",
+           "rule": "Ese día es la excursión en colectivo a la playa.",
+           "content": true
+          },
+          {
+           "text": "Na sexta-feira à noite.",
+           "rule": "El viernes por la noche sale el vuelo de Tom.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "kind": "data"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "quarto",
+        "chave",
+        "recepção",
+        "noite",
+        "café da manhã",
+        "praia",
+        "ônibus",
+        "jardim",
+        "café",
+        "feira",
+        "horário",
+        "festa",
+        "hora",
+        "dia",
+        "semana",
+        "meia",
+        "manhã",
+        "tarde",
+        "data",
+        "aniversário",
+        "fim"
+       ]
+      },
+      {
+       "id": "u5t2-3-tr-duas-malas",
+       "type": "translate",
+       "tag": "a1.numeros",
+       "from": "es",
+       "source": "Tengo dos valijas grandes.",
+       "answers": [
+        "Tenho duas malas grandes.",
+        "Eu tenho duas malas grandes."
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "Tenho dois malas grandes.",
+         "rule": "*malas* es femenino: el número 2 concuerda en género."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mala"
+       ]
+      },
+      {
+       "id": "u5t2-3-se-sao-meio-dia",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "prompt": "Comentário da Ana na cozinha. Há um erro.",
+       "prompt_es": "Comentario de la Ana en la cocina. Hay un error.",
+       "tokens": [
+        "Já",
+        "são",
+        "meio-dia",
+        "e",
+        "a",
+        "mesa",
+        "está",
+        "pronta."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "é"
+       ],
+       "rule": "Con el mediodía se usa siempre el verbo en singular.",
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-3-tr-sao-tres-e-meia",
+       "type": "translate",
+       "tag": "a1.numeros",
+       "from": "es",
+       "source": "Son las tres y media.",
+       "answers": [
+        "São três e meia.",
+        "São três horas e meia."
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "errors": [
+        {
+         "answer": "São as três e meia.",
+         "rule": "En portugués no se pone artículo entre el verbo y el número al decir la hora."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "hora",
+        "meia"
+       ]
+      },
+      {
+       "id": "u5t2-3-se-as-duas",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "prompt": "Mensagem do Tom no WhatsApp. Há um erro.",
+       "prompt_es": "Mensaje del Tom por WhatsApp. Hay un error.",
+       "tokens": [
+        "O",
+        "ônibus",
+        "sai",
+        "as",
+        "duas",
+        "horas",
+        "da",
+        "tarde."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "às"
+       ],
+       "rule": "Para indicar 'a las X horas', la preposición *a* se contrae con el artículo femenino y lleva acento grave.",
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "hora",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-3-tr-uma-hora",
+       "type": "translate",
+       "tag": "a1.numeros",
+       "from": "es",
+       "source": "Ahora es la una de la tarde.",
+       "answers": [
+        "Agora é uma hora da tarde.",
+        "Agora é uma da tarde."
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "errors": [
+        {
+         "answer": "Agora é a uma hora da tarde.",
+         "rule": "Al decir qué hora es no se pone artículo delante del número."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "hora",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-3-se-vinte-e-dois-horas",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "prompt": "Bilhete do Rafa na recepção. Há um erro.",
+       "prompt_es": "Nota del Rafa en la recepción. Hay un error.",
+       "tokens": [
+        "O",
+        "voo",
+        "parte",
+        "às",
+        "vinte",
+        "e",
+        "dois",
+        "horas."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "duas"
+       ],
+       "rule": "Con *horas* (femenino), el 2 al final del número compuesto también cambia a femenino.",
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "hora"
+       ]
+      },
+      {
+       "id": "u5t2-3-tr-primeiro-de-maio",
+       "type": "translate",
+       "tag": "a1.numeros",
+       "from": "es",
+       "source": "Hoy es primero de mayo.",
+       "answers": [
+        "Hoje é dia primeiro de maio.",
+        "Hoje é primeiro de maio."
+       ],
+       "dims": {
+        "kind": "data"
+       },
+       "errors": [
+        {
+         "answer": "Hoje é dia um de maio.",
+         "rule": "Para el día 1 de cualquier mes se usa el ordinal, no el cardinal."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-3-se-e-cinco",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "prompt": "Recado do Leo na varanda. Há um erro.",
+       "prompt_es": "Nota del Leo en el balcón. Hay un error.",
+       "tokens": [
+        "Agora",
+        "é",
+        "cinco",
+        "horas",
+        "da",
+        "tarde."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "são"
+       ],
+       "rule": "A partir de las dos en adelante, el verbo para decir la hora va siempre en plural.",
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "hora",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-3-tr-dez-para-as-cinco",
+       "type": "translate",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "from": "es",
+       "source": "Son las cinco menos diez.",
+       "answers": [
+        "São dez para as cinco.",
+        "São dez pras cinco."
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "errors": [
+        {
+         "answer": "São as cinco menos dez.",
+         "rule": "En Brasil se dice primero cuántos minutos faltan y después *para as* + la hora."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t2-3-se-dezeseis",
+       "type": "spot-error",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "prompt": "Aviso no quadro da pousada. Há um erro.",
+       "prompt_es": "Aviso en la pizarra de la pousada. Hay un error.",
+       "tokens": [
+        "O",
+        "ônibus",
+        "chega",
+        "no",
+        "dia",
+        "dezeseis",
+        "de",
+        "agosto."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "dezesseis"
+       ],
+       "rule": "Entre vocales hace falta doble *s* para mantener el sonido sordo en el 16.",
+       "dims": {
+        "kind": "numero"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-3-tr-quinze-de-marco",
+       "type": "translate",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "from": "es",
+       "source": "Mi cumpleaños es el quince de marzo.",
+       "answers": [
+        "Meu aniversário é dia quinze de março.",
+        "Meu aniversário é no dia quinze de março."
+       ],
+       "dims": {
+        "kind": "data"
+       },
+       "errors": [
+        {
+         "answer": "Meu aniversário é o quinze de março.",
+         "rule": "En portugués las fechas usan *dia* o *no dia*, no el artículo *o* solo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia",
+        "aniversário"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Na rodoviária e na recepção",
+      "context": "Quarta-feira · você compra passagens e confirma sua reserva na pousada",
+      "context_es": "Miércoles · comprás pasajes y confirmás tu reserva en la pousada"
+     },
+     "field": "compras",
+     "exercises": [
+      {
+       "id": "u5t2-4-sit-passagens",
+       "type": "situation",
+       "scene": {
+        "title": "No guichê da rodoviária",
+        "context": "Você compra passagens para Paraty",
+        "context_es": "Comprás pasajes a Paraty"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Bom dia! Quantas passagens você quer e qual é o valor que viu na tabela?"
+        },
+        {
+         "who": "me",
+         "text": "Quero ___ (2) passagens para amanhã. Vi que o total dá ___ (120) reais, certo?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "duas"
+         ],
+         "dims": {
+          "kind": "numero"
+         },
+         "errors": [
+          {
+           "answer": "dois",
+           "rule": "*passagens* es femenino: el número 2 concuerda en género."
+          }
+         ]
+        },
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "cento e vinte"
+         ],
+         "dims": {
+          "kind": "numero"
+         },
+         "errors": [
+          {
+           "answer": "cem e vinte",
+           "rule": "Para números entre 101 y 199 no se usa la forma del cien exacto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "real",
+        "dia",
+        "passagem"
+       ]
+      },
+      {
+       "id": "u5t2-4-tf-hora-plural",
+       "type": "transform",
+       "tag": "a1.numeros",
+       "source": "Agora é uma hora da tarde.",
+       "instruction": "Reescreva a frase mudando o horário para 14:00 (por extenso).",
+       "answers": [
+        "Agora são duas horas da tarde.",
+        "Agora são duas da tarde."
+       ],
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "hora",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u5t2-4-sit-horario-onibus",
+       "type": "situation",
+       "scene": {
+        "title": "Confirmando o horário",
+        "context": "O atendente checa a saída e a chegada",
+        "context_es": "El empleado revisa la salida y la llegada"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O ônibus sai cedo e chega na hora do almoço. Quer confirmar os horários?"
+        },
+        {
+         "who": "me",
+         "text": "Sim! Ele sai ___ (07:30) e chega exatamente ___ (12:00)?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "às sete e meia",
+          "às sete horas e meia"
+         ],
+         "dims": {
+          "kind": "hora"
+         },
+         "errors": [
+          {
+           "answer": "as sete e meia",
+           "rule": "Para indicar 'a las X horas' hace falta el acento grave de la contracción."
+          }
+         ]
+        },
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "ao meio-dia"
+         ],
+         "dims": {
+          "kind": "hora"
+         },
+         "errors": [
+          {
+           "answer": "às meio-dia",
+           "rule": "El mediodía es masculino: se contrae con *a + o*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "horário",
+        "hora",
+        "dia",
+        "meia",
+        "almoço"
+       ]
+      },
+      {
+       "id": "u5t2-4-gap-dezoito",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (18).",
+       "context_es": "Escribí el número con letras (18).",
+       "text": "O portão de embarque é o número ___.",
+       "answers": [
+        "dezoito"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "dieciocho",
+         "rule": "En portugués se escribe todo junto empezando por *dez-*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t2-4-sit-checkin",
+       "type": "situation",
+       "scene": {
+        "title": "Check-in na Pousada Maré",
+        "context": "A Ana confere sua data de entrada e o número do quarto",
+        "context_es": "La Ana revisa tu fecha de entrada y el número de habitación"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Bem-vindo! Sua reserva começa em 01/05 e o seu quarto é o 604, né?"
+        },
+        {
+         "who": "me",
+         "text": "Isso! Começa no ___ (01/05) e o número do quarto se lê ___ (6-0-4)."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "dia primeiro de maio",
+          "primeiro de maio"
+         ],
+         "dims": {
+          "kind": "data"
+         },
+         "errors": [
+          {
+           "answer": "dia um de maio",
+           "rule": "El día 1 de cualquier mes usa el número ordinal."
+          }
+         ]
+        },
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "meia-zero-quatro",
+          "meia zero quatro"
+         ],
+         "dims": {
+          "kind": "numero"
+         },
+         "errors": [
+          {
+           "answer": "seis-zero-quatro",
+           "rule": "En Brasil, al dictar dígitos sueltos, el 6 suele decirse con la forma corta de media docena."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "reserva",
+        "dia",
+        "meia"
+       ]
+      },
+      {
+       "id": "u5t2-4-tf-data-primeiro",
+       "type": "transform",
+       "tag": "a1.numeros",
+       "source": "A viagem é no dia dez de julho.",
+       "instruction": "Reescreva a frase mudando a data para 01/07 (por extenso).",
+       "answers": [
+        "A viagem é no dia primeiro de julho.",
+        "A viagem é dia primeiro de julho."
+       ],
+       "dims": {
+        "kind": "data"
+       },
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-4-gap-cem",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (100).",
+       "context_es": "Escribí el número con letras (100).",
+       "text": "O passeio de barco custa exatamente ___ reais.",
+       "answers": [
+        "cem"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "cento",
+         "rule": "Para el número 100 exacto se usa la forma corta."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "real",
+        "barco",
+        "passeio"
+       ]
+      },
+      {
+       "id": "u5t2-4-sit-aniversario",
+       "type": "situation",
+       "scene": {
+        "title": "Planejando o jantar",
+        "context": "O Rafa combina a hora do jantar de aniversário",
+        "context_es": "El Rafa coordina la hora de la cena de cumpleaños"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Que horas são agora? E a que horas a gente encontra a Lea no restaurante?"
+        },
+        {
+         "who": "me",
+         "text": "Agora ___ (16:50). A gente encontra a Lea ___ (20:00) em ponto."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "são dez para as cinco",
+          "são dez pras cinco"
+         ],
+         "dims": {
+          "kind": "hora"
+         },
+         "errors": [
+          {
+           "answer": "são cinco menos dez",
+           "rule": "En Brasil se indican primero los minutos que faltan seguidos de *para as*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.numeros",
+         "answers": [
+          "às oito horas",
+          "às oito",
+          "às vinte horas"
+         ],
+         "dims": {
+          "kind": "hora"
+         },
+         "errors": [
+          {
+           "answer": "as oito horas",
+           "rule": "La preposición + artículo femenino lleva acento grave."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "restaurante",
+        "hora"
+       ]
+      },
+      {
+       "id": "u5t2-4-gap-duzentas",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "context": "Escreva o número por extenso (200).",
+       "context_es": "Escribí el número con letras (200).",
+       "text": "O museu tem mais de ___ obras expostas.",
+       "answers": [
+        "duzentas"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "duzentos",
+         "rule": "*obras* es femenino: las centenas desde 200 concuerdan en género."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "museu",
+        "obra"
+       ]
+      },
+      {
+       "id": "u5t2-4-dict-horas",
+       "type": "dictation",
+       "tag": "a1.numeros",
+       "text": "O ônibus sai às oito horas e chega ao meio-dia.",
+       "dims": {
+        "kind": "hora"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "hora",
+        "dia"
+       ]
+      },
+      {
+       "id": "u5t2-4-tf-numero-fem",
+       "type": "transform",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "source": "Eu reservei dois quartos.",
+       "instruction": "Reescreva a frase trocando *quartos* por *passagens* (faça a concordância).",
+       "answers": [
+        "Eu reservei duas passagens.",
+        "Reservei duas passagens."
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "passagem"
+       ]
+      },
+      {
+       "id": "u5t2-4-gap-dezenove",
+       "type": "gap",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "context": "Escreva o número por extenso (19).",
+       "context_es": "Escribí el número con letras (19).",
+       "text": "O aniversário do Leo é no dia ___ de novembro.",
+       "answers": [
+        "dezenove"
+       ],
+       "dims": {
+        "kind": "numero"
+       },
+       "errors": [
+        {
+         "answer": "diecinove",
+         "rule": "En portugués los números del 16 al 19 empiezan con *dez-* sin diptongo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia",
+        "aniversário"
+       ]
+      },
+      {
+       "id": "u5t2-4-dict-datas",
+       "type": "dictation",
+       "tag": "a1.numeros",
+       "reserve": true,
+       "text": "A festa é no dia primeiro de maio, às vinte e duas horas.",
+       "dims": {
+        "kind": "data"
+       },
+       "reviewed": true,
+       "words": [
+        "festa",
+        "hora",
+        "dia"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Roteiro da semana",
+      "context": "Quinta-feira · você organiza horários, reservas e datas importantes por escrito",
+      "context_es": "Jueves · organizás horarios, reservas y fechas importantes por escrito"
+     },
+     "exercises": [
+      {
+       "id": "u5t2-5-wg-itinerario",
+       "type": "writing-guided",
+       "topic": "a1.u5.t2",
+       "prompt": "Mande uma mensagem para o Leo confirmando os horários da sua viagem, o número do quarto e o preço da passagem por extenso.",
+       "prompt_es": "Mandale un mensaje al Leo confirmando los horarios de tu viaje, el número de habitación y el precio del pasaje con letras.",
+       "constraints": [
+        "Escribí al menos dos horarios con *às* o *ao meio-dia* y al menos un precio por extenso (usando *cem* o *cento e ...*).",
+        "Incluí *duas* con un sustantivo femenino (por ejemplo, *duas malas* o *duas passagens*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Acordate: *às oito horas* (con crase), *ao meio-dia* (masculino), *vinte e duas horas* (femenino).",
+        "Si dictás un número con 6, podés escribir *meia* (ej.: *quarto meia-zero-dois*)."
+       ],
+       "checklist": [
+        "Usaste *duas* concordando con un sustantivo femenino.",
+        "Escribiste los horarios sin artículo después de *São* y con crase en *às*.",
+        "Escribiste los números por extenso sin errores de *dezesseis/dezessete/cento*."
+       ],
+       "model": "Oi, Leo! Já comprei duas passagens de ônibus para sexta-feira. O ônibus sai às oito horas e chega ao meio-dia em Paraty. Cada passagem custou cento e vinte reais. Na Pousada Maré, o nosso quarto é o meia-zero-dois. O retorno no domingo é às vinte e duas horas.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t2-5-wg-aniversario",
+       "type": "writing-guided",
+       "topic": "a1.u5.t2",
+       "prompt": "Escreva um convite no grupo da pousada para comemorar um aniversário, indicando o dia da semana, a data completa e o horário.",
+       "prompt_es": "Escribí una invitación en el grupo de la pousada para festejar un cumpleaños, indicando el día de la semana, la fecha completa y el horario.",
+       "constraints": [
+        "Incluí el día de la semana, la fecha completa (con mes en minúscula) y la hora de inicio.",
+        "Usá al menos una vez *dia primeiro* o un número entre 16 y 19 por extenso.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Los meses y días van en minúscula: *sábado*, *quarta-feira*, *abril*, *maio*.",
+        "Para el día 1 de cualquier mes, siempre *dia primeiro*."
+       ],
+       "checklist": [
+        "Escribiste meses y días de la semana en minúscula.",
+        "Usaste el ordinal *primeiro* si mencionaste el día 1, o bien *dezesseis/dezessete/dezoito/dezenove*.",
+        "Indicaste el horario con *às* o *ao meio-dia*."
+       ],
+       "model": "Oi, pessoal! No sábado, dia primeiro de abril, é o aniversário da Ana. Nós vamos fazer um almoço especial na pousada a partir do meio-dia. Às dezessete horas vamos cortar o bolo no jardim. Reservei duas mesas grandes para todo mundo sentar junto. Espero vocês lá!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u5t2-5-wf-rotina",
+       "type": "writing-free",
+       "topic": "a1.u5.t2",
+       "prompt": "Descreva um dia típico da sua semana ou o roteiro de uma viagem futura, incluindo horários exatos, datas e quantidades escritas por extenso.",
+       "prompt_es": "Describí un día típico de tu semana o el itinerario de un viaje futuro, incluyendo horarios exactos, fechas y cantidades escritas con letras.",
+       "tips": [
+        "Combiná horas en singular (*é uma hora*, *ao meio-dia*) y en plural (*são três e meia*, *às oito horas*).",
+        "Prestá atención a *um/uma*, *dois/duas* y *duzentos/duzentas*."
+       ],
+       "checklist": [
+        "Usaste concordancia de género en 1, 2 o centenas.",
+        "Diferenciaste *é* (singular) y *são* (plural) en las horas, sin artículo *as*.",
+        "Escribiste meses, días y números por extenso de forma natural."
+       ],
+       "model": "Na segunda-feira, dia quinze de março, minha rotina começa cedo. Eu acordo às sete horas e tomo café às sete e meia. Ao meio-dia almoço com o Rafa perto do trabalho, e à uma hora volto para o escritório. Na volta para casa, pego o ônibus da linha vinte e um às dez para as cinco. À noite, estudo português por duas horas antes de dormir.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

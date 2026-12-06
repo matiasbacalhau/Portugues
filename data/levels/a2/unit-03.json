@@ -1,0 +1,3783 @@
+{
+ "id": "a2.u03",
+ "level": "A2",
+ "title": "Comparar e pedir",
+ "topics": [
+  {
+   "topic": "a2.t5",
+   "tags": [
+    "a2.comparativos"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Para superioridad e inferioridad se usa *mais ... (do) que* y *menos ... (do) que*: *Este apartamento é mais claro do que o outro*; *Botafogo é menos caro que Ipanema*.",
+     "Para igualdad, usá *tão ... quanto* (o *como*) con adjetivos y adverbios (*O Leme é tão bonito quanto Ipanema*) y *tanto/tanta/tantos/tantas ... quanto* con sustantivos o verbos (*Botafogo tem tantos bares quanto a Lapa*). Nunca *tan*.",
+     "Cuatro adjetivos tienen comparativo irregular obligatorio: *bom → melhor*, *mau/ruim → pior*, *grande → maior*, *pequeno → menor*. Nunca digas ~~mais bom~~, ~~mais grande~~ ni ~~mais pequeno~~.",
+     "El superlativo relativo usa *o/a mais ... de* o *o melhor de* (*o restaurante mais antigo do bairro*); el superlativo absoluto agrega *-íssimo/a* (*caríssimo*, *bonitíssimo*) o *-ílimo* (*fácil → facílimo*)."
+    ],
+    "table": {
+     "head": [
+      "Grau / Tipo",
+      "Estrutura",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Superioridade",
+       "mais + adj./adv. + (do) que",
+       "Este apartamento é mais claro do que o outro."
+      ],
+      [
+       "Inferioridade",
+       "menos + adj./adv. + (do) que",
+       "A rua de trás é menos barulhenta que a avenida."
+      ],
+      [
+       "Igualdade (adj./adv.)",
+       "tão + adj./adv. + quanto (como)",
+       "A praia do Leme é tão bonita quanto Ipanema."
+      ],
+      [
+       "Igualdade (subst./verbo)",
+       "tanto(a)(s) + ... + quanto",
+       "Botafogo tem tantos bares quanto a Lapa."
+      ],
+      [
+       "Irregulares",
+       "melhor · pior · maior · menor",
+       "O café daqui é melhor do que o da esquina."
+      ],
+      [
+       "Superlativo relativo",
+       "o/a mais ... de · o melhor de",
+       "Este é o restaurante mais antigo do bairro."
+      ],
+      [
+       "Superlativo absoluto",
+       "adjetivo + -íssimo/a (-ílimo)",
+       "O aluguel na zona sul é caríssimo."
+      ]
+     ]
+    },
+    "more": [
+     "*do que* y *que* son ambos correctos en Brasil (*mais alto do que* / *mais alto que*), aunque *do que* es la opción más habitual al hablar y escribir.",
+     "Antes de un sustantivo, *tanto* concuerda en género y número (*tanta sombra quanto*, *tantos quartos quanto*); después de un verbo queda invariable (*O Leo caminha tanto quanto a Ana*).",
+     "Los cuatro comparativos irregulares no cambian de género (*o quarto maior*, *a sala maior*), pero sí tienen plural (*melhores*, *piores*, *maiores*, *menores*).",
+     "Al formar *-íssimo/a*, el adjetivo pierde la vocal final (*caro → caríssimo*, *bonito → bonitíssimo*) y el acento pasa a la *í* (*rápido → rapidíssimo*); *fácil* y *difícil* hacen *facílimo* y *dificílimo*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Procurando apartamento no Rio",
+      "context": "Sábado · 10:00 · a Ana e o Leo visitam bairros e apartamentos na zona sul",
+      "context_es": "Sábado · 10:00 · la Ana y el Leo visitan barrios y departamentos en la zona sur"
+     },
+     "exercises": [
+      {
+       "id": "a2t5-1-det-comp",
+       "type": "detective",
+       "tag": "a2.comparativos",
+       "sentences": [
+        {
+         "pt": "Este apartamento é mais claro do que o anterior.",
+         "highlight": "mais claro do que"
+        },
+        {
+         "pt": "A rua lateral é menos barulhenta que a avenida.",
+         "highlight": "menos barulhenta que"
+        },
+        {
+         "pt": "O Leme é tão bonito quanto Ipanema.",
+         "highlight": "tão bonito quanto"
+        },
+        {
+         "pt": "Botafogo tem tantos restaurantes quanto o Flamengo.",
+         "highlight": "tantos restaurantes quanto"
+        },
+        {
+         "pt": "O ônibus demora tanto quanto o táxi nesse horário.",
+         "highlight": "tanto quanto"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Superioridad e inferioridad usan *mais/menos ... (do) que*; la igualdad usa *tão ... quanto* con adjetivos y *tanto(a)(s) ... quanto* con sustantivos o verbos.",
+         "correct": true
+        },
+        {
+         "text": "La igualdad con adjetivos se forma con *tanto ... que* igual que con sustantivos."
+        },
+        {
+         "text": "En portugués solo se acepta *que* y nunca *do que* después de *mais* o *menos*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O metrô é ___ rápido do que o ônibus. (superioridade)",
+         "answers": [
+          "mais"
+         ],
+         "dims": {
+          "grade": "sup"
+         }
+        },
+        {
+         "text": "Ipanema é ___ calma quanto o Leme? (igualdade)",
+         "answers": [
+          "tão"
+         ],
+         "dims": {
+          "grade": "igual"
+         }
+        },
+        {
+         "text": "Este bairro é ___ caro do que o Leblon. (inferioridade)",
+         "answers": [
+          "menos"
+         ],
+         "dims": {
+          "grade": "inf"
+         }
+        }
+       ],
+       "curiosities": [
+        "En Brasil se usa muchísimo *tão ... quanto* para comparar cualidades en igualdad (y nunca *tan* como en español)."
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "apartamento",
+        "rua",
+        "metrô",
+        "restaurante",
+        "horário"
+       ]
+      },
+      {
+       "id": "a2t5-1-det-irreg-super",
+       "type": "detective",
+       "tag": "a2.comparativos",
+       "sentences": [
+        {
+         "pt": "A cozinha deste prédio é maior do que a outra.",
+         "highlight": "maior"
+        },
+        {
+         "pt": "O quarto dos fundos é menor, mas muito silencioso.",
+         "highlight": "menor"
+        },
+        {
+         "pt": "O café da padaria nova é melhor do que o da esquina.",
+         "highlight": "melhor"
+        },
+        {
+         "pt": "Este é o restaurante mais antigo do bairro.",
+         "highlight": "o restaurante mais antigo do"
+        },
+        {
+         "pt": "O aluguel perto da praia é caríssimo.",
+         "highlight": "caríssimo"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*bom*, *mau/ruim*, *grande* y *pequeno* tienen formas comparativas propias; el superlativo absoluto agrega *-íssimo/a* (o *-ílimo*) al adjetivo.",
+         "correct": true
+        },
+        {
+         "text": "Todos los adjetivos forman el comparativo agregando *mais* delante, incluidos *grande* y *bom*."
+        },
+        {
+         "text": "El superlativo absoluto en portugués se forma siempre con *muito* y no existe terminación sintética."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A sala da Ana é ___ do que a minha. (grande)",
+         "answers": [
+          "maior"
+         ],
+         "dims": {
+          "grade": "irreg"
+         }
+        },
+        {
+         "text": "O café deste bar é ___ do que o de ontem. (bom)",
+         "answers": [
+          "melhor"
+         ],
+         "dims": {
+          "grade": "irreg"
+         }
+        },
+        {
+         "text": "A vista da cobertura é ___! (belo, superlativo absoluto)",
+         "answers": [
+          "belíssima"
+         ],
+         "dims": {
+          "grade": "super_abs"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "praia",
+        "sala",
+        "cozinha",
+        "café",
+        "padaria",
+        "restaurante",
+        "bar",
+        "esquina"
+       ]
+      },
+      {
+       "id": "a2t5-1-ch-irreg",
+       "type": "choice",
+       "tag": "a2.comparativos",
+       "prompt": "O Leo compara dois apartamentos em Botafogo. Qual frase está certa?",
+       "prompt_es": "El Leo compara dos departamentos en Botafogo. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "A sala deste prédio é maior do que a do outro.",
+         "correct": true
+        },
+        {
+         "text": "A sala deste prédio é mais grande do que a do outro.",
+         "rule": "El adjetivo *grande* tiene una forma comparativa irregular propia y nunca lleva *mais*."
+        },
+        {
+         "text": "A sala deste prédio é mais pequena do que a do outro.",
+         "rule": "En portugués no se usa *mais* delante de *pequeno*: existe una forma sintética irregular."
+        },
+        {
+         "text": "A sala deste prédio é mais boa do que a do outro.",
+         "rule": "El adjetivo *bom* tiene una forma comparativa irregular y nunca se combina con *mais*."
+        }
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "sala"
+       ]
+      },
+      {
+       "id": "a2t5-1-ch-igual",
+       "type": "choice",
+       "tag": "a2.comparativos",
+       "prompt": "A Lea compara duas praias do Rio. Qual frase de igualdade está certa?",
+       "prompt_es": "La Lea compara dos playas de Río. ¿Qué frase de igualdad está bien?",
+       "options": [
+        {
+         "text": "A praia do Leme é tão bonita quanto a de Ipanema.",
+         "correct": true
+        },
+        {
+         "text": "A praia do Leme é tanto bonita quanto a de Ipanema.",
+         "rule": "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."
+        },
+        {
+         "text": "A praia do Leme é tão bonita que a de Ipanema.",
+         "rule": "En comparaciones de igualdad se cierra con *quanto* o *como*, no con *que*."
+        }
+       ],
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "a2t5-1-det-tanto",
+       "type": "detective",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Copacabana tem tantos hotéis quanto Ipanema.",
+         "highlight": "tantos hotéis quanto"
+        },
+        {
+         "pt": "Este bairro tem tanta sombra quanto o Jardim Botânico.",
+         "highlight": "tanta sombra quanto"
+        },
+        {
+         "pt": "O Rafa caminha tanto quanto a Ana.",
+         "highlight": "tanto quanto"
+        },
+        {
+         "pt": "A praia hoje tem tantas pessoas quanto ontem.",
+         "highlight": "tantas pessoas quanto"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Antes de un sustantivo, *tanto* concuerda en género y número (*tanto/tanta/tantos/tantas*); después de un verbo queda invariable.",
+         "correct": true
+        },
+        {
+         "text": "*tanto* nunca cambia de género ni de número en portugués."
+        },
+        {
+         "text": "Antes de un sustantivo se usa *tão* y nunca *tanto*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Botafogo tem ___ parques quanto a Tijuca. (igualdade, plural)",
+         "answers": [
+          "tantos"
+         ],
+         "dims": {
+          "grade": "igual"
+         }
+        },
+        {
+         "text": "A rua nova tem ___ luz quanto a praça. (igualdade, feminino)",
+         "answers": [
+          "tanta"
+         ],
+         "dims": {
+          "grade": "igual"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "jardim",
+        "luz",
+        "rua",
+        "parque",
+        "praça"
+       ]
+      },
+      {
+       "id": "a2t5-1-ch-super-rel",
+       "type": "choice",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "prompt": "O Tom elogia um restaurante em Copacabana. Qual frase usa o superlativo relativo corretamente?",
+       "prompt_es": "El Tom elogia un restaurante en Copacabana. ¿Qué frase usa bien el superlativo relativo?",
+       "options": [
+        {
+         "text": "Este é o restaurante mais famoso do bairro.",
+         "correct": true
+        },
+        {
+         "text": "Este é o restaurante mais famoso que o bairro.",
+         "rule": "El superlativo relativo introduce el grupo con la preposición *de* (y sus contracciones), no con *que*."
+        },
+        {
+         "text": "Este é o mais bom restaurante do bairro.",
+         "rule": "Con *bom* se usa la forma irregular del superlativo, nunca *mais bom*."
+        }
+       ],
+       "dims": {
+        "grade": "super_rel"
+       },
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Comparando opções no mapa",
+      "context": "Sábado · 13:00 · o grupo analisa anúncios de imóveis e restaurantes no celular",
+      "context_es": "Sábado · 13:00 · el grupo analiza avisos de inmuebles y restaurantes en el celular"
+     },
+     "exercises": [
+      {
+       "id": "a2t5-2-gap-mais-que",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Compare o preço dos dois imóveis (superioridade).",
+       "context_es": "Compará el precio de los dos inmuebles (superioridad).",
+       "text": "O apartamento de Ipanema é ___ (caro) o de Botafogo.",
+       "answers": [
+        "mais caro do que",
+        "mais caro que"
+       ],
+       "dims": {
+        "grade": "sup"
+       },
+       "errors": [
+        {
+         "answer": "caro mais que",
+         "rule": "El adverbio de superioridad va siempre delante del adjetivo."
+        },
+        {
+         "answer": "mais caro de que",
+         "rule": "En portugués se contrae la preposición con el artículo masculino o se usa directamente *que*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "apartamento",
+        "preço"
+       ]
+      },
+      {
+       "id": "a2t5-2-gap-menos-que",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Compare o barulho das duas ruas (inferioridade).",
+       "context_es": "Compará el ruido de las dos calles (inferioridad).",
+       "text": "A rua de trás é ___ (barulhenta) a avenida principal.",
+       "answers": [
+        "menos barulhenta do que",
+        "menos barulhenta que"
+       ],
+       "dims": {
+        "grade": "inf"
+       },
+       "errors": [
+        {
+         "answer": "menos barulhenta de que",
+         "rule": "En portugués se usa *do que* o directamente *que*, nunca *de que*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "rua"
+       ]
+      },
+      {
+       "id": "a2t5-2-gap-tao-quanto",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Complete a comparação de igualdade com adjetivo.",
+       "context_es": "Completá la comparación de igualdad con adjetivo.",
+       "text": "O Flamengo é ___ (tranquilo) o Leme.",
+       "answers": [
+        "tão tranquilo quanto",
+        "tão tranquilo como"
+       ],
+       "dims": {
+        "grade": "igual"
+       },
+       "errors": [
+        {
+         "answer": "tan tranquilo como",
+         "rule": "*tan* es del español: en portugués la forma de igualdad con adjetivos lleva diptongo nasal."
+        },
+        {
+         "answer": "tanto tranquilo quanto",
+         "rule": "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-2-gap-tantos-quanto",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Complete a comparação de igualdade com substantivo plural.",
+       "context_es": "Completá la comparación de igualdad con sustantivo plural.",
+       "text": "Botafogo tem ___ (restaurantes) Copacabana.",
+       "answers": [
+        "tantos restaurantes quanto",
+        "tantos restaurantes como"
+       ],
+       "dims": {
+        "grade": "igual"
+       },
+       "errors": [
+        {
+         "answer": "tão restaurantes quanto",
+         "rule": "Antes de un sustantivo plural se usa el cuantificador variable en género y número, no *tão*."
+        },
+        {
+         "answer": "tanto restaurantes quanto",
+         "rule": "El cuantificador concuerda en número con el sustantivo masculino plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t5-2-gap-melhor",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Use o comparativo irregular de *bom*.",
+       "context_es": "Usá el comparativo irregular de *bom*.",
+       "text": "A comida deste bistrô é ___ do que a do outro.",
+       "answers": [
+        "melhor"
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "mais boa",
+         "rule": "Con *bom/boa* nunca se usa *mais*: tiene una forma comparativa sintética propia."
+        },
+        {
+         "answer": "mais bom",
+         "rule": "Con *bom* nunca se usa *mais*: tiene una forma comparativa sintética propia."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-2-gap-pior",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Use o comparativo irregular de *ruim*.",
+       "context_es": "Usá el comparativo irregular de *ruim*.",
+       "text": "O trânsito às seis da tarde é ___ do que de manhã.",
+       "answers": [
+        "pior"
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "mais ruim",
+         "rule": "Con *ruim* y *mau* se usa la forma comparativa irregular sintética."
+        },
+        {
+         "answer": "mais mau",
+         "rule": "Con *mau* se usa la forma comparativa irregular sintética."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "manhã",
+        "tarde"
+       ]
+      },
+      {
+       "id": "a2t5-2-gap-menor",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Use o comparativo irregular de *pequeno*.",
+       "context_es": "Usá el comparativo irregular de *pequeno*.",
+       "text": "A varanda do quinto andar é ___ do que a do térreo.",
+       "answers": [
+        "menor"
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "mais pequena",
+         "rule": "Con *pequeno/pequena* nunca se usa *mais*: lleva forma irregular sintética."
+        },
+        {
+         "answer": "mais pequeno",
+         "rule": "Con *pequeno* nunca se usa *mais*: lleva forma irregular sintética."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "varanda"
+       ]
+      },
+      {
+       "id": "a2t5-2-gap-facilimo",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Forme o superlativo absoluto sintético de *fácil*.",
+       "context_es": "Formá el superlativo absoluto sintético de *fácil*.",
+       "text": "Chegar à praia de metrô é ___.",
+       "answers": [
+        "facílimo"
+       ],
+       "dims": {
+        "grade": "super_abs"
+       },
+       "errors": [
+        {
+         "answer": "facilíssimo",
+         "rule": "*fácil* tiene un superlativo absoluto irregular en *-ílimo*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "chegar",
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t5-2-se-tan",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "prompt": "Mensagem do Martín sobre o prédio novo. Há um erro.",
+       "prompt_es": "Mensaje del Martín sobre el edificio nuevo. Hay un error.",
+       "tokens": [
+        "Este",
+        "prédio",
+        "é",
+        "tan",
+        "silencioso",
+        "quanto",
+        "o",
+        "outro."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "tão"
+       ],
+       "rule": "*tan* es del español: en portugués la igualdad con adjetivos usa diptongo nasal.",
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-2-ord-maior",
+       "type": "order",
+       "tag": "a2.comparativos",
+       "prompt": "Compare o tamanho das duas cozinhas.",
+       "prompt_es": "Comparás el tamaño de las dos cocinas.",
+       "chunks": [
+        "do que",
+        "a cozinha nova",
+        "é",
+        "a antiga",
+        "maior"
+       ],
+       "answers": [
+        [
+         "a cozinha nova",
+         "é",
+         "maior",
+         "do que",
+         "a antiga"
+        ]
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "cozinha"
+       ]
+      },
+      {
+       "id": "a2t5-2-se-tanto-adj",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "prompt": "Comentário do Rafa sobre as praias. Há um erro.",
+       "prompt_es": "Comentario del Rafa sobre las playas. Hay un error.",
+       "tokens": [
+        "A",
+        "praia",
+        "do",
+        "Leme",
+        "é",
+        "tanto",
+        "bonita",
+        "quanto",
+        "Ipanema."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "tão"
+       ],
+       "rule": "Delante de un adjetivo, el comparativo de igualdad usa la forma corta con diptongo nasal, nunca *tanto*.",
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "a2t5-2-ord-super-rel",
+       "type": "order",
+       "tag": "a2.comparativos",
+       "prompt": "Diga que o Arpoador tem um destaque especial no Rio.",
+       "prompt_es": "Decís que Arpoador tiene un destaque especial en Río.",
+       "chunks": [
+        "do Rio",
+        "o Arpoador",
+        "é",
+        "a praia",
+        "mais famosa"
+       ],
+       "answers": [
+        [
+         "o Arpoador",
+         "é",
+         "a praia",
+         "mais famosa",
+         "do Rio"
+        ]
+       ],
+       "dims": {
+        "grade": "super_rel"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "a2t5-2-ch-super-abs",
+       "type": "choice",
+       "tag": "a2.comparativos",
+       "prompt": "O Tom provou o prato de peixe e achou ótimo. Como ele usa o superlativo absoluto de *caro* para a conta?",
+       "prompt_es": "El Tom probó el plato de pescado y le pareció genial. ¿Cómo usa el superlativo absoluto de *caro* para la cuenta?",
+       "options": [
+        {
+         "text": "O peixe estava ótimo, mas o restaurante é caríssimo.",
+         "correct": true
+        },
+        {
+         "text": "O peixe estava ótimo, mas o restaurante é caroíssimo.",
+         "rule": "Antes de agregar *-íssimo*, el adjetivo pierde la vocal final."
+        },
+        {
+         "text": "O peixe estava ótimo, mas o restaurante é mais caríssimo.",
+         "rule": "El superlativo en *-íssimo* ya expresa el grado máximo y nunca lleva *mais* delante."
+        }
+       ],
+       "dims": {
+        "grade": "super_abs"
+       },
+       "reviewed": true,
+       "words": [
+        "peixe",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t5-2-ord-menos-distante",
+       "type": "order",
+       "tag": "a2.comparativos",
+       "prompt": "Compare a distância entre o centro e dois bairros.",
+       "prompt_es": "Comparás la distancia entre el centro y dos barrios.",
+       "chunks": [
+        "do que Ipanema",
+        "menos distante",
+        "o Flamengo",
+        "é"
+       ],
+       "answers": [
+        [
+         "o Flamengo",
+         "é",
+         "menos distante",
+         "do que Ipanema"
+        ]
+       ],
+       "dims": {
+        "grade": "inf"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-2-se-que-super",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "prompt": "Nota da Lea sobre uma cafeteria. Há um erro.",
+       "prompt_es": "Nota de la Lea sobre una cafetería. Hay un error.",
+       "tokens": [
+        "Este",
+        "é",
+        "o",
+        "melhor",
+        "café",
+        "que",
+        "Botafogo."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "de"
+       ],
+       "rule": "En el superlativo relativo, el grupo se introduce con la preposición correspondiente, nunca con *que*.",
+       "dims": {
+        "grade": "super_rel"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "a2t5-2-ord-tanto-quanto",
+       "type": "order",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "prompt": "Compare a quantidade de árvores nos dois lugares.",
+       "prompt_es": "Comparás la cantidad de árboles en los dos lugares.",
+       "chunks": [
+        "tantas árvores",
+        "o Jardim Botânico",
+        "quanto o parque",
+        "tem"
+       ],
+       "answers": [
+        [
+         "o Jardim Botânico",
+         "tem",
+         "tantas árvores",
+         "quanto o parque"
+        ]
+       ],
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": [
+        "jardim",
+        "parque"
+       ]
+      },
+      {
+       "id": "a2t5-2-se-tanto-plural",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "prompt": "Frase do Leo sobre os bares da região. Há um erro.",
+       "prompt_es": "Frase del Leo sobre los bares de la zona. Hay un error.",
+       "tokens": [
+        "Botafogo",
+        "tem",
+        "tanto",
+        "bares",
+        "quanto",
+        "a",
+        "Lapa."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tantos"
+       ],
+       "rule": "Antes de un sustantivo masculino plural, el cuantificador de igualdad concuerda en género y número.",
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": [
+        "bar"
+       ]
+      },
+      {
+       "id": "a2t5-2-ord-melhor",
+       "type": "order",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "prompt": "Compare o transporte de metrô com o de ônibus.",
+       "prompt_es": "Comparás el transporte en subte con el de colectivo.",
+       "chunks": [
+        "do que o ônibus",
+        "o metrô",
+        "é",
+        "melhor"
+       ],
+       "answers": [
+        [
+         "o metrô",
+         "é",
+         "melhor",
+         "do que o ônibus"
+        ]
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "metrô"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Escolhendo o bairro ideal",
+      "context": "Sábado · 17:00 · a Ana manda um resumo dos três bairros que visitaram",
+      "context_es": "Sábado · 17:00 · la Ana manda un resumen de los tres barrios que visitaron"
+     },
+     "exercises": [
+      {
+       "id": "a2t5-3-read-bairros",
+       "type": "reading",
+       "title": "Qual bairro escolher no Rio?",
+       "text": "Oi, pessoal! Visitei três bairros hoje com o Leo e fiz um resumo para ajudar na nossa decisão:\nIpanema é lindíssima e tem a praia mais famosa da lista, mas o aluguel lá é caríssimo. Os apartamentos que vimos são menores do que os de Botafogo e custam bem mais.\nBotafogo é menos caro do que Ipanema e tem tantos restaurantes quanto Copacabana. Além disso, o transporte de metrô lá é melhor para ir ao centro todos os dias.\nJá o Leme é o bairro mais tranquilo de todos. Ele é tão bonito quanto Ipanema, mas bem menos movimentado à noite. Para quem busca silêncio, o Leme é a melhor opção; para quem quer praticidade no dia a dia, Botafogo vence fácil.\nAna\n",
+       "questions": [
+        {
+         "tag": "a2.comparativos",
+         "prompt": "Por que a Ana descarta morar em Ipanema apesar de gostar da praia?",
+         "options": [
+          {
+           "text": "Porque o aluguel é caríssimo e os apartamentos são menores.",
+           "correct": true
+          },
+          {
+           "text": "Porque não há restaurantes no bairro.",
+           "rule": "El texto no dice que falten restaurantes en Ipanema.",
+           "content": true
+          },
+          {
+           "text": "Porque é o bairro mais silencioso de todos.",
+           "rule": "El barrio más silencioso del texto es el Leme.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "grade": "super_abs"
+         }
+        },
+        {
+         "tag": "a2.comparativos",
+         "prompt": "Que vantagem prática Botafogo tem segundo o texto?",
+         "options": [
+          {
+           "text": "É menos caro do que Ipanema e tem transporte melhor para o centro.",
+           "correct": true
+          },
+          {
+           "text": "Tem a praia mais famosa da lista.",
+           "rule": "Esa característica corresponde a Ipanema.",
+           "content": true
+          },
+          {
+           "text": "É o lugar mais tranquilo à noite.",
+           "rule": "El lugar más tranquilo por la noche es el Leme.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "grade": "inf"
+         }
+        },
+        {
+         "tag": "a2.comparativos",
+         "prompt": "Como a Ana descreve o bairro do Leme?",
+         "options": [
+          {
+           "text": "Tão bonito quanto Ipanema, mas o mais tranquilo de todos.",
+           "correct": true
+          },
+          {
+           "text": "Mais movimentado à noite do que Botafogo.",
+           "rule": "El texto dice exactamente lo contrario sobre el movimiento nocturno.",
+           "content": true
+          },
+          {
+           "text": "Mais caro do que os outros dois bairros.",
+           "rule": "El barrio más caro del resumen es Ipanema.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "grade": "igual"
+         }
+        },
+        {
+         "tag": "a2.comparativos",
+         "prompt": "Qual bairro a Ana recomenda para quem quer praticidade no dia a dia?",
+         "options": [
+          {
+           "text": "Botafogo.",
+           "correct": true
+          },
+          {
+           "text": "Ipanema.",
+           "rule": "Mirá la última oración del mensaje.",
+           "content": true
+          },
+          {
+           "text": "O Leme.",
+           "rule": "El Leme es la opción recomendada para quienes buscan silencio.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "grade": "super_rel"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "praia",
+        "apartamento",
+        "lista",
+        "ir",
+        "centro",
+        "metrô",
+        "restaurante",
+        "dia",
+        "ajudar",
+        "decisão",
+        "transporte"
+       ]
+      },
+      {
+       "id": "a2t5-3-tr-mais-barato",
+       "type": "translate",
+       "tag": "a2.comparativos",
+       "from": "es",
+       "source": "Botafogo es más barato que Ipanema.",
+       "answers": [
+        "Botafogo é mais barato do que Ipanema.",
+        "Botafogo é mais barato que Ipanema."
+       ],
+       "dims": {
+        "grade": "sup"
+       },
+       "errors": [
+        {
+         "answer": "Botafogo é más barato que Ipanema.",
+         "rule": "*más* es del español: en portugués lleva diptongo (*i*)."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-3-se-melhor-plural",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "prompt": "Comentário do Tom sobre os restaurantes do bairro. Há um erro.",
+       "prompt_es": "Comentario del Tom sobre los restaurantes del barrio. Hay un error.",
+       "tokens": [
+        "Os",
+        "restaurantes",
+        "daqui",
+        "são",
+        "melhor",
+        "do",
+        "que",
+        "os",
+        "do",
+        "centro."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "melhores"
+       ],
+       "rule": "El comparativo irregular de *bom* concuerda en plural cuando acompaña a un sustantivo plural.",
+       "dims": {
+        "grade": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "centro",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t5-3-tr-tao-bonita",
+       "type": "translate",
+       "tag": "a2.comparativos",
+       "from": "es",
+       "source": "Esta playa es tan bonita como la otra.",
+       "answers": [
+        "Esta praia é tão bonita quanto a outra.",
+        "Esta praia é tão bonita como a outra.",
+        "Essa praia é tão bonita quanto a outra.",
+        "Essa praia é tão bonita como a outra."
+       ],
+       "dims": {
+        "grade": "igual"
+       },
+       "errors": [
+        {
+         "answer": "Esta praia é tan bonita como a outra.",
+         "rule": "*tan* es del español: en portugués se usa la forma con diptongo nasal."
+        },
+        {
+         "answer": "Esta praia é tanto bonita quanto a outra.",
+         "rule": "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "a2t5-3-se-maior-plural",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "prompt": "Nota da Lea sobre os quartos do apartamento. Há um erro.",
+       "prompt_es": "Nota de la Lea sobre los dormitorios del departamento. Hay un error.",
+       "tokens": [
+        "Os",
+        "quartos",
+        "deste",
+        "prédio",
+        "são",
+        "maior",
+        "do",
+        "que",
+        "os",
+        "do",
+        "outro."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "maiores"
+       ],
+       "rule": "El comparativo irregular de *grande* va en plural con un sujeto plural.",
+       "dims": {
+        "grade": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "quarto"
+       ]
+      },
+      {
+       "id": "a2t5-3-tr-melhor",
+       "type": "translate",
+       "tag": "a2.comparativos",
+       "from": "es",
+       "source": "El café de aquí es mejor que el de la esquina.",
+       "answers": [
+        "O café daqui é melhor do que o da esquina.",
+        "O café daqui é melhor que o da esquina.",
+        "O café de aqui é melhor do que o da esquina.",
+        "O café de aqui é melhor que o da esquina."
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "O café daqui é mais bom do que o da esquina.",
+         "rule": "Con *bom* nunca se usa *mais*: lleva forma comparativa irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "esquina"
+       ]
+      },
+      {
+       "id": "a2t5-3-se-tao-subst",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "prompt": "Mensagem do Martín sobre o comércio do bairro. Há um erro.",
+       "prompt_es": "Mensaje del Martín sobre el comercio del barrio. Hay un error.",
+       "tokens": [
+        "Ipanema",
+        "tem",
+        "tão",
+        "lojas",
+        "quanto",
+        "Copacabana."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "tantas"
+       ],
+       "rule": "Antes de un sustantivo femenino plural se usa el cuantificador variable en género y número, nunca *tão*.",
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": [
+        "loja"
+       ]
+      },
+      {
+       "id": "a2t5-3-tr-super-rel",
+       "type": "translate",
+       "tag": "a2.comparativos",
+       "from": "es",
+       "source": "Este es el restaurante más antiguo del barrio.",
+       "answers": [
+        "Este é o restaurante mais antigo do bairro.",
+        "Esse é o restaurante mais antigo do bairro."
+       ],
+       "dims": {
+        "grade": "super_rel"
+       },
+       "errors": [
+        {
+         "answer": "Este é o restaurante mais antigo que o bairro.",
+         "rule": "En el superlativo relativo el grupo se introduce con *de* (*do/da*), no con *que*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t5-3-se-facilissimo",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "prompt": "Recado do Rafa sobre o caminho até a praia. Há um erro.",
+       "prompt_es": "Recado del Rafa sobre el camino hasta la playa. Hay un error.",
+       "tokens": [
+        "É",
+        "facilíssimo",
+        "chegar",
+        "ao",
+        "Leme",
+        "de",
+        "metrô."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "facílimo"
+       ],
+       "rule": "El superlativo absoluto de *fácil* es irregular y termina en *-ílimo*.",
+       "dims": {
+        "grade": "super_abs"
+       },
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t5-3-tr-carissimo",
+       "type": "translate",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "from": "es",
+       "source": "El alquiler en la zona sur es carísimo.",
+       "answers": [
+        "O aluguel na zona sul é caríssimo."
+       ],
+       "dims": {
+        "grade": "super_abs"
+       },
+       "errors": [
+        {
+         "answer": "O aluguel na zona sul é caroíssimo.",
+         "rule": "Al formar el superlativo en *-íssimo*, el adjetivo pierde la vocal final."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-3-se-tanto-verbo",
+       "type": "spot-error",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "prompt": "Frase da Ana sobre o Leo. Há um erro.",
+       "prompt_es": "Frase de la Ana sobre el Leo. Hay un error.",
+       "tokens": [
+        "O",
+        "Leo",
+        "caminha",
+        "tão",
+        "quanto",
+        "o",
+        "Rafa."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "tanto"
+       ],
+       "rule": "Después de un verbo, la comparación de igualdad usa la forma invariable, no *tão*.",
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-3-tr-pior",
+       "type": "translate",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "from": "es",
+       "source": "El tránsito hoy está peor que ayer.",
+       "answers": [
+        "O trânsito hoje está pior do que ontem.",
+        "O trânsito hoje está pior que ontem."
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "O trânsito hoje está mais ruim do que ontem.",
+         "rule": "Con *ruim/mau* se usa la forma comparativa irregular sintética."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Decidindo o imóvel e o jantar",
+      "context": "Domingo · 12:00 · você compara apartamentos, praias e restaurantes com os amigos",
+      "context_es": "Domingo · 12:00 · comparás departamentos, playas y restaurantes con los amigos"
+     },
+     "field": "lazer",
+     "exercises": [
+      {
+       "id": "a2t5-4-sit-ap",
+       "type": "situation",
+       "scene": {
+        "title": "Visitando o segundo imóvel",
+        "context": "12:15 · você conversa com a Ana na sala",
+        "context_es": "12:15 · charlás con la Ana en el living"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O que você achou deste apartamento comparado ao de ontem?"
+        },
+        {
+         "who": "me",
+         "text": "A sala é ___ (grande) do que a outra, e a rua parece ___ (silenciosa, superioridade) também."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "maior"
+         ],
+         "dims": {
+          "grade": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "mais grande",
+           "rule": "El comparativo de *grande* es irregular y nunca lleva *mais*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "mais silenciosa"
+         ],
+         "dims": {
+          "grade": "sup"
+         },
+         "errors": [
+          {
+           "answer": "silenciosa mais",
+           "rule": "El adverbio de superioridad va siempre delante del adjetivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "apartamento",
+        "sala",
+        "rua"
+       ]
+      },
+      {
+       "id": "a2t5-4-tf-igual",
+       "type": "transform",
+       "tag": "a2.comparativos",
+       "source": "A praia do Leme é bonita. A praia de Ipanema é bonita.",
+       "instruction": "Una as duas frases em uma comparação de igualdade usando *quanto*.",
+       "answers": [
+        "A praia do Leme é tão bonita quanto a praia de Ipanema.",
+        "A praia do Leme é tão bonita quanto a de Ipanema.",
+        "A praia do Leme é tão bonita quanto Ipanema."
+       ],
+       "dims": {
+        "grade": "igual"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "a2t5-4-sit-praia",
+       "type": "situation",
+       "scene": {
+        "title": "No calçadão do Leme",
+        "context": "14:00 · o Leo pergunta sobre as praias da zona sul",
+        "context_es": "14:00 · el Leo pregunta sobre las playas de la zona sur"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você prefere a praia do Leme ou a de Copacabana?"
+        },
+        {
+         "who": "me",
+         "text": "O Leme é ___ (calmo, superioridade) do que Copacabana, mas a água daqui é ___ (fria, igualdade) a de lá."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "mais calmo"
+         ],
+         "dims": {
+          "grade": "sup"
+         },
+         "errors": [
+          {
+           "answer": "calmo mais",
+           "rule": "El adverbio de superioridad va siempre antes del adjetivo."
+          }
+         ]
+        },
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "tão fria quanto",
+          "tão fria como"
+         ],
+         "dims": {
+          "grade": "igual"
+         },
+         "errors": [
+          {
+           "answer": "tanto fria quanto",
+           "rule": "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "água"
+       ]
+      },
+      {
+       "id": "a2t5-4-gap-super-rel",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Complete o superlativo relativo de *bom*.",
+       "context_es": "Completá el superlativo relativo de *bom*.",
+       "text": "Para a Lea, este é o ___ restaurante de Botafogo.",
+       "answers": [
+        "melhor"
+       ],
+       "dims": {
+        "grade": "super_rel"
+       },
+       "errors": [
+        {
+         "answer": "mais bom",
+         "rule": "El superlativo de *bom* usa la forma irregular sintética."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t5-4-sit-restaurante",
+       "type": "situation",
+       "scene": {
+        "title": "No bistrô de Botafogo",
+        "context": "19:30 · vocês comentam o cardápio e os preços",
+        "context_es": "19:30 · comentan la carta y los precios"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Gostaram do lugar? Eu achei a comida ótima!"
+        },
+        {
+         "who": "me",
+         "text": "Sim! O atendimento é ___ (bom) do que no restaurante de ontem, e a conta saiu ___ (cara, inferioridade) do que eu imaginava."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "melhor"
+         ],
+         "dims": {
+          "grade": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "mais bom",
+           "rule": "Con *bom* se usa la forma comparativa irregular."
+          }
+         ]
+        },
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "menos cara"
+         ],
+         "dims": {
+          "grade": "inf"
+         },
+         "errors": [
+          {
+           "answer": "mais barata",
+           "rule": "La pista pide usar *cara* en grado de inferioridad."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      },
+      {
+       "id": "a2t5-4-tf-super-abs",
+       "type": "transform",
+       "tag": "a2.comparativos",
+       "source": "O aluguel em Ipanema é muito caro.",
+       "instruction": "Reescreva a frase substituindo *muito caro* pelo superlativo absoluto sintético.",
+       "answers": [
+        "O aluguel em Ipanema é caríssimo."
+       ],
+       "dims": {
+        "grade": "super_abs"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-4-gap-tantas",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Complete a comparação de igualdade com substantivo feminino plural.",
+       "context_es": "Completá la comparación de igualdad con sustantivo femenino plural.",
+       "text": "Esta avenida tem ___ árvores quanto o parque.",
+       "answers": [
+        "tantas"
+       ],
+       "dims": {
+        "grade": "igual"
+       },
+       "errors": [
+        {
+         "answer": "tão",
+         "rule": "Antes de un sustantivo se usa el cuantificador variable en género y número, no *tão*."
+        },
+        {
+         "answer": "tanto",
+         "rule": "El cuantificador concuerda con *árvores* (femenino plural)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "parque"
+       ]
+      },
+      {
+       "id": "a2t5-4-sit-transporte",
+       "type": "situation",
+       "scene": {
+        "title": "Voltando para casa",
+        "context": "21:30 · o Rafa pergunta como foi o caminho de volta",
+        "context_es": "21:30 · el Rafa pregunta cómo fue la vuelta"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês voltaram de ônibus ou de metrô?"
+        },
+        {
+         "who": "me",
+         "text": "De metrô, porque hoje o trânsito estava ___ (ruim) do que ontem. Além disso, o trajeto de metrô é ___ (rápido, superlativo absoluto)!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "pior"
+         ],
+         "dims": {
+          "grade": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "mais ruim",
+           "rule": "Con *ruim* se usa la forma comparativa irregular."
+          }
+         ]
+        },
+        {
+         "tag": "a2.comparativos",
+         "answers": [
+          "rapidíssimo"
+         ],
+         "dims": {
+          "grade": "super_abs"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t5-4-gap-menor",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "context": "Use o comparativo irregular de *pequeno*.",
+       "context_es": "Usá el comparativo irregular de *pequeno*.",
+       "text": "O banheiro do segundo apartamento é ___ do que o do primeiro.",
+       "answers": [
+        "menor"
+       ],
+       "dims": {
+        "grade": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "mais pequeno",
+         "rule": "Con *pequeno* nunca se usa *mais*: lleva forma comparativa irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "banheiro",
+        "apartamento"
+       ]
+      },
+      {
+       "id": "a2t5-4-dict-bairros",
+       "type": "dictation",
+       "tag": "a2.comparativos",
+       "text": "Botafogo é menos caro do que Ipanema e tão bonito quanto o Leme.",
+       "dims": {
+        "grade": "inf"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-4-tf-super-facil",
+       "type": "transform",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "source": "Ir de metrô ao centro é muito fácil.",
+       "instruction": "Reescreva a frase substituindo *muito fácil* pelo superlativo absoluto sintético.",
+       "answers": [
+        "Ir de metrô ao centro é facílimo."
+       ],
+       "dims": {
+        "grade": "super_abs"
+       },
+       "reviewed": true,
+       "words": [
+        "ir",
+        "centro",
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t5-4-gap-belissima",
+       "type": "gap",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "context": "Forme o superlativo absoluto sintético de *belo* concordando com *vista*.",
+       "context_es": "Formá el superlativo absoluto sintético de *belo* concordando con *vista*.",
+       "text": "Da janela da sala, a vista do mar é ___.",
+       "answers": [
+        "belíssima"
+       ],
+       "dims": {
+        "grade": "super_abs"
+       },
+       "errors": [
+        {
+         "answer": "belíssimo",
+         "rule": "El superlativo absoluto concuerda en género con *a vista* (femenino)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "janela",
+        "sala",
+        "mar"
+       ]
+      },
+      {
+       "id": "a2t5-4-dict-irreg",
+       "type": "dictation",
+       "tag": "a2.comparativos",
+       "reserve": true,
+       "text": "Este apartamento é maior e melhor do que o outro.",
+       "dims": {
+        "grade": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "apartamento"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Sua escolha no Rio",
+      "context": "Domingo · 20:00 · você escreve sua opinião no grupo sobre bairros, praias e restaurantes",
+      "context_es": "Domingo · 20:00 · escribís tu opinión en el grupo sobre barrios, playas y restaurantes"
+     },
+     "exercises": [
+      {
+       "id": "a2t5-5-wg-bairros",
+       "type": "writing-guided",
+       "topic": "a2.t5",
+       "prompt": "Compare dois bairros ou duas praias que você conhece (ou imaginou no Rio) para ajudar a Ana a decidir onde morar.",
+       "prompt_es": "Compará dos barrios o dos playas que conocés (o imaginaste en Río) para ayudar a la Ana a decidir dónde vivir.",
+       "constraints": [
+        "Usá al menos un comparativo de superioridad o inferioridad (*mais/menos ... do que*).",
+        "Usá al menos un comparativo de igualdad (*tão ... quanto* o *tanto(s) ... quanto*).",
+        "Incluí al menos un irregular (*melhor*, *pior*, *maior* o *menor*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Recordá que delante de adjetivos va *tão ... quanto* y delante de sustantivos *tanto(a)(s) ... quanto*.",
+        "Nunca uses *mais bom*, *mais grande* ni *mais pequeno*."
+       ],
+       "checklist": [
+        "Usaste *mais/menos ... (do) que* sin errores.",
+        "Incluiste una comparación de igualdad con *tão* o *tanto(a)(s)*.",
+        "Usaste al menos un comparativo irregular correctamente."
+       ],
+       "model": "Oi, Ana! Entre Botafogo e Ipanema, eu prefiro Botafogo para morar. O aluguel lá é menos caro do que em Ipanema e os apartamentos são maiores. Além disso, o transporte de metrô é melhor para ir ao centro todos os dias. Botafogo tem tantos restaurantes quanto Copacabana e a vista da baía é lindíssima!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-5-wg-restaurantes",
+       "type": "writing-guided",
+       "topic": "a2.t5",
+       "prompt": "O Tom pediu uma recomendação de restaurante para jantar no sábado. Compare dois lugares e indique o seu favorito.",
+       "prompt_es": "El Tom pidió una recomendación de restaurante para cenar el sábado. Compará dos lugares e indicá tu favorito.",
+       "constraints": [
+        "Usá al menos un superlativo relativo (*o/a mais ... de* o *o melhor de*).",
+        "Usá al menos un superlativo absoluto en *-íssimo/a* o *-ílimo*.",
+        "Compará precios, ambiente o comida entre los dos lugares.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "En el superlativo relativo, conectá el grupo con *de* (*do bairro*, *da cidade*).",
+        "Para *-íssimo/a*, sacá la vocal final del adjetivo (*caríssimo*, *bonitíssima*)."
+       ],
+       "checklist": [
+        "Incluiste un superlativo relativo con *de*.",
+        "Usaste un superlativo absoluto bien escrito.",
+        "Las comparaciones concuerdan en género y número."
+       ],
+       "model": "Oi, Tom! Eu recomendo o bistrô da rua principal em Botafogo. Ele é o restaurante mais agradável do bairro e a comida é muito melhor do que a do bar da esquina. O outro lugar perto da praia é caríssimo e bem mais barulhento à noite. No bistrô o ambiente é tão tranquilo quanto em casa e chegar lá de metrô é facílimo.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t5-5-wf-cidade",
+       "type": "writing-free",
+       "topic": "a2.t5",
+       "prompt": "Escreva um texto curto comparando o lugar onde você mora hoje com outro bairro ou cidade que você gosta de visitar: fale de tamanho, transporte, preços, restaurantes e o que considera o melhor e o pior de cada lugar.",
+       "prompt_es": "Escribí un texto corto comparando el lugar donde vivís hoy con otro barrio o ciudad que te gusta visitar: hablá de tamaño, transporte, precios, restaurantes y lo que considerás mejor y peor de cada lugar.",
+       "tips": [
+        "Mezclá comparativos de superioridad, inferioridad, igualdad e irregulares.",
+        "Sumá algún superlativo relativo (*o mais ... de*) y alguno absoluto (*caríssimo*, *bonitíssimo*, *facílimo*)."
+       ],
+       "checklist": [
+        "No usaste *tan* ni *más* del español.",
+        "Evitaste *mais bom*, *mais grande* y *mais pequeno*.",
+        "El texto compara ambos lugares de forma clara y natural."
+       ],
+       "model": "O meu bairro atual é menor do que o centro, mas é bem mais silencioso e agradável. Aqui há tantos cafés quanto na região central, e os preços são menos caros do que nos bairros turísticos. O pior ponto é o trânsito na hora do almoço, que às vezes fica pior do que no fim da tarde. Mesmo assim, o parque perto de casa é o lugar mais bonito da cidade e caminhar lá de manhã é facílimo e relaxante.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a2.t6",
+   "tags": [
+    "a2.imperativo"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "No português padrão com **você**, o imperativo afirmativo e o negativo usam a **mesma forma** — ao contrário do espanhol (*habla / no hables*): *Fale!* / *Não fale!*, *Venha!* / *Não venha!*.",
+     "Regra geral: parta da 1ª pessoa do presente (*eu*), tire o *-o* e **inverta a vogal**: verbos em **-ar → -e** (*falo → fale*, *viro → vire*, *fico → fique*), verbos em **-er/-ir → -a** (*como → coma*, *abro → abra*, *faço → faça*, *peço → peça*, *durmo → durma*).",
+     "Guarde os **6 irregulares essenciais**: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira*.",
+     "Para o plural **vocês**, basta acrescentar **-m** à forma de *você*: *falem*, *comam*, *abram*, *façam*, *vão*, *sejam*."
+    ],
+    "table": {
+     "head": [
+      "Infinitivo",
+      "Presente (eu)",
+      "Imperativo (você / vocês)",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "falar / virar (-ar)",
+       "falo / viro",
+       "fale / falem · vire / virem",
+       "Vire à direita na próxima esquina."
+      ],
+      [
+       "pegar / ficar (-gar/-car)",
+       "pego / fico",
+       "pegue / peguem · fique / fiquem",
+       "Pegue o metrô e fique tranquilo."
+      ],
+      [
+       "comer / abrir (-er/-ir)",
+       "como / abro",
+       "coma / comam · abra / abram",
+       "Coma frutas e abra a janela."
+      ],
+      [
+       "fazer / dizer / trazer",
+       "faço / digo / trago",
+       "faça / diga / traga (+ -m)",
+       "Faça o chá e traga duas xícaras."
+      ],
+      [
+       "vir / pôr / pedir / dormir",
+       "venho / ponho / peço / durmo",
+       "venha / ponha / peça / durma",
+       "Venha cedo e durma bem hoje."
+      ],
+      [
+       "ser / estar / ir / dar",
+       "irregulares",
+       "seja / esteja / vá / dê (+ -m)",
+       "Vá devagar e seja paciente."
+      ]
+     ]
+    },
+    "more": [
+     "No Brasil falado é muito comum misturar formas informais de *tu* mesmo usando *você* (*Olha!*, *Vem cá!*, *Espera um pouco!*). Em receitas, placas, instruções de rua e fala educada, usa-se o padrão de *você* (*Olhe*, *Venha*, *Espere*).",
+     "Verbos terminados em *-car*, *-gar* e *-çar* ajustam a escrita antes de *-e* para manter o som, igual ao espanhol: *ficar → fique*, *pegar → pegue*, *ligar → ligue*, *começar → comece*.",
+     "Atenção aos falsos amigos de forma com o espanhol: *haga → faça*, *diga → diga*, *traiga → traga*, *venga → venha*, *ponga → ponha*, *salga → saia*, *vaya → vá*, *dé → dê*.",
+     "Para pedidos gentis, basta somar *por favor* ao imperativo padrão: *Fale mais devagar, por favor* ou *Abra a porta, por favor*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Receita de família na cozinha",
+      "context": "Sábado · 11:00 · a Ana ensina uma receita simples de bolo ao Leo e à Lea",
+      "context_es": "Sábado · 11:00 · la Ana les enseña una receta simple de torta al Leo y a la Lea"
+     },
+     "exercises": [
+      {
+       "id": "a2t6-1-det-vogal-invertida",
+       "type": "detective",
+       "tag": "a2.imperativo",
+       "sentences": [
+        {
+         "pt": "Lave bem as mãos antes de cozinhar.",
+         "highlight": "Lave"
+        },
+        {
+         "pt": "Corte as bananas em rodelas finas.",
+         "highlight": "Corte"
+        },
+        {
+         "pt": "Beba um copo de água enquanto cozinha.",
+         "highlight": "Beba"
+        },
+        {
+         "pt": "Abra o forno só após trinta minutos.",
+         "highlight": "Abra"
+        },
+        {
+         "pt": "Não coloque sal demais na massa.",
+         "highlight": "Não coloque"
+        }
+       ],
+       "rules": [
+        {
+         "text": "No imperativo de *você*, a vogal temática inverte (*-ar → -e*; *-er/-ir → -a*), e a forma negativa usa exatamente o mesmo verbo com *não* antes.",
+         "correct": true
+        },
+        {
+         "text": "No imperativo negativo de *você*, a terminação muda em relação ao afirmativo."
+        },
+        {
+         "text": "Todos os verbos no imperativo de *você* terminam sempre em *-a*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ o açúcar com os ovos numa tigela. (misturar)",
+         "answers": [
+          "Misture"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         }
+        },
+        {
+         "text": "___ uma fatia do bolo enquanto está morno. (comer)",
+         "answers": [
+          "Coma"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         }
+        },
+        {
+         "text": "___ o endereço da padaria no caderno. (escrever)",
+         "answers": [
+          "Escreva"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         }
+        }
+       ],
+       "curiosities": [
+        "No português padrão de *você*, afirmativo e negativo têm a mesma forma: *Misture* / *Não misture*."
+       ],
+       "reviewed": true,
+       "words": [
+        "cozinha",
+        "copo",
+        "banana",
+        "ovo",
+        "bolo",
+        "sal",
+        "açúcar",
+        "água",
+        "padaria",
+        "cozinhar",
+        "comer",
+        "escrever",
+        "endereço",
+        "caderno",
+        "minuto"
+       ]
+      },
+      {
+       "id": "a2t6-1-det-base-eu-irreg",
+       "type": "detective",
+       "tag": "a2.imperativo",
+       "sentences": [
+        {
+         "pt": "Faça o café bem forte, por favor.",
+         "highlight": "Faça"
+        },
+        {
+         "pt": "Traga dois pratos limpos para a mesa.",
+         "highlight": "Traga"
+        },
+        {
+         "pt": "Venha provar este molho de tomate!",
+         "highlight": "Venha"
+        },
+        {
+         "pt": "Vá à feira comprar limão fresco.",
+         "highlight": "Vá"
+        },
+        {
+         "pt": "Seja paciente com o tempo do forno.",
+         "highlight": "Seja"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Muitos verbos seguem a raiz da 1ª pessoa do presente (*faço → faça*, *trago → traga*, *venho → venha*), enquanto *ir* e *ser* têm formas próprias.",
+         "correct": true
+        },
+        {
+         "text": "Os verbos irregulares no presente sempre usam o infinitivo no imperativo."
+        },
+        {
+         "text": "O imperativo de *fazer* e *trazer* termina em *-e* por ser irregular."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ a verdade para a Ana sobre o bolo. (dizer)",
+         "answers": [
+          "Diga"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         }
+        },
+        {
+         "text": "___ a panela no fogão baixo. (pôr)",
+         "answers": [
+          "Ponha"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         }
+        },
+        {
+         "text": "___ uma colher de mel no chá. (dar)",
+         "answers": [
+          "Dê"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "irreg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "fogão",
+        "colher",
+        "prato",
+        "panela",
+        "tomate",
+        "bolo",
+        "mel",
+        "café",
+        "chá",
+        "feira",
+        "comprar",
+        "dar",
+        "tempo",
+        "dizer",
+        "pôr"
+       ]
+      },
+      {
+       "id": "a2t6-1-ch-negativo-mesma-forma",
+       "type": "choice",
+       "tag": "a2.imperativo",
+       "prompt": "O forno ainda está frio e o Leo quase abre a porta antes da hora. O que a Ana diz?",
+       "prompt_es": "El horno todavía está frío y el Leo casi abre la puerta antes de tiempo. ¿Qué le dice la Ana?",
+       "options": [
+        {
+         "text": "Não abra o forno agora!",
+         "correct": true
+        },
+        {
+         "text": "Não abre o forno agora!",
+         "rule": "No imperativo padrão de *você*, verbos em *-ir* invertem a vogal para *-a* tanto no afirmativo quanto no negativo."
+        },
+        {
+         "text": "Não abras o forno agora!",
+         "rule": "Com *você*, não se usa a terminação *-as* do espanhol nem da 2ª pessoa *tu*."
+        },
+        {
+         "text": "Não abrir o forno agora!",
+         "rule": "Para dar uma ordem direta a alguém, usa-se o imperativo conjugado, não o infinitivo."
+        }
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": [
+        "abrir"
+       ]
+      },
+      {
+       "id": "a2t6-1-ch-plural-voces",
+       "type": "choice",
+       "tag": "a2.imperativo",
+       "prompt": "A Ana chama o Leo e a Lea para a mesa do almoço. Qual frase está certa no plural?",
+       "prompt_es": "La Ana llama al Leo y a la Lea a la mesa del almuerzo. ¿Qué frase está bien en plural?",
+       "options": [
+        {
+         "text": "Venham almoçar enquanto está quente!",
+         "correct": true
+        },
+        {
+         "text": "Venha almoçar enquanto está quente!",
+         "rule": "A Ana fala com duas pessoas (*vocês*), então falta a marca de plural *-m*."
+        },
+        {
+         "text": "Vengan almoçar enquanto está quente!",
+         "rule": "*vengan* é do espanhol; em português a raiz vem de *eu venho*."
+        }
+       ],
+       "dims": {
+        "person": "voces",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-1-det-ortografia",
+       "type": "detective",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Pegue o guardanapo em cima da mesa.",
+         "highlight": "Pegue"
+        },
+        {
+         "pt": "Fique tranquilo, o bolo não queimou.",
+         "highlight": "Fique"
+        },
+        {
+         "pt": "Ligue o forno dez minutos antes.",
+         "highlight": "Ligue"
+        },
+        {
+         "pt": "Comece a cortar os legumes agora.",
+         "highlight": "Comece"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Antes de *-e*, verbos em *-gar*, *-car* e *-çar* mudam para *-gue*, *-que* e *-ce* para conservar o som original.",
+         "correct": true
+        },
+        {
+         "text": "Verbos em *-gar* e *-car* viram *-ga* e *-ca* no imperativo."
+        },
+        {
+         "text": "A letra *ç* se mantém antes de *-e* em português."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ uma faca limpa na gaveta. (pegar)",
+         "answers": [
+          "Pegue"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         }
+        },
+        {
+         "text": "___ aqui na cozinha comigo. (ficar)",
+         "answers": [
+          "Fique"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "cozinha",
+        "faca",
+        "bolo",
+        "legume",
+        "ficar",
+        "minuto"
+       ]
+      },
+      {
+       "id": "a2t6-1-ch-ir-feira",
+       "type": "choice",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "prompt": "A Ana precisa de limão e manda o Tom à esquina. Qual forma do verbo *ir* está certa?",
+       "prompt_es": "La Ana necesita limón y manda al Tom a la esquina. ¿Qué forma del verbo *ir* está bien?",
+       "options": [
+        {
+         "text": "Vá à quitanda da esquina, por favor.",
+         "correct": true
+        },
+        {
+         "text": "Vaya à quitanda da esquina, por favor.",
+         "rule": "*vaya* é do espanhol; em português o imperativo de *ir* é uma forma curta com acento agudo."
+        },
+        {
+         "text": "Vaias à quitanda da esquina, por favor.",
+         "rule": "Essa forma não existe no imperativo de *ir* em português."
+        }
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "esquina"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Caminhando pelas ruas do Rio",
+      "context": "Sábado · 15:00 · o Rafa explica caminhos e dá conselhos práticos pela cidade",
+      "context_es": "Sábado · 15:00 · el Rafa explica caminos y da consejos prácticos por la ciudad"
+     },
+     "exercises": [
+      {
+       "id": "a2t6-2-gap-virar",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo de *você* (virar).",
+       "context_es": "Completá en imperativo de *você* (virar).",
+       "text": "___ à esquerda depois da farmácia.",
+       "answers": [
+        "Vire"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "errors": [
+        {
+         "answer": "Vira",
+         "rule": "No imperativo padrão de *você*, verbos em *-ar* trocam a vogal para *-e*."
+        },
+        {
+         "answer": "Vires",
+         "rule": "Com *você*, não há *-s* no final."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "farmácia"
+       ]
+      },
+      {
+       "id": "a2t6-2-gap-seguir",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo de *você* (seguir).",
+       "context_es": "Completá en imperativo de *você* (seguir).",
+       "text": "___ em frente por dois quarteirões até a praça.",
+       "answers": [
+        "Siga"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "Segue",
+         "rule": "A forma padrão de *você* parte de *eu sigo* e termina em *-a*."
+        },
+        {
+         "answer": "Sige",
+         "rule": "Em português o presente é *sigo*, logo o imperativo troca *-o* por *-a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praça"
+       ]
+      },
+      {
+       "id": "a2t6-2-gap-pegar",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo de *você* (pegar).",
+       "context_es": "Completá en imperativo de *você* (pegar).",
+       "text": "___ o ônibus 433 na avenida principal.",
+       "answers": [
+        "Pegue"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "errors": [
+        {
+         "answer": "Pege",
+         "rule": "Antes de *-e*, verbos em *-gar* precisam de *u* para manter o som duro do *g*."
+        },
+        {
+         "answer": "Pega",
+         "rule": "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus"
+       ]
+      },
+      {
+       "id": "a2t6-2-gap-sair",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo negativo de *você* (sair).",
+       "context_es": "Completá en imperativo negativo de *você* (sair).",
+       "text": "Não ___ sem guarda-chuva hoje, o céu está escuro.",
+       "answers": [
+        "saia"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "salga",
+         "rule": "*salga* é do espanhol; em português parte de *eu saio*."
+        },
+        {
+         "answer": "sai",
+         "rule": "No imperativo padrão de *você*, parte-se de *eu saio* trocando *-o* por *-a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sair",
+        "guarda-chuva",
+        "chuva"
+       ]
+      },
+      {
+       "id": "a2t6-2-gap-estar",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo de *você* (estar).",
+       "context_es": "Completá en imperativo de *você* (estar).",
+       "text": "___ na estação às sete em ponto, por favor.",
+       "answers": [
+        "Esteja"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Esté",
+         "rule": "*esté* é do espanhol; em português *estar* tem uma forma irregular com *j*."
+        },
+        {
+         "answer": "Está",
+         "rule": "*está* é presente do indicativo; no imperativo *estar* é irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar",
+        "estação"
+       ]
+      },
+      {
+       "id": "a2t6-2-gap-pedir",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo de *você* (pedir).",
+       "context_es": "Completá en imperativo de *você* (pedir).",
+       "text": "Se tiver dúvida no caminho, ___ informação no metrô.",
+       "answers": [
+        "peça"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "pida",
+         "rule": "*pida* é do espanhol; em português parte de *eu peço*."
+        },
+        {
+         "answer": "pede",
+         "rule": "No imperativo padrão de *você*, parte-se de *eu peço* trocando *-o* por *-a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pedir",
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t6-2-gap-dormir",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo de *você* (dormir).",
+       "context_es": "Completá en imperativo de *você* (dormir).",
+       "text": "Amanhã saímos cedo: ___ pelo menos oito horas hoje.",
+       "answers": [
+        "durma"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "duerma",
+         "rule": "*duerma* é do espanhol; em português não há ditongo *ue*."
+        },
+        {
+         "answer": "dorma",
+         "rule": "Parte-se da 1ª pessoa do presente (*eu durmo*), mantendo o *u*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dormir",
+        "hora"
+       ]
+      },
+      {
+       "id": "a2t6-2-gap-voces-ir",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo de *vocês* (ir).",
+       "context_es": "Completá en imperativo de *vocês* (ir).",
+       "text": "Meninos, ___ pela rua da praia porque é mais iluminada.",
+       "answers": [
+        "vão"
+       ],
+       "dims": {
+        "person": "voces",
+        "conj": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "vayan",
+         "rule": "*vayan* é do espanhol; em português o plural de *ir* no imperativo é monossílabo nasal."
+        },
+        {
+         "answer": "vá",
+         "rule": "O sujeito é plural (*meninos / vocês*)."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "menino",
+        "ir",
+        "rua"
+       ]
+      },
+      {
+       "id": "a2t6-2-se-haga",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "prompt": "Recado do Martín para o Leo antes do passeio. Há um erro.",
+       "prompt_es": "Nota del Martín para el Leo antes del paseo. Hay un error.",
+       "tokens": [
+        "Por",
+        "favor,",
+        "haga",
+        "a",
+        "reserva",
+        "do",
+        "museu",
+        "hoje."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "faça"
+       ],
+       "rule": "*haga* é do espanhol; em português parte-se de *eu faço* e troca-se *-o* por *-a*.",
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "reserva",
+        "museu"
+       ]
+      },
+      {
+       "id": "a2t6-2-ord-vire-direita",
+       "type": "order",
+       "tag": "a2.imperativo",
+       "prompt": "Indique ao Tom onde virar na esquina.",
+       "prompt_es": "Indicale al Tom dónde doblar en la esquina.",
+       "chunks": [
+        "na próxima esquina",
+        "à direita",
+        "vire"
+       ],
+       "answers": [
+        [
+         "vire",
+         "à direita",
+         "na próxima esquina"
+        ]
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "esquina"
+       ]
+      },
+      {
+       "id": "a2t6-2-se-fique-esp",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "prompt": "Mensagem do Rafa para a Lea sobre o trânsito. Há um erro.",
+       "prompt_es": "Mensaje del Rafa para la Lea sobre el tránsito. Hay un error.",
+       "tokens": [
+        "Não",
+        "fice",
+        "preocupada,",
+        "o",
+        "metrô",
+        "é",
+        "muito",
+        "rápido."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "fique"
+       ],
+       "rule": "Antes de *-e*, verbos terminados em *-car* trocam *c* por *qu* para manter o som.",
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "metrô"
+       ]
+      },
+      {
+       "id": "a2t6-2-ord-nao-esqueca",
+       "type": "order",
+       "tag": "a2.imperativo",
+       "prompt": "Lembre a Lea de levar o protetor solar.",
+       "prompt_es": "Recordale a la Lea llevar el protector solar.",
+       "chunks": [
+        "o protetor solar",
+        "esqueça",
+        "não"
+       ],
+       "answers": [
+        [
+         "não",
+         "esqueça",
+         "o protetor solar"
+        ]
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-2-ch-trazer",
+       "type": "choice",
+       "tag": "a2.imperativo",
+       "prompt": "O Rafa avisa o Leo e o Tom para levarem água para a trilha. Qual frase está certa?",
+       "prompt_es": "El Rafa les avisa al Leo y al Tom que lleven agua para la caminata. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Tragam bastante água para a trilha!",
+         "correct": true
+        },
+        {
+         "text": "Traigan bastante água para a trilha!",
+         "rule": "*traigan* é do espanhol; em português parte-se de *eu trago*, sem *i*."
+        },
+        {
+         "text": "Traga bastante água para a trilha!",
+         "rule": "O aviso é para duas pessoas (*vocês*), então precisa do *-m* final."
+        }
+       ],
+       "dims": {
+        "person": "voces",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "água",
+        "trilha"
+       ]
+      },
+      {
+       "id": "a2t6-2-ord-espere-aqui",
+       "type": "order",
+       "tag": "a2.imperativo",
+       "prompt": "Peça para o Leo esperar perto da bilheteria.",
+       "prompt_es": "Pedile al Leo que espere cerca de la boletería.",
+       "chunks": [
+        "perto da bilheteria",
+        "por favor",
+        "espere"
+       ],
+       "answers": [
+        [
+         "espere",
+         "perto da bilheteria",
+         "por favor"
+        ]
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-2-se-ponga",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "prompt": "Instrução da Ana na cozinha. Há um erro.",
+       "prompt_es": "Instrucción de la Ana en la cocina. Hay un error.",
+       "tokens": [
+        "Por",
+        "favor,",
+        "ponga",
+        "os",
+        "pratos",
+        "em",
+        "cima",
+        "da",
+        "mesa."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "ponha"
+       ],
+       "rule": "*ponga* é do espanhol; em português parte-se de *eu ponho* e troca-se *-o* por *-a*.",
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "prato"
+       ]
+      },
+      {
+       "id": "a2t6-2-ord-falem-devagar",
+       "type": "order",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "prompt": "Peça aos amigos para falarem com calma.",
+       "prompt_es": "Pediles a los amigos que hablen despacio.",
+       "chunks": [
+        "por favor",
+        "mais devagar",
+        "falem"
+       ],
+       "answers": [
+        [
+         "falem",
+         "mais devagar",
+         "por favor"
+        ]
+       ],
+       "dims": {
+        "person": "voces",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-2-se-sea",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "prompt": "Conselho do Rafa antes da entrevista do Tom. Há um erro.",
+       "prompt_es": "Consejo del Rafa antes de la entrevista del Tom. Hay un error.",
+       "tokens": [
+        "Respire",
+        "fundo",
+        "e",
+        "sea",
+        "sincero",
+        "nas",
+        "respostas."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "seja"
+       ],
+       "rule": "*sea* é do espanhol; em português o imperativo de *ser* é irregular com *j*.",
+       "dims": {
+        "person": "voce",
+        "conj": "irreg"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-2-ord-beba-agua",
+       "type": "order",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "prompt": "Recomende ao Martín hidratar-se durante a caminhada.",
+       "prompt_es": "Recomendale al Martín hidratarse durante la caminata.",
+       "chunks": [
+        "durante o passeio",
+        "muita água",
+        "beba"
+       ],
+       "answers": [
+        [
+         "beba",
+         "muita água",
+         "durante o passeio"
+        ]
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "água",
+        "passeio"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Guia rápido de sobrevivência no Rio",
+      "context": "Domingo · 09:00 · a Ana escreve um bilhete com dicas úteis para os novos hóspedes",
+      "context_es": "Domingo · 09:00 · la Ana escribe una nota con consejos útiles para los nuevos huéspedes"
+     },
+     "exercises": [
+      {
+       "id": "a2t6-3-read-bilhete",
+       "type": "reading",
+       "title": "Bem-vindos ao bairro!",
+       "text": "Oi, pessoal! Deixo aqui algumas dicas rápidas para o primeiro dia de vocês no Rio.\nPara ir à praia, saiam pelo portão principal, virem à direita e sigam em frente por três quadras. Não atravessem a avenida fora da faixa de pedestres!\nNo calor, bebam bastante água, usem protetor solar e não fiquem no sol entre meio-dia e duas da tarde.\nNa volta, passem na padaria da esquina e peçam um pão de queijo quentinho. Se precisarem de qualquer coisa, liguem para a recepção ou mandem mensagem.\nAproveitem muito o passeio e sejam sempre bem-vindos!\nAna\n",
+       "questions": [
+        {
+         "tag": "a2.imperativo",
+         "prompt": "Qual é o caminho que a Ana indica para chegar à praia?",
+         "options": [
+          {
+           "text": "Sair pelo portão principal, virar à direita e seguir três quadras em frente.",
+           "correct": true
+          },
+          {
+           "text": "Virar à esquerda e pegar o metrô até a praça.",
+           "rule": "A Ana indica ir a pé virando à direita.",
+           "content": true
+          },
+          {
+           "text": "Passar primeiro pela padaria e depois voltar à recepção.",
+           "rule": "A padaria é uma dica para a volta.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "voces",
+          "conj": "ar"
+         }
+        },
+        {
+         "tag": "a2.imperativo",
+         "prompt": "O que a Ana recomenda NÃO fazer durante o dia?",
+         "options": [
+          {
+           "text": "Não atravessar fora da faixa nem ficar no sol entre meio-dia e duas da tarde.",
+           "correct": true
+          },
+          {
+           "text": "Não beber água na praia nem comer pão de queijo.",
+           "rule": "Ela recomenda exatamente o contrário: hidratar-se e provar o pão de queijo.",
+           "content": true
+          },
+          {
+           "text": "Não mandar mensagem para a recepção.",
+           "rule": "Ela convida os hóspedes a ligar ou mandar mensagem se precisarem.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "voces",
+          "conj": "ar"
+         }
+        },
+        {
+         "tag": "a2.imperativo",
+         "prompt": "Por que a Ana usa «saiam», «virem», «sigam» e «bebam» em todo o bilhete?",
+         "options": [
+          {
+           "text": "Porque ela se dirige a mais de uma pessoa (*vocês*), acrescentando *-m* ao imperativo.",
+           "correct": true
+          },
+          {
+           "text": "Porque no Brasil todo imperativo termina em *-m* mesmo falando com uma pessoa.",
+           "rule": "O *-m* final marca apenas o plural (*vocês*).",
+           "content": true
+          },
+          {
+           "text": "Porque essas formas estão no pretérito imperfeito.",
+           "rule": "São formas do imperativo usadas para dar instruções e dicas.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "voces",
+          "conj": "er"
+         }
+        },
+        {
+         "tag": "a2.imperativo",
+         "prompt": "De qual forma do presente vem o imperativo «peçam»?",
+         "options": [
+          {
+           "text": "Da 1ª pessoa do presente do verbo *pedir* (*eu peço*), com vogal invertida e *-m* de plural.",
+           "correct": true
+          },
+          {
+           "text": "Do verbo *pesar* na 3ª pessoa.",
+           "rule": "No texto refere-se a pedir pão de queijo na padaria.",
+           "content": true
+          },
+          {
+           "text": "De uma exceção que não existe no singular.",
+           "rule": "Existe no singular (*peça*) e vem regularmente da raiz de *eu peço*.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "voces",
+          "conj": "ir"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "mensagem",
+        "praia",
+        "pão",
+        "queijo",
+        "água",
+        "padaria",
+        "Brasil",
+        "ficar",
+        "comer",
+        "beber",
+        "ir",
+        "sair",
+        "pedir",
+        "metrô",
+        "dia",
+        "presente",
+        "passeio",
+        "sol",
+        "tarde",
+        "esquina",
+        "praça"
+       ]
+      },
+      {
+       "id": "a2t6-3-tr-fale-devagar",
+       "type": "translate",
+       "tag": "a2.imperativo",
+       "from": "es",
+       "source": "Hable más despacio, por favor.",
+       "answers": [
+        "Fale mais devagar, por favor."
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "errors": [
+        {
+         "answer": "Fala mais devagar, por favor.",
+         "rule": "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."
+        },
+        {
+         "answer": "Hable mais devagar, por favor.",
+         "rule": "Em português o verbo é *falar*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-3-se-no-vayas",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "prompt": "Aviso do Leo para o Tom antes da chuva. Há um erro.",
+       "prompt_es": "Aviso del Leo para el Tom antes de la lluvia. Hay un error.",
+       "tokens": [
+        "Não",
+        "vayas",
+        "à",
+        "praia",
+        "agora,",
+        "vai",
+        "chover",
+        "forte."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "vá"
+       ],
+       "rule": "*vayas* é do espanhol; em português o imperativo de *ir* para *você* é igual no afirmativo e no negativo.",
+       "dims": {
+        "person": "voce",
+        "conj": "irreg"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "chover"
+       ]
+      },
+      {
+       "id": "a2t6-3-tr-abra-janela",
+       "type": "translate",
+       "tag": "a2.imperativo",
+       "from": "es",
+       "source": "Abra la ventana de la sala, por favor.",
+       "answers": [
+        "Abra a janela da sala, por favor."
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "Abre a janela da sala, por favor.",
+         "rule": "No imperativo padrão de *você*, verbos em *-ir* terminam em *-a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "janela",
+        "sala"
+       ]
+      },
+      {
+       "id": "a2t6-3-se-ligue",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "prompt": "Bilhete da Ana na recepção. Há um erro.",
+       "prompt_es": "Nota de la Ana en la recepción. Hay un error.",
+       "tokens": [
+        "Se",
+        "precisar",
+        "de",
+        "táxi,",
+        "lige",
+        "para",
+        "este",
+        "número."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "ligue"
+       ],
+       "rule": "Antes de *-e*, verbos em *-gar* precisam de *u* para conservar o som do *g*.",
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "precisar"
+       ]
+      },
+      {
+       "id": "a2t6-3-tr-nao-coma",
+       "type": "translate",
+       "tag": "a2.imperativo",
+       "from": "es",
+       "source": "No coma tan rápido.",
+       "answers": [
+        "Não coma tão rápido.",
+        "Não coma tão depressa."
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "errors": [
+        {
+         "answer": "Não come tão rápido.",
+         "rule": "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-3-se-salga",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "prompt": "Recomendação da Lea para o Martín. Há um erro.",
+       "prompt_es": "Recomendación de la Lea para el Martín. Hay un error.",
+       "tokens": [
+        "Não",
+        "salga",
+        "sem",
+        "levar",
+        "o",
+        "documento",
+        "na",
+        "mochila."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "saia"
+       ],
+       "rule": "*salga* é do espanhol; em português o imperativo de *sair* parte de *eu saio*.",
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": [
+        "mochila",
+        "documento"
+       ]
+      },
+      {
+       "id": "a2t6-3-tr-venham-sabado",
+       "type": "translate",
+       "tag": "a2.imperativo",
+       "from": "es",
+       "source": "Vengan a cenar el sábado.",
+       "answers": [
+        "Venham jantar no sábado.",
+        "Venham para jantar no sábado."
+       ],
+       "dims": {
+        "person": "voces",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "Vengan jantar no sábado.",
+         "rule": "*vengan* é do espanhol; em português parte-se de *eu venho*."
+        },
+        {
+         "answer": "Venha jantar no sábado.",
+         "rule": "A frase está no plural (*vocês*), então precisa do *-m* final."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jantar"
+       ]
+      },
+      {
+       "id": "a2t6-3-se-duerma",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "prompt": "Conselho da Ana depois da viagem longa. Há um erro.",
+       "prompt_es": "Consejo de la Ana después del viaje largo. Hay un error.",
+       "tokens": [
+        "Descanse",
+        "um",
+        "pouco",
+        "e",
+        "duerma",
+        "cedo",
+        "hoje."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "durma"
+       ],
+       "rule": "*duerma* é do espanhol; em português parte-se de *eu durmo*, sem ditongo *ue*.",
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-3-tr-faca-cha",
+       "type": "translate",
+       "tag": "a2.imperativo",
+       "from": "es",
+       "reserve": true,
+       "source": "Haga un té caliente con miel.",
+       "answers": [
+        "Faça um chá quente com mel."
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "errors": [
+        {
+         "answer": "Haga um chá quente com mel.",
+         "rule": "*haga* é do espanhol; em português parte-se de *eu faço*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mel",
+        "chá"
+       ]
+      },
+      {
+       "id": "a2t6-3-se-traiga",
+       "type": "spot-error",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "prompt": "Mensagem do Tom no grupo do jantar. Há um erro.",
+       "prompt_es": "Mensaje del Tom en el grupo de la cena. Hay un error.",
+       "tokens": [
+        "Por",
+        "favor,",
+        "traiga",
+        "o",
+        "violão",
+        "para",
+        "a",
+        "festa."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "traga"
+       ],
+       "rule": "*traiga* é do espanhol; em português parte-se de *eu trago*, sem *i*.",
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "festa"
+       ]
+      },
+      {
+       "id": "a2t6-3-tr-estejam-prontos",
+       "type": "translate",
+       "tag": "a2.imperativo",
+       "from": "es",
+       "reserve": true,
+       "source": "Estén listos a las ocho.",
+       "answers": [
+        "Estejam prontos às oito.",
+        "Estejam prontos às 8 horas."
+       ],
+       "dims": {
+        "person": "voces",
+        "conj": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Estén prontos às oito.",
+         "rule": "*estén* é do espanhol; em português o imperativo de *estar* tem *j* e termina em *-m* no plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "hora"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Cuidados de saúde na viagem",
+      "context": "Segunda · 10:00 · o Leo acorda resfriado e conversa com a médica e com a Ana",
+      "context_es": "Lunes · 10:00 · el Leo se despierta resfriado y charla con la médica y con la Ana"
+     },
+     "field": "saude",
+     "exercises": [
+      {
+       "id": "a2t6-4-sit-consulta",
+       "type": "situation",
+       "scene": {
+        "title": "No consultório",
+        "context": "10:15 · a médica passa as primeiras orientações para o Leo",
+        "context_es": "10:15 · la médica le da las primeras indicaciones al Leo"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Doutora, estou com dor de garganta e um pouco de febre. O que eu preciso fazer?"
+        },
+        {
+         "who": "me",
+         "text": "É um resfriado leve. ___ (tomar) este remédio a cada oito horas e ___ (beber) bastante água ao longo do dia."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "Tome"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         },
+         "errors": [
+          {
+           "answer": "Toma",
+           "rule": "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "beba"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         },
+         "errors": [
+          {
+           "answer": "bebe",
+           "rule": "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "água",
+        "tomar",
+        "beber",
+        "fazer",
+        "hora",
+        "dia",
+        "dor",
+        "remédio",
+        "febre"
+       ]
+      },
+      {
+       "id": "a2t6-4-tf-negativo-sair",
+       "type": "transform",
+       "tag": "a2.imperativo",
+       "source": "Você sai no vento frio sem casaco.",
+       "instruction": "Transforme em uma proibição educada no imperativo negativo de *você*.",
+       "answers": [
+        "Não saia no vento frio sem casaco."
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": [
+        "casaco"
+       ]
+      },
+      {
+       "id": "a2t6-4-sit-repouso",
+       "type": "situation",
+       "scene": {
+        "title": "Repouso na pousada",
+        "context": "11:00 · a médica reforça o descanso antes de encerrar a consulta",
+        "context_es": "11:00 · la médica insiste en el descanso antes de cerrar la consulta"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Posso ir à praia à tarde se eu me sentir melhor?"
+        },
+        {
+         "who": "me",
+         "text": "Hoje não! ___ (ficar) em casa e ___ (descansar) bem até amanhã."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "Fique"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         },
+         "errors": [
+          {
+           "answer": "Fice",
+           "rule": "Antes de *-e*, verbos em *-car* trocam *c* por *qu*."
+          },
+          {
+           "answer": "Fica",
+           "rule": "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "descanse"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         },
+         "errors": [
+          {
+           "answer": "descansa",
+           "rule": "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "casa",
+        "ficar",
+        "ir",
+        "descansar",
+        "tarde",
+        "sentir"
+       ]
+      },
+      {
+       "id": "a2t6-4-gap-saber",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete com o imperativo irregular de *saber* (você).",
+       "context_es": "Completá con el imperativo irregular de *saber* (você).",
+       "text": "___ que você pode ligar para a clínica se a febre voltar.",
+       "answers": [
+        "Saiba"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Sepa",
+         "rule": "*sepa* é do espanhol; em português o imperativo de *saber* é irregular e leva *i* depois do *a*."
+        },
+        {
+         "answer": "Sabe",
+         "rule": "*sabe* é presente do indicativo; no imperativo *saber* é irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "saber",
+        "ligar",
+        "febre"
+       ]
+      },
+      {
+       "id": "a2t6-4-sit-cozinha-cha",
+       "type": "situation",
+       "scene": {
+        "title": "Chá na pousada",
+        "context": "12:30 · a Ana ajuda o Leo e a Lea a preparar uma sopa leve",
+        "context_es": "12:30 · la Ana ayuda al Leo y a la Lea a preparar una sopa liviana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Ana, como a gente faz aquele chá de gengibre que você comentou?"
+        },
+        {
+         "who": "me",
+         "text": "É fácil: ___ (cortar) duas fatias de gengibre e ___ (pôr) água fervente na xícara."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "corte"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         },
+         "errors": [
+          {
+           "answer": "corta",
+           "rule": "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "ponha"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         },
+         "errors": [
+          {
+           "answer": "ponga",
+           "rule": "*ponga* é do espanhol; em português parte-se de *eu ponho*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "xícara",
+        "água",
+        "chá",
+        "pôr"
+       ]
+      },
+      {
+       "id": "a2t6-4-tf-plural-dicas",
+       "type": "transform",
+       "tag": "a2.imperativo",
+       "source": "Coma bem e durma cedo hoje.",
+       "instruction": "Reescreva a frase dirigindo-se a duas pessoas (*vocês*).",
+       "answers": [
+        "Comam bem e durmam cedo hoje."
+       ],
+       "dims": {
+        "person": "voces",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-4-gap-dar",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete com o imperativo irregular de *dar* (você).",
+       "context_es": "Completá con el imperativo irregular de *dar* (você).",
+       "text": "___ uma pausa no celular e descanse os olhos.",
+       "answers": [
+        "Dê"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "Dé",
+         "rule": "Em português o acento em *dar* no imperativo é circunflexo, não agudo."
+        },
+        {
+         "answer": "Dá",
+         "rule": "*dá* é presente do indicativo; no imperativo leva acento circunflexo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "celular",
+        "dar"
+       ]
+      },
+      {
+       "id": "a2t6-4-sit-farmacia",
+       "type": "situation",
+       "scene": {
+        "title": "Indo à farmácia",
+        "context": "14:00 · a Ana orienta o Tom e o Rafa antes de comprar o remédio",
+        "context_es": "14:00 · la Ana orienta al Tom y al Rafa antes de comprar el remedio"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Onde fica a farmácia aberta mais perto daqui?"
+        },
+        {
+         "who": "me",
+         "text": "___ (ir) até a esquina do metrô e ___ (pedir) o xarope com a receita na mão."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "Vão"
+         ],
+         "dims": {
+          "person": "voces",
+          "conj": "irreg"
+         },
+         "errors": [
+          {
+           "answer": "Vá",
+           "rule": "A Ana fala com duas pessoas (*vocês*)."
+          },
+          {
+           "answer": "Vayan",
+           "rule": "*vayan* é do espanhol."
+          }
+         ]
+        },
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "peçam"
+         ],
+         "dims": {
+          "person": "voces",
+          "conj": "ir"
+         },
+         "errors": [
+          {
+           "answer": "peça",
+           "rule": "No plural (*vocês*), acrescenta-se *-m*."
+          },
+          {
+           "answer": "pidam",
+           "rule": "Em português parte-se de *eu peço*, não de *pido*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "farmácia",
+        "ir",
+        "pedir",
+        "metrô",
+        "esquina",
+        "receita"
+       ]
+      },
+      {
+       "id": "a2t6-4-gap-evitar",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "context": "Complete no imperativo negativo de *você* (beber).",
+       "context_es": "Completá en imperativo negativo de *você* (beber).",
+       "text": "Com a garganta inflamada, não ___ nada muito gelado.",
+       "answers": [
+        "beba"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "er"
+       },
+       "errors": [
+        {
+         "answer": "bebe",
+         "rule": "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "beber"
+       ]
+      },
+      {
+       "id": "a2t6-4-dict-saude",
+       "type": "dictation",
+       "tag": "a2.imperativo",
+       "text": "Tome bastante água, faça repouso hoje e não saia sem casaco.",
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "água",
+        "casaco"
+       ]
+      },
+      {
+       "id": "a2t6-4-tf-negativo-falar",
+       "type": "transform",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "source": "Fale alto na biblioteca.",
+       "instruction": "Transforme a frase em um pedido no imperativo negativo de *você*.",
+       "answers": [
+        "Não fale alto na biblioteca."
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-4-gap-querer",
+       "type": "gap",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "context": "Complete com a fórmula educada de *querer* (você).",
+       "context_es": "Completá con la fórmula cortés de *querer* (você).",
+       "text": "Por favor, ___ sentar-se enquanto aguarda a médica.",
+       "answers": [
+        "queira"
+       ],
+       "dims": {
+        "person": "voce",
+        "conj": "irreg"
+       },
+       "errors": [
+        {
+         "answer": "quiera",
+         "rule": "*quiera* é do espanhol; em português *querer* não tem ditongo *ie*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "querer",
+        "sentar"
+       ]
+      },
+      {
+       "id": "a2t6-4-dict-direcao",
+       "type": "dictation",
+       "tag": "a2.imperativo",
+       "reserve": true,
+       "text": "Vire à esquerda na praça, siga em frente e pegue o metrô.",
+       "dims": {
+        "person": "voce",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "metrô",
+        "praça"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Dicas que você passa adiante",
+      "context": "Segunda · 18:00 · você escreve instruções claras para amigos que chegam à cidade",
+      "context_es": "Lunes · 18:00 · escribís instrucciones claras para amigos que llegan a la ciudad"
+     },
+     "exercises": [
+      {
+       "id": "a2t6-5-wg-receita",
+       "type": "writing-guided",
+       "topic": "a2.t6",
+       "prompt": "Um amigo quer preparar um prato ou bebida simples que você conhece bem. Escreva o passo a passo da receita usando o imperativo de *você*.",
+       "prompt_es": "Un amigo quiere preparar un plato o bebida simple que conocés bien. Escribí el paso a paso de la receta usando el imperativo de *você*.",
+       "constraints": [
+        "Usá al menos 4 verbos en imperativo de *você* (combinando *-ar* e *-er/-ir*).",
+        "Incluí al menos una instrucción negativa (*Não ...*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Acordate de invertir la vocal: *-ar → -e* (*lave, corte, misture*), *-er/-ir → -a* (*abra, ponha, sirva*).",
+        "Afirmativo y negativo usan exactamente la misma forma."
+       ],
+       "checklist": [
+        "Usaste el imperativo estándar de *você* en todos los pasos.",
+        "Incluiste al menos una recomendación negativa con *não*.",
+        "Las instrucciones se entienden en orden lógico."
+       ],
+       "model": "Para fazer um suco de limão perfeito, lave bem três limões frescos e corte cada um ao meio. Esprema os limões numa jarra limpa e adicione um litro de água gelada. Ponha duas colheres de açúcar e misture tudo devagar. Não deixe a casca dentro da jarra por muito tempo, porque o suco fica amargo. Sirva com gelo na hora!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-5-wg-direcoes",
+       "type": "writing-guided",
+       "topic": "a2.t6",
+       "prompt": "Dois amigos vão visitar o seu bairro pela primeira vez. Escreva uma mensagem explicando como chegar à sua casa ou a um lugar famoso dali, usando o imperativo de *vocês*.",
+       "prompt_es": "Dos amigos van a visitar tu barrio por primera vez. Escribí un mensaje explicando cómo llegar a tu casa o a un lugar famoso de ahí, usando el imperativo de *vocês*.",
+       "constraints": [
+        "Usá o imperativo no plural (*vocês*) em toda a mensagem.",
+        "Incluí ao menos um verbo irregular (*vão, sejam, estejam*) ou com ajuste ortográfico (*peguem, fiquem, liguem*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Para *vocês*, sumá *-m* a la forma de *você*: *saiam, virem, sigam, peguem, vão*."
+       ],
+       "checklist": [
+        "Todas las órdenes están en plural (*vocês*).",
+        "Cuidaste la ortografía en verbos como *peguem* o *liguem*.",
+        "Diste referencias claras de calles o transporte."
+       ],
+       "model": "Oi, pessoal! Para chegar aqui, peguem o metrô até a estação central e saiam pela porta da praça. Virem à direita na rua das flores e sigam em frente por dois quarteirões. Não atravessem a avenida grande no sinal vermelho! Na esquina da padaria, vão até o prédio azul e liguem para mim no interfone. Sejam muito bem-vindos!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t6-5-wf-dicas-viagem",
+       "type": "writing-free",
+       "topic": "a2.t6",
+       "prompt": "Escreva um guia curto com recomendações de saúde, segurança e lazer para alguém que vai passar um fim de semana no Rio de Janeiro.",
+       "prompt_es": "Escribí una guía corta con recomendaciones de salud, seguridad y paseo para alguien que va a pasar un fin de semana en Río de Janeiro.",
+       "tips": [
+        "Combiná consejos afirmativos y negativos (*Beba*, *Use*, *Não esqueça*, *Não saia*).",
+        "Probá incluir verbos de raíz irregular (*faça, traga, venha, durma, vá, seja*)."
+       ],
+       "checklist": [
+        "Mantuviste una persona consistente (*você* o *vocês*) en todo el texto.",
+        "Usaste la misma forma para afirmativo y negativo.",
+        "No mezclaste formas del español (*haga, venga, vaya, duerma*)."
+       ],
+       "model": "Se você vai passar o fim de semana no Rio, prepare-se bem para aproveitar cada hora. Beba muita água durante o dia, use protetor solar e leve roupas leves na mochila. Faça os passeios ao ar livre bem cedo e não fique no sol forte depois do meio-dia. À noite, vá a um restaurante do bairro, peça um suco natural e prove a comida local. Durma bem no sábado para ter energia no domingo e seja curioso para conhecer novas ruas!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

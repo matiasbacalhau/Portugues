@@ -1,0 +1,715 @@
+# A1 · Unidade 2 · Tema 1: Presente irregular (ter, ir, fazer, poder, querer).
+# Escena: sábado en Rio — el grupo de la Pousada Maré organiza salidas al centro, al cine y a la playa.
+# dims.person: eu | ele (você, ele, ela, a gente) | nos | eles (vocês, eles, elas).
+# Trampas para hispanohablantes:
+# - *poder* y *querer* nunca diptongan (*posso/pode*, *quero/quer*, sin *ue/ie*).
+# - *ter* = tener y también haber existencial (*tem café*, *tem muita gente*).
+# - *tem* (singular) vs *têm* (plural con acento circunflejo).
+# - *ir*: *eu vou*, *você vai*, *nós vamos*, *eles vão*; *fazer*: *eu faço* (con *ç*), *ele faz*, *eles fazem*.
+topic: a1.u2.t1
+tags: [a1.presente.irregular]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Los cinco verbos irregulares más frecuentes en el día a día son *ter*, *ir*, *fazer*, *poder* y *querer*."
+    - "*poder* y *querer* nunca llevan diptongo en portugués: *posso / pode / podemos / podem* y *quero / quer / queremos / querem* (nunca *puedo* ni *quiero*)."
+    - "*ter* cambia en *eu* (*tenho*), en *você/ele/a gente* (*tem*) y lleva acento circunflejo en el plural (*vocês/eles têm*). Además funciona como *haber*: *Tem café na cozinha* ('Hay café en la cocina')."
+    - "*ir* es completamente irregular: *vou*, *vai*, *vamos*, *vão*. *fazer* lleva *ç* en *eu* (*faço*) y *z* en el resto (*faz*, *fazemos*, *fazem*)."
+  table:
+    head: ["", "ter", "ir", "fazer", "poder", "querer"]
+    rows:
+      - ["eu", "tenho", "vou", "faço", "posso", "quero"]
+      - ["você · ele · ela · a gente", "tem", "vai", "faz", "pode", "quer"]
+      - ["nós", "temos", "vamos", "fazemos", "podemos", "queremos"]
+      - ["vocês · eles · elas", "têm", "vão", "fazem", "podem", "querem"]
+  more:
+    - "*tem* y *têm*: al hablar suenan prácticamente igual en casi todo Brasil; al escribir, el acento circunflejo marca que el sujeto es plural (*Eles têm dois cachorros*)."
+    - "*ter* existencial: en Brasil, para decir 'hay' en la lengua hablada y escrita cotidiana se usa *tem* (siempre en singular): *Tem um bar na esquina*, *Tem muita gente na praia*. *Há* existe pero suena formal."
+    - "*ir* + destino: para un paseo corto se usa *ir a* (*vou ao cinema*, *vou à praia*) o *ir para* (*vou para o centro*); en la charla brasileña *ir pra* es omnipresente."
+    - "*fazer* en *eu* se escribe *faço* con cedilla (*ç*) para mantener el sonido de *s* antes de *o*; en *ele faz* no lleva *-e* final, igual que *ele quer*."
+    - "Como en los regulares, *você* y *a gente* siguen yendo con la tercera del singular: *você vai*, *a gente faz*, *você pode*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Planos de sábado", context: "Sábado · 9:30 · mesa do café da manhã na varanda", context_es: "Sábado · 9:30 · mesa del desayuno en la varanda"}
+    exercises:
+      - id: u2t1-1-det-ter-ir
+        type: detective
+        tag: a1.presente.irregular
+        sentences:
+          - {pt: "Eu tenho dois ingressos para o cinema.", highlight: "tenho"}
+          - {pt: "A Mia tem o mapa do metrô.", highlight: "tem"}
+          - {pt: "O Tom e a Lea têm muita energia.", highlight: "têm"}
+          - {pt: "Eu vou ao centro de metrô.", highlight: "vou"}
+          - {pt: "Eles vão à praia de ônibus.", highlight: "vão"}
+        rules:
+          - {text: "*ter* e *ir* cambian de raíz y de terminación según la persona; en *ter*, el plural lleva acento circunflejo para distinguirlo del singular.", correct: true}
+          - {text: "*ter* e *ir* siguen exactamente las mismas terminaciones que *comer* y *abrir*."}
+          - {text: "El plural de *ter* se escribe igual que el singular."}
+        apply:
+          - {text: "A gente ___ (ir) de metrô hoje.", answers: ["vai"], dims: {person: ele}}
+          - {text: "Vocês ___ (ter) tempo à tarde?", answers: ["têm"], dims: {person: eles}}
+          - {text: "Nós ___ (ir) ao parque depois do almoço.", answers: ["vamos"], dims: {person: nos}}
+        curiosities: ["En *têm*, el circunflejo no cambia mucho el sonido: es una marca escrita del plural."]
+        reviewed: true
+
+      - id: u2t1-1-det-fazer-poder-querer
+        type: detective
+        tag: a1.presente.irregular
+        sentences:
+          - {pt: "Eu faço o café hoje.", highlight: "faço"}
+          - {pt: "O Rafa faz um bolo ótimo.", highlight: "faz"}
+          - {pt: "Eu posso chegar às seis.", highlight: "posso"}
+          - {pt: "A Ana pode ajudar agora.", highlight: "pode"}
+          - {pt: "Eu quero ir ao cinema e o Leo quer ir ao parque.", highlight: "quero"}
+        rules:
+          - {text: "En *poder* y *querer* no hay diptongo (*ue/ie*), y en *eu* aparecen formas propias (*faço*, *posso*, *quero*); en tercera del singular *fazer* y *querer* pierden la *-e* final.", correct: true}
+          - {text: "En portugués *poder* y *querer* cambian la vocal por *ue* y *ie*, igual que en español."}
+          - {text: "Todos los verbos terminan en *-e* en la forma de *ele*."}
+        apply:
+          - {text: "Eu ___ (poder) pagar no cartão?", answers: ["posso"], dims: {person: eu}}
+          - {text: "Ela ___ (querer) um suco de laranja.", answers: ["quer"], dims: {person: ele}}
+          - {text: "Eles ___ (fazer) a reserva pela internet.", answers: ["fazem"], dims: {person: eles}}
+        reviewed: true
+
+      - id: u2t1-1-ch-tem-existencial
+        type: choice
+        tag: a1.presente.irregular
+        prompt: "O Leo pergunta na recepção se existe café pronto na cozinha. Como se diz isso no Brasil?"
+        prompt_es: "El Leo pregunta en recepción si hay café listo en la cocina. ¿Cómo se dice en Brasil?"
+        options:
+          - {text: "Tem café na cozinha?", correct: true}
+          - {text: "Hay café na cozinha?", rule: "*hay* es del español: en Brasil el verbo existencial cotidiano es *ter* en tercera del singular."}
+          - {text: "Têm café na cozinha?", rule: "Cuando *ter* significa 'haber', va siempre en singular."}
+          - {text: "Tenho café na cozinha?", rule: "Esa forma es la de *eu*; acá preguntás si hay café, no si es tuyo."}
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-1-ch-querer
+        type: choice
+        tag: a1.presente.irregular
+        prompt: "A Mia convida o Tom para jantar fora. Qual frase está certa?"
+        prompt_es: "La Mia invita al Tom a cenar afuera. ¿Qué frase está bien?"
+        options:
+          - {text: "Você quer ir a um restaurante hoje?", correct: true}
+          - {text: "Você quiere ir a um restaurante hoje?", rule: "En portugués *querer* nunca diptonga y pierde la *-e* final en tercera del singular."}
+          - {text: "Você queres ir a um restaurante hoje?", rule: "*você* conjuga en tercera persona, sin *-s* final."}
+          - {text: "Você quero ir a um restaurante hoje?", rule: "Esa forma es la de *eu*; acá el sujeto es *você*."}
+        dims: {person: ele}
+        reviewed: true
+
+      # Reserva
+      - id: u2t1-1-det-nos
+        type: detective
+        tag: a1.presente.irregular
+        reserve: true
+        sentences:
+          - {pt: "Nós temos aula às seis.", highlight: "temos"}
+          - {pt: "Nós vamos juntos ao centro.", highlight: "vamos"}
+          - {pt: "Nós fazemos o jantar na sexta.", highlight: "fazemos"}
+          - {pt: "Nós podemos caminhar até o parque.", highlight: "podemos"}
+          - {pt: "Nós queremos conhecer o centro.", highlight: "queremos"}
+        rules:
+          - {text: "La forma de *nós* conserva la raíz del infinitivo en casi todos estos verbos, salvo *ir*.", correct: true}
+          - {text: "La forma de *nós* es completamente irregular en los cinco verbos."}
+          - {text: "En *nós* los verbos no llevan *-mos*."}
+        apply:
+          - {text: "Nós ___ (ter) muito tempo hoje.", answers: ["temos"], dims: {person: nos}}
+          - {text: "Nós ___ (poder) dividir a conta.", answers: ["podemos"], dims: {person: nos}}
+        reviewed: true
+
+      - id: u2t1-1-ch-fazer
+        type: choice
+        tag: a1.presente.irregular
+        reserve: true
+        prompt: "A Ana conta o que prepara no domingo. Qual frase está certa?"
+        prompt_es: "La Ana cuenta qué prepara el domingo. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu faço pão de queijo todo domingo.", correct: true}
+          - {text: "Eu fago pão de queijo todo domingo.", rule: "Esa forma calca el español *hago*: en portugués *fazer* lleva *ç* en la primera persona."}
+          - {text: "Eu faz pão de queijo todo domingo.", rule: "Esa es la forma de *você/ele*; el sujeto acá es *eu*."}
+        dims: {person: eu}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "No grupo da pousada", context: "Sábado · 11:00 · mensagens rápidas para combinar a saída", context_es: "Sábado · 11:00 · mensajes rápidos para coordinar la salida"}
+    exercises:
+      - id: u2t1-2-se-puedo
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Mensagem do Leo no grupo. Há um erro."
+        prompt_es: "Mensaje del Leo en el grupo. Hay un error."
+        tokens: ["Eu", "puedo", "chegar", "às", "sete", "no", "bar."]
+        wrong: 1
+        corrections: ["posso"]
+        rule: "En portugués *poder* no diptonga: la primera persona es irregular y se escribe con doble *s*."
+        dims: {person: eu}
+        reviewed: true
+
+      - id: u2t1-2-ord-vou
+        type: order
+        tag: a1.presente.irregular
+        prompt: "Avise no grupo como você se desloca até o centro."
+        prompt_es: "Avisás en el grupo cómo llegás al centro."
+        chunks: ["eu", "de metrô", "vou", "ao centro"]
+        answers: [["eu", "vou", "ao centro", "de metrô"], ["eu", "vou", "de metrô", "ao centro"]]
+        dims: {person: eu}
+        reviewed: true
+
+      - id: u2t1-2-se-eles-tem
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Mensagem da Ana sobre o Tom e a Lea. Há um erro."
+        prompt_es: "Mensaje de la Ana sobre el Tom y la Lea. Hay un error."
+        tokens: ["Eles", "tem", "dois", "ingressos", "para", "o", "filme."]
+        wrong: 1
+        corrections: ["têm"]
+        rule: "El sujeto es plural: en *ter*, la tercera del plural lleva acento circunflejo."
+        dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-2-ord-queremos
+        type: order
+        tag: a1.presente.irregular
+        prompt: "Conte o programa do grupo para a noite."
+        prompt_es: "Contás el plan del grupo para la noche."
+        chunks: ["nós", "assistir", "queremos", "a um filme"]
+        answers: [["nós", "queremos", "assistir", "a um filme"]]
+        dims: {person: nos}
+        reviewed: true
+
+      - id: u2t1-2-se-van
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Recado do Martín na recepção. Há um erro."
+        prompt_es: "Nota del Martín en recepción. Hay un error."
+        tokens: ["A", "Mia", "e", "o", "Tom", "van", "ao", "parque."]
+        wrong: 5
+        corrections: ["vão"]
+        rule: "La tercera del plural de *ir* en portugués lleva diptongo nasal con tilde, nunca *-n* del español."
+        dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-2-ch-a-gente-ir
+        type: choice
+        tag: a1.presente.irregular
+        prompt: "O grupo escolhe o transporte. Qual frase está certa com *a gente*?"
+        prompt_es: "El grupo elige el transporte. ¿Qué frase está bien con *a gente*?"
+        options:
+          - {text: "A gente vai de ônibus para a praia.", correct: true}
+          - {text: "A gente vamos de ônibus para a praia.", rule: "*a gente* conjuga en tercera del singular, no con la forma de *nós*."}
+          - {text: "A gente vão de ônibus para a praia.", rule: "*a gente* es gramaticalmente singular, no plural."}
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-2-se-hago
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Mensagem do Leo sobre o jantar. Há um erro."
+        prompt_es: "Mensaje del Leo sobre la cena. Hay un error."
+        tokens: ["Hoje", "eu", "hago", "o", "jantar", "na", "pousada."]
+        wrong: 2
+        corrections: ["faço"]
+        rule: "Esa forma es del español: en portugués la primera persona de *fazer* se escribe con *f* y *ç*."
+        dims: {person: eu}
+        reviewed: true
+
+      - id: u2t1-2-ord-faz
+        type: order
+        tag: a1.presente.irregular
+        prompt: "Conte quem prepara o café da manhã."
+        prompt_es: "Contás quién prepara el desayuno."
+        chunks: ["a Ana", "o café da manhã", "todo dia", "faz"]
+        answers: [["a Ana", "faz", "o café da manhã", "todo dia"], ["todo dia", "a Ana", "faz", "o café da manhã"]]
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-2-se-quiere
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Mensagem da Lea sobre o Tom. Há um erro."
+        prompt_es: "Mensaje de la Lea sobre el Tom. Hay un error."
+        tokens: ["O", "Tom", "quiere", "comprar", "um", "mapa", "novo."]
+        wrong: 2
+        corrections: ["quer"]
+        rule: "En portugués *querer* no diptonga y la tercera del singular termina en *-r*, sin *-e*."
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-2-ord-tem-restaurante
+        type: order
+        tag: a1.presente.irregular
+        prompt: "Indique que existe um restaurante bom na esquina."
+        prompt_es: "Indicás que hay un buen restaurante en la esquina."
+        chunks: ["na esquina", "um restaurante", "tem", "muito bom"]
+        answers: [["tem", "um restaurante", "muito bom", "na esquina"], ["na esquina", "tem", "um restaurante", "muito bom"]]
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-2-se-poden
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Aviso do Rafa para os alunos. Há um erro."
+        prompt_es: "Aviso del Rafa para los alumnos. Hay un error."
+        tokens: ["Vocês", "poden", "trazer", "as", "dúvidas", "para", "a", "aula."]
+        wrong: 1
+        corrections: ["podem"]
+        rule: "En portugués la tercera del plural termina en *-m*, nunca en *-n*."
+        dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-2-ord-tenho
+        type: order
+        tag: a1.presente.irregular
+        prompt: "Diga que hoje o seu dia está livre."
+        prompt_es: "Decís que hoy tenés tiempo a la tarde."
+        chunks: ["eu", "tempo", "à tarde", "tenho"]
+        answers: [["eu", "tenho", "tempo", "à tarde"], ["à tarde", "eu", "tenho", "tempo"]]
+        dims: {person: eu}
+        reviewed: true
+
+      - id: u2t1-2-ch-fazem
+        type: choice
+        tag: a1.presente.irregular
+        prompt: "Você pergunta para o Tom e a Lea os planos do fim de semana. Qual frase está certa?"
+        prompt_es: "Le preguntás al Tom y a la Lea qué planes tienen el fin de semana. ¿Qué frase está bien?"
+        options:
+          - {text: "O que vocês fazem no domingo?", correct: true}
+          - {text: "O que vocês faz no domingo?", rule: "*vocês* es plural: el verbo va en la forma de plural."}
+          - {text: "O que vocês fazen no domingo?", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+        dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-2-ord-pode
+        type: order
+        tag: a1.presente.irregular
+        prompt: "Peça um favor na recepção."
+        prompt_es: "Pedís un favor en recepción."
+        chunks: ["anotar", "você", "o endereço", "pode"]
+        answers: [["você", "pode", "anotar", "o endereço"]]
+        dims: {person: ele}
+        reviewed: true
+
+      # Reserva
+      - id: u2t1-2-se-tengo
+        type: spot-error
+        tag: a1.presente.irregular
+        reserve: true
+        prompt: "Mensagem da Mia no grupo. Há um erro."
+        prompt_es: "Mensaje de la Mia en el grupo. Hay un error."
+        tokens: ["Eu", "tengo", "o", "endereço", "do", "restaurante", "aqui."]
+        wrong: 1
+        corrections: ["tenho"]
+        rule: "Esa forma es del español: en portugués la primera persona de *ter* lleva *nh*."
+        dims: {person: eu}
+        reviewed: true
+
+      - id: u2t1-2-se-voy
+        type: spot-error
+        tag: a1.presente.irregular
+        reserve: true
+        prompt: "Mensagem do Leo para a Ana. Há um erro."
+        prompt_es: "Mensaje del Leo a la Ana. Hay un error."
+        tokens: ["Hoje", "eu", "voy", "ao", "cinema", "com", "o", "Tom."]
+        wrong: 2
+        corrections: ["vou"]
+        rule: "Esa forma es del español: en portugués la primera persona de *ir* termina en *-ou*."
+        dims: {person: eu}
+        reviewed: true
+
+      - id: u2t1-2-ord-vao
+        type: order
+        tag: a1.presente.irregular
+        reserve: true
+        prompt: "Conte o plano da Mia e da Lea."
+        prompt_es: "Contás adónde van la Mia y la Lea."
+        chunks: ["elas", "hoje", "à festa", "vão"]
+        answers: [["elas", "vão", "à festa", "hoje"], ["hoje", "elas", "vão", "à festa"]]
+        dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-2-se-queremos-pl
+        type: spot-error
+        tag: a1.presente.irregular
+        reserve: true
+        prompt: "Comentário no grupo sobre o bar novo. Há um erro."
+        prompt_es: "Comentario en el grupo sobre el bar nuevo. Hay un error."
+        tokens: ["O", "Leo", "e", "o", "Tom", "queren", "ir", "ao", "bar."]
+        wrong: 5
+        corrections: ["querem"]
+        rule: "La tercera del plural termina en *-m*, nunca en *-n*."
+        dims: {person: eles}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Guia de sábado no Rio", context: "Sábado · 13:00 · o Rafa manda um roteiro para o grupo no chat", context_es: "Sábado · 13:00 · el Rafa manda un itinerario para el grupo por chat"}
+    generated: 3
+    exercises:
+      - id: u2t1-3-read-roteiro
+        type: reading
+        title: "Roteiro de sábado"
+        text: |
+          Oi, pessoal! Hoje tem feira de comida no parque e um filme brasileiro no cinema do centro às oito.
+          Eu vou ao parque às três com a Ana. A gente faz um passeio tranquilo e depois come lá. Quem quer vir junto?
+          O Tom e a Lea têm ingressos para o cinema, então eles vão direto para o centro de metrô. A Mia ainda trabalha até as cinco, mas ela pode encontrar o grupo no bar depois do filme.
+          Rafa
+        questions:
+          - tag: a1.presente.irregular
+            prompt: "O que acontece no parque hoje?"
+            options:
+              - {text: "Tem feira de comida.", correct: true}
+              - {text: "Tem um filme brasileiro às oito.", rule: "La película es en el cine del centro, no en el parque.", content: true}
+              - {text: "Têm feira de comida.", rule: "Cuando *ter* significa 'haber', va siempre en singular."}
+            dims: {person: ele}
+          - tag: a1.presente.irregular
+            prompt: "Como o Tom e a Lea chegam ao centro?"
+            options:
+              - {text: "Eles vão de metrô.", correct: true}
+              - {text: "Eles vão com a Ana às três.", rule: "Al parque a las tres va el Rafa con la Ana.", content: true}
+              - {text: "Eles van de metrô.", rule: "La tercera del plural de *ir* termina en *-ão*, nunca en *-n*."}
+            dims: {person: eles}
+          - tag: a1.presente.irregular
+            prompt: "Quando a Mia consegue encontrar o grupo?"
+            options:
+              - {text: "Ela pode ir ao bar depois do filme.", correct: true}
+              - {text: "Ela vai ao parque às três.", rule: "La Mia trabaja hasta las cinco.", content: true}
+              - {text: "Ela puede ir depois do filme.", rule: "*poder* no diptonga en portugués."}
+            dims: {person: ele}
+          - tag: a1.presente.irregular
+            prompt: "O que o Rafa e a Ana planejam no parque?"
+            options:
+              - {text: "Eles fazem um passeio e comem lá.", correct: true}
+              - {text: "Eles assistem a um filme lá.", rule: "El cine está en el centro, no en el parque.", content: true}
+              - {text: "Eles faz um passeio lá.", rule: "Con *eles* (plural), el verbo va en plural."}
+            dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-3-tr-posso
+        type: translate
+        tag: a1.presente.irregular
+        from: es
+        source: "Yo puedo ir al centro hoy."
+        answers: ["Eu posso ir ao centro hoje.", "Posso ir ao centro hoje.", "Eu posso ir para o centro hoje.", "Posso ir para o centro hoje."]
+        dims: {person: eu}
+        errors:
+          - {answer: "Eu puedo ir ao centro hoje.", rule: "En portugués *poder* no diptonga: la forma de *eu* es irregular con doble *s*."}
+          - {answer: "Eu pode ir ao centro hoje.", rule: "Esa forma es la de *você* y *ele*; el sujeto acá es *eu*."}
+        reviewed: true
+
+      - id: u2t1-3-se-a-gente-temos
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Mensagem da Mia para o grupo. Há um erro."
+        prompt_es: "Mensaje de la Mia para el grupo. Hay un error."
+        tokens: ["A", "gente", "temos", "que", "sair", "às", "sete!"]
+        wrong: 2
+        corrections: ["tem"]
+        rule: "*a gente* significa *nosotros*, pero conjuga siempre en tercera del singular."
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-3-tr-tem-cafe
+        type: translate
+        tag: a1.presente.irregular
+        from: es
+        source: "Hay un restaurante muy bueno en esta calle."
+        answers: ["Tem um restaurante muito bom nesta rua.", "Tem um restaurante muito bom nessa rua.", "Há um restaurante muito bom nesta rua."]
+        dims: {person: ele}
+        errors:
+          - {answer: "Hay um restaurante muito bom nesta rua.", rule: "*hay* es del español: en Brasil se usa *ter* en tercera del singular."}
+          - {answer: "Têm um restaurante muito bom nesta rua.", rule: "En uso existencial ('hay'), *ter* va en singular."}
+        reviewed: true
+
+      - id: u2t1-3-se-ele-faze
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Nota da Ana no quadro da cozinha. Há um erro."
+        prompt_es: "Nota de la Ana en el pizarrón de la cocina. Hay un error."
+        tokens: ["Hoje", "o", "Rafa", "faze", "o", "almoço", "para", "todos."]
+        wrong: 3
+        corrections: ["faz"]
+        rule: "La tercera del singular de *fazer* termina en *-z*, sin *-e* final."
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-3-tr-eles-querem
+        type: translate
+        tag: a1.presente.irregular
+        from: es
+        source: "Ellos quieren ir al cine."
+        answers: ["Eles querem ir ao cinema.", "Eles querem ir para o cinema.", "Querem ir ao cinema."]
+        dims: {person: eles}
+        errors:
+          - {answer: "Eles quieren ir ao cinema.", rule: "*querer* no diptonga en portugués y la tercera del plural termina en *-m*."}
+          - {answer: "Eles queren ir ao cinema.", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+        reviewed: true
+
+      - id: u2t1-3-se-voce-vai-s
+        type: spot-error
+        tag: a1.presente.irregular
+        prompt: "Pergunta do Martín no chat. Há um erro."
+        prompt_es: "Pregunta del Martín por chat. Hay un error."
+        tokens: ["Leo,", "você", "vas", "ao", "bar", "com", "a", "gente?"]
+        wrong: 2
+        corrections: ["vai"]
+        rule: "Esa forma calca el español: en Brasil *você* conjuga en tercera del singular de *ir*."
+        dims: {person: ele}
+        reviewed: true
+
+      # Reserva
+      - id: u2t1-3-tr-eu-faco
+        type: translate
+        tag: a1.presente.irregular
+        reserve: true
+        from: es
+        source: "Hoy hago la cena yo."
+        answers: ["Hoje eu faço o jantar.", "Hoje faço o jantar.", "Eu faço o jantar hoje."]
+        dims: {person: eu}
+        errors:
+          - {answer: "Hoje eu fago o jantar.", rule: "En portugués la primera persona de *fazer* lleva *ç*."}
+        reviewed: true
+
+      - id: u2t1-3-se-nos-podem
+        type: spot-error
+        tag: a1.presente.irregular
+        reserve: true
+        prompt: "Mensagem da Lea no grupo. Há um erro."
+        prompt_es: "Mensaje de la Lea en el grupo. Hay un error."
+        tokens: ["Nós", "podem", "pegar", "o", "metrô", "na", "estação", "central."]
+        wrong: 1
+        corrections: ["podemos"]
+        rule: "Esa es la forma de *vocês/eles*; con *nós* el verbo termina en *-mos*."
+        dims: {person: nos}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Saindo pelo centro", context: "Sábado · 15:00 · na porta da pousada antes de sair", context_es: "Sábado · 15:00 · en la puerta de la pousada antes de salir"}
+    field: verbos
+    generated: 3
+    exercises:
+      - id: u2t1-4-sit-cinema
+        type: situation
+        scene: {title: "Na porta da pousada", context: "15:00 · você combina o cinema com a Lea", context_es: "15:00 · coordinás el cine con la Lea"}
+        bubbles:
+          - {who: them, text: "Oi! Você ___ tempo hoje à noite? A gente vai ao cinema."}
+          - {who: me, text: "Sim! Eu ___ ir às oito. Vocês já compraram os ingressos?"}
+        gaps:
+          - tag: a1.presente.irregular
+            answers: ["tem"]
+            dims: {person: ele}
+            errors:
+              - {answer: "tenho", rule: "Esa forma es la de *eu*; el sujeto es *você*."}
+              - {answer: "têm", rule: "*você* es singular; el acento circunflejo va solo en plural."}
+          - tag: a1.presente.irregular
+            answers: ["posso", "quero", "vou"]
+            dims: {person: eu}
+            errors:
+              - {answer: "puedo", rule: "*poder* no diptonga en portugués."}
+              - {answer: "quiero", rule: "*querer* no diptonga en portugués."}
+              - {answer: "pode", rule: "Esa es la forma de *você/ele*; el sujeto es *eu*."}
+        reviewed: true
+
+      - id: u2t1-4-tf-eles-ter
+        type: transform
+        tag: a1.presente.irregular
+        source: "A Mia tem o endereço do bar."
+        instruction: "Agora com *a Mia e o Tom*."
+        answers: ["A Mia e o Tom têm o endereço do bar.", "Mia e Tom têm o endereço do bar."]
+        dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-4-sit-jantar
+        type: situation
+        scene: {title: "No metrô", context: "18:30 · o Tom pergunta pelos planos do jantar", context_es: "18:30 · el Tom pregunta por los planes de la cena"}
+        bubbles:
+          - {who: them, text: "O que a gente ___ depois do filme?"}
+          - {who: me, text: "Eu ___ comer num restaurante perto da estação."}
+        gaps:
+          - tag: a1.presente.irregular
+            answers: ["faz"]
+            dims: {person: ele}
+            errors:
+              - {answer: "fazemos", rule: "*a gente* conjuga en tercera del singular, no como *nós*."}
+              - {answer: "faze", rule: "La tercera del singular de *fazer* no lleva *-e* final."}
+          - tag: a1.presente.irregular
+            answers: ["quero", "vou", "posso"]
+            dims: {person: eu}
+            errors:
+              - {answer: "quiero", rule: "*querer* no diptonga en portugués."}
+              - {answer: "quer", rule: "Esa es la forma de *você/ele*; el sujeto es *eu*."}
+        reviewed: true
+
+      - id: u2t1-4-tf-eu-fazer
+        type: transform
+        tag: a1.presente.irregular
+        source: "O Rafa faz um café ótimo."
+        instruction: "Agora com *eu*."
+        answers: ["Eu faço um café ótimo.", "Faço um café ótimo."]
+        dims: {person: eu}
+        reviewed: true
+
+      - id: u2t1-4-gap-metro
+        type: gap
+        tag: a1.presente.irregular
+        context: "Você conta para o Martín o plano do Tom e da Lea (verbo *ir*)."
+        context_es: "Le contás al Martín cómo llegan el Tom y la Lea (verbo *ir*)."
+        text: "O Tom e a Lea ___ ao centro de metrô."
+        answers: ["vão"]
+        dims: {person: eles}
+        errors:
+          - {answer: "van", rule: "En portugués la tercera del plural de *ir* lleva diptongo nasal con tilde."}
+          - {answer: "vai", rule: "El sujeto es plural (el Tom y la Lea)."}
+        reviewed: true
+
+      - id: u2t1-4-sit-festa
+        type: situation
+        scene: {title: "No bar", context: "22:30 · o Rafa fala sobre a festa de domingo", context_es: "22:30 · el Rafa cuenta de la fiesta del domingo"}
+        bubbles:
+          - {who: them, text: "Amanhã ___ música ao vivo no parque! Vocês vão?"}
+          - {who: me, text: "Claro! Nós ___ bem cedo."}
+        gaps:
+          - tag: a1.presente.irregular
+            answers: ["tem"]
+            dims: {person: ele}
+            errors:
+              - {answer: "hay", rule: "En Brasil 'hay' se dice con *ter* en tercera del singular."}
+              - {answer: "têm", rule: "En uso existencial, *ter* va siempre en singular."}
+          - tag: a1.presente.irregular
+            answers: ["vamos"]
+            dims: {person: nos}
+            errors:
+              - {answer: "vão", rule: "Esa es la forma de *vocês/eles*; el sujeto es *nós*."}
+              - {answer: "vai", rule: "Esa es la forma de *ele/a gente*; acá el sujeto es *nós*."}
+        reviewed: true
+
+      - id: u2t1-4-tf-a-gente-ir
+        type: transform
+        tag: a1.presente.irregular
+        source: "Nós vamos ao parque de bicicleta."
+        instruction: "Agora com *a gente*."
+        answers: ["A gente vai ao parque de bicicleta."]
+        dims: {person: ele}
+        reviewed: true
+
+      - id: u2t1-4-gap-poder
+        type: gap
+        tag: a1.presente.irregular
+        context: "No cinema, vocês procuram lugares juntos (verbo *poder*)."
+        context_es: "En el cine buscan asientos juntos (verbo *poder*)."
+        text: "Nós ___ sentar na fila da frente."
+        answers: ["podemos"]
+        dims: {person: nos}
+        errors:
+          - {answer: "podem", rule: "Esa es la forma de *vocês/eles*; el sujeto es *nós*."}
+          - {answer: "puedo", rule: "*poder* no diptonga en portugués y el sujeto es *nós*."}
+        reviewed: true
+
+      # Reserva
+      - id: u2t1-4-sit-mapa
+        type: situation
+        reserve: true
+        scene: {title: "Na estação", context: "16:00 · vocês conferem o horário do metrô", context_es: "16:00 · revisan el horario del subte"}
+        bubbles:
+          - {who: them, text: "Vocês ___ o mapa do metrô no celular?"}
+          - {who: me, text: "Eu ___! Olha, a estação central fica perto."}
+        gaps:
+          - tag: a1.presente.irregular
+            answers: ["têm"]
+            dims: {person: eles}
+            errors:
+              - {answer: "tem", rule: "*vocês* es plural: en *ter*, el plural lleva acento circunflejo."}
+          - tag: a1.presente.irregular
+            answers: ["tenho"]
+            dims: {person: eu}
+            errors:
+              - {answer: "tengo", rule: "Esa forma es del español: en portugués lleva *nh*."}
+        reviewed: true
+
+      - id: u2t1-4-tf-eles-fazer
+        type: transform
+        tag: a1.presente.irregular
+        reserve: true
+        source: "Eu faço um passeio no domingo."
+        instruction: "Agora com *eles*."
+        answers: ["Eles fazem um passeio no domingo."]
+        dims: {person: eles}
+        reviewed: true
+
+      - id: u2t1-4-gap-querer
+        type: gap
+        tag: a1.presente.irregular
+        reserve: true
+        context: "No restaurante, o garçom pergunta o pedido da Mia (verbo *querer*)."
+        context_es: "En el restaurante el mozo toma el pedido de la Mia (verbo *querer*)."
+        text: "A Mia ___ um prato de peixe com arroz."
+        answers: ["quer"]
+        dims: {person: ele}
+        errors:
+          - {answer: "quiere", rule: "*querer* no diptonga en portugués y termina en *-r*."}
+          - {answer: "quero", rule: "Esa es la forma de *eu*; el sujeto es *a Mia*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Fim de semana no Rio", context: "Domingo · você manda um resumo dos seus planos no grupo", context_es: "Domingo · mandás un resumen de tus planes en el grupo"}
+    exercises:
+      - id: u2t1-5-wg-sabado
+        type: writing-guided
+        topic: a1.u2.t1
+        prompt: "Conte o seu plano para o sábado: aonde você vai, o que você quer fazer, com quem você vai e a que horas você pode sair."
+        prompt_es: "Contá tu plan para el sábado: adónde vas, qué querés hacer, con quién vas y a qué hora podés salir."
+        constraints:
+          - "Usá al menos 4 de los 5 verbos (*ter*, *ir*, *fazer*, *poder*, *querer*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Recordá: *posso/pode* y *quero/quer* sin diptongo."
+          - "*Eu faço* lleva *ç*; *eles têm* lleva acento circunflejo."
+          - "*Tem* sirve para decir 'hay': *Tem música no parque*."
+        checklist:
+          - "Usaste al menos 4 verbos irregulares del tema."
+          - "No se coló ningún diptongo del español (*puedo*, *quiero*)."
+          - "Todas las terceras del plural terminan en *-m* o *-ão*."
+        model: "No sábado eu tenho tempo livre. De manhã eu vou ao parque com a Mia e nós fazemos uma caminhada. De tarde eu quero ir ao cinema no centro. Eu posso sair às sete e depois a gente vai a um restaurante."
+        reviewed: true
+
+      - id: u2t1-5-wg-grupo
+        type: writing-guided
+        topic: a1.u2.t1
+        prompt: "Escreva sobre os planos dos outros hóspedes da pousada: o que o Tom e a Lea fazem, aonde a Ana vai e o que tem de bom no bairro."
+        prompt_es: "Escribí sobre los planes de los otros huéspedes de la pousada: qué hacen el Tom y la Lea, adónde va la Ana y qué hay de bueno en el barrio."
+        constraints:
+          - "Incluí una frase con *tem* ('hay') y al menos una en plural (*eles* o *vocês*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "*eles têm*, *eles vão*, *eles fazem*, *eles podem*, *eles querem*."
+          - "*a gente* va con la forma de *ele*: *a gente vai*, *a gente faz*."
+        checklist:
+          - "Usaste *tem* existencial en singular."
+          - "Usaste correctamente el plural (*têm*, *vão*, *fazem*…)."
+          - "El texto se lee natural de principio a fin."
+        model: "O Tom e a Lea têm ingressos para o cinema hoje. Eles vão ao centro de metrô e querem jantar lá. A Ana faz um bolo na cozinha e depois vai à praia. No bairro tem bares ótimos e muita música."
+        reviewed: true
+
+      - id: u2t1-5-wf-convite
+        type: writing-free
+        topic: a1.u2.t1
+        prompt: "Mande uma mensagem para um amigo convidando para sair hoje à noite: diga o que tem na cidade, aonde vocês podem ir e o que você quer fazer."
+        prompt_es: "Mandale un mensaje a un amigo invitándolo a salir hoy a la noche: contá qué hay en la ciudad, adónde pueden ir y qué querés hacer."
+        tips:
+          - "Usá *você* (tercera del singular) para hablarle y *nós* o *a gente* para el plan juntos."
+        checklist:
+          - "Tiene saludo, propuesta concreta y horario."
+          - "Usaste verbos irregulares en distintas personas."
+          - "Sin palabras ni conjugaciones del español."
+        model: "Oi, Rafa! Você tem tempo hoje à noite? Tem um filme brasileiro muito bom no cinema do centro às oito. A gente pode ir de metrô e depois eu quero jantar num restaurante perto da estação. Você pode ir comigo? Até mais!"
+        reviewed: true

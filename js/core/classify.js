@@ -13,42 +13,134 @@ const ART = new Set(['o', 'a', 'os', 'as', 'um', 'uma', 'uns', 'umas']);
 const CONTR = new Set(['no', 'na', 'nos', 'nas', 'num', 'numa', 'do', 'da', 'dos', 'das', 'dum', 'duma', 'pelo', 'pela', 'pelos', 'pelas',
   'ao', 'à', 'aos', 'às', 'em', 'de', 'por']);
 const PRON = new Set(['eu', 'você', 'ele', 'ela', 'nós', 'vocês', 'eles', 'elas', 'gente']);
+const INTERROG = new Set([
+  'não', 'nunca', 'nada', 'ninguém', 'nem', 'onde', 'quem', 'quando',
+  'qual', 'quais', 'como', 'quanto', 'quanta', 'quantos', 'quantas', 'cadê', 'que', 'quê',
+]);
+const POSS = new Set([
+  'meu', 'minha', 'meus', 'minhas', 'seu', 'sua', 'seus', 'suas',
+  'nosso', 'nossa', 'nossos', 'nossas', 'dele', 'dela', 'deles', 'delas',
+]);
+const DEM = new Set([
+  'este', 'esta', 'estes', 'estas', 'isto',
+  'esse', 'essa', 'esses', 'essas', 'isso',
+  'aquele', 'aquela', 'aqueles', 'aquelas', 'aquilo',
+  'neste', 'nesta', 'nestes', 'nestas', 'nisto',
+  'nesse', 'nessa', 'nesses', 'nessas', 'nisso',
+  'naquele', 'naquela', 'naqueles', 'naquelas', 'naquilo',
+  'deste', 'desta', 'destes', 'destas', 'disto',
+  'desse', 'dessa', 'desses', 'dessas', 'disso',
+  'daquele', 'daquela', 'daqueles', 'daquelas', 'daquilo',
+  'àquele', 'àquela', 'àqueles', 'àquelas', 'àquilo',
+]);
+const PREP = new Set(['para', 'com', 'sem', 'até', 'entre', 'sobre', 'desde', 'durante', 'atrás', 'perto', 'longe', 'dentro', 'fora', 'embaixo']);
+const OBJ = new Set(['me', 'te', 'se', 'nos', 'lhe', 'lhes', 'lo', 'la', 'los', 'las']);
+const COMP = new Set(['mais', 'menos', 'tão', 'tanto', 'tanta', 'tantos', 'tantas', 'quanto', 'melhor', 'pior', 'maior', 'menor', 'melhores', 'piores', 'maiores', 'menores']);
+const CONJ = new Set(['mas', 'porém', 'contudo', 'todavia', 'entanto', 'embora', 'apesar', 'porque', 'portanto', 'então', 'assim', 'enquanto', 'pois', 'logo', 'além']);
+
+const TOPONYMS = new Set([
+  'brasil', 'rio', 'bahia', 'paraná', 'ceará', 'pernambuco', 'amazonas', 'minas', 'goiás', 'pará',
+  'argentina', 'uruguai', 'paraguai', 'chile', 'peru', 'bolívia', 'colômbia', 'venezuela', 'equador',
+  'portugal', 'espanha', 'frança', 'itália', 'alemanha', 'inglaterra', 'méxico', 'cuba',
+]);
+
+// Formas irregulares reais (pretérito perfeito, imperfeito, subjuntivo, futuro do subjuntivo) para não sintetizar pretérito regular errado em verbos irregulares.
+const IRREG_FORMS = {
+  ser: ['fui', 'foi', 'fomos', 'foram', 'era', 'éramos', 'eram', 'seja', 'sejamos', 'sejam', 'fosse', 'fôssemos', 'fossem', 'for', 'formos', 'forem'],
+  ir: ['fui', 'foi', 'fomos', 'foram', 'ia', 'íamos', 'iam', 'vá', 'vamos', 'vão', 'fosse', 'fôssemos', 'fossem', 'for', 'formos', 'forem'],
+  estar: ['estive', 'esteve', 'estivemos', 'estiveram', 'estava', 'estávamos', 'estavam', 'esteja', 'estejamos', 'estejam', 'estivesse', 'estivéssemos', 'estivessem', 'estiver', 'estivermos', 'estiverem'],
+  ter: ['tive', 'teve', 'tivemos', 'tiveram', 'tinha', 'tínhamos', 'tinham', 'tenha', 'tenhamos', 'tenham', 'tivesse', 'tivéssemos', 'tivessem', 'tiver', 'tivermos', 'tiverem'],
+  fazer: ['fiz', 'fez', 'fizemos', 'fizeram', 'fazia', 'fazíamos', 'faziam', 'faça', 'façamos', 'façam', 'fizesse', 'fizéssemos', 'fizessem', 'fizer', 'fizermos', 'fizerem'],
+  dizer: ['disse', 'dissemos', 'disseram', 'dizia', 'dizíamos', 'diziam', 'diga', 'digamos', 'digam', 'dissesse', 'disséssemos', 'dissessem', 'disser', 'dissermos', 'disserem'],
+  poder: ['pude', 'pôde', 'pudemos', 'puderam', 'podia', 'podíamos', 'podiam', 'possa', 'possamos', 'possam', 'pudesse', 'pudéssemos', 'pudessem', 'puder', 'pudermos', 'puderem'],
+  querer: ['quis', 'quisemos', 'quiseram', 'queria', 'queríamos', 'queriam', 'queira', 'queiramos', 'queiram', 'quisesse', 'quiséssemos', 'quisessem', 'quiser', 'quisermos', 'quiserem'],
+  saber: ['soube', 'soubemos', 'souberam', 'sabia', 'sabíamos', 'sabiam', 'saiba', 'saibamos', 'saibam', 'soubesse', 'soubéssemos', 'soubessem', 'souber', 'soubermos', 'souberem'],
+  trazer: ['trouxe', 'trouxemos', 'trouxeram', 'trazia', 'trazíamos', 'traziam', 'traga', 'tragamos', 'tragam', 'trouxesse', 'trouxéssemos', 'trouxessem', 'trouxer', 'trouxermos', 'trouxerem'],
+  vir: ['vim', 'veio', 'viemos', 'vieram', 'vinha', 'vínhamos', 'vinham', 'venha', 'venhamos', 'venham', 'viesse', 'viéssemos', 'viessem', 'vier', 'viermos', 'vierem'],
+  ver: ['vi', 'viu', 'vimos', 'viram', 'via', 'víamos', 'viam', 'veja', 'vejamos', 'vejam', 'visse', 'víssemos', 'vissem', 'vir', 'virmos', 'virem'],
+  dar: ['dei', 'deu', 'demos', 'deram', 'dava', 'dávamos', 'davas', 'dê', 'deem', 'desse', 'déssemos', 'dessem', 'der', 'dermos', 'derem'],
+  pôr: ['pus', 'pôs', 'pusemos', 'puseram', 'punha', 'púnhamos', 'punham', 'ponha', 'ponhamos', 'ponham', 'pusesse', 'puséssemos', 'pusessem', 'puser', 'pusermos', 'puserem'],
+  haver: ['houve', 'houvemos', 'houveram', 'havia', 'havíamos', 'haviam', 'haja', 'hajamos', 'hajam', 'houvesse', 'houvéssemos', 'houvessem', 'houver', 'houvermos', 'houverem'],
+};
 
 // Índice por léxico (se arma una vez): forma conjugada → lema, y los lemas (para no tomar *Brasil* por un nombre propio).
 const indexes = new WeakMap();
 function indexOf(lexicon) {
   if (!indexes.has(lexicon)) {
     const verbs = new Map();
-    for (const v of lexicon.filter((w) => w.pos === 'verb')) for (const p of PERSONS) for (const f of present(v, p)) verbs.set(lower(f), v.lemma);
+    for (const [lemma, forms] of Object.entries(IRREG_FORMS)) {
+      for (const f of forms) verbs.set(f, lemma);
+    }
+    for (const v of lexicon.filter((w) => w.pos === 'verb')) {
+      const lemma = lower(v.lemma);
+      verbs.set(lemma, v.lemma);
+      if (lemma.endsWith('r')) {
+        verbs.set(`${lemma.slice(0, -1)}ndo`, v.lemma);
+        if (!v.irregular && !(lemma in IRREG_FORMS)) {
+          const stem = lemma.slice(0, -2);
+          const end = lemma.slice(-2);
+          const perf = end === 'ar' ? ['ei', 'ou', 'amos', 'aram'] : end === 'er' ? ['i', 'eu', 'emos', 'eram'] : end === 'ir' ? ['i', 'iu', 'imos', 'iram'] : [];
+          for (const e of perf) verbs.set(`${stem}${e}`, v.lemma);
+        }
+      }
+      for (const p of PERSONS) for (const f of present(v, p)) verbs.set(lower(f), v.lemma);
+    }
     const words = new Set(lexicon.flatMap((w) => [w.lemma, w.plural].filter(Boolean).map(lower)));
     indexes.set(lexicon, {verbs, words});
   }
   return indexes.get(lexicon);
 }
 
-// Familia gramatical de una palabra: los verbos *ser* y *estar* aparte, porque tienen tags propios.
-function familyOf(w, idx) {
+// Todas las familias gramaticales de una palabra (p. ej. *nos* es 'det' y 'obj'; *para* puede ser 'verb' y 'prep').
+function familiesOf(w, idx) {
   const x = lower(w);
-  if (idx.verbs.has(x)) return ['ser', 'estar'].includes(idx.verbs.get(x)) ? `verb:${idx.verbs.get(x)}` : 'verb';
-  if (ART.has(x) || CONTR.has(x)) return 'det';
-  if (PRON.has(x)) return 'pron';
-  return null;
+  const fams = [];
+  if (idx.verbs.has(x)) fams.push(['ser', 'estar'].includes(idx.verbs.get(x)) ? `verb:${idx.verbs.get(x)}` : 'verb');
+  if (ART.has(x) || CONTR.has(x)) fams.push('det');
+  if (PRON.has(x)) fams.push('pron');
+  if (INTERROG.has(x)) fams.push('interrog');
+  if (POSS.has(x)) fams.push('poss');
+  if (DEM.has(x)) fams.push('dem');
+  if (PREP.has(x)) fams.push('prep');
+  if (OBJ.has(x)) fams.push('obj');
+  if (COMP.has(x)) fams.push('comp');
+  if (CONJ.has(x)) fams.push('conj');
+  return fams;
 }
-const sameGroup = (a, b) => a === b || (a?.startsWith('verb') && b?.startsWith('verb'));
+const sameGroup = (a, b) => a === b || (a?.startsWith('verb') && b?.startsWith('verb')) || ((a === 'det' || a === 'prep' || a === 'obj') && (b === 'det' || b === 'prep' || b === 'obj'));
+const sharesGroup = (fa, fb) => fa.some((a) => fb.some((b) => sameGroup(a, b)));
 
-// Las familias de palabras que evalúa cada tag.
-export function tagFamilies(tag = '') {
+// Las familias de palabras que evalúa cada tag (A1–C1).
+function tagFamilies(tag = '') {
   if (/^a1\.(genero|contr)\./.test(tag)) return ['det'];
   if (tag === 'a1.ser.presente') return ['verb:ser'];
   if (tag === 'a1.estar.presente') return ['verb:estar'];
   if (tag === 'a1.ser.estar') return ['verb:ser', 'verb:estar'];
   if (/^a1\.presente\./.test(tag)) return ['verb', 'verb:ser', 'verb:estar'];
   if (tag === 'a1.pron.sujeito') return ['pron'];
+  if (tag === 'a1.interrog') return ['interrog'];
+  if (tag === 'a1.possessivos') return ['poss'];
+  if (tag === 'a1.demonstrativos') return ['dem'];
+  if (tag === 'a1.ir.infinitivo') return ['verb', 'verb:ser', 'verb:estar'];
+  if (tag === 'a1.estar.gerundio') return ['verb', 'verb:estar'];
+  if (tag === 'a1.preposicoes') return ['det', 'prep'];
+  if (tag === 'a1.perfeito.regular') return ['verb'];
+  if (tag === 'a1.gostar.de') return ['det', 'prep', 'verb'];
+  if (tag === 'a2.por.para') return ['det', 'prep'];
+  if (tag === 'a2.pron.objeto' || tag === 'a2.reflexivos') return ['obj'];
+  if (tag === 'a2.comparativos') return ['comp'];
+  if (/^(a2\.(perfeito\.irregular|imperfeito|perfeito\.imperfeito|imperativo)|b1\.(subj\.(presente|futuro|imperfeito)|infinitivo\.pessoal|passiva|mais\.que\.perfeito)|b2\.(subj\.(adverbial|compostos)|participios\.duplos)|c1\.concordancia)$/.test(tag)) {
+    return ['verb', 'verb:ser', 'verb:estar'];
+  }
+  if (tag === 'b1.discurso.indireto') return ['verb', 'verb:ser', 'verb:estar', 'poss', 'dem'];
+  if (tag === 'b1.conectores') return ['conj'];
+  if (tag === 'b2.relativos') return ['interrog', 'det', 'prep'];
+  if (tag === 'c1.mesoclise') return ['obj', 'verb'];
   return [];
 }
 
-// Nombre propio: mayúscula y no es palabra del léxico ni de una familia gramatical (*Lea*, *Rosario*; no *Brasil*, no *Ela*).
-const isName = (w, idx) => /^\p{Lu}/u.test(w) && !idx.words.has(lower(w)) && !familyOf(w, idx);
+// Nombre propio de persona: mayúscula y no es palabra del léxico, familia gramatical ni topónimo.
+const isName = (w, idx) => /^\p{Lu}/u.test(w) && !idx.words.has(lower(w)) && !TOPONYMS.has(lower(w)) && !familiesOf(w, idx).length;
 
 // En Brasil el artículo ante nombre de persona es opcional: "O Leo mora…" acepta también "Leo mora…".
 // Solo se agrega la variante sin artículo; un artículo del otro género (*A Leo*) sigue siendo error.
@@ -113,14 +205,15 @@ const endingChanged = (w, t) => fold(w).slice(-2) !== fold(t).slice(-2);
 function kindOf({a, t}, tag, idx) {
   const w = a?.w ?? null;
   if (w && t && fold(w) === fold(t)) return 'accent';
-  const fw = w && familyOf(w, idx), ft = t && familyOf(t, idx);
+  const fw = w ? familiesOf(w, idx) : [];
+  const ft = t ? familiesOf(t, idx) : [];
   const fams = tagFamilies(tag);
-  const inTag = (f) => f && fams.includes(f);
+  const inTag = (fs) => fs.some((f) => fams.includes(f));
   // Una palabra inexistente casi igual a la esperada: tipeo, salvo que cambie la terminación de una forma del tema.
-  if (w && t && !fw && !idx.words.has(lower(w)) && near(w, t)) return inTag(ft) && endingChanged(w, t) ? 'grammar-tag' : 'spelling';
+  if (w && t && !fw.length && !idx.words.has(lower(w)) && near(w, t)) return inTag(ft) && endingChanged(w, t) ? 'grammar-tag' : 'spelling';
   if ((w && isName(w, idx)) || (t && isName(t, idx))) return 'content';
   // Forma gramatical cambiada, sobrante o faltante (artículo, contracción, verbo, pronombre).
-  if ((fw || ft) && (!w || !t || sameGroup(fw, ft))) return inTag(fw) || inTag(ft) ? 'grammar-tag' : 'grammar-other';
+  if ((fw.length || ft.length) && (!w || !t || sharesGroup(fw, ft))) return inTag(fw) || inTag(ft) ? 'grammar-tag' : 'grammar-other';
   return 'content';
 }
 
@@ -129,7 +222,7 @@ function kindOf({a, t}, tag, idx) {
 export function grammarScope(quote, tag, lexicon = []) {
   const idx = indexOf(lexicon);
   const fams = tagFamilies(tag);
-  const found = tokens(quote ?? '').map((x) => familyOf(x.w, idx)).filter(Boolean);
+  const found = tokens(quote ?? '').flatMap((x) => familiesOf(x.w, idx));
   if (!found.length || !fams.length) return 'grammar-tag';
   return found.some((f) => fams.includes(f)) ? 'grammar-tag' : 'grammar-other';
 }

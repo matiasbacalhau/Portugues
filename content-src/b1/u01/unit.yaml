@@ -1,0 +1,6 @@
+id: b1.u01
+level: B1
+title: "Hipóteses e futuro"
+topics:
+  - {id: b1.t1, file: t1-subj-presente.yaml}
+  - {id: b1.t2, file: t2-subj-futuro.yaml}

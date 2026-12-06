@@ -1,0 +1,763 @@
+# A1 · Unidade 4 · Tema 2: Estar + gerúndio.
+# Escena: domingo por la tarde en la Pousada Maré — afuera llueve y cada huésped está haciendo algo distinto.
+# dims.person: eu | ele | nos | eles; dims.conj: ar | er | ir.
+# Trampas para hispanohablantes:
+# - El gerundio en portugués es 100% REGULAR: infinitivo sin *-r* + *-ndo* (*falando*, *comendo*, *dormindo*).
+# - NUNCA existe *-iendo* como en español (*comendo*, *bebendo*, *escrevendo*, *dormindo*, *pedindo*, *lendo*, *vendo*, *indo*, *vindo*).
+# - *estar* lleva tilde en *está* y *estão* (*esta* sin tilde es demostrativo).
+# - En Brasil se usa siempre *estar + gerúndio* (no *estar a + infinitivo*, que es de Portugal).
+topic: a1.u4.t2
+tags: [a1.estar.gerundio]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Para decir qué está pasando justo ahora, Brasil usa siempre **estar** (en presente) + **gerundio**: *Eu estou estudando*, *Está chovendo*, *Eles estão cozinhando*."
+    - "La mejor noticia para hispanohablantes: el gerundio portugués es **100% regular**. Sacás la *-r* final del infinitivo y agregás *-ndo*: *falar → falando*, *comer → comendo*, *dormir → dormindo*."
+    - "Nunca existe *-iendo* como en español: *comendo* (no ~~comiendo~~), *escrevendo* (no ~~escribiendo~~), *dormindo* (no ~~durmiendo~~), *indo* (no ~~yendo~~), *lendo* (no ~~leyendo~~)."
+    - "Cuidá el acento del auxiliar: *está* y *estão* llevan tilde (*esta* sin tilde es demostrativo)."
+  table:
+    head: ["Infinitivo", "Gerundio (PT)", "Trampa del español", "Ejemplo"]
+    rows:
+      - ["falar (-ar)", "falando", "igual (-ando)", "Eu estou falando com a Ana."]
+      - ["comer (-er)", "comendo", "sin i (no comiendo)", "O Leo está comendo pão."]
+      - ["dormir (-ir)", "dormindo", "sin cambio de vocal (no durmiendo)", "A Lea está dormindo no quarto."]
+      - ["fazer / ler / ver", "fazendo / lendo / vendo", "todos regulares", "Nós estamos lendo na sala."]
+      - ["ir / vir", "indo / vindo", "nunca yendo / viniendo", "Eles estão vindo para cá."]
+  more:
+    - "Incluso los verbos más irregulares en presente forman un gerundio completamente regular: *ter → tendo*, *poder → podendo*, *saber → sabendo*, *pedir → pedindo*, *sair → saindo*."
+    - "En el Brasil hablado es muy común acortar *estar*: *tô estudando*, *tá chovendo*, *tamos cozinhando*, *tão chegando*. Al escribir, usá la forma completa (*estou*, *está*, *estamos*, *estão*)."
+    - "En la negación, *não* va antes de *estar*: *Eu não estou dormindo*, *Não está chovendo mais*."
+    - "Diferencia Brasil vs. Portugal: en Brasil se dice *estou trabalhando*; en Portugal es más común *estou a trabalhar*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Domingo de chuva na pousada", context: "Domingo · 15:00 · chove lá fora e cada hóspede faz uma coisa diferente na pousada", context_es: "Domingo · 15:00 · llueve afuera y cada huésped hace algo distinto en la pousada"}
+    exercises:
+      - id: u4t2-1-det-gerundio-reg
+        type: detective
+        tag: a1.estar.gerundio
+        sentences:
+          - {pt: "Eu estou estudando na sala.", highlight: "estudando"}
+          - {pt: "O Leo está comendo bolo na cozinha.", highlight: "comendo"}
+          - {pt: "A Lea está dormindo no quarto.", highlight: "dormindo"}
+          - {pt: "Nós estamos esperando a chuva passar.", highlight: "esperando"}
+          - {pt: "Eles estão escrevendo um e-mail.", highlight: "escrevendo"}
+        rules:
+          - {text: "El gerundio se forma quitando la *-r* final del infinitivo y agregando *-ndo* en las tres conjugaciones (*-ando*, *-endo*, *-indo*), sin *-iendo*.", correct: true}
+          - {text: "Los verbos en *-er* y *-ir* llevan *-iendo*, igual que en español."}
+          - {text: "El gerundio cambia según la persona del sujeto."}
+        apply:
+          - {text: "A Ana está ___ café na cozinha. (preparar)", answers: ["preparando"], dims: {person: ele, conj: ar}}
+          - {text: "Eu estou ___ um suco de laranja. (beber)", answers: ["bebendo"], dims: {person: eu, conj: er}}
+          - {text: "O Tom está ___ a janela da varanda. (abrir)", answers: ["abrindo"], dims: {person: ele, conj: ir}}
+        curiosities: ["Nunca existe *-iendo* en portugués: *comendo*, *bebendo*, *escrevendo*, *dormindo*."]
+        reviewed: true
+
+      - id: u4t2-1-det-irregulares
+        type: detective
+        tag: a1.estar.gerundio
+        sentences:
+          - {pt: "O Rafa está fazendo o almoço.", highlight: "fazendo"}
+          - {pt: "A gente está lendo o jornal.", highlight: "lendo"}
+          - {pt: "Vocês estão vendo um filme?", highlight: "vendo"}
+          - {pt: "Eu estou indo para o centro agora.", highlight: "indo"}
+          - {pt: "Eles estão vindo de metrô.", highlight: "vindo"}
+        rules:
+          - {text: "Incluso los verbos irregulares en presente forman un gerundio regular: basta cambiar la *-r* del infinitivo por *-ndo*.", correct: true}
+          - {text: "Los verbos *ir*, *vir* y *ler* tienen gerundios irregulares con *y*."}
+          - {text: "El auxiliar *estar* no cambia de persona cuando hay un gerundio."}
+        apply:
+          - {text: "Nós ___ cozinhando juntos hoje. (estar)", answers: ["estamos"], dims: {person: nos, conj: ar}}
+          - {text: "O Leo está ___ ajuda na recepção. (pedir)", answers: ["pedindo"], dims: {person: ele, conj: ir}}
+          - {text: "Eles ___ saindo da pousada agora. (estar)", answers: ["estão"], dims: {person: eles, conj: ir}}
+        reviewed: true
+
+      - id: u4t2-1-ch-comendo
+        type: choice
+        tag: a1.estar.gerundio
+        prompt: "O Tom liga para a Ana e pergunta o que ela faz na cozinha. Qual resposta está certa?"
+        prompt_es: "El Tom llama a la Ana y pregunta qué está haciendo en la cocina. ¿Qué respuesta está bien?"
+        options:
+          - {text: "Estou comendo pão com queijo.", correct: true}
+          - {text: "Estou comiendo pão com queijo.", rule: "En portugués no existe la terminación *-iendo*: se cambia la *-r* del infinitivo directo por *-ndo*."}
+          - {text: "Estou comer pão com queijo.", rule: "Para una acción en curso hace falta el gerundio, no el infinitivo."}
+          - {text: "Está comendo pão com queijo.", rule: "Con sujeto *eu* hay que usar la primera persona del singular del auxiliar."}
+        dims: {person: eu, conj: er}
+        reviewed: true
+
+      - id: u4t2-1-ch-dormindo
+        type: choice
+        tag: a1.estar.gerundio
+        prompt: "A Lea não responde no grupo porque tira uma soneca. Como o Leo avisa o pessoal?"
+        prompt_es: "La Lea no responde en el grupo porque duerme la siesta. ¿Cómo avisa el Leo al grupo?"
+        options:
+          - {text: "A Lea está dormindo no quarto.", correct: true}
+          - {text: "A Lea está durmiendo no quarto.", rule: "En portugués el gerundio de *dormir* no cambia la vocal ni lleva *-iendo*."}
+          - {text: "A Lea esta dormindo no quarto.", rule: "La tercera persona del auxiliar lleva tilde para diferenciarse del demostrativo."}
+        dims: {person: ele, conj: ir}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-1-det-neg-perg
+        type: detective
+        tag: a1.estar.gerundio
+        reserve: true
+        sentences:
+          - {pt: "Não está chovendo mais!", highlight: "Não está chovendo"}
+          - {pt: "Você está trabalhando agora?", highlight: "está trabalhando"}
+          - {pt: "Eu não estou assistindo à TV.", highlight: "não estou assistindo"}
+          - {pt: "Eles não estão falando espanhol.", highlight: "não estão falando"}
+        rules:
+          - {text: "En la negación, *não* va delante del auxiliar de estado; en preguntas se conserva el orden sujeto + auxiliar + gerundio.", correct: true}
+          - {text: "En la negación, *não* va entre el auxiliar y el gerundio."}
+          - {text: "En las preguntas desaparece el gerundio."}
+        apply:
+          - {text: "Você ___ gostando da pousada? (estar)", answers: ["está"], dims: {person: ele, conj: ar}}
+          - {text: "Eu não ___ entendendo essa frase. (estar)", answers: ["estou"], dims: {person: eu, conj: er}}
+        reviewed: true
+
+      - id: u4t2-1-ch-lendo
+        type: choice
+        tag: a1.estar.gerundio
+        reserve: true
+        prompt: "O Rafa olha para o sofá onde a Mia segura um livro. Qual frase está certa?"
+        prompt_es: "El Rafa mira hacia el sillón donde la Mia sostiene un libro. ¿Qué frase está bien?"
+        options:
+          - {text: "A Mia está lendo um livro na sala.", correct: true}
+          - {text: "A Mia está leyendo um livro na sala.", rule: "En portugués el gerundio es siempre regular: sin *y* y sin *-iendo*."}
+          - {text: "A Mia está ler um livro na sala.", rule: "Hace falta el gerundio después del verbo auxiliar."}
+        dims: {person: ele, conj: er}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Cada um no seu canto", context: "Domingo · 16:00 · você descreve o que todo mundo faz na casa", context_es: "Domingo · 16:00 · describís lo que hace cada uno en la casa"}
+    exercises:
+      - id: u4t2-2-gap-eu-estudar
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *estar* + gerúndio (estudar)."
+        context_es: "Completá con *estar* + gerundio (estudar)."
+        text: "Agora eu ___ para a aula de amanhã."
+        answers: ["estou estudando"]
+        dims: {person: eu, conj: ar}
+        errors:
+          - {answer: "estoy estudando", rule: "*estoy* es del español: en portugués termina en *-ou*."}
+          - {answer: "estou estudar", rule: "Después del auxiliar va el gerundio en *-ndo*."}
+        reviewed: true
+
+      - id: u4t2-2-gap-ela-escrever
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *estar* + gerúndio (escrever)."
+        context_es: "Completá con *estar* + gerundio (escrever)."
+        text: "A Ana ___ uma mensagem para os hóspedes."
+        answers: ["está escrevendo"]
+        dims: {person: ele, conj: er}
+        errors:
+          - {answer: "está escreviendo", rule: "En portugués no existe *-iendo*: el gerundio de *-er* termina en *-endo*."}
+          - {answer: "esta escrevendo", rule: "El verbo auxiliar lleva tilde en la última sílaba."}
+        reviewed: true
+
+      - id: u4t2-2-gap-ele-dormir
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *estar* + gerúndio (dormir)."
+        context_es: "Completá con *estar* + gerundio (dormir)."
+        text: "Silêncio! O gato ___ no sofá."
+        answers: ["está dormindo"]
+        dims: {person: ele, conj: ir}
+        errors:
+          - {answer: "está durmiendo", rule: "En portugués el gerundio de *dormir* mantiene la *o* y termina en *-indo*."}
+          - {answer: "está durmindo", rule: "La raíz no cambia en el gerundio portugués."}
+        reviewed: true
+
+      - id: u4t2-2-gap-nos-cozinhar
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *estar* + gerúndio (cozinhar)."
+        context_es: "Completá con *estar* + gerundio (cozinhar)."
+        text: "Nós ___ uma sopa quente na cozinha."
+        answers: ["estamos cozinhando"]
+        dims: {person: nos, conj: ar}
+        errors:
+          - {answer: "estamos cozinhar", rule: "Hace falta el gerundio en *-ndo*."}
+        reviewed: true
+
+      - id: u4t2-2-gap-eles-ver
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *estar* + gerúndio (ver)."
+        context_es: "Completá con *estar* + gerundio (ver)."
+        text: "O Leo e o Tom ___ fotos do passeio."
+        answers: ["estão vendo"]
+        dims: {person: eles, conj: er}
+        errors:
+          - {answer: "estão viendo", rule: "Sin *-iendo*: se cambia la *-r* del infinitivo directo por *-ndo*."}
+          - {answer: "estam vendo", rule: "La tercera persona plural del auxiliar termina con diptongo nasal."}
+        reviewed: true
+
+      - id: u4t2-2-gap-chover
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *estar* + gerúndio (chover)."
+        context_es: "Completá con *estar* + gerundio (chover)."
+        text: "Olha pela janela: ___ forte lá fora!"
+        answers: ["está chovendo"]
+        dims: {person: ele, conj: er}
+        errors:
+          - {answer: "está choviendo", rule: "En portugués el gerundio de *-er* termina en *-endo*, nunca en *-iendo*."}
+        reviewed: true
+
+      - id: u4t2-2-gap-a-gente-fazer
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *a gente* (estar + fazer)."
+        context_es: "Completá con *a gente* (estar + fazer)."
+        text: "A gente ___ café fresco agora."
+        answers: ["está fazendo"]
+        dims: {person: ele, conj: er}
+        errors:
+          - {answer: "estamos fazendo", rule: "*a gente* conjuga en tercera persona del singular."}
+          - {answer: "está haciendo", rule: "En portugués el gerundio viene de *fazer* y termina en *-endo*."}
+        reviewed: true
+
+      - id: u4t2-2-gap-voces-esperar
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete a pergunta (estar + esperar)."
+        context_es: "Completá la pregunta (estar + esperar)."
+        text: "Vocês ___ o ônibus há muito tempo?"
+        answers: ["estão esperando"]
+        dims: {person: eles, conj: ar}
+        errors:
+          - {answer: "está esperando", rule: "Con *vocês* se usa la tercera persona del plural."}
+        reviewed: true
+
+      - id: u4t2-2-se-comiendo
+        type: spot-error
+        tag: a1.estar.gerundio
+        prompt: "Mensagem do Martín na cozinha. Há um erro."
+        prompt_es: "Mensaje del Martín en la cocina. Hay un error."
+        tokens: ["Eu", "estou", "comiendo", "uma", "banana", "agora."]
+        wrong: 2
+        corrections: ["comendo"]
+        rule: "En portugués no existe *-iendo*: para verbos en *-er*, el gerundio termina en *-endo*."
+        dims: {person: eu, conj: er}
+        reviewed: true
+
+      - id: u4t2-2-ord-estou-indo
+        type: order
+        tag: a1.estar.gerundio
+        prompt: "Avise que você já se dirige para a cozinha."
+        prompt_es: "Avisás que ya estás yendo a la cocina."
+        chunks: ["para a cozinha", "indo", "estou", "eu"]
+        answers: [["eu", "estou", "indo", "para a cozinha"]]
+        dims: {person: eu, conj: ir}
+        reviewed: true
+
+      - id: u4t2-2-se-leyendo
+        type: spot-error
+        tag: a1.estar.gerundio
+        prompt: "Frase do Leo sobre a Lea. Há um erro."
+        prompt_es: "Frase del Leo sobre la Lea. Hay un error."
+        tokens: ["A", "Lea", "está", "leyendo", "o", "jornal", "na", "varanda."]
+        wrong: 3
+        corrections: ["lendo"]
+        rule: "Esa forma es del español: en portugués se quita la *-r* de *ler* y se agrega *-ndo*."
+        dims: {person: ele, conj: er}
+        reviewed: true
+
+      - id: u4t2-2-ord-estao-falando
+        type: order
+        tag: a1.estar.gerundio
+        prompt: "Conte o que a Ana e o Rafa fazem no jardim."
+        prompt_es: "Contás qué hacen la Ana y el Rafa en el jardín."
+        chunks: ["no jardim", "eles", "falando", "estão"]
+        answers: [["eles", "estão", "falando", "no jardim"]]
+        dims: {person: eles, conj: ar}
+        reviewed: true
+
+      - id: u4t2-2-ch-vindo
+        type: choice
+        tag: a1.estar.gerundio
+        prompt: "O Rafa manda mensagem avisando que já saiu de casa a caminho da pousada. Qual frase está certa?"
+        prompt_es: "El Rafa manda mensaje avisando que ya viene en camino a la pousada. ¿Qué frase está bien?"
+        options:
+          - {text: "Já estou vindo para a pousada!", correct: true}
+          - {text: "Já estou viniendo para a pousada!", rule: "En portugués el gerundio de *vir* es regular y no lleva *-iendo*."}
+          - {text: "Já estou vir para a pousada!", rule: "Después del verbo auxiliar hace falta el gerundio."}
+        dims: {person: eu, conj: ir}
+        reviewed: true
+
+      - id: u4t2-2-ord-nao-esta-chovendo
+        type: order
+        tag: a1.estar.gerundio
+        prompt: "Avise que a chuva parou."
+        prompt_es: "Avisás que paró la lluvia."
+        chunks: ["chovendo", "não", "mais", "está"]
+        answers: [["não", "está", "chovendo", "mais"]]
+        dims: {person: ele, conj: er}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-2-se-pidiendo
+        type: spot-error
+        tag: a1.estar.gerundio
+        reserve: true
+        prompt: "Recado do Leo no restaurante. Há um erro."
+        prompt_es: "Nota del Leo en el restaurante. Hay un error."
+        tokens: ["A", "gente", "está", "pidiendo", "a", "conta", "agora."]
+        wrong: 3
+        corrections: ["pedindo"]
+        rule: "El gerundio portugués de *pedir* no cambia la *e* por *i* ni lleva *-iendo*."
+        dims: {person: ele, conj: ir}
+        reviewed: true
+
+      - id: u4t2-2-ord-estamos-aprendendo
+        type: order
+        tag: a1.estar.gerundio
+        reserve: true
+        prompt: "Conte o que vocês aprendem na aula do Rafa."
+        prompt_es: "Contás qué aprenden en la clase del Rafa."
+        chunks: ["muito", "aprendendo", "nós", "estamos"]
+        answers: [["nós", "estamos", "aprendendo", "muito"]]
+        dims: {person: nos, conj: er}
+        reviewed: true
+
+      - id: u4t2-2-se-esta-sem-acento
+        type: spot-error
+        tag: a1.estar.gerundio
+        reserve: true
+        prompt: "Mensagem da Mia no celular. Há um erro."
+        prompt_es: "Mensaje de la Mia en el celular. Hay un error."
+        tokens: ["O", "Rafa", "esta", "ligando", "para", "a", "pousada."]
+        wrong: 2
+        corrections: ["está"]
+        rule: "La tercera persona del verbo auxiliar lleva tilde en la última sílaba."
+        dims: {person: ele, conj: ar}
+        reviewed: true
+
+      - id: u4t2-2-ord-voce-trabalhando
+        type: order
+        tag: a1.estar.gerundio
+        reserve: true
+        prompt: "Pergunte para o Tom se ele trabalha no computador."
+        prompt_es: "Preguntale al Tom si trabaja en la computadora."
+        chunks: ["agora?", "trabalhando", "você", "está"]
+        answers: [["você", "está", "trabalhando", "agora?"]]
+        dims: {person: ele, conj: ar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Áudio no grupo da pousada", context: "Domingo · 17:00 · o Leo escreve para a irmã contando como está a tarde na pousada", context_es: "Domingo · 17:00 · el Leo le escribe a su hermana contando cómo viene la tarde en la pousada"}
+    exercises:
+      - id: u4t2-3-read-tarde
+        type: reading
+        title: "Tarde tranquila no Rio"
+        text: |
+          Oi, mana! Tudo bem?
+          Hoje está chovendo bastante aqui no Rio, então todo mundo ficou na pousada.
+          Eu estou escrevendo esta mensagem da varanda, tomando um café bem quente. Na sala, o Tom e o Rafa estão vendo um filme brasileiro com legenda em português.
+          A Ana está preparando um bolo de cenoura na cozinha — o cheiro está ótimo! A Lea não está com a gente porque está dormindo no quarto depois da trilha de ontem.
+          E você, o que está fazendo aí em Rosario?
+          Leo
+        questions:
+          - tag: a1.estar.gerundio
+            prompt: "Por que o pessoal ficou na pousada hoje?"
+            options:
+              - {text: "Porque está chovendo bastante no Rio.", correct: true}
+              - {text: "Porque o barco não saiu.", rule: "La razón mencionada en el texto es el clima.", content: true}
+              - {text: "Porque todos estão dormindo.", rule: "Solo la Lea duerme en el cuarto.", content: true}
+            dims: {person: ele, conj: er}
+          - tag: a1.estar.gerundio
+            prompt: "O que o Tom e o Rafa estão fazendo na sala?"
+            options:
+              - {text: "Estão vendo um filme brasileiro.", correct: true}
+              - {text: "Estão preparando um bolo.", rule: "La torta la prepara la Ana en la cocina.", content: true}
+              - {text: "Estão escrevendo uma mensagem.", rule: "Quien escribe el mensaje es el Leo desde el balcón.", content: true}
+            dims: {person: eles, conj: er}
+          - tag: a1.estar.gerundio
+            prompt: "Onde está a Lea nesse momento?"
+            options:
+              - {text: "No quarto, dormindo.", correct: true}
+              - {text: "Na cozinha, com a Ana.", rule: "La Ana está sola preparando la torta.", content: true}
+              - {text: "Na varanda, tomando café.", rule: "En el balcón está el Leo.", content: true}
+            dims: {person: ele, conj: ir}
+          - tag: a1.estar.gerundio
+            prompt: "Como se forma o gerúndio «vendo» em português?"
+            options:
+              - {text: "É uma forma regular a partir do infinitivo do verbo *ver*.", correct: true}
+              - {text: "É uma forma irregular que só existe no plural.", rule: "El gerundio portugués es siempre regular e invariable.", content: true}
+              - {text: "É o presente simples do verbo *ver*.", rule: "Es el gerundio usado con *estar* para una acción en curso.", content: true}
+            dims: {person: eles, conj: er}
+        reviewed: true
+
+      - id: u4t2-3-tr-eu-estudando
+        type: translate
+        tag: a1.estar.gerundio
+        from: es
+        source: "Estoy estudiando portugués ahora."
+        answers: ["Estou estudando português agora.", "Eu estou estudando português agora."]
+        dims: {person: eu, conj: ar}
+        errors:
+          - {answer: "Estoy estudando português agora.", rule: "*estoy* es del español: en portugués termina en *-ou*."}
+        reviewed: true
+
+      - id: u4t2-3-se-bebiendo
+        type: spot-error
+        tag: a1.estar.gerundio
+        prompt: "Comentário da Ana na mesa. Há um erro."
+        prompt_es: "Comentario de la Ana en la mesa. Hay un error."
+        tokens: ["Nós", "estamos", "bebiendo", "chá", "com", "mel."]
+        wrong: 2
+        corrections: ["bebendo"]
+        rule: "En portugués no existe *-iendo*: los verbos en *-er* forman el gerundio en *-endo*."
+        dims: {person: nos, conj: er}
+        reviewed: true
+
+      - id: u4t2-3-tr-ela-dormindo
+        type: translate
+        tag: a1.estar.gerundio
+        from: es
+        source: "Ella está durmiendo en el cuarto."
+        answers: ["Ela está dormindo no quarto."]
+        dims: {person: ele, conj: ir}
+        errors:
+          - {answer: "Ela está durmiendo no quarto.", rule: "El gerundio portugués de *dormir* es regular, sin cambio de vocal ni *-iendo*."}
+          - {answer: "Ela esta dormindo no quarto.", rule: "El verbo auxiliar lleva tilde en la última sílaba."}
+        reviewed: true
+
+      - id: u4t2-3-se-yendo
+        type: spot-error
+        tag: a1.estar.gerundio
+        prompt: "Mensagem do Tom no WhatsApp. Há um erro."
+        prompt_es: "Mensaje del Tom por WhatsApp. Hay un error."
+        tokens: ["Já", "estou", "yendo", "para", "a", "estação."]
+        wrong: 2
+        corrections: ["indo"]
+        rule: "*yendo* es del español: en portugués se cambia la *-r* del infinitivo directo por *-ndo*."
+        dims: {person: eu, conj: ir}
+        reviewed: true
+
+      - id: u4t2-3-tr-nos-fazendo
+        type: translate
+        tag: a1.estar.gerundio
+        from: es
+        source: "Estamos haciendo café en la cocina."
+        answers: ["Estamos fazendo café na cozinha.", "Nós estamos fazendo café na cozinha."]
+        dims: {person: nos, conj: er}
+        errors:
+          - {answer: "Estamos haciendo café na cozinha.", rule: "*haciendo* es del español: en portugués viene de *fazer* y es regular."}
+        reviewed: true
+
+      - id: u4t2-3-se-nos-esta
+        type: spot-error
+        tag: a1.estar.gerundio
+        prompt: "Recado do Leo na porta do quarto. Há um erro."
+        prompt_es: "Nota del Leo en la puerta del cuarto. Hay un error."
+        tokens: ["Nós", "está", "esperando", "vocês", "na", "sala."]
+        wrong: 1
+        corrections: ["estamos"]
+        rule: "Con *nós*, el verbo auxiliar va en primera persona del plural."
+        dims: {person: nos, conj: ar}
+        reviewed: true
+
+      - id: u4t2-3-tr-chovendo
+        type: translate
+        tag: a1.estar.gerundio
+        from: es
+        source: "Está lloviendo mucho hoy."
+        answers: ["Está chovendo muito hoje."]
+        dims: {person: ele, conj: er}
+        errors:
+          - {answer: "Esta chovendo muito hoje.", rule: "El verbo auxiliar lleva tilde en la última sílaba."}
+          - {answer: "Está choviendo muito hoje.", rule: "En portugués no existe *-iendo*."}
+        reviewed: true
+
+      - id: u4t2-3-se-escreviendo
+        type: spot-error
+        tag: a1.estar.gerundio
+        prompt: "Frase do Rafa no computador. Há um erro."
+        prompt_es: "Frase del Rafa en la computadora. Hay un error."
+        tokens: ["Eles", "estão", "escreviendo", "as", "respostas", "no", "caderno."]
+        wrong: 2
+        corrections: ["escrevendo"]
+        rule: "En portugués no existe *-iendo*: el gerundio de los verbos en *-er* termina en *-endo*."
+        dims: {person: eles, conj: er}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-3-tr-eles-lendo
+        type: translate
+        tag: a1.estar.gerundio
+        reserve: true
+        from: es
+        source: "Ellos están leyendo en la sala."
+        answers: ["Eles estão lendo na sala."]
+        dims: {person: eles, conj: er}
+        errors:
+          - {answer: "Eles estão leyendo na sala.", rule: "En portugués el gerundio de *ler* es regular, sin *y*."}
+        reviewed: true
+
+      - id: u4t2-3-se-durmindo
+        type: spot-error
+        tag: a1.estar.gerundio
+        reserve: true
+        prompt: "Aviso da Ana no corredor. Há um erro."
+        prompt_es: "Aviso de la Ana en el pasillo. Hay un error."
+        tokens: ["A", "criança", "está", "durmindo", "no", "quarto", "dois."]
+        wrong: 3
+        corrections: ["dormindo"]
+        rule: "En portugués el gerundio de *dormir* conserva la *o* del infinitivo."
+        dims: {person: ele, conj: ir}
+        reviewed: true
+
+      - id: u4t2-3-tr-voce-trabalhando
+        type: translate
+        tag: a1.estar.gerundio
+        reserve: true
+        from: es
+        source: "¿Estás trabajando ahora?"
+        answers: ["Você está trabalhando agora?", "Está trabalhando agora?"]
+        dims: {person: ele, conj: ar}
+        errors:
+          - {answer: "Você esta trabalhando agora?", rule: "El auxiliar lleva tilde en la última sílaba."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Ligação de vídeo da pousada", context: "Domingo · 18:00 · você faz uma chamada de vídeo e mostra a pousada para um amigo", context_es: "Domingo · 18:00 · hacés una videollamada y le mostrás la pousada a un amigo"}
+    field: casa
+    exercises:
+      - id: u4t2-4-sit-cozinha
+        type: situation
+        scene: {title: "Na cozinha", context: "18:05 · seu amigo pergunta o que acontece na cozinha", context_es: "18:05 · tu amigo pregunta qué pasa en la cocina"}
+        bubbles:
+          - {who: them, text: "Que barulho de panela é esse aí atrás?"}
+          - {who: me, text: "É a Ana! Ela ___ (estar + preparar) o jantar, e eu ___ (estar + cortar) os legumes na mesa."}
+        gaps:
+          - tag: a1.estar.gerundio
+            answers: ["está preparando"]
+            dims: {person: ele, conj: ar}
+            errors:
+              - {answer: "esta preparando", rule: "El verbo auxiliar lleva tilde en la última sílaba."}
+          - tag: a1.estar.gerundio
+            answers: ["estou cortando"]
+            dims: {person: eu, conj: ar}
+            errors:
+              - {answer: "estoy cortando", rule: "*estoy* es del español."}
+        reviewed: true
+
+      - id: u4t2-4-tf-gerundio-ler
+        type: transform
+        tag: a1.estar.gerundio
+        source: "A Lea lê um livro no sofá."
+        instruction: "Reescreva a frase para dizer que ela faz isso neste exato momento (com *estar* + gerúndio)."
+        answers: ["A Lea está lendo um livro no sofá."]
+        dims: {person: ele, conj: er}
+        reviewed: true
+
+      - id: u4t2-4-sit-sala
+        type: situation
+        scene: {title: "Na sala", context: "18:10 · você aponta a câmera para a janela e para o sofá", context_es: "18:10 · apuntás la cámara a la ventana y al sillón"}
+        bubbles:
+          - {who: them, text: "O tempo melhorou aí no Rio ou ainda tem chuva?"}
+          - {who: me, text: "Ainda ___ (estar + chover) um pouco, então o Leo e o Tom ___ (estar + assistir) a um filme no sofá."}
+        gaps:
+          - tag: a1.estar.gerundio
+            answers: ["está chovendo"]
+            dims: {person: ele, conj: er}
+            errors:
+              - {answer: "está choviendo", rule: "En portugués no existe *-iendo*."}
+          - tag: a1.estar.gerundio
+            answers: ["estão assistindo"]
+            dims: {person: eles, conj: ir}
+            errors:
+              - {answer: "estão assistiendo", rule: "Sin *-iendo*: los verbos en *-ir* terminan en *-indo*."}
+        reviewed: true
+
+      - id: u4t2-4-gap-nos-aprender
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *nós* (estar + aprender)."
+        context_es: "Completá con *nós* (estar + aprender)."
+        text: "Nesta semana nós ___ muitas palavras novas."
+        answers: ["estamos aprendendo"]
+        dims: {person: nos, conj: er}
+        errors:
+          - {answer: "estamos aprendiendo", rule: "Sin *-iendo*: terminación *-endo*."}
+        reviewed: true
+
+      - id: u4t2-4-sit-varanda
+        type: situation
+        scene: {title: "Na varanda", context: "18:15 · você fala sobre o Rafa", context_es: "18:15 · hablás sobre el Rafa"}
+        bubbles:
+          - {who: them, text: "E o Rafa? Ele está aí com vocês?"}
+          - {who: me, text: "Não, ele ___ (estar + vir) de metrô agora. A gente ___ (estar + esperar) ele para jantar."}
+        gaps:
+          - tag: a1.estar.gerundio
+            answers: ["está vindo"]
+            dims: {person: ele, conj: ir}
+            errors:
+              - {answer: "está viniendo", rule: "El gerundio de *vir* es regular en portugués."}
+          - tag: a1.estar.gerundio
+            answers: ["está esperando"]
+            dims: {person: ele, conj: ar}
+            errors:
+              - {answer: "estamos esperando", rule: "*a gente* conjuga en tercera persona del singular."}
+        reviewed: true
+
+      - id: u4t2-4-tf-gerundio-eles
+        type: transform
+        tag: a1.estar.gerundio
+        source: "Eles dormem no quarto."
+        instruction: "Reescreva a frase para uma ação em andamento (com *estar* + gerúndio)."
+        answers: ["Eles estão dormindo no quarto."]
+        dims: {person: eles, conj: ir}
+        reviewed: true
+
+      - id: u4t2-4-gap-eu-ligar
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete com *eu* (estar + ligar)."
+        context_es: "Completá con *eu* (estar + ligar)."
+        text: "Oi, mãe! Eu ___ só para saber se você está bem."
+        answers: ["estou ligando"]
+        dims: {person: eu, conj: ar}
+        errors:
+          - {answer: "estoy ligando", rule: "*estoy* es del español."}
+        reviewed: true
+
+      - id: u4t2-4-sit-despedida
+        type: situation
+        scene: {title: "Desligando a chamada", context: "18:25 · a Ana chama para a mesa", context_es: "18:25 · la Ana llama a la mesa"}
+        bubbles:
+          - {who: them, text: "A comida já ficou pronta?"}
+          - {who: me, text: "Sim! O pessoal ___ (estar + colocar) os pratos na mesa e eu já ___ (estar + ir) para lá. Te ligo amanhã!"}
+        gaps:
+          - tag: a1.estar.gerundio
+            answers: ["está colocando"]
+            dims: {person: ele, conj: ar}
+            errors:
+              - {answer: "estão colocando", rule: "*o pessoal* es singular: conjuga en tercera persona del singular."}
+          - tag: a1.estar.gerundio
+            answers: ["estou indo"]
+            dims: {person: eu, conj: ir}
+            errors:
+              - {answer: "estou yendo", rule: "En portugués el gerundio de *ir* es regular (*-r → -ndo*)."}
+        reviewed: true
+
+      - id: u4t2-4-gap-voce-pedir
+        type: gap
+        tag: a1.estar.gerundio
+        context: "Complete a pergunta (estar + pedir)."
+        context_es: "Completá la pregunta (estar + pedir)."
+        text: "O que você ___ pelo celular?"
+        answers: ["está pedindo"]
+        dims: {person: ele, conj: ir}
+        errors:
+          - {answer: "está pidiendo", rule: "En portugués el gerundio de *pedir* no cambia la *e* ni lleva *-iendo*."}
+        reviewed: true
+
+      - id: u4t2-4-dict-cozinha
+        type: dictation
+        tag: a1.estar.gerundio
+        text: "Eu estou fazendo café e ela está lendo o jornal."
+        dims: {person: eu, conj: er}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-4-tf-gerundio-nos
+        type: transform
+        tag: a1.estar.gerundio
+        reserve: true
+        source: "Nós escrevemos uma carta."
+        instruction: "Reescreva a frase para uma ação em andamento (com *estar* + gerúndio)."
+        answers: ["Nós estamos escrevendo uma carta.", "Estamos escrevendo uma carta."]
+        dims: {person: nos, conj: er}
+        reviewed: true
+
+      - id: u4t2-4-gap-eles-sair
+        type: gap
+        tag: a1.estar.gerundio
+        reserve: true
+        context: "Complete com *eles* (estar + sair)."
+        context_es: "Completá con *eles* (estar + sair)."
+        text: "Corre! Eles ___ da sala agora."
+        answers: ["estão saindo"]
+        dims: {person: eles, conj: ir}
+        errors:
+          - {answer: "estão saliendo", rule: "*saliendo* es del español."}
+        reviewed: true
+
+      - id: u4t2-4-dict-chuva
+        type: dictation
+        tag: a1.estar.gerundio
+        reserve: true
+        text: "Lá fora está chovendo, mas nós estamos descansando na sala."
+        dims: {person: nos, conj: ar}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Agora na pousada", context: "Domingo · 19:00 · você manda uma mensagem contando como está o momento", context_es: "Domingo · 19:00 · mandás un mensaje contando cómo es el momento actual"}
+    exercises:
+      - id: u4t2-5-wg-agora
+        type: writing-guided
+        topic: a1.u4.t2
+        prompt: "Um amigo mandou mensagem perguntando o que você faz neste momento. Responda descrevendo a cena ao seu redor."
+        prompt_es: "Un amigo mandó mensaje preguntando qué hacés en este momento. Respondé describiendo la escena a tu alrededor."
+        constraints:
+          - "Usá verbos de al menos dos conjugaciones (*-ando*, *-endo*, *-indo*)."
+          - "Contá cómo está el clima y qué hacen otras personas."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Acordate: nunca *-iendo* (*comendo*, *chovendo*, *dormindo*, *lendo*)."
+          - "Cuidá la tilde de *está* y *estão*."
+        checklist:
+          - "Usaste gerundios regulares en *-ndo* sin *-iendo*."
+          - "Pusiste tilde en *está* y *estão*."
+          - "Cerraste preguntando qué está haciendo tu amigo."
+        model: "Oi! Agora eu estou sentado na varanda e estou estudando português. Lá fora está chovendo um pouco, mas a tarde está tranquila. Na cozinha, a Ana está preparando café e o Leo está comendo pão com queijo. A Lea está dormindo no quarto. E você, o que está fazendo agora?"
+        reviewed: true
+
+      - id: u4t2-5-wg-semana
+        type: writing-guided
+        topic: a1.u4.t2
+        prompt: "Conte para o Rafa o que anda acontecendo na sua rotina nesta semana."
+        prompt_es: "Contale al Rafa qué viene pasando en tu rutina esta semana."
+        constraints:
+          - "Usá *estou*, *estamos* y al menos una negación (*não estou*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Podés usar *estar + gerúndio* para procesos de esta semana: *Estou lendo um livro*, *Estamos aprendendo muito*."
+        checklist:
+          - "Incluiste *estou*, *estamos* y una negación."
+          - "Todos los gerundios siguen *-r → -ndo*."
+          - "El texto se lee natural y claro."
+        model: "Oi, Rafa! Nesta semana eu estou aprendendo muitas palavras novas na aula. Também estou lendo um livro brasileiro muito bom antes de dormir. Eu não estou saindo muito porque está chovendo quase todo dia. Mas eu e o Tom estamos cozinhando juntos na pousada todos os dias."
+        reviewed: true
+
+      - id: u4t2-5-wf-cena
+        type: writing-free
+        topic: a1.u4.t2
+        prompt: "Imagine uma tarde movimentada numa pousada, num café ou na sua casa. Escreva um parágrafo descrevendo o que cada pessoa faz naquele instante, incluindo o clima e os sons do lugar."
+        prompt_es: "Imaginá una tarde movida en una pousada, un café o tu casa. Escribí un párrafo describiendo qué hace cada persona en ese instante, incluyendo el clima y los sonidos del lugar."
+        tips:
+          - "Variá las personas: *estou*, *está*, *estamos*, *estão*."
+          - "Probá incluir un verbo que sería irregular en español (*fazendo*, *lendo*, *vendo*, *dormindo*, *indo*)."
+        checklist:
+          - "Usaste distintas personas de *estar*."
+          - "Ningún gerundio tiene *-iendo* ni cambio de raíz del español."
+          - "Describiste acciones simultáneas con detalle."
+        model: "É domingo à tarde e a pousada está cheia de vida. Lá fora está chovendo forte, mas aqui dentro todo mundo está tranquilo. Na cozinha, a Ana está fazendo um bolo e o cheiro está incrível. Na sala, o Tom e a Lea estão vendo um filme antigo, enquanto o Leo está escrevendo no caderno. Eu estou tomando um chá quente e escutando música na varanda."
+        reviewed: true

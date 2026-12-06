@@ -1,0 +1,780 @@
+# B2 · Unidade 2 · Tema 5: Particípios duplos (aceito, aceitado).
+# Escena: administração do escritório, entregas, eleições do condomínio e logística doméstica no Rio (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.aux: ter | ser | estar | ficar; dims.form: regular | curto.
+# Trampas para hispanohablantes:
+# - Los verbos abundantes tienen dos participios: uno regular (-ado/-ido), invariable, con *ter/haver*; y uno corto/irregular, variable en género y número, con *ser/estar/ficar*.
+# - Con *ter/haver* en la norma culta va el regular (*tinha aceitado*, *havia entregado*, *tinha pagado*, *havia imprimido*).
+# - Con *ser/estar/ficar* va el corto con concordancia (*foi aceita*, *foram entregues*, *está acesa*, *ficou limpa*).
+# - En el Brasil cotidiano oral se escuchan *tinha pago / tinha entregue / tinha ganho* con *ter*, pero la norma culta mantiene el reparto regular (ter/haver) vs. corto (ser/estar/ficar).
+topic: b2.t5
+tags: [b2.participios.duplos]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En portugués, muchos verbos (*verbos abundantes*) tienen **dos participios**: uno **regular** (*-ado / -ido*) y uno **corto o irregular** (*aceito, entregue, pago, aceso, impresso, eleito, salvo, gasto, ganho, solto, limpo, seco*)."
+    - "Con los auxiliares ***ter*** y ***haver*** (voz activa), la norma culta usa el **participio regular**, siempre **invariable**: *O cliente tinha aceitado a proposta*, *A equipe havia entregado o relatório*."
+    - "Con ***ser***, ***estar*** y ***ficar*** (voz pasiva o estado), se usa el **participio corto**, que **concuerda en género y número** con el sujeto: *A proposta foi aceita*, *As luzes estão acesas*, *A sala ficou limpa*."
+    - "Ojo con el uso oral en Brasil: en el habla diaria es muy común escuchar *tinha pago*, *tinha entregue* o *tinha ganho* con *ter*, pero en la escritura formal y exámenes la norma culta reserva el participio regular para *ter/haver* y el corto para *ser/estar/ficar*."
+  table:
+    head: ["Infinitivo", "Regular (ter / haver)", "Curto (ser / estar / ficar)", "Exemplo"]
+    rows:
+      - ["aceitar", "tinha aceitado", "foi aceito / aceita", "A proposta foi aceita."]
+      - ["entregar", "tinha entregado", "foi entregue / entregues", "As caixas foram entregues."]
+      - ["pagar", "tinha pagado", "foi pago / paga", "A fatura já foi paga."]
+      - ["acender", "tinha acendido", "está aceso / acesa", "A luz está acesa."]
+      - ["imprimir", "tinha imprimido", "foi impresso / impressa", "O contrato foi impresso."]
+      - ["eleger", "tinha elegido", "foi eleito / eleita", "A Ana foi eleita síndica."]
+      - ["salvar", "tinha salvado", "foi salvo / salva", "A planilha foi salva."]
+      - ["gastar", "tinha gastado", "foi gasto / gasta", "Toda a verba foi gasta."]
+      - ["ganhar", "tinha ganhado", "foi ganho / ganha", "O prêmio foi ganho ontem."]
+      - ["soltar", "tinha soltado", "está solto / solta", "O cabo está solto."]
+      - ["limpar", "tinha limpado", "está limpo / limpa", "A sala ficou limpa."]
+      - ["secar", "tinha secado", "está seco / seca", "A roupa já está seca."]
+  more:
+    - "El participio corto funciona como adjetivo y concuerda siempre con el sujeto: *o contrato foi impresso* / *as folhas foram impressas*; *o piso está seco* / *as toalhas estão secas*."
+    - "El participio regular con *ter/haver* es siempre masculino singular e invariable, aunque el sujeto o el objeto sean femeninos o plurales: *Ela tinha limpado as janelas*."
+    - "*entregue* tiene una sola forma para masculino y femenino (*o pacote foi entregue* / *a carta foi entregue*), pero varía en número (*os pacotes foram entregues*)."
+    - "En Brasil, *aceito / aceita* es la forma corta estándar (*aceite* pertenece al portugués europeo). Y aunque en el habla cotidiana oirás *tinha pago / entregue / ganho*, en textos formales seguí la distinción *ter/haver* + regular vs. *ser/estar/ficar* + corto."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Segunda-feira no escritório", context: "Segunda · 9:00 · a equipe confere contratos, contas e encomendas no Rio", context_es: "Lunes · 9:00 · el equipo revisa contratos, cuentas y envíos en Río"}
+    exercises:
+      - id: b2t5-1-det-ter-ser
+        type: detective
+        tag: b2.participios.duplos
+        sentences:
+          - {pt: "O diretor já tinha aceitado o orçamento na sexta.", highlight: "tinha aceitado"}
+          - {pt: "O orçamento foi aceito pela diretoria hoje.", highlight: "foi aceito"}
+          - {pt: "O financeiro havia pagado o boleto no prazo.", highlight: "havia pagado"}
+          - {pt: "A fatura do aluguel foi paga ontem à tarde.", highlight: "foi paga"}
+          - {pt: "A Lea tinha entregado o pacote na portaria.", highlight: "tinha entregado"}
+        rules:
+          - {text: "Con *ter* y *haver* se usa el participio regular (invariable), mientras que con *ser* se usa la forma corta concordando con el sujeto.", correct: true}
+          - {text: "El participio corto se usa únicamente con *ter* y *haver*, y nunca cambia de género."}
+          - {text: "Los dos participios son intercambiables con *ser*, sin cambiar de terminación según el género."}
+        apply:
+          - {text: "O cliente já tinha ___ a proposta ontem. (aceitar)", answers: ["aceitado"], dims: {aux: ter, form: regular}}
+          - {text: "O contrato novo foi ___ pela diretoria. (aceitar)", answers: ["aceito"], dims: {aux: ser, form: curto}}
+          - {text: "A conta de energia já foi ___ hoje cedo. (pagar)", answers: ["paga"], dims: {aux: ser, form: curto}}
+        curiosities: ["En el habla cotidiana de Brasil también se escucha *tinha pago* o *tinha entregue*, pero en la norma culta *ter/haver* pide la forma regular."]
+        reviewed: true
+
+      - id: b2t5-1-det-estar-concordancia
+        type: detective
+        tag: b2.participios.duplos
+        sentences:
+          - {pt: "O Rafa tinha acendido o abajur da sala.", highlight: "tinha acendido"}
+          - {pt: "As luzes do corredor estão acesas desde cedo.", highlight: "estão acesas"}
+          - {pt: "A equipe tinha limpado o salão principal.", highlight: "tinha limpado"}
+          - {pt: "A recepção ficou limpa antes da reunião.", highlight: "ficou limpa"}
+          - {pt: "O sol já tinha secado as toalhas da varanda.", highlight: "tinha secado"}
+        rules:
+          - {text: "Con *estar* y *ficar* se usa el participio corto para indicar estado o resultado, concordando en género y número con el sujeto.", correct: true}
+          - {text: "Con *estar* y *ficar* se usa el participio regular terminado en *-ado* o *-ido*."}
+          - {text: "Con *ter*, el participio regular cambia a femenino o plural según el objeto directo."}
+        apply:
+          - {text: "O Martín tinha ___ todas as lâmpadas do andar. (acender)", answers: ["acendido"], dims: {aux: ter, form: regular}}
+          - {text: "As luminárias da entrada ainda estão ___. (acender)", answers: ["acesas"], dims: {aux: estar, form: curto}}
+          - {text: "A copa do escritório ficou ___ antes da visita. (limpar)", answers: ["limpa"], dims: {aux: ficar, form: curto}}
+        reviewed: true
+
+      - id: b2t5-1-ch-norma-ter
+        type: choice
+        tag: b2.participios.duplos
+        prompt: "O Leo escreve um relatório formal sobre a quitação do boleto. Qual frase segue a norma culta?"
+        prompt_es: "El Leo escribe un informe formal sobre la cancelación de la boleta. ¿Qué frase sigue la norma culta?"
+        options:
+          - {text: "O financeiro já tinha pagado o boleto ontem.", correct: true}
+          - {text: "O financeiro já tinha paga o boleto ontem.", rule: "La forma corta concuerda en pasiva, no se combina con *ter* en norma culta."}
+          - {text: "O financeiro já foi pagado o boleto ontem.", rule: "En voz activa con complemento directo corresponde *ter*, no *ser*."}
+          - {text: "O financeiro já estava pagado o boleto ontem.", rule: "Con *estar* se expresa estado con la forma corta, no una acción activa."}
+        dims: {aux: ter, form: regular}
+        reviewed: true
+
+      - id: b2t5-1-ch-passiva-ser
+        type: choice
+        tag: b2.participios.duplos
+        prompt: "A Ana confirma que os relatórios já saíram da máquina. Qual frase está correta?"
+        prompt_es: "La Ana confirma que los informes ya salieron de la máquina. ¿Qué frase está bien?"
+        options:
+          - {text: "Os relatórios foram impressos antes da reunião.", correct: true}
+          - {text: "Os relatórios foram imprimidos antes da reunião.", rule: "Con *ser* en voz pasiva se utiliza la forma corta en plural."}
+          - {text: "Os relatórios foram impresso antes da reunião.", rule: "La forma corta con *ser* debe concordar en plural con el sujeto."}
+          - {text: "Os relatórios tinham impresso antes da reunião.", rule: "Cuando el sujeto recibe la acción se usa *ser*, no *ter*."}
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      # Reserva
+      - id: b2t5-1-det-eleicao
+        type: detective
+        tag: b2.participios.duplos
+        reserve: true
+        sentences:
+          - {pt: "Os sócios tinham elegido um novo representante.", highlight: "tinham elegido"}
+          - {pt: "A Ana foi eleita síndica por unanimidade.", highlight: "foi eleita"}
+          - {pt: "O Tom havia salvado a planilha no servidor.", highlight: "havia salvado"}
+          - {pt: "Todos os arquivos foram salvos a tempo.", highlight: "foram salvos"}
+        rules:
+          - {text: "Incluso con verbos de la segunda y primera conjugación, *ter/haver* mantiene el participio regular y *ser* adopta la forma corta con concordancia.", correct: true}
+          - {text: "Los verbos terminados en *-er* solo tienen participio corto."}
+          - {text: "Con *haver* siempre se usa la forma corta en singular."}
+        apply:
+          - {text: "Os moradores tinham ___ a chapa dois no domingo. (eleger)", answers: ["elegido"], dims: {aux: ter, form: regular}}
+          - {text: "A Lea foi ___ coordenadora da comissão. (eleger)", answers: ["eleita"], dims: {aux: ser, form: curto}}
+        reviewed: true
+
+      - id: b2t5-1-ch-estado-ficar
+        type: choice
+        tag: b2.participios.duplos
+        reserve: true
+        prompt: "A Lea olha para o chão da sala após a faxina. Qual frase está certa?"
+        prompt_es: "La Lea mira el piso de la sala tras la limpieza. ¿Qué frase está bien?"
+        options:
+          - {text: "O piso já está seco e pronto para uso.", correct: true}
+          - {text: "O piso já está secado e pronto para uso.", rule: "Con *estar* se emplea la forma corta para describir el estado resultante."}
+          - {text: "O piso já está seca e pronto para uso.", rule: "La forma corta debe concordar en género masculino con el sustantivo."}
+        dims: {aux: estar, form: curto}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Organização da manhã", context: "Segunda · 10:30 · cada colega confere pendências no escritório e no prédio", context_es: "Lunes · 10:30 · cada colega revisa pendientes en la oficina y en el edificio"}
+    exercises:
+      - id: b2t5-2-gap-tinha-entregado
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete na norma culta com o particípio adequado (entregar)."
+        context_es: "Completá en norma culta con el participio adecuado (entregar)."
+        text: "O motoboy já tinha ___ a caixa na portaria."
+        answers: ["entregado"]
+        dims: {aux: ter, form: regular}
+        errors:
+          - {answer: "entregue", rule: "Aunque se oye en el habla informal, en norma culta *ter* pide el participio regular."}
+        reviewed: true
+
+      - id: b2t5-2-gap-foram-entregues
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete a voz passiva com concordância (entregar)."
+        context_es: "Completá la voz pasiva con concordancia (entregar)."
+        text: "As encomendas do cliente foram ___ no prazo."
+        answers: ["entregues"]
+        dims: {aux: ser, form: curto}
+        errors:
+          - {answer: "entregue", rule: "El sujeto es plural: la forma corta lleva concordancia de número."}
+          - {answer: "entregadas", rule: "Con *ser* se usa la forma corta del verbo abundante, no la regular."}
+        reviewed: true
+
+      - id: b2t5-2-gap-havia-imprimido
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete na norma culta com *haver* (imprimir)."
+        context_es: "Completá en norma culta con *haver* (imprimir)."
+        text: "A Lea havia ___ todas as folhas do contrato."
+        answers: ["imprimido"]
+        dims: {aux: ter, form: regular}
+        errors:
+          - {answer: "impresso", rule: "Con *haver* en voz activa corresponde el participio regular invariable."}
+          - {answer: "imprimidas", rule: "El participio regular con *haver* es siempre invariable."}
+        reviewed: true
+
+      - id: b2t5-2-gap-foi-eleito
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete a voz passiva com *ser* (eleger)."
+        context_es: "Completá la voz pasiva con *ser* (eleger)."
+        text: "O Tom foi ___ coordenador do projeto ontem."
+        answers: ["eleito"]
+        dims: {aux: ser, form: curto}
+        errors:
+          - {answer: "elegido", rule: "Con el auxiliar *ser* se emplea la forma corta."}
+          - {answer: "eleita", rule: "El sujeto es masculino singular."}
+        reviewed: true
+
+      - id: b2t5-2-gap-tinha-salvado
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete na norma culta com *ter* (salvar)."
+        context_es: "Completá en norma culta con *ter* (salvar)."
+        text: "O Martín tinha ___ a planilha na nuvem antes da queda de luz."
+        answers: ["salvado"]
+        dims: {aux: ter, form: regular}
+        errors:
+          - {answer: "salvo", rule: "Con el auxiliar *ter* corresponde el participio regular."}
+          - {answer: "salva", rule: "Con *ter*, el participio regular es invariable."}
+        reviewed: true
+
+      - id: b2t5-2-gap-foi-gasta
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete a voz passiva concordando com o sujeito (gastar)."
+        context_es: "Completá la voz pasiva concordando con el sujeto (gastar)."
+        text: "Quase toda a verba do trimestre foi ___ em equipamentos."
+        answers: ["gasta"]
+        dims: {aux: ser, form: curto}
+        errors:
+          - {answer: "gasto", rule: "*a verba* es femenino singular: la forma corta debe concordar."}
+          - {answer: "gastada", rule: "Con *ser* se usa la forma corta del verbo abundante."}
+        reviewed: true
+
+      - id: b2t5-2-gap-tinha-ganhado
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete na norma culta com *ter* (ganhar)."
+        context_es: "Completá en norma culta con *ter* (ganhar)."
+        text: "Nossa equipe tinha ___ dois prêmios no ano passado."
+        answers: ["ganhado"]
+        dims: {aux: ter, form: regular}
+        errors:
+          - {answer: "ganho", rule: "Aunque es frecuente en el habla coloquial, en norma culta *ter* lleva el participio regular."}
+        reviewed: true
+
+      - id: b2t5-2-gap-esta-solto
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete indicando o estado atual (soltar)."
+        context_es: "Completá indicando el estado actual (soltar)."
+        text: "O cabo do monitor está ___ atrás da mesa."
+        answers: ["solto"]
+        dims: {aux: estar, form: curto}
+        errors:
+          - {answer: "soltado", rule: "Con *estar* se utiliza la forma corta para describir un estado."}
+          - {answer: "solta", rule: "*o cabo* es masculino singular."}
+        reviewed: true
+
+      - id: b2t5-2-se-foi-aceitado
+        type: spot-error
+        tag: b2.participios.duplos
+        prompt: "Mensagem do Leo sobre a negociação com o cliente. Há um erro."
+        prompt_es: "Mensaje del Leo sobre la negociación con el cliente. Hay un error."
+        tokens: ["A", "proposta", "comercial", "foi", "aceitada", "pela", "diretoria."]
+        wrong: 4
+        corrections: ["aceita"]
+        rule: "Con *ser* en voz pasiva se usa la forma corta concordando en femenino singular."
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-2-ord-luz-acesa
+        type: order
+        tag: b2.participios.duplos
+        prompt: "Avise que a iluminação interna continua ligada."
+        prompt_es: "Avisás que la iluminación interna sigue prendida."
+        chunks: ["do corredor", "acesa", "a luz", "está"]
+        answers: [["a luz", "do corredor", "está", "acesa"]]
+        dims: {aux: estar, form: curto}
+        reviewed: true
+
+      - id: b2t5-2-se-tinha-limpo
+        type: spot-error
+        tag: b2.participios.duplos
+        prompt: "Anotação formal no quadro de tarefas do escritório. Há um erro na norma culta."
+        prompt_es: "Anotación formal en el tablero de tareas de la oficina. Hay un error según la norma culta."
+        tokens: ["O", "Rafa", "já", "tinha", "limpo", "a", "copa", "ontem."]
+        wrong: 4
+        corrections: ["limpado"]
+        rule: "Con el auxiliar *ter*, la norma culta exige el participio regular invariable."
+        dims: {aux: ter, form: regular}
+        reviewed: true
+
+      - id: b2t5-2-ord-boletos-pagos
+        type: order
+        tag: b2.participios.duplos
+        prompt: "Confirme que as contas do mês já estão quitadas."
+        prompt_es: "Confirmás que las cuentas del mes ya están saldadas."
+        chunks: ["foram", "os boletos", "pagos", "ontem"]
+        answers: [["os boletos", "foram", "pagos", "ontem"], ["ontem", "os boletos", "foram", "pagos"]]
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-2-ch-roupa-seca
+        type: choice
+        tag: b2.participios.duplos
+        prompt: "A Ana confere a área de serviço do apartamento no fim da tarde. Qual frase está correta?"
+        prompt_es: "La Ana revisa el lavadero del departamento al final de la tarde. ¿Qué frase está bien?"
+        options:
+          - {text: "As toalhas já ficaram secas com o vento.", correct: true}
+          - {text: "As toalhas já ficaram secadas com o vento.", rule: "Con *ficar* se emplea la forma corta, no el participio regular."}
+          - {text: "As toalhas já ficaram seco com o vento.", rule: "La forma corta debe concordar en femenino plural con el sujeto."}
+        dims: {aux: ficar, form: curto}
+        reviewed: true
+
+      - id: b2t5-2-ord-arquivo-salvo
+        type: order
+        tag: b2.participios.duplos
+        prompt: "Diga que o documento digital ficou protegido na nuvem."
+        prompt_es: "Decís que el documento digital quedó protegido en la nube."
+        chunks: ["o arquivo", "no servidor", "salvo", "foi"]
+        answers: [["o arquivo", "foi", "salvo", "no servidor"]]
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      # Reserva
+      - id: b2t5-2-se-foram-imprimidos
+        type: spot-error
+        tag: b2.participios.duplos
+        reserve: true
+        prompt: "Aviso da Lea sobre o material da apresentação. Há um erro."
+        prompt_es: "Aviso de la Lea sobre el material de la presentación. Hay un error."
+        tokens: ["Os", "relatórios", "anuais", "foram", "imprimidos", "na", "gráfica."]
+        wrong: 4
+        corrections: ["impressos"]
+        rule: "En voz pasiva con *ser*, este verbo usa la forma corta en masculino plural."
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-2-ord-tinha-gastado
+        type: order
+        tag: b2.participios.duplos
+        reserve: true
+        prompt: "Conte que o grupo usou quase nada da verba na compra."
+        prompt_es: "Contás que el grupo usó casi nada del presupuesto en la compra."
+        chunks: ["pouco", "gastado", "a equipe", "tinha"]
+        answers: [["a equipe", "tinha", "gastado", "pouco"]]
+        dims: {aux: ter, form: regular}
+        reviewed: true
+
+      - id: b2t5-2-se-estao-soltados
+        type: spot-error
+        tag: b2.participios.duplos
+        reserve: true
+        prompt: "Recado do porteiro no aplicativo do condomínio. Há um erro."
+        prompt_es: "Mensaje del portero en la app del consorcio. Hay un error."
+        tokens: ["Os", "cachorros", "do", "vizinho", "estão", "soltados", "no", "quintal."]
+        wrong: 5
+        corrections: ["soltos"]
+        rule: "Con *estar* para describir un estado corresponde la forma corta concordando en plural."
+        dims: {aux: estar, form: curto}
+        reviewed: true
+
+      - id: b2t5-2-ord-foi-ganho
+        type: order
+        tag: b2.participios.duplos
+        reserve: true
+        prompt: "Anuncie que o troféu ficou com o time do Rio."
+        prompt_es: "Anunciás que el trofeo quedó en manos del equipo de Río."
+        chunks: ["foi", "pela equipe", "ganho", "o prêmio"]
+        answers: [["o prêmio", "foi", "ganho", "pela equipe"]]
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Ata da assembleia e relatórios", context: "Terça · 14:00 · a Ana manda o resumo das atividades do condomínio e do escritório", context_es: "Martes · 14:00 · la Ana manda el resumen de las actividades del consorcio y la oficina"}
+    exercises:
+      - id: b2t5-3-read-assembleia
+        type: reading
+        title: "Resumo da assembleia e da administração"
+        text: |
+          Oi, pessoal! Segue o balanço das pendências de ontem no prédio e no escritório.
+          Na reunião da noite, os moradores tinham elegido o Rafa como novo síndico, e a proposta de reforma da portaria foi aceita por maioria. A Lea havia imprimido todas as atas antes da votação, e os exemplares já foram entregues na recepção hoje cedo.
+          Na parte financeira, o Leo já tinha pagado a taxa de manutenção na sexta-feira, e os boletos atrasados de dois fornecedores finalmente foram pagos ontem. Quase toda a verba de reserva foi gasta na troca do elevador, mas a planilha do orçamento foi salva na pasta compartilhada.
+          Por último, a equipe da limpeza tinha limpado o salão cedo, então o espaço ficou limpo para a assembleia. Só peço atenção à garagem: duas luzes ficaram acesas a noite inteira.
+          Abraços, Ana
+        questions:
+          - tag: b2.participios.duplos
+            prompt: "O que aconteceu na votação da assembleia?"
+            options:
+              - {text: "O Rafa foi escolhido síndico e a reforma da portaria recebeu aprovação.", correct: true}
+              - {text: "A reforma da portaria foi rejeitada pelos moradores.", rule: "Releé el segundo párrafo: la propuesta tuvo apoyo mayoritario.", content: true}
+              - {text: "A Lea assumiu o cargo de síndica do prédio.", rule: "La Lea se encargó de las actas, no de la sindicatura.", content: true}
+            dims: {aux: ser, form: curto}
+          - tag: b2.participios.duplos
+            prompt: "Onde estão os exemplares das atas agora?"
+            options:
+              - {text: "Já estão na recepção desde hoje cedo.", correct: true}
+              - {text: "Ainda não saíram da impressora.", rule: "La Lea ya las había preparado antes de la votación.", content: true}
+              - {text: "Ficaram guardados na garagem.", rule: "El garaje aparece al final por otro motivo.", content: true}
+            dims: {aux: ser, form: curto}
+          - tag: b2.participios.duplos
+            prompt: "Em que se utilizou quase toda a verba de reserva?"
+            options:
+              - {text: "Na troca do elevador.", correct: true}
+              - {text: "Na reforma da portaria.", rule: "La reforma recién se votó; el gasto de la reserva fue para otra obra.", content: true}
+              - {text: "Na contratação de fornecedores novos.", rule: "A los proveedores se les abonaron boletas atrasadas.", content: true}
+            dims: {aux: ser, form: curto}
+          - tag: b2.participios.duplos
+            prompt: "Qual problema a Ana destaca no final da mensagem?"
+            options:
+              - {text: "Duas luzes da garagem continuaram ligadas durante a noite.", correct: true}
+              - {text: "O salão não ficou pronto a tempo da reunião.", rule: "El salón sí estuvo listo antes de la reunión.", content: true}
+              - {text: "A planilha do orçamento se perdeu no sistema.", rule: "La planilla quedó resguardada en la carpeta compartida.", content: true}
+            dims: {aux: ficar, form: curto}
+        reviewed: true
+
+      - id: b2t5-3-tr-proposta-aceita
+        type: translate
+        tag: b2.participios.duplos
+        from: es
+        source: "La propuesta fue aceptada por el equipo."
+        answers: ["A proposta foi aceita pela equipe."]
+        dims: {aux: ser, form: curto}
+        errors:
+          - {answer: "A proposta foi aceitada pela equipe.", rule: "Con *ser* en voz pasiva corresponde la forma corta con concordancia femenina."}
+          - {answer: "A proposta foi aceito pela equipe.", rule: "La forma corta debe concordar en género femenino con el sujeto."}
+        reviewed: true
+
+      - id: b2t5-3-se-havia-pago
+        type: spot-error
+        tag: b2.participios.duplos
+        prompt: "Registro formal no sistema financeiro do escritório. Há um erro na norma culta."
+        prompt_es: "Registro formal en el sistema financiero de la oficina. Hay un error según la norma culta."
+        tokens: ["O", "Tom", "havia", "pago", "a", "conta", "na", "segunda."]
+        wrong: 3
+        corrections: ["pagado"]
+        rule: "En la norma culta, con el auxiliar *haver* se utiliza el participio regular."
+        dims: {aux: ter, form: regular}
+        reviewed: true
+
+      - id: b2t5-3-tr-tinha-imprimido
+        type: translate
+        tag: b2.participios.duplos
+        from: es
+        source: "Ella había impreso el contrato ayer. (norma culta)"
+        answers: ["Ela tinha imprimido o contrato ontem.", "Ela havia imprimido o contrato ontem."]
+        dims: {aux: ter, form: regular}
+        errors:
+          - {answer: "Ela tinha impresso o contrato ontem.", rule: "Con *ter/haver* en norma culta se usa el participio regular."}
+          - {answer: "Ela havia impresso o contrato ontem.", rule: "Con *ter/haver* en norma culta se usa el participio regular."}
+        reviewed: true
+
+      - id: b2t5-3-se-foi-elegida
+        type: spot-error
+        tag: b2.participios.duplos
+        prompt: "Nota interna sobre a nova liderança da área. Há um erro."
+        prompt_es: "Nota interna sobre el nuevo liderazgo del área. Hay un error."
+        tokens: ["A", "Ana", "foi", "elegida", "diretora", "do", "setor."]
+        wrong: 3
+        corrections: ["eleita"]
+        rule: "Con *ser* en voz pasiva corresponde la forma corta en femenino singular."
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-3-tr-luzes-acesas
+        type: translate
+        tag: b2.participios.duplos
+        from: es
+        source: "Las luces de la oficina están encendidas."
+        answers: ["As luzes do escritório estão acesas."]
+        dims: {aux: estar, form: curto}
+        errors:
+          - {answer: "As luzes do escritório estão acendidas.", rule: "Con *estar* se emplea la forma corta para expresar estado."}
+          - {answer: "As luzes do escritório estão aceso.", rule: "La forma corta debe concordar en femenino plural con el sujeto."}
+        reviewed: true
+
+      - id: b2t5-3-se-foi-salvada
+        type: spot-error
+        tag: b2.participios.duplos
+        prompt: "Aviso técnico do Martín após a atualização. Há um erro."
+        prompt_es: "Aviso técnico del Martín tras la actualización. Hay un error."
+        tokens: ["A", "planilha", "financeira", "foi", "salvada", "no", "sistema."]
+        wrong: 4
+        corrections: ["salva"]
+        rule: "Con *ser* en voz pasiva se utiliza la forma corta concordando en femenino."
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-3-tr-encomendas-entregues
+        type: translate
+        tag: b2.participios.duplos
+        from: es
+        source: "Los paquetes fueron entregados hoy."
+        answers: ["Os pacotes foram entregues hoje.", "As encomendas foram entregues hoje."]
+        dims: {aux: ser, form: curto}
+        errors:
+          - {answer: "Os pacotes foram entregados hoje.", rule: "Con *ser* se usa la forma corta en plural."}
+          - {answer: "Os pacotes foram entregue hoje.", rule: "La forma corta concuerda en plural con el sujeto."}
+        reviewed: true
+
+      - id: b2t5-3-se-estava-acendida
+        type: spot-error
+        tag: b2.participios.duplos
+        prompt: "Comentário da Lea ao chegar em casa. Há um erro."
+        prompt_es: "Comentario de la Lea al llegar a casa. Hay un error."
+        tokens: ["A", "lâmpada", "da", "cozinha", "estava", "acendida", "à", "noite."]
+        wrong: 5
+        corrections: ["acesa"]
+        rule: "Con *estar* corresponde la forma corta en femenino singular."
+        dims: {aux: estar, form: curto}
+        reviewed: true
+
+      # Reserva
+      - id: b2t5-3-tr-tinha-limpado
+        type: translate
+        tag: b2.participios.duplos
+        reserve: true
+        from: es
+        source: "Martín había limpiado la mesa antes de salir. (norma culta)"
+        answers: ["O Martín tinha limpado a mesa antes de sair.", "Martín tinha limpado a mesa antes de sair.", "O Martín havia limpado a mesa antes de sair.", "Martín havia limpado a mesa antes de sair."]
+        dims: {aux: ter, form: regular}
+        errors:
+          - {answer: "O Martín tinha limpo a mesa antes de sair.", rule: "Con *ter/haver* en norma culta se usa el participio regular."}
+        reviewed: true
+
+      - id: b2t5-3-se-tinha-solto
+        type: spot-error
+        tag: b2.participios.duplos
+        reserve: true
+        prompt: "Relato formal no livro de ocorrências do prédio. Há um erro na norma culta."
+        prompt_es: "Relato formal en el libro de novedades del edificio. Hay un error según la norma culta."
+        tokens: ["O", "porteiro", "tinha", "solto", "o", "cão", "no", "jardim."]
+        wrong: 3
+        corrections: ["soltado"]
+        rule: "Con *ter* en la norma culta se emplea el participio regular."
+        dims: {aux: ter, form: regular}
+        reviewed: true
+
+      - id: b2t5-3-tr-orcamento-gasto
+        type: translate
+        tag: b2.participios.duplos
+        reserve: true
+        from: es
+        source: "Todo el presupuesto fue gastado en marzo."
+        answers: ["Todo o orçamento foi gasto em março."]
+        dims: {aux: ser, form: curto}
+        errors:
+          - {answer: "Todo o orçamento foi gastado em março.", rule: "Con *ser* en voz pasiva se utiliza la forma corta."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Fechamento do mês no Rio", context: "Quarta · 16:00 · você resolve pendências administrativas com os colegas", context_es: "Miércoles · 16:00 · resolvés pendientes administrativos con los colegas"}
+    field: trabalho
+    exercises:
+      - id: b2t5-4-sit-contratos
+        type: situation
+        scene: {title: "Mesa da Ana", context: "16:05 · você atualiza o andamento dos documentos", context_es: "16:05 · actualizás el estado de los documentos"}
+        bubbles:
+          - {who: them, text: "O cliente já confirmou os termos do novo contrato?"}
+          - {who: me, text: "Sim, ele já tinha ___ (aceitar) tudo por e-mail, e o documento final já foi ___ (imprimir) para assinatura."}
+        gaps:
+          - tag: b2.participios.duplos
+            answers: ["aceitado"]
+            dims: {aux: ter, form: regular}
+            errors:
+              - {answer: "aceito", rule: "Con *ter* en norma culta se usa el participio regular."}
+          - tag: b2.participios.duplos
+            answers: ["impresso"]
+            dims: {aux: ser, form: curto}
+            errors:
+              - {answer: "imprimido", rule: "Con *ser* en voz pasiva corresponde la forma corta."}
+        reviewed: true
+
+      - id: b2t5-4-tf-passiva-entregar
+        type: transform
+        tag: b2.participios.duplos
+        source: "O entregador tinha entregado as caixas na recepção."
+        instruction: "Reescreva na voz passiva com *ser*, começando por *As caixas*."
+        answers: ["As caixas foram entregues na recepção.", "As caixas foram entregues na recepção pelo entregador."]
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-4-sit-financeiro
+        type: situation
+        scene: {title: "Revisão do orçamento", context: "16:20 · o Leo pergunta sobre as contas do mês", context_es: "16:20 · el Leo pregunta por las cuentas del mes"}
+        bubbles:
+          - {who: them, text: "A gente conseguiu quitar o servidor novo antes do vencimento?"}
+          - {who: me, text: "Conseguimos! Eu já tinha ___ (pagar) o boleto ontem, mas metade da verba do trimestre já foi ___ (gastar) nessa compra."}
+        gaps:
+          - tag: b2.participios.duplos
+            answers: ["pagado"]
+            dims: {aux: ter, form: regular}
+            errors:
+              - {answer: "pago", rule: "En la norma culta, el auxiliar *ter* pide el participio regular."}
+          - tag: b2.participios.duplos
+            answers: ["gasta"]
+            dims: {aux: ser, form: curto}
+            errors:
+              - {answer: "gasto", rule: "*metade da verba* concuerda en femenino singular."}
+              - {answer: "gastada", rule: "Con *ser* se usa la forma corta."}
+        reviewed: true
+
+      - id: b2t5-4-gap-havia-salvado
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete na norma culta com *haver* (salvar)."
+        context_es: "Completá en norma culta con *haver* (salvar)."
+        text: "Antes de desligar o computador, o Rafa havia ___ todos os relatórios."
+        answers: ["salvado"]
+        dims: {aux: ter, form: regular}
+        errors:
+          - {answer: "salvo", rule: "Con *haver* se utiliza el participio regular invariable."}
+        reviewed: true
+
+      - id: b2t5-4-sit-eleicao
+        type: situation
+        scene: {title: "Café da tarde com a Lea", context: "16:40 · vocês comentam o resultado da votação no prédio", context_es: "16:40 · comentan el resultado de la votación en el edificio"}
+        bubbles:
+          - {who: them, text: "Como terminou a votação da comissão de gestão ontem?"}
+          - {who: me, text: "A maioria dos moradores tinha ___ (eleger) a chapa dois, e o prêmio de gestão sustentável foi ___ (ganhar) pelo nosso prédio."}
+        gaps:
+          - tag: b2.participios.duplos
+            answers: ["elegido"]
+            dims: {aux: ter, form: regular}
+            errors:
+              - {answer: "eleito", rule: "Con *ter* en voz activa corresponde el participio regular."}
+          - tag: b2.participios.duplos
+            answers: ["ganho"]
+            dims: {aux: ser, form: curto}
+            errors:
+              - {answer: "ganhado", rule: "Con *ser* en voz pasiva se utiliza la forma corta."}
+        reviewed: true
+
+      - id: b2t5-4-tf-passiva-pagar
+        type: transform
+        tag: b2.participios.duplos
+        source: "A equipe tinha pagado todas as faturas ontem."
+        instruction: "Passe para a voz passiva com *ser*, começando por *Todas as faturas*."
+        answers: ["Todas as faturas foram pagas ontem.", "Todas as faturas foram pagas ontem pela equipe.", "Todas as faturas foram pagas pela equipe ontem."]
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-4-gap-ficou-seca
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete com o particípio curto concordando com o sujeito (secar)."
+        context_es: "Completá con el participio corto concordando con el sujeto (secar)."
+        text: "Após a chuva forte, a varanda ficou ___."
+        answers: ["seca"]
+        dims: {aux: ficar, form: curto}
+        errors:
+          - {answer: "secada", rule: "Con *ficar* se usa la forma corta."}
+          - {answer: "seco", rule: "*a varanda* es femenino singular."}
+        reviewed: true
+
+      - id: b2t5-4-sit-escritorio
+        type: situation
+        scene: {title: "Fechando o escritório", context: "17:45 · você confere as salas com o Tom antes de sair", context_es: "17:45 · revisás las salas con el Tom antes de salir"}
+        bubbles:
+          - {who: them, text: "Já podemos trancar a porta principal ou falta conferir alguma coisa?"}
+          - {who: me, text: "A equipe da tarde tinha ___ (limpar) a sala de reuniões, mas a luz da copa ainda está ___ (acender)."}
+        gaps:
+          - tag: b2.participios.duplos
+            answers: ["limpado"]
+            dims: {aux: ter, form: regular}
+            errors:
+              - {answer: "limpo", rule: "Con *ter* en norma culta se usa el participio regular."}
+          - tag: b2.participios.duplos
+            answers: ["acesa"]
+            dims: {aux: estar, form: curto}
+            errors:
+              - {answer: "acendida", rule: "Con *estar* se emplea la forma corta para indicar estado."}
+              - {answer: "aceso", rule: "*a luz* es femenino singular."}
+        reviewed: true
+
+      - id: b2t5-4-gap-esta-solta
+        type: gap
+        tag: b2.participios.duplos
+        context: "Complete indicando o estado da peça (soltar)."
+        context_es: "Completá indicando el estado de la pieza (soltar)."
+        text: "Cuidado ao abrir a porta: a maçaneta está ___."
+        answers: ["solta"]
+        dims: {aux: estar, form: curto}
+        errors:
+          - {answer: "soltada", rule: "Con *estar* corresponde la forma corta."}
+          - {answer: "solto", rule: "*a maçaneta* es femenino singular."}
+        reviewed: true
+
+      - id: b2t5-4-dict-fechamento
+        type: dictation
+        tag: b2.participios.duplos
+        text: "O relatório foi impresso cedo e a fatura já foi paga."
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      # Reserva
+      - id: b2t5-4-tf-passiva-aceitar
+        type: transform
+        tag: b2.participios.duplos
+        reserve: true
+        source: "A diretoria havia aceitado a nova proposta."
+        instruction: "Reescreva na voz passiva com *ser*, começando por *A nova proposta*."
+        answers: ["A nova proposta foi aceita pela diretoria.", "A nova proposta foi aceita."]
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+      - id: b2t5-4-gap-foram-salvos
+        type: gap
+        tag: b2.participios.duplos
+        reserve: true
+        context: "Complete a voz passiva concordando com o sujeito (salvar)."
+        context_es: "Completá la voz pasiva concordando con el sujeto (salvar)."
+        text: "Por sorte, todos os arquivos do projeto foram ___ a tempo."
+        answers: ["salvos"]
+        dims: {aux: ser, form: curto}
+        errors:
+          - {answer: "salvados", rule: "Con *ser* se utiliza la forma corta en plural."}
+          - {answer: "salvo", rule: "El sujeto es plural: la forma corta debe concordar."}
+        reviewed: true
+
+      - id: b2t5-4-dict-eleicao
+        type: dictation
+        tag: b2.participios.duplos
+        reserve: true
+        text: "A Ana foi eleita síndica e o salão já está limpo."
+        dims: {aux: ser, form: curto}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Balanço da semana", context: "Sexta · 17:30 · você redige mensagens formais e informais sobre a rotina no Rio", context_es: "Viernes · 17:30 · redactás mensajes formales e informales sobre la rutina en Río"}
+    exercises:
+      - id: b2t5-5-wg-relatorio
+        type: writing-guided
+        topic: b2.t5
+        prompt: "Escreva um e-mail curto de fechamento de semana para a Ana resumindo o que a equipe já tinha feito e o que já ficou resolvido no escritório."
+        prompt_es: "Escribí un correo corto de cierre de semana para la Ana resumiendo qué había hecho ya el equipo y qué quedó resuelto en la oficina."
+        constraints:
+          - "Usá al menos dos participios regulares con *ter/haver* (por ejemplo, *tinha aceitado*, *havia imprimido*, *tinha pagado* o *havia salvado*)."
+          - "Usá al menos tres participios cortos con *ser/estar/ficar* con concordancia de género y número (*foi aceita*, *foram entregues*, *está limpa*)."
+          - "Entre 5 y 7 oraciones en registro formal de oficina."
+        tips:
+          - "Revisá si cada auxiliar es *ter/haver* (forma regular invariable) o *ser/estar/ficar* (forma corta concordada)."
+          - "En femenino plural, recordá la concordancia: *as faturas foram pagas*, *as caixas foram entregues*."
+        checklist:
+          - "Usaste la forma regular invariable con *ter* o *haver*."
+          - "Usaste la forma corta con *ser*, *estar* o *ficar* concordando con el sujeto."
+          - "El correo tiene saludo, cierre y tono profesional natural en pt-BR."
+        model: "Olá, Ana! Segue o resumo do fechamento desta semana no escritório. Na quarta-feira, o cliente já tinha aceitado a proposta revista e a Lea havia imprimido todas as cópias do contrato. Hoje de manhã os documentos foram entregues na sede do parceiro e as faturas pendentes já foram pagas pelo financeiro. Antes de encerrar o expediente, o Martín havia salvado as planilhas no servidor, então todos os arquivos estão salvos e a sala de reuniões já ficou limpa para segunda-feira. Bom fim de semana!"
+        reviewed: true
+
+      - id: b2t5-5-wg-condominio
+        type: writing-guided
+        topic: b2.t5
+        prompt: "Redija um comunicado para o mural do condomínio informando o resultado da eleição de síndico e o andamento da manutenção do prédio."
+        prompt_es: "Redactá un comunicado para la cartelera del consorcio informando el resultado de la elección de administrador y el estado del mantenimiento del edificio."
+        constraints:
+          - "Incluí los verbos *eleger*, *gastar*, *limpar* y *acender* (u otros abundantes de la unidad)."
+          - "Combiná al menos dos construcciones activas con *ter/haver* y dos pasivas o de estado con *ser/estar/ficar*."
+          - "Entre 5 y 7 oraciones claras para vecinos."
+        tips:
+          - "Podés contrastar lo que los vecinos habían decidido (*tinham elegido*) con el resultado oficial (*foi eleito / foi eleita*)."
+          - "Usá *estar* o *ficar* para describir el estado de las áreas comunes (*está limpo*, *ficou seca*, *estão acesas*)."
+        checklist:
+          - "Distinguiste correctamente el participio regular y el corto según el auxiliar."
+          - "Todas las formas cortas concuerdan en género y número con el sujeto."
+          - "El texto suena como un comunicado real de edificio en Brasil."
+        model: "Prezados moradores, informamos os resultados da assembleia desta semana. A maioria dos condôminos tinha elegido a chapa dois, portanto o Rafa foi eleito síndico para o próximo mandato. A administração já havia pagado o serviço de manutenção da fachada, e toda a verba prevista para o trimestre foi gasta na troca das lâmpadas do corredor. Agora as luzes externas estão acesas automaticamente ao anoitecer e o salão de festas já está limpo após a pintura. Contamos com a colaboração de todos para manter o prédio organizado."
+        reviewed: true
+
+      - id: b2t5-5-wf-mudanca
+        type: writing-free
+        topic: b2.t5
+        prompt: "Conte em um texto curto como foi uma semana agitada de mudança e reforma no escritório no Rio, destacando o que cada pessoa já tinha feito e como os espaços ficaram no fim."
+        prompt_es: "Contá en un texto corto cómo fue una semana agitada de mudanza o reforma en la oficina o en casa en Río, destacando qué había hecho ya cada persona y cómo quedaron los espacios al final."
+        tips:
+          - "Alterná acciones previas (*tinha entregado*, *havia limpado*, *tinha secado*, *tinha soltado*) con resultados (*foram entregues*, *ficou seco*, *está limpo*)."
+          - "Recordá que en la norma culta los participios regulares nunca cambian de género ni de número."
+        checklist:
+          - "Usaste al menos cuatro verbos abundantes diferentes."
+          - "Respetaste el reparto *ter/haver* + regular y *ser/estar/ficar* + corto."
+          - "El relato tiene secuencia temporal clara y naturalidad en portugués brasileño."
+        model: "Esta semana foi corrida por causa da mudança para o novo escritório no Centro do Rio. Na segunda-feira, o Leo já tinha pagado a transportadora e a Ana havia entregado as chaves antigas na imobiliária. Na terça, todas as caixas foram entregues pela manhã, mas um cabo da internet estava solto na recepção. O Tom tinha limpado as mesas antes da chegada dos equipamentos, e a tinta da sala principal já ficou seca na quinta. No fim da sexta-feira, os novos contratos estavam impressos, os arquivos foram salvos na rede e o espaço finalmente ficou pronto para a equipe."
+        reviewed: true

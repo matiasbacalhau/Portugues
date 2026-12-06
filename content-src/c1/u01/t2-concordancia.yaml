@@ -1,0 +1,766 @@
+# C1 · Unidade 1 · Tema 2: Concordância avançada.
+# Escena: revisão de relatórios universitários, comunicados à imprensa e memorandos formais no Rio (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.case: haver | fazer | se | porcentagem | nominal.
+# Trampas para hispanohablantes:
+# - *haver* existencial (*Houve muitos debates*, *Havia poucas vagas*, *Deve haver soluções*) e *fazer* de tempo decorrido (*Faz três anos*) ficam SEMPRE no singular; *existir* concorda normalmente (*Existem muitas soluções*).
+# - Partícula *se*: apassivadora sem preposição (*Vendem-se livros*, *Analisam-se os dados*) concorda com o sujeito; com preposição (*Precisa-se de voluntários*, *Trata-se de temas urgentes*), o verbo fica sempre no singular.
+# - Porcentagens e partitivos: *A maioria dos alunos concorda / concordam*, *30% da população apoia*, *20% dos leitores preferem*.
+# - Concordância nominal: *anexo / anexa*, *meio* advérbio invariável (*meio cansada*) vs. numeral (*meia hora*), *bastante / bastantes*, *obrigado / obrigada*, *é proibido entrada* vs. *é proibida a entrada*.
+topic: c1.t2
+tags: [c1.concordancia]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Verbos impersonales: **haver** existencial (*Houve muitos debates*, *Havia poucas vagas*, *Deve haver soluções*) y **fazer** de tiempo transcurrido (*Faz três anos*) van **siempre en singular**, incluso con auxiliar. En cambio, **existir** concorda normalmente (*Existem muitas soluções*)."
+    - "Partícula **se**: sin preposición detrás del verbo es **pasiva** y el verbo concuerda con el sustantivo (*Vendem-se livros*, *Analisam-se os dados*). Con preposición (*de*, *em*, *a*), indetermina el sujeto y el verbo queda **siempre en singular** (*Precisa-se de voluntários*, *Trata-se de temas urgentes*)."
+    - "Porcentajes y partitivos: con *a maioria de* + plural se admite singular o plural (*A maioria dos alunos concorda / concordam*). Con porcentajes, el verbo concuerda con el determinante o con el número (*30% da população apoia*, *20% dos leitores preferem*)."
+    - "Trampas nominales: **anexo / anexa** concuerda con el sustantivo (*Seguem anexas as planilhas*); **meio** adverbio es invariable (*meio cansada*), pero como numeral varía (*meia hora*); **obrigado / obrigada** concuerda con quien habla; **é proibido** solo concuerda en femenino si hay artículo (*É proibido entrada* vs. *É proibida a entrada*)."
+  table:
+    head: ["Caso", "Forma culta (PT)", "Trampa habitual", "Ejemplo"]
+    rows:
+      - ["*haver* / *fazer* impessoal", "sempre no singular", "pluralizar (*houveram*, *fazem*, *devem haver*)", "Houve muitos debates; faz três anos."]
+      - ["*se* apassivador (VTD)", "concorda com o sujeito", "deixar no singular (*Vende-se livros*)", "Vendem-se livros; analisam-se os dados."]
+      - ["*se* indeterminado (VTI)", "sempre no singular", "pluralizar (*Precisam-se de...*, *Tratam-se de...*)", "Precisa-se de voluntários; trata-se de temas urgentes."]
+      - ["Porcentagens / partitivos", "concorda com o especificador", "misturar singular e plural sem critério", "30% da população apoia; 20% dos leitores preferem."]
+      - ["Nominal (*anexo*, *meio*, *proibido*)", "adjetivo varia; advérbio não", "usar *meia cansada*, *seguem anexo*, *é proibido a entrada*", "Ela está meio cansada; é proibida a entrada."]
+  more:
+    - "En locuciones verbales con *haver* existencial, la impersonalidad sube al verbo auxiliar: *Deve haver soluções* (nunca ~~Devem haver~~), *Pode haver atrasos* (nunca ~~Podem haver~~)."
+    - "*Bastante* es adverbio invariable delante de adjetivos o verbos (*Estavam bastante satisfeitos*), pero es adjetivo variable cuando significa 'muchos' delante de sustantivo plural (*Havia bastantes argumentos*)."
+    - "Con *é bom*, *é necessário* y *é proibido*, el determinante decide: sin artículo quedan en masculino neutro (*É proibido entrada*); con artículo concuerdan (*É proibida a entrada*)."
+    - "En agradecimientos formales e informales, *obrigado / obrigada* concuerda con el género de quien habla, no de quien escucha: una mujer siempre dice *obrigada*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Revisão do boletim universitário", context: "Segunda · 09:00 · a equipe revisa relatórios e comunicados da faculdade no Rio", context_es: "Lunes · 09:00 · el equipo revisa informes y comunicados de la facultad en Río"}
+    exercises:
+      - id: c1t2-1-det-impessoais
+        type: detective
+        tag: c1.concordancia
+        sentences:
+          - {pt: "Houve muitos debates durante a assembleia.", highlight: "Houve"}
+          - {pt: "Havia poucas vagas disponíveis no edital.", highlight: "Havia"}
+          - {pt: "Deve haver soluções técnicas para o atraso.", highlight: "Deve haver"}
+          - {pt: "Faz três anos que o laboratório funciona aqui.", highlight: "Faz"}
+          - {pt: "Existem várias propostas em análise.", highlight: "Existem"}
+        rules:
+          - {text: "*Haver* existencial (incluso en locución verbal) y *fazer* de tiempo transcurrido son impersonales y van siempre en singular; *existir* sí concuerda con su sujeto.", correct: true}
+          - {text: "Todos los verbos que indican existencia o tiempo van siempre en plural cuando el sustantivo siguiente está en plural."}
+          - {text: "Solo *haver* en presente es impersonal; en pasado o con verbo auxiliar pasa a concordar en plural."}
+        apply:
+          - {text: "Ontem ___ dois seminários sobre clima no auditório. (haver)", answers: ["houve"], dims: {case: haver}}
+          - {text: "___ quatro meses que a revista não publica uma edição especial. (fazer)", answers: ["Faz"], dims: {case: fazer}}
+          - {text: "Ainda ___ muitas dúvidas sobre o novo regulamento. (existir)", answers: ["existem"], dims: {case: haver}}
+        curiosities: ["En español también es norma culta *Hubo muchos debates* y *Hace tres años*, pero en portugués la impersonalidad también alcanza al auxiliar (*Deve haver soluções*)."]
+        reviewed: true
+
+      - id: c1t2-1-det-particula-se
+        type: detective
+        tag: c1.concordancia
+        sentences:
+          - {pt: "Analisam-se os dados do relatório semestral.", highlight: "Analisam-se"}
+          - {pt: "Publicaram-se três notas oficiais ontem.", highlight: "Publicaram-se"}
+          - {pt: "Precisa-se de voluntários para a feira de ciências.", highlight: "Precisa-se"}
+          - {pt: "Trata-se de temas urgentes para o conselho.", highlight: "Trata-se"}
+          - {pt: "Confia-se nos resultados da nova auditoria.", highlight: "Confia-se"}
+        rules:
+          - {text: "Sin preposición después del verbo (*se* pasivo), el verbo concuerda con el sustantivo; con preposición (*de*, *em*, *a*), el verbo queda siempre en singular.", correct: true}
+          - {text: "Con la partícula *se*, el verbo queda siempre en singular sin importar si hay preposición o no."}
+          - {text: "Cuando hay preposición después de *se*, el verbo va obligatoriamente en plural."}
+        apply:
+          - {text: "___ livros usados na biblioteca central toda sexta. (vender + se)", answers: ["Vendem-se"], dims: {case: se}}
+          - {text: "___ de revisores bilíngues para o periódico. (precisar + se)", answers: ["Precisa-se"], dims: {case: se}}
+          - {text: "___ de questões éticas muito delicadas. (tratar + se)", answers: ["Trata-se"], dims: {case: se}}
+        reviewed: true
+
+      - id: c1t2-1-ch-porcentagem
+        type: choice
+        tag: c1.concordancia
+        prompt: "A Ana revisa um gráfico sobre a pesquisa da faculdade. Qual frase está correta segundo a norma culta?"
+        prompt_es: "La Ana revisa un gráfico sobre la encuesta de la facultad. ¿Qué frase es correcta según la norma culta?"
+        options:
+          - {text: "Trinta por cento da população apoia o projeto.", correct: true}
+          - {text: "Houveram trinta por cento de respostas positivas.", rule: "El verbo *haver* existencial es impersonal y nunca se conjuga en plural."}
+          - {text: "Fazem dois meses que a pesquisa começou.", rule: "El verbo *fazer* de tiempo transcurrido permanece siempre en singular."}
+          - {text: "Precisam-se de mais dados sobre a pesquisa.", rule: "Cuando el verbo exige preposición (*de*), el sujeto es indeterminado y el verbo queda en singular."}
+        dims: {case: porcentagem}
+        reviewed: true
+
+      - id: c1t2-1-ch-nominal
+        type: choice
+        tag: c1.concordancia
+        prompt: "A Lea termina o memorando e anexa duas planilhas ao e-mail. Qual encerramento segue a norma culta?"
+        prompt_es: "La Lea termina el memorando y adjunta dos planillas al correo. ¿Qué cierre sigue la norma culta?"
+        options:
+          - {text: "Seguem anexas as duas planilhas revisadas.", correct: true}
+          - {text: "Seguem anexo as duas planilhas revisadas.", rule: "Como adjetivo, *anexo* concuerda en género y número con el sustantivo al que modifica."}
+          - {text: "A Lea estava meia cansada ao terminar o texto.", rule: "Con valor de adverbio ('un poco'), la palabra es invariable y no adopta marca femenina."}
+          - {text: "É proibido a entrada de visitantes sem crachá.", rule: "Cuando el sustantivo lleva artículo femenino, el predicativo también adopta la forma femenina."}
+        dims: {case: nominal}
+        reviewed: true
+
+      # Reserva
+      - id: c1t2-1-det-nominal
+        type: detective
+        tag: c1.concordancia
+        reserve: true
+        sentences:
+          - {pt: "Ela ficou meio cansada após a reunião.", highlight: "meio"}
+          - {pt: "A sessão durou meia hora apenas.", highlight: "meia"}
+          - {pt: "É proibido entrada sem identificação.", highlight: "proibido"}
+          - {pt: "É proibida a entrada sem identificação.", highlight: "proibida"}
+        rules:
+          - {text: "*Meio* es invariable como adverbio ('un poco') y variable como numeral ('mitad'); *é proibido* solo concuerda en femenino cuando hay artículo delante del sustantivo.", correct: true}
+          - {text: "*Meio* y *proibido* concuerdan siempre en femenino cuando hay un sustantivo femenino cerca."}
+          - {text: "*Meio* y *proibido* son siempre invariables en portugués culto."}
+        apply:
+          - {text: "A diretora pareceu ___ preocupada com o prazo. (meio)", answers: ["meio"], dims: {case: nominal}}
+          - {text: "É ___ a permanência de alunos fora do horário. (proibido)", answers: ["proibida"], dims: {case: nominal}}
+        reviewed: true
+
+      - id: c1t2-1-ch-obrigada
+        type: choice
+        tag: c1.concordancia
+        reserve: true
+        prompt: "A Ana agradece ao Rafa pela revisão do boletim. Qual fala segue a concordância nominal padrão?"
+        prompt_es: "La Ana le agradece al Rafa por la revisión del boletín. ¿Qué frase sigue la concordancia nominal estándar?"
+        options:
+          - {text: "Muito obrigada pela revisão cuidadosa, Ana.", correct: true}
+          - {text: "Muito obrigado pela revisão cuidadosa, Rafa.", rule: "Quien agradece es mujer, así que el adjetivo de agradecimiento concuerda en femenino."}
+          - {text: "Fiquei bastantes satisfeita com a revisão, Rafa.", rule: "Cuando modifica a un adjetivo, el intensificador funciona como adverbio invariable."}
+        dims: {case: nominal}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Bancada de revisão", context: "Segunda · 10:30 · você ajusta frases soltas de boletins e ofícios antes da impressão", context_es: "Lunes · 10:30 · ajustás frases sueltas de boletines y oficios antes de la impresión"}
+    exercises:
+      - id: c1t2-2-gap-haver-passado
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *haver* no pretérito perfeito."
+        context_es: "Completá con *haver* en pretérito perfecto."
+        text: "Na semana passada, ___ muitos debates sobre a reforma curricular."
+        answers: ["houve"]
+        dims: {case: haver}
+        errors:
+          - {answer: "houveram", rule: "En sentido existencial, *haver* es impersonal y nunca se conjuga en plural."}
+        reviewed: true
+
+      - id: c1t2-2-gap-haver-locucao
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com a locução *dever + haver* no presente."
+        context_es: "Completá con la locución *dever + haver* en presente."
+        text: "___ medidas imediatas para evitar novos atrasos no orçamento."
+        answers: ["Deve haver"]
+        dims: {case: haver}
+        errors:
+          - {answer: "Devem haver", rule: "En una locución con *haver* existencial, la impersonalidad pasa al auxiliar, que queda en singular."}
+        reviewed: true
+
+      - id: c1t2-2-gap-fazer-tempo
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *fazer* indicando tempo decorrido."
+        context_es: "Completá con *fazer* indicando tiempo transcurrido."
+        text: "___ cinco anos que o instituto publica este anuário."
+        answers: ["Faz"]
+        dims: {case: fazer}
+        errors:
+          - {answer: "Fazem", rule: "Con sentido de tiempo transcurrido, el verbo queda siempre en tercera persona del singular."}
+        reviewed: true
+
+      - id: c1t2-2-gap-se-passiva
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *analisar* + partícula apassivadora no presente."
+        context_es: "Completá con *analisar* + partícula pasiva en presente."
+        text: "No laboratório central, ___ os dados coletados durante o trimestre."
+        answers: ["analisam-se"]
+        dims: {case: se}
+        errors:
+          - {answer: "analisa-se", rule: "Sin preposición, el sujeto paciente es plural (*os dados*) y exige concordancia plural."}
+        reviewed: true
+
+      - id: c1t2-2-gap-se-indet
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *precisar* + *se* no presente."
+        context_es: "Completá con *precisar* + *se* en presente."
+        text: "___ de novos estagiários para o setor de comunicação."
+        answers: ["Precisa-se"]
+        dims: {case: se}
+        errors:
+          - {answer: "Precisam-se", rule: "Con verbo seguido de preposición (*de*), el sujeto es indeterminado y el verbo queda en singular."}
+        reviewed: true
+
+      - id: c1t2-2-gap-porcentagem
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *preferir* no presente do indicativo."
+        context_es: "Completá con *preferir* en presente del indicativo."
+        text: "Apenas 20% dos leitores ___ a versão impressa do boletim."
+        answers: ["preferem"]
+        dims: {case: porcentagem}
+        errors:
+          - {answer: "prefere", rule: "Con porcentaje plural y determinante plural (*dos leitores*), el verbo va en plural."}
+        reviewed: true
+
+      - id: c1t2-2-gap-anexa
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com o adjetivo *anexo* concordando com o substantivo."
+        context_es: "Completá con el adjetivo *anexo* concordando con el sustantivo."
+        text: "Encaminho ___ a ata assinada pela diretoria."
+        answers: ["anexa"]
+        dims: {case: nominal}
+        errors:
+          - {answer: "anexo", rule: "Como adjetivo, concuerda en género y número con *a ata*."}
+        reviewed: true
+
+      - id: c1t2-2-gap-bastantes
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *bastante* com valor de 'muitos'."
+        context_es: "Completá con *bastante* con valor de 'muchos'."
+        text: "A banca apresentou ___ argumentos a favor da mudança."
+        answers: ["bastantes"]
+        dims: {case: nominal}
+        errors:
+          - {answer: "bastante", rule: "Delante de un sustantivo plural, con sentido de 'muchos', funciona como adjetivo y adopta marca de plural."}
+        reviewed: true
+
+      - id: c1t2-2-se-havia
+        type: spot-error
+        tag: c1.concordancia
+        prompt: "Trecho do relatório do Leo. Há um erro de concordância."
+        prompt_es: "Fragmento del informe del Leo. Hay un error de concordancia."
+        tokens: ["No", "arquivo", "antigo,", "haviam", "poucas", "cópias", "disponíveis."]
+        wrong: 3
+        corrections: ["havia"]
+        rule: "En sentido existencial, *haver* es impersonal y se mantiene en tercera persona del singular."
+        dims: {case: haver}
+        reviewed: true
+
+      - id: c1t2-2-ord-trata-se
+        type: order
+        tag: c1.concordancia
+        prompt: "Ordene a frase de abertura do memorando."
+        prompt_es: "Ordená la frase de apertura del memorando."
+        chunks: ["urgentes.", "de", "temas", "Trata-se"]
+        answers: [["Trata-se", "de", "temas", "urgentes."]]
+        dims: {case: se}
+        reviewed: true
+
+      - id: c1t2-2-se-meio
+        type: spot-error
+        tag: c1.concordancia
+        prompt: "Nota da Lea sobre a apresentação. Há um erro de concordância."
+        prompt_es: "Nota de la Lea sobre la presentación. Hay un error de concordancia."
+        tokens: ["A", "coordenadora", "ficou", "meia", "surpresa", "com", "os", "números."]
+        wrong: 3
+        corrections: ["meio"]
+        rule: "Con valor de adverbio ('un poco'), esta palabra es invariable y no toma forma femenina."
+        dims: {case: nominal}
+        reviewed: true
+
+      - id: c1t2-2-ord-proibida
+        type: order
+        tag: c1.concordancia
+        prompt: "Ordene o aviso para a porta do laboratório."
+        prompt_es: "Ordená el aviso para la puerta del laboratorio."
+        chunks: ["a entrada", "É", "sem crachá.", "proibida"]
+        answers: [["É", "proibida", "a entrada", "sem crachá."]]
+        dims: {case: nominal}
+        reviewed: true
+
+      - id: c1t2-2-ch-existir
+        type: choice
+        tag: c1.concordancia
+        prompt: "O Tom quer trocar o verbo impessoal por *existir* na frase sobre soluções. Qual versão está correta?"
+        prompt_es: "El Tom quiere cambiar el verbo impersonal por *existir* en la frase sobre soluciones. ¿Qué versión es correcta?"
+        options:
+          - {text: "Existem muitas soluções viáveis para o problema.", correct: true}
+          - {text: "Existe muitas soluções viáveis para o problema.", rule: "A diferencia de *haver*, el verbo *existir* es personal y concuerda con su sujeto plural."}
+          - {text: "Devem haver muitas soluções viáveis para o problema.", rule: "Con *haver* existencial, el verbo auxiliar también permanece en singular."}
+        dims: {case: haver}
+        reviewed: true
+
+      - id: c1t2-2-ord-maioria
+        type: order
+        tag: c1.concordancia
+        prompt: "Ordene a conclusão sobre a votação dos estudantes."
+        prompt_es: "Ordená la conclusión sobre la votación de los estudiantes."
+        chunks: ["com o parecer.", "A maioria", "concorda", "dos alunos"]
+        answers: [["A maioria", "dos alunos", "concorda", "com o parecer."]]
+        dims: {case: porcentagem}
+        reviewed: true
+
+      # Reserva
+      - id: c1t2-2-se-vendem
+        type: spot-error
+        tag: c1.concordancia
+        reserve: true
+        prompt: "Cartaz da feira universitária. Há um erro de concordância."
+        prompt_es: "Cartel de la feria universitaria. Hay un error de concordancia."
+        tokens: ["Vende-se", "equipamentos", "de", "medição", "no", "bazar", "anual."]
+        wrong: 0
+        corrections: ["Vendem-se"]
+        rule: "Sin preposición, el sujeto paciente es plural (*equipamentos*) y el verbo debe concordar con él."
+        dims: {case: se}
+        reviewed: true
+
+      - id: c1t2-2-ord-faz-anos
+        type: order
+        tag: c1.concordancia
+        reserve: true
+        prompt: "Ordene a frase sobre o tempo da equipe no projeto."
+        prompt_es: "Ordená la frase sobre el tiempo del equipo en el proyecto."
+        chunks: ["três anos", "que", "trabalhamos juntos.", "Faz"]
+        answers: [["Faz", "três anos", "que", "trabalhamos juntos."]]
+        dims: {case: fazer}
+        reviewed: true
+
+      - id: c1t2-2-se-proibido
+        type: spot-error
+        tag: c1.concordancia
+        reserve: true
+        prompt: "Placa na entrada do prédio. Há um erro de concordância."
+        prompt_es: "Cartel en la entrada del edificio. Hay un error de concordancia."
+        tokens: ["É", "proibida", "entrada", "de", "animais", "no", "auditório."]
+        wrong: 1
+        corrections: ["proibido"]
+        rule: "Sin artículo delante del sustantivo, la expresión se mantiene en masculino neutro."
+        dims: {case: nominal}
+        reviewed: true
+
+      - id: c1t2-2-ord-anexas
+        type: order
+        tag: c1.concordancia
+        reserve: true
+        prompt: "Ordene o encerramento formal do e-mail com os documentos."
+        prompt_es: "Ordená el cierre formal del correo con los documentos."
+        chunks: ["as planilhas", "Seguem", "do trimestre.", "anexas"]
+        answers: [["Seguem", "anexas", "as planilhas", "do trimestre."]]
+        dims: {case: nominal}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Nota à imprensa da reitoria", context: "Terça · 11:00 · o Rafa envia um comunicado oficial para conferência antes da divulgação", context_es: "Martes · 11:00 · el Rafa envía un comunicado oficial para control antes de su difusión"}
+    exercises:
+      - id: c1t2-3-read-comunicado
+        type: reading
+        title: "Comunicado oficial — Reforma da Biblioteca Central"
+        text: |
+          Rio de Janeiro, 14 de maio
+
+          Prezados membros da comunidade acadêmica,
+
+          Faz três anos que a diretoria estuda a modernização da Biblioteca Central. Durante o último semestre, houve muitos debates entre docentes, técnicos e estudantes, e hoje existem propostas concretas para ampliar o acervo digital.
+
+          No levantamento interno, 30% da população universitária apoia a ampliação do horário noturno, enquanto 20% dos leitores preferem reforçar o empréstimo domiciliar. A maioria dos alunos concorda com a reforma gradual, sem fechamento total do prédio.
+
+          Com o início das obras na próxima segunda-feira, restringem-se os empréstimos no segundo andar, e é proibida a entrada de pessoas sem crachá na ala norte. Precisa-se de voluntários para orientar os visitantes nos primeiros dias. Seguem anexas as plantas atualizadas do projeto.
+
+          Atenciosamente,
+          Coordenação de Comunicação
+        questions:
+          - tag: c1.concordancia
+            prompt: "Por que o comunicado usa «houve muitos debates» no singular, mas «existem propostas concretas» no plural?"
+            options:
+              - {text: "Porque *haver* existencial é impessoal, enquanto *existir* concorda com o sujeito.", correct: true}
+              - {text: "Porque *debates* funciona como adjunto adverbial de tempo.", rule: "*muitos debates* es el complemento directo de un verbo impersonal.", content: true}
+              - {text: "Porque apenas verbos no presente podem ir para o plural.", rule: "La diferencia depende de que *haver* es impersonal y *existir* es personal.", content: true}
+            dims: {case: haver}
+          - tag: c1.concordancia
+            prompt: "Segundo o levantamento interno, o que prefere a parcela de 20% dos leitores?"
+            options:
+              - {text: "Reforçar o empréstimo domiciliar.", correct: true}
+              - {text: "Fechar o prédio durante toda a obra.", rule: "La mayoría apoya una reforma gradual sin cierre total.", content: true}
+              - {text: "Reduzir o acervo digital da biblioteca.", rule: "El comunicado habla de ampliar el acervo digital.", content: true}
+            dims: {case: porcentagem}
+          - tag: c1.concordancia
+            prompt: "Por que «Precisa-se de voluntários» fica no singular no texto?"
+            options:
+              - {text: "Porque há preposição após o verbo e o sujeito é indeterminado.", correct: true}
+              - {text: "Porque o autor esqueceu de flexionar o verbo para combinar com o plural.", rule: "Es la forma culta obligatoria con verbos regidos por preposición.", content: true}
+              - {text: "Porque *voluntários* está no singular na norma culta.", rule: "*voluntários* es plural, pero no cumple función de sujeto.", content: true}
+            dims: {case: se}
+          - tag: c1.concordancia
+            prompt: "Por que o texto escreve «Seguem anexas as plantas» e «é proibida a entrada» no feminino?"
+            options:
+              - {text: "Porque *anexas* concorda com *as plantas* e *proibida* concorda com *a entrada* por haver artigo.", correct: true}
+              - {text: "Porque esses dois adjetivos nunca admitem forma masculina em comunicados.", rule: "Ambos varían según el género del sustantivo o la presencia de artículo.", content: true}
+              - {text: "Porque o comunicado foi assinado por uma coordenação feminina.", rule: "La concordancia se rige por el sustantivo al que se refiere cada adjetivo.", content: true}
+            dims: {case: nominal}
+        reviewed: true
+
+      - id: c1t2-3-tr-houve
+        type: translate
+        tag: c1.concordancia
+        from: es
+        source: "Hubo muchos debates sobre el presupuesto."
+        answers: ["Houve muitos debates sobre o orçamento."]
+        dims: {case: haver}
+        errors:
+          - {answer: "Houveram muitos debates sobre o orçamento.", rule: "Con sentido existencial, *haver* es impersonal y permanece siempre en singular."}
+        reviewed: true
+
+      - id: c1t2-3-se-trata
+        type: spot-error
+        tag: c1.concordancia
+        prompt: "Frase do memorando do Martín. Há um erro de concordância."
+        prompt_es: "Frase del memorando del Martín. Hay un error de concordancia."
+        tokens: ["Tratam-se", "de", "temas", "urgentes", "para", "o", "departamento."]
+        wrong: 0
+        corrections: ["Trata-se"]
+        rule: "Con verbo seguido de preposición (*de*), el sujeto es indeterminado y el verbo queda en singular."
+        dims: {case: se}
+        reviewed: true
+
+      - id: c1t2-3-tr-precisa
+        type: translate
+        tag: c1.concordancia
+        from: es
+        source: "Se necesitan voluntarios para el evento."
+        answers: ["Precisa-se de voluntários para o evento."]
+        dims: {case: se}
+        errors:
+          - {answer: "Precisam-se de voluntários para o evento.", rule: "Cuando el verbo exige preposición (*de*), el *se* indetermina el sujeto y el verbo queda en singular."}
+        reviewed: true
+
+      - id: c1t2-3-se-anexos
+        type: spot-error
+        tag: c1.concordancia
+        prompt: "E-mail do Tom para a reitoria. Há um erro de concordância."
+        prompt_es: "Correo del Tom para el rectorado. Hay un error de concordancia."
+        tokens: ["Seguem", "anexo", "as", "tabelas", "com", "os", "gastos", "mensais."]
+        wrong: 1
+        corrections: ["anexas"]
+        rule: "Como adjetivo, debe concordar en género y número con el sustantivo femenino plural (*as tabelas*)."
+        dims: {case: nominal}
+        reviewed: true
+
+      - id: c1t2-3-tr-meio
+        type: translate
+        tag: c1.concordancia
+        from: es
+        source: "Ella está medio cansada hoy."
+        answers: ["Ela está meio cansada hoje."]
+        dims: {case: nominal}
+        errors:
+          - {answer: "Ela está meia cansada hoje.", rule: "Como adverbio ('un poco'), esta palabra es invariable y no adopta marca femenina."}
+        reviewed: true
+
+      - id: c1t2-3-se-deve-haver
+        type: spot-error
+        tag: c1.concordancia
+        prompt: "Nota do Leo no relatório anual. Há um erro de concordância."
+        prompt_es: "Nota del Leo en el informe anual. Hay un error de concordancia."
+        tokens: ["Devem", "haver", "alternativas", "mais", "econômicas", "para", "o", "campus."]
+        wrong: 0
+        corrections: ["Deve"]
+        rule: "En locución verbal con *haver* existencial, el auxiliar hereda la impersonalidad y queda en singular."
+        dims: {case: haver}
+        reviewed: true
+
+      - id: c1t2-3-tr-faz
+        type: translate
+        tag: c1.concordancia
+        from: es
+        source: "Hace tres años que vivo en Río."
+        answers: ["Faz três anos que moro no Rio.", "Faz três anos que eu moro no Rio."]
+        dims: {case: fazer}
+        errors:
+          - {answer: "Fazem três anos que moro no Rio.", rule: "Con valor de tiempo transcurrido, el verbo *fazer* es impersonal y queda siempre en singular."}
+        reviewed: true
+
+      - id: c1t2-3-se-obrigado
+        type: spot-error
+        tag: c1.concordancia
+        prompt: "Fala da Ana no encerramento do encontro. Há um erro de concordância."
+        prompt_es: "Intervención de la Ana al cierre del encuentro. Hay un error de concordancia."
+        tokens: ["A", "Ana", "agradeceu", "e", "disse:", "obrigado", "pelo", "apoio!"]
+        wrong: 5
+        corrections: ["obrigada"]
+        rule: "Quien agradece es una mujer (*a Ana*), por lo que el adjetivo concuerda en femenino."
+        dims: {case: nominal}
+        reviewed: true
+
+      # Reserva
+      - id: c1t2-3-tr-vendem
+        type: translate
+        tag: c1.concordancia
+        reserve: true
+        from: es
+        source: "Se venden libros técnicos en la librería."
+        answers: ["Vendem-se livros técnicos na livraria."]
+        dims: {case: se}
+        errors:
+          - {answer: "Vende-se livros técnicos na livraria.", rule: "Sin preposición, el *se* es pasivo y el verbo concuerda con el sujeto plural (*livros técnicos*)."}
+        reviewed: true
+
+      - id: c1t2-3-se-bastante
+        type: spot-error
+        tag: c1.concordancia
+        reserve: true
+        prompt: "Trecho do parecer do Rafa. Há um erro de concordância."
+        prompt_es: "Fragmento del dictamen del Rafa. Hay un error de concordancia."
+        tokens: ["Os", "autores", "estavam", "bastantes", "satisfeitos", "com", "a", "edição."]
+        wrong: 3
+        corrections: ["bastante"]
+        rule: "Delante de un adjetivo (*satisfeitos*), funciona como adverbio de intensidad y es invariable."
+        dims: {case: nominal}
+        reviewed: true
+
+      - id: c1t2-3-tr-proibida
+        type: translate
+        tag: c1.concordancia
+        reserve: true
+        from: es
+        source: "Está prohibida la entrada sin credencial."
+        answers: ["É proibida a entrada sem crachá.", "Está proibida a entrada sem crachá."]
+        dims: {case: nominal}
+        errors:
+          - {answer: "É proibido a entrada sem crachá.", rule: "Cuando el sustantivo lleva artículo femenino (*a entrada*), el adjetivo también va en femenino."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Fechamento do relatório anual", context: "Quarta · 14:00 · você fecha o relatório acadêmico com a equipe editorial no Rio", context_es: "Miércoles · 14:00 · cerrás el informe académico con el equipo editorial en Río"}
+    field: academico
+    exercises:
+      - id: c1t2-4-sit-edital
+        type: situation
+        scene: {title: "Revisando o edital", context: "14:05 · o Leo confere a abertura do texto sobre bolsas", context_es: "14:05 · el Leo revisa la apertura del texto sobre becas"}
+        bubbles:
+          - {who: them, text: "O texto fala das mudanças no programa de bolsas. Como deixo a frase no passado e no presente?"}
+          - {who: me, text: "No ano passado ___ (haver) poucos recursos, mas agora ___ (existir) novas bolsas para pesquisadores."}
+        gaps:
+          - tag: c1.concordancia
+            answers: ["houve"]
+            dims: {case: haver}
+            errors:
+              - {answer: "houveram", rule: "En sentido existencial, *haver* es impersonal y queda siempre en singular."}
+          - tag: c1.concordancia
+            answers: ["existem"]
+            dims: {case: haver}
+            errors:
+              - {answer: "existe", rule: "El verbo *existir* es personal y concuerda con el sujeto plural (*novas bolsas*)."}
+        reviewed: true
+
+      - id: c1t2-4-tf-passiva
+        type: transform
+        tag: c1.concordancia
+        source: "Os técnicos revisam os relatórios mensais."
+        instruction: "Reescreva a frase na voz passiva sintética com a partícula *se* (mantendo o tempo presente)."
+        answers: ["Revisam-se os relatórios mensais."]
+        dims: {case: se}
+        reviewed: true
+
+      - id: c1t2-4-sit-comunicado
+        type: situation
+        scene: {title: "Ajustando a voz passiva", context: "14:15 · a Ana revisa os avisos da coordenação", context_es: "14:15 · la Ana revisa los avisos de la coordinación"}
+        bubbles:
+          - {who: them, text: "Na seção de serviços, fico em dúvida com a partícula *se* nos dois verbos."}
+          - {who: me, text: "No primeiro caso, ___ (analisar + se) os projetos enviados, e no segundo, ___ (precisar + se) de monitores para o evento."}
+        gaps:
+          - tag: c1.concordancia
+            answers: ["analisam-se"]
+            dims: {case: se}
+            errors:
+              - {answer: "analisa-se", rule: "Sin preposición, el sujeto paciente es plural (*os projetos*) y exige concordancia plural."}
+          - tag: c1.concordancia
+            answers: ["precisa-se"]
+            dims: {case: se}
+            errors:
+              - {answer: "precisam-se", rule: "Con preposición (*de*), el sujeto es indeterminado y el verbo queda en singular."}
+        reviewed: true
+
+      - id: c1t2-4-gap-fazer
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *fazer* indicando tempo decorrido."
+        context_es: "Completá con *fazer* indicando tiempo transcurrido."
+        text: "___ dois semestres que o grupo publica artigos em conjunto."
+        answers: ["Faz"]
+        dims: {case: fazer}
+        errors:
+          - {answer: "Fazem", rule: "Con sentido de tiempo transcurrido, el verbo queda siempre en singular."}
+        reviewed: true
+
+      - id: c1t2-4-sit-pesquisa
+        type: situation
+        scene: {title: "Dados da pesquisa", context: "14:25 · o Tom confere os percentuais do gráfico", context_es: "14:25 · el Tom controla los porcentajes del gráfico"}
+        bubbles:
+          - {who: them, text: "Como concordo os verbos com esses números da enquete estudantil?"}
+          - {who: me, text: "Escreva assim: 30% da população ___ (apoiar) a mudança, e a maioria dos alunos ___ (concordar) com o novo calendário."}
+        gaps:
+          - tag: c1.concordancia
+            answers: ["apoia"]
+            dims: {case: porcentagem}
+            errors:
+              - {answer: "apoiam", rule: "Con porcentaje seguido de determinante singular (*da população*), el verbo queda en singular."}
+          - tag: c1.concordancia
+            answers: ["concorda", "concordam"]
+            dims: {case: porcentagem}
+        lt_ignore: [A_MAIORIA_SINGULAR]
+        reviewed: true
+
+      - id: c1t2-4-tf-haver
+        type: transform
+        tag: c1.concordancia
+        source: "Existem muitas dúvidas sobre o edital."
+        instruction: "Reescreva a frase substituindo *existir* pelo verbo *haver* no presente."
+        answers: ["Há muitas dúvidas sobre o edital."]
+        dims: {case: haver}
+        reviewed: true
+
+      - id: c1t2-4-gap-meia
+        type: gap
+        tag: c1.concordancia
+        context: "Complete com *meio* no sentido de metade."
+        context_es: "Completá con *meio* en sentido de mitad."
+        text: "A defesa do relatório durou apenas ___ hora."
+        answers: ["meia"]
+        dims: {case: nominal}
+        errors:
+          - {answer: "meio", rule: "Como numeral que indica mitad, concuerda en género con *hora*."}
+        reviewed: true
+
+      - id: c1t2-4-sit-anexo
+        type: situation
+        scene: {title: "Envio do memorando", context: "14:35 · a Lea prepara o e-mail final para a reitoria", context_es: "14:35 · la Lea prepara el correo final para el rectorado"}
+        bubbles:
+          - {who: them, text: "Estou cansada, mas já anexei a documentação. Como confirmo o envio e o aviso da sala?"}
+          - {who: me, text: "Coloque que seguem ___ (anexo) as certidões e lembre que é ___ (proibido) a entrada sem autorização."}
+        gaps:
+          - tag: c1.concordancia
+            answers: ["anexas"]
+            dims: {case: nominal}
+            errors:
+              - {answer: "anexo", rule: "Como adjetivo, concuerda en género y número con *as certidões*."}
+          - tag: c1.concordancia
+            answers: ["proibida"]
+            dims: {case: nominal}
+            errors:
+              - {answer: "proibido", rule: "Con artículo femenino delante del sustantivo (*a entrada*), el adjetivo también va en femenino."}
+        reviewed: true
+
+      - id: c1t2-4-gap-obrigada
+        type: gap
+        tag: c1.concordancia
+        context: "A Lea agradece ao Martín pelo envio das tabelas."
+        context_es: "La Lea le agradece al Martín por el envío de las tablas."
+        text: "Muito ___, Martín! As tabelas ficaram impecáveis."
+        answers: ["obrigada"]
+        dims: {case: nominal}
+        errors:
+          - {answer: "obrigado", rule: "Como quien habla es mujer (*a Lea*), el adjetivo de agradecimiento va en femenino."}
+        reviewed: true
+
+      - id: c1t2-4-dict-relatorio
+        type: dictation
+        tag: c1.concordancia
+        text: "Houve bastantes avanços no projeto e seguem anexas as planilhas."
+        dims: {case: haver}
+        reviewed: true
+
+      # Reserva
+      - id: c1t2-4-tf-deve-haver
+        type: transform
+        tag: c1.concordancia
+        reserve: true
+        source: "Devem existir soluções rápidas para o atraso."
+        instruction: "Reescreva a frase trocando *existir* por *haver* e ajustando a concordância."
+        answers: ["Deve haver soluções rápidas para o atraso."]
+        dims: {case: haver}
+        reviewed: true
+
+      - id: c1t2-4-gap-trata-se
+        type: gap
+        tag: c1.concordancia
+        reserve: true
+        context: "Complete com *tratar* + *se* no presente."
+        context_es: "Completá con *tratar* + *se* en presente."
+        text: "___ de pareceres sigilosos da comissão de ética."
+        answers: ["Trata-se"]
+        dims: {case: se}
+        errors:
+          - {answer: "Tratam-se", rule: "Con preposición (*de*), el verbo queda siempre en singular."}
+        reviewed: true
+
+      - id: c1t2-4-dict-se
+        type: dictation
+        tag: c1.concordancia
+        reserve: true
+        text: "Precisa-se de revisores e vendem-se livros técnicos na secretaria."
+        dims: {case: se}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Redação institucional", context: "Quinta · 16:00 · você redige comunicados e relatórios formais para a universidade no Rio", context_es: "Jueves · 16:00 · redactás comunicados e informes formales para la universidad en Río"}
+    exercises:
+      - id: c1t2-5-wg-memorando
+        type: writing-guided
+        topic: c1.t2
+        prompt: "Redija um memorando breve para a diretoria resumindo o andamento de um projeto acadêmico e anexando documentos."
+        prompt_es: "Redactá un memorando breve para la dirección resumiendo el avance de un proyecto académico y adjuntando documentos."
+        constraints:
+          - "Usá al menos un verbo impersonal (*houve*, *havia*, *deve haver* o *faz* + tiempo)."
+          - "Incluí una estructura con *se* (pasivo o de indeterminación)."
+          - "Cerrá usando *anexo / anexa* concordando correctamente con el documento adjunto."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Chequeá si el verbo con *se* lleva preposición (*precisa-se de*, *trata-se de* siempre en singular; *analisam-se os dados* en plural)."
+          - "Recordá que *anexo* varía en género y número igual que cualquier adjetivo."
+        checklist:
+          - "Usaste verbos impersonales siempre en singular."
+          - "Concordaste correctamente las estructuras con *se*."
+          - "Ajustaste el género y número de *anexo / anexa*."
+        model: "Prezados diretores, faz dois anos que nossa equipe acompanha o programa de bolsas da faculdade. Durante o último trimestre, houve muitos avanços na captação de dados e analisam-se agora os indicadores finais. Além disso, precisa-se de mais dois bolsistas para apoiar o atendimento ao público. A maioria dos coordenadores concorda com a renovação do convênio. Seguem anexas as planilhas com o balanço completo do período. Atenciosamente, Equipe Editorial."
+        reviewed: true
+
+      - id: c1t2-5-wg-comunicado
+        type: writing-guided
+        topic: c1.t2
+        prompt: "Escreva uma nota à imprensa divulgando os resultados de uma pesquisa universitária e as novas regras de acesso ao laboratório."
+        prompt_es: "Escribí una gacetilla de prensa difundiendo los resultados de una encuesta universitaria y las nuevas reglas de acceso al laboratorio."
+        constraints:
+          - "Incluí al menos un porcentaje con concordancia cuidada (*30% da população...*, *20% dos leitores...*)."
+          - "Usá *é proibido* o *é proibida* con el criterio correcto de artículo."
+          - "Incluí *meio* o *bastante / bastantes* en un contexto natural."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Con *é proibido*, ponelo en femenino solo si el sustantivo lleva artículo (*é proibida a entrada*)."
+          - "*Meio* con sentido de 'un poco' es siempre invariable (*meio sobrecarregada*)."
+        checklist:
+          - "Concordaste los porcentajes con su determinante."
+          - "Aplicaste bien la regla de artículo en *é proibido / proibida*."
+          - "Usaste *meio* o *bastante(s)* sin errores de flexión."
+        model: "A Universidade divulga hoje os dados da consulta sobre o novo laboratório de mídia. Segundo o levantamento, 40% da comunidade apoia o funcionamento aos sábados, e 25% dos estudantes preferem agendar horários à noite. Existem bastantes demandas por equipamentos atualizados, e deve haver um novo edital ainda neste semestre. A equipe esteve meio sobrecarregada durante a apuração, mas entregou o relatório no prazo. Com a reforma elétrica em andamento, é proibida a entrada de pessoas sem crachá na sala de servidores. Os resultados detalhados ficam disponíveis no portal institucional."
+        reviewed: true
+
+      - id: c1t2-5-wf-relatorio
+        type: writing-free
+        topic: c1.t2
+        prompt: "Imagine que você é responsável pela revisão final de um relatório anual no Rio de Janeiro. Escreva um parágrafo formal apresentando o histórico da iniciativa, os resultados obtidos, as necessidades atuais e as orientações para o público."
+        prompt_es: "Imaginá que sos responsable de la revisión final de un informe anual en Río de Janeiro. Escribí un párrafo formal presentando el historial de la iniciativa, los resultados obtenidos, las necesidades actuales y las pautas para el público."
+        tips:
+          - "Combiná al menos tres focos del tema: impersonales (*haver / fazer*), *se* pasivo o indeterminado, porcentajes/partitivos y concordancia nominal."
+          - "Mantené un registro formal, claro y sin clíticos al inicio de oración."
+        checklist:
+          - "Todos los verbos impersonales quedaron en singular."
+          - "No confundiste *se* pasivo con *se* indeterminado."
+          - "La concordancia nominal (*anexo*, *proibido*, *bastante*, *meio*) respeta la norma culta."
+        model: "Faz quatro anos que o Observatório Universitário monitora a mobilidade nos campi do Rio de Janeiro. Ao longo do último ciclo, houve bastantes debates com os centros acadêmicos, e hoje existem propostas sólidas para ampliar a frota interna. Os dados mostram que a maioria dos alunos concorda com a integração dos horários, enquanto 30% dos usuários preferem linhas expressas pela manhã. Atualmente, trata-se de investimentos prioritários e precisa-se de apoio técnico para concluir a sinalização. Nas áreas em obra, é proibido estacionamento de veículos particulares, e seguem anexos os mapas atualizados de circulação."
+        reviewed: true

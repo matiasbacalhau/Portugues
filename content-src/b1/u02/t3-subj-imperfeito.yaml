@@ -1,0 +1,767 @@
+# B1 · Unidade 2 · Tema 3: Imperfeito do subjuntivo e condicional (futuro do pretérito).
+# Escena: soñando con vivir en Brasil, mejoras imaginarias en la ciudad y pedidos corteses.
+# dims.person: eu | ele | nos | eles; dims.form: subj | cond | hipotese | cortesia | como_se.
+# Trampas para hispanohablantes:
+# - El imperfecto del subjuntivo en portugués termina SOLO en *-sse* (*tivesse*, *fosse*, *pudesse*), NUNCA en *-ra* (*tuviera*, *fuera*, *pudiera*).
+# - Acento obligatorio en *nós*: *falássemos*, *tivéssemos*, *fôssemos*, *abríssemos*, *pudéssemos*.
+# - El condicional (*futuro do pretérito*) solo tiene 3 irregulares: *fazer → faria*, *dizer → diria*, *trazer → traria*.
+# - *ter*, *poder*, *saber*, *querer*, *vir* son REGULARES en condicional (*teria*, *poderia*, *saberia*, *quereria*, *viria*), NUNCA *tendría/podría*.
+# - En pedidos corteses se usa *Eu gostaria de...* o *Você poderia...*, nunca *quisesse* (falso calco de *quisiera*).
+topic: b1.t3
+tags: [b1.subj.imperfeito]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El **imperfeito do subjuntivo** en portugués usa **solo la terminación *-sse*** (nunca el *-ra* del español): se parte de la 3.ª persona del plural del pretérito perfecto, se quita *-ram* y se agrega *-sse / -ssemos / -ssem* (*falaram → falasse*, *tiveram → tivesse*, *foram → fosse*, *puderam → pudesse*)."
+    - "En **nós**, el imperfeito do subjuntivo lleva siempre acento gráfico en la vocal anterior a *-ssemos*: *falássemos*, *tivéssemos*, *pudéssemos*, *fôssemos*, *abríssemos*."
+    - "El **condicional** (*futuro do pretérito*) se forma con el infinitivo + *-ia, -ia, -íamos, -iam* (*viajaria, gostaria, iria*). Solo hay **3 verbos irregulares**: *fazer → faria*, *dizer → diria*, *trazer → traria*. Todos los demás —incluidos *ter, poder, saber, querer, vir*— son regulares (*teria, poderia, saberia, quereria, viria*)."
+    - "Se combinan para expresar hipótesis (*Se eu tivesse tempo, viajaria mais*), pedidos o deseos corteses (*Eu gostaria de um café*, *Você poderia ajudar?*) y comparaciones irreales con *como se* (*Ele fala como se morasse aqui*)."
+  table:
+    head: ["Verbo", "Pret. perf. (eles)", "Imperf. subjuntivo (eu · nós · eles)", "Condicional (eu · nós · eles)"]
+    rows:
+      - ["falar", "falaram", "falasse · falássemos · falassem", "falaria · falaríamos · falariam"]
+      - ["comer", "comeram", "comesse · comêssemos · comessem", "comeria · comeríamos · comeriam"]
+      - ["abrir", "abriram", "abrisse · abríssemos · abrissem", "abriria · abriríamos · abririam"]
+      - ["ter", "tiveram", "tivesse · tivéssemos · tivessem", "teria · teríamos · teriam"]
+      - ["ser / ir", "foram", "fosse · fôssemos · fossem", "seria / iria · seríamos / iríamos"]
+      - ["poder", "puderam", "pudesse · pudéssemos · pudessem", "poderia · poderíamos · poderiam"]
+      - ["fazer", "fizeram", "fizesse · fizéssemos · fizessem", "faria · faríamos · fariam"]
+      - ["dizer", "disseram", "dissesse · disséssemos · dissessem", "diria · diríamos · diriam"]
+      - ["trazer", "trouxeram", "trouxesse · trouxéssemos · trouxessem", "traria · traríamos · trariam"]
+  more:
+    - "Después de *como se* va siempre el imperfeito do subjuntivo, incluso al hablar del presente: *Ela conhece o bairro como se morasse aqui há dez anos.*"
+    - "Para pedir algo con cortesía, evitá calcar el español *quisiera*: en portugués se dice *Eu gostaria de...*, *Você poderia...?* o *Eu queria...* (*quisesse* solo aparece en cláusulas con *se*, *como se* o *tomara que*)."
+    - "En el portugués hablado de Brasil es muy común reemplazar el condicional por el imperfecto del indicativo en la consecuencia (*Se eu tivesse dinheiro, comprava uma casa*), pero el condicional (*compraria*) sigue siendo la forma estándar en textos y pedidos formales."
+    - "Otros irregulares frecuentes del imperfeito do subjuntivo que salen directo del pretérito perfecto: *estivesse* (*estiveram*), *viesse* (*vieram*), *soubesse* (*souberam*), *desse* (*deram*), *pusesse* (*puseram*), *quisesse* (*quiseram*)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Se a gente morasse no Brasil", context: "Sábado · 17:00 · na varanda o grupo imagina outra vida em uma cidade brasileira", context_es: "Sábado · 17:00 · en el balcón el grupo imagina otra vida en una ciudad brasileña"}
+    exercises:
+      - id: b1t3-1-det-sse
+        type: detective
+        tag: b1.subj.imperfeito
+        sentences:
+          - {pt: "Se eu morasse no litoral, nadaria todas as manhãs.", highlight: "morasse"}
+          - {pt: "Se você tivesse férias em julho, poderia conhecer o sul.", highlight: "tivesse"}
+          - {pt: "Se o Tom pudesse escolher, trabalharia de casa.", highlight: "pudesse"}
+          - {pt: "Se nós fôssemos de trem, veríamos toda a paisagem.", highlight: "fôssemos"}
+          - {pt: "Se eles viessem para cá, adorariam o bairro.", highlight: "viessem"}
+        rules:
+          - {text: "El imperfecto del subjuntivo en portugués usa siempre terminaciones con *-sse* (*-sse, -ssemos, -ssem*), derivadas de la tercera persona plural del pretérito perfecto.", correct: true}
+          - {text: "Igual que en español, el imperfecto del subjuntivo alterna libremente entre *-ra* y *-sse*."}
+          - {text: "En portugués, después de *se* en una hipótesis se usa siempre el futuro del indicativo."}
+        apply:
+          - {text: "Se eu ___ mais tempo livre, estudaria música. (ter)", answers: ["tivesse"], dims: {person: eu, form: subj}}
+          - {text: "Se a Ana ___ perto do mar, caminharia na praia todo dia. (morar)", answers: ["morasse"], dims: {person: ele, form: subj}}
+          - {text: "Se nós ___ de ônibus, gastaríamos bem menos. (ir)", answers: ["fôssemos"], dims: {person: nos, form: subj}}
+        curiosities: ["A diferencia del español (*tuviera/tuviese*), el portugués nunca usa *-ra* para el imperfecto del subjuntivo."]
+        reviewed: true
+
+      - id: b1t3-1-det-cond
+        type: detective
+        tag: b1.subj.imperfeito
+        sentences:
+          - {pt: "Com mais férias, eu viajaria para o Nordeste.", highlight: "viajaria"}
+          - {pt: "Eu gostaria de conhecer uma cidade pequena em Minas.", highlight: "gostaria"}
+          - {pt: "Com uma ciclovia nova, o bairro teria menos trânsito.", highlight: "teria"}
+          - {pt: "Você poderia recomendar um bom café por aqui?", highlight: "poderia"}
+          - {pt: "Se tivesse outra chance, o Leo faria o mesmo curso.", highlight: "faria"}
+        rules:
+          - {text: "El condicional se forma con el infinitivo más *-ia, -íamos, -iam*; *ter* y *poder* son regulares y solo *fazer, dizer, trazer* acortan la raíz.", correct: true}
+          - {text: "Verbos como *ter* y *poder* son irregulares en condicional y pierden la vocal del infinitivo."}
+          - {text: "El condicional termina en *-sse* igual que el imperfecto del subjuntivo."}
+        apply:
+          - {text: "Se eu ganhasse um ano sabático, ___ por várias regiões. (viajar)", answers: ["viajaria"], dims: {person: eu, form: cond}}
+          - {text: "Você ___ me emprestar o mapa da cidade? (poder)", answers: ["poderia"], dims: {person: ele, form: cortesia}}
+          - {text: "No seu lugar, o Rafa ___ a mesma escolha. (fazer)", answers: ["faria"], dims: {person: ele, form: cond}}
+        curiosities: ["Recordá los únicos tres irregulares del condicional en portugués: *fazer → faria*, *dizer → diria*, *trazer → traria*."]
+        reviewed: true
+
+      - id: b1t3-1-ch-hipotese
+        type: choice
+        tag: b1.subj.imperfeito
+        prompt: "O Rafa imagina o que aconteceria com mais horas livres na semana. Qual frase está certa?"
+        prompt_es: "El Rafa imagina qué pasaría con más horas libres en la semana. ¿Qué frase está bien?"
+        options:
+          - {text: "Se eu tivesse mais tempo, aprenderia a tocar violão.", correct: true}
+          - {text: "Se eu teria mais tempo, aprenderia a tocar violão.", rule: "En la condición introducida por *se* va el imperfecto del subjuntivo, no el condicional."}
+          - {text: "Se eu tenho mais tempo, aprenderia a tocar violão.", rule: "Para una hipótesis irreal, el verbo tras *se* va en imperfecto del subjuntivo, no en presente."}
+          - {text: "Se eu tive mais tempo, aprenderia a tocar violão.", rule: "El pretérito perfecto indica un hecho pasado real; para hipótesis se usa el imperfecto del subjuntivo."}
+        dims: {person: eu, form: hipotese}
+        reviewed: true
+
+      - id: b1t3-1-ch-como-se
+        type: choice
+        tag: b1.subj.imperfeito
+        prompt: "A Lea comenta o jeito natural como o Martín fala português. Qual frase está certa?"
+        prompt_es: "La Lea comenta la manera natural en que el Martín habla portugués. ¿Qué frase está bien?"
+        options:
+          - {text: "Ele fala português como se morasse no Brasil há anos.", correct: true}
+          - {text: "Ele fala português como se mora no Brasil há anos.", rule: "Después de *como se* se usa siempre el imperfecto del subjuntivo, no el presente del indicativo."}
+          - {text: "Ele fala português como se moraria no Brasil há anos.", rule: "Después de *como se* va el imperfecto del subjuntivo, nunca el condicional."}
+          - {text: "Ele fala português como se morará no Brasil há anos.", rule: "Después de *como se* se usa el imperfecto del subjuntivo, no el futuro."}
+        dims: {person: ele, form: como_se}
+        reviewed: true
+
+      # Reserva
+      - id: b1t3-1-det-como-se
+        type: detective
+        tag: b1.subj.imperfeito
+        reserve: true
+        sentences:
+          - {pt: "A Ana fala de Recife como se fosse a cidade dela.", highlight: "fosse"}
+          - {pt: "O Leo cozinha feijoada como se soubesse todos os segredos.", highlight: "soubesse"}
+          - {pt: "Você anda de metrô como se estivesse aqui há meses.", highlight: "estivesse"}
+          - {pt: "Eles conversam como se conhecessem a vizinhança inteira.", highlight: "conhecessem"}
+        rules:
+          - {text: "La locución *como se* exige siempre imperfecto del subjuntivo, incluso cuando la oración principal está en presente.", correct: true}
+          - {text: "Después de *como se* el verbo va en condicional si la acción es presente."}
+          - {text: "Después de *como se* se usa el presente del indicativo para comparar."}
+        apply:
+          - {text: "O Tom dirige pela cidade, como se ___ todas as avenidas. (conhecer)", answers: ["conhecesse"], dims: {person: ele, form: como_se}}
+          - {text: "A Lea e o Rafa se cumprimentam como se ___ amigos antigos. (ser)", answers: ["fossem"], dims: {person: eles, form: como_se}}
+        reviewed: true
+
+      - id: b1t3-1-ch-cortesia
+        type: choice
+        tag: b1.subj.imperfeito
+        reserve: true
+        prompt: "Você está em uma padaria brasileira e faz um pedido educado. Qual frase soa natural?"
+        prompt_es: "Estás en una panadería brasileña y hacés un pedido educado. ¿Qué frase suena natural?"
+        options:
+          - {text: "Eu gostaria de pedir um café com leite, por favor.", correct: true}
+          - {text: "Eu quisesse pedir um café com leite, por favor.", rule: "En portugués no se usa el imperfecto del subjuntivo solo para pedir algo con cortesía: se usa el condicional."}
+          - {text: "Eu gostasse de pedir um café com leite, por favor.", rule: "Para deseos corteses se usa el condicional, no el imperfecto del subjuntivo."}
+          - {text: "Eu gostarei de pedir um café com leite, por favor.", rule: "Para pedidos corteses se usa el condicional, no el futuro del indicativo."}
+        dims: {person: eu, form: cortesia}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Projetos para a cidade ideal", context: "Sábado · 19:00 · os amigos conversam sobre melhorias imaginárias no bairro", context_es: "Sábado · 19:00 · los amigos conversan sobre mejoras imaginarias en el barrio"}
+    exercises:
+      - id: b1t3-2-gap-eu-ter
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete a condição hipotética com o imperfeito do subjuntivo (ter)."
+        context_es: "Completá la condición hipotética con el imperfecto del subjuntivo (ter)."
+        text: "Se eu ___ uma bicicleta nova, iria para o trabalho pedalando."
+        answers: ["tivesse"]
+        dims: {person: eu, form: subj}
+        errors:
+          - {answer: "tuviera", rule: "En portugués nunca se usa *-ra*: el imperfecto del subjuntivo se forma con *-sse* a partir de *tiveram*."}
+          - {answer: "teria", rule: "Después de *se* en una hipótesis va el imperfecto del subjuntivo, no el condicional."}
+        reviewed: true
+
+      - id: b1t3-2-gap-nos-poder
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete com a primeira pessoa do plural do imperfeito do subjuntivo (poder)."
+        context_es: "Completá con la primera persona del plural del imperfecto del subjuntivo (poder)."
+        text: "Se nós ___ plantar mais árvores, a rua ficaria mais fresca."
+        answers: ["pudéssemos"]
+        dims: {person: nos, form: subj}
+        errors:
+          - {answer: "pudiéramos", rule: "En portugués el imperfecto del subjuntivo termina siempre en *-ssemos*, nunca en *-ramos*."}
+        reviewed: true
+
+      - id: b1t3-2-gap-eles-fazer
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete a hipótese com o imperfeito do subjuntivo (fazer)."
+        context_es: "Completá la hipótesis con el imperfecto del subjuntivo (fazer)."
+        text: "Se eles ___ uma ciclovia na avenida, menos carros passariam por ali."
+        answers: ["fizessem"]
+        dims: {person: eles, form: subj}
+        errors:
+          - {answer: "fazerem", rule: "En una hipótesis irreal con *se* va el imperfecto del subjuntivo en *-ssem*, no el futuro del subjuntivo."}
+          - {answer: "fariam", rule: "En la condición introducida por *se* va el imperfecto del subjuntivo, no el condicional."}
+        reviewed: true
+
+      - id: b1t3-2-gap-ela-ir
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete a hipótese sobre a Ana com o imperfeito do subjuntivo (ir)."
+        context_es: "Completá la hipótesis sobre la Ana con el imperfecto del subjuntivo (ir)."
+        text: "Se a Ana ___ morar em Salvador, visitaria a praia todo fim de semana."
+        answers: ["fosse"]
+        dims: {person: ele, form: subj}
+        errors:
+          - {answer: "fuera", rule: "En portugués nunca se usa *-ra*: partí de *foram* y agregá *-sse*."}
+          - {answer: "iria", rule: "Después de *se* va el imperfecto del subjuntivo, no el condicional."}
+        reviewed: true
+
+      - id: b1t3-2-gap-eu-gostar
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete o pedido cortês com o condicional (gostar)."
+        context_es: "Completá el pedido cortés con el condicional (gostar)."
+        text: "Eu ___ de reservar uma mesa perto da janela."
+        answers: ["gostaria"]
+        dims: {person: eu, form: cortesia}
+        errors:
+          - {answer: "gostasse", rule: "Para expresar un deseo cortés se usa el condicional en *-ia*, no el subjuntivo."}
+        reviewed: true
+
+      - id: b1t3-2-gap-nos-viajar
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete a consequência com o condicional (viajar)."
+        context_es: "Completá la consecuencia con el condicional (viajar)."
+        text: "Com um feriado mais longo, nós ___ para Minas Gerais."
+        answers: ["viajaríamos"]
+        dims: {person: nos, form: cond}
+        reviewed: true
+
+      - id: b1t3-2-gap-ele-dizer
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete com o condicional irregular (dizer)."
+        context_es: "Completá con el condicional irregular (dizer)."
+        text: "Se você perguntasse ao Leo, ele ___ a mesma coisa."
+        answers: ["diria"]
+        dims: {person: ele, form: cond}
+        errors:
+          - {answer: "dizeria", rule: "*dizer* es uno de los tres verbos irregulares en condicional y pierde la sílaba *-ze-*."}
+        reviewed: true
+
+      - id: b1t3-2-gap-eles-trazer
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete com o condicional irregular (trazer)."
+        context_es: "Completá con el condicional irregular (trazer)."
+        text: "Se o encontro fosse no parque, os vizinhos ___ cadeiras e comida."
+        answers: ["trariam"]
+        dims: {person: eles, form: cond}
+        errors:
+          - {answer: "trazeriam", rule: "*trazer* es irregular en condicional y acorta su raíz antes de *-riam*."}
+        reviewed: true
+
+      - id: b1t3-2-se-se-teria
+        type: spot-error
+        tag: b1.subj.imperfeito
+        prompt: "Mensagem do Tom sobre um sonho antigo. Há um erro."
+        prompt_es: "Mensaje del Tom sobre un sueño antiguo. Hay un error."
+        tokens: ["Se", "eu", "teria", "mais", "dinheiro,", "abriria", "uma", "livraria."]
+        wrong: 2
+        corrections: ["tivesse"]
+        rule: "Después de *se* en una hipótesis irreal se usa el imperfecto del subjuntivo en *-sse*, no el condicional."
+        dims: {person: eu, form: hipotese}
+        reviewed: true
+
+      - id: b1t3-2-ord-se-tivesse
+        type: order
+        tag: b1.subj.imperfeito
+        prompt: "Monte a frase condicional sobre chegar mais cedo."
+        prompt_es: "Armá la frase condicional sobre llegar más temprano."
+        chunks: ["mais cedo", "Se eu", "tivesse tempo,", "chegaria"]
+        answers: [["Se eu", "tivesse tempo,", "chegaria", "mais cedo"]]
+        dims: {person: eu, form: hipotese}
+        reviewed: true
+
+      - id: b1t3-2-se-nos-acento
+        type: spot-error
+        tag: b1.subj.imperfeito
+        prompt: "Comentário da Lea sobre a reunião do bairro. Há um erro."
+        prompt_es: "Comentario de la Lea sobre la reunión del barrio. Hay un error."
+        tokens: ["Se", "nós", "falassemos", "mais", "devagar,", "todos", "entenderiam", "melhor."]
+        wrong: 2
+        corrections: ["falássemos"]
+        rule: "La forma de *nós* del imperfecto del subjuntivo lleva siempre acento gráfico antes de *-ssemos*."
+        dims: {person: nos, form: subj}
+        reviewed: true
+
+      - id: b1t3-2-ord-poderia-abrir
+        type: order
+        tag: b1.subj.imperfeito
+        prompt: "Faça um pedido educado para abrir a janela."
+        prompt_es: "Hacé un pedido educado para abrir la ventana."
+        chunks: ["a janela?", "Você", "abrir", "poderia"]
+        answers: [["Você", "poderia", "abrir", "a janela?"]]
+        dims: {person: ele, form: cortesia}
+        reviewed: true
+
+      - id: b1t3-2-ch-irregular-fazer
+        type: choice
+        tag: b1.subj.imperfeito
+        prompt: "A Lea pergunta qual seria a reação do Tom se ele ganhasse um ano sabático. Qual resposta está certa?"
+        prompt_es: "La Lea pregunta cuál sería la reacción del Tom si ganara un año sabático. ¿Qué respuesta está bien?"
+        options:
+          - {text: "Eu faria uma viagem longa pelo interior do Brasil.", correct: true}
+          - {text: "Eu fizesse uma viagem longa pelo interior do Brasil.", rule: "En la consecuencia de una hipótesis se usa el condicional, no el imperfecto del subjuntivo."}
+          - {text: "Eu farei uma viagem longa pelo interior do Brasil.", rule: "Para una hipótesis imaginaria se usa el condicional, no el futuro del indicativo."}
+        dims: {person: eu, form: cond}
+        reviewed: true
+
+      - id: b1t3-2-ord-como-se-fosse
+        type: order
+        tag: b1.subj.imperfeito
+        prompt: "Complete a observação sobre o sotaque do amigo."
+        prompt_es: "Armá la observación sobre el acento del amigo."
+        chunks: ["Ele fala", "como se", "daqui", "fosse"]
+        answers: [["Ele fala", "como se", "fosse", "daqui"]]
+        dims: {person: ele, form: como_se}
+        reviewed: true
+
+      # Reserva
+      - id: b1t3-2-se-quisesse-cortesia
+        type: spot-error
+        tag: b1.subj.imperfeito
+        reserve: true
+        prompt: "Pedido do Martín no café da esquina. Há um erro."
+        prompt_es: "Pedido del Martín en el café de la esquina. Hay un error."
+        tokens: ["Eu", "quisesse", "uma", "xícara", "de", "chá,", "por", "favor."]
+        wrong: 1
+        corrections: ["queria"]
+        rule: "En portugués no se usa el imperfecto del subjuntivo para pedidos corteses: usá el imperfecto del indicativo o *gostaria de*."
+        dims: {person: eu, form: cortesia}
+        reviewed: true
+
+      - id: b1t3-2-ord-gostaria-morar
+        type: order
+        tag: b1.subj.imperfeito
+        reserve: true
+        prompt: "Expresse o desejo de viver perto da praia."
+        prompt_es: "Expresá el deseo de vivir cerca de la playa."
+        chunks: ["perto do mar", "Eu", "de morar", "gostaria"]
+        answers: [["Eu", "gostaria", "de morar", "perto do mar"]]
+        dims: {person: eu, form: cortesia}
+        reviewed: true
+
+      - id: b1t3-2-se-como-se-era
+        type: spot-error
+        tag: b1.subj.imperfeito
+        reserve: true
+        prompt: "Comentário da Ana sobre um vizinho barulhento. Há um erro."
+        prompt_es: "Comentario de la Ana sobre un vecino ruidoso. Hay un error."
+        tokens: ["O", "vizinho", "age", "como", "se", "era", "o", "dono", "da", "rua."]
+        wrong: 5
+        corrections: ["fosse"]
+        rule: "Después de *como se* va siempre el imperfecto del subjuntivo en *-sse*, nunca el indicativo."
+        dims: {person: ele, form: como_se}
+        reviewed: true
+
+      - id: b1t3-2-ord-se-soubessem
+        type: order
+        tag: b1.subj.imperfeito
+        reserve: true
+        prompt: "Monte a hipótese sobre os vizinhos ajudarem no projeto."
+        prompt_es: "Armá la hipótesis sobre los vecinos ayudando en el proyecto."
+        chunks: ["eles", "a verdade,", "ajudariam", "Se soubessem"]
+        answers: [["Se soubessem", "a verdade,", "eles", "ajudariam"]]
+        dims: {person: eles, form: hipotese}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Uma carta sobre o bairro dos sonhos", context: "Domingo · 11:00 · a Ana lê uma coluna de opinião sobre como transformar a cidade", context_es: "Domingo · 11:00 · la Ana lee una columna de opinión sobre cómo transformar la ciudad"}
+    exercises:
+      - id: b1t3-3-read-cidade
+        type: reading
+        title: "E se a nossa cidade fosse mais humana?"
+        text: |
+          Todo domingo eu caminho pelo centro e imagino como seria a nossa rotina se a prefeitura pensasse primeiro nas pessoas.
+          Se o bairro tivesse mais parques arborizados e calçadas largas, as famílias sairiam muito mais de casa. Se os ônibus passassem com regularidade, menos moradores dependeriam do carro e o ar ficaria mais limpo.
+          Também penso na cultura: se nós pudéssemos abrir a biblioteca pública nos fins de semana, muitos estudantes teriam um lugar silencioso para ler. Hoje algumas ruas parecem desertas à noite, como se ninguém morasse ali.
+          Por isso, se eu pudesse fazer um pedido direto ao prefeito, eu diria: nós gostaríamos de uma cidade feita para caminhar, conversar e descansar.
+        questions:
+          - tag: b1.subj.imperfeito
+            prompt: "Segundo o texto, o que aconteceria se o bairro tivesse mais parques e calçadas largas?"
+            options:
+              - {text: "As famílias sairiam muito mais de casa.", correct: true}
+              - {text: "Os ônibus passariam com menos frequência.", rule: "Los colectivos aparecen en la oración siguiente como otra mejora.", content: true}
+              - {text: "A biblioteca fecharia nos fins de semana.", rule: "El texto propone abrir la biblioteca los fines de semana.", content: true}
+            dims: {person: eles, form: hipotese}
+          - tag: b1.subj.imperfeito
+            prompt: "Qual seria o efeito de ter ônibus mais regulares?"
+            options:
+              - {text: "Menos moradores dependeriam do carro e o ar ficaria mais limpo.", correct: true}
+              - {text: "As ruas ficariam desertas à noite.", rule: "Las calles desiertas describen la situación actual, no la mejora.", content: true}
+              - {text: "Os estudantes perderiam o espaço de leitura.", rule: "El espacio de lectura depende de la biblioteca pública.", content: true}
+            dims: {person: eles, form: hipotese}
+          - tag: b1.subj.imperfeito
+            prompt: "Como o texto descreve algumas ruas durante a noite hoje?"
+            options:
+              - {text: "Como se ninguém morasse ali.", correct: true}
+              - {text: "Cheias de famílias passeando.", rule: "Eso ocurriría solo si hubiera más parques y veredas anchas.", content: true}
+              - {text: "Com muito trânsito de ônibus.", rule: "El texto dice que parecen desiertas de noche.", content: true}
+            dims: {person: ele, form: como_se}
+          - tag: b1.subj.imperfeito
+            prompt: "O que a autora diria ao prefeito se pudesse fazer um pedido direto?"
+            options:
+              - {text: "Que os moradores gostariam de uma cidade feita para caminhar, conversar e descansar.", correct: true}
+              - {text: "Que o centro precisa de mais avenidas para carros.", rule: "Al contrario, busca reducir la dependencia del auto.", content: true}
+              - {text: "Que as famílias deveriam se mudar para o interior.", rule: "El pedido apunta a mejorar el propio barrio.", content: true}
+            dims: {person: nos, form: cortesia}
+        reviewed: true
+
+      - id: b1t3-3-tr-se-tivesse-viajaria
+        type: translate
+        tag: b1.subj.imperfeito
+        from: es
+        source: "Si yo tuviera más tiempo, viajaría por todo Brasil."
+        answers: ["Se eu tivesse mais tempo, viajaria por todo o Brasil.", "Se eu tivesse mais tempo, eu viajaria por todo o Brasil.", "Se eu tivesse mais tempo, viajaria pelo Brasil todo."]
+        dims: {person: eu, form: hipotese}
+        errors:
+          - {answer: "Se eu tuviera mais tempo, viajaria por todo o Brasil.", rule: "En portugués el imperfecto del subjuntivo termina siempre en *-sse*, nunca en *-ra*."}
+          - {answer: "Se eu teria mais tempo, viajaria por todo o Brasil.", rule: "Después de *se* en una hipótesis va el imperfecto del subjuntivo, no el condicional."}
+        reviewed: true
+
+      - id: b1t3-3-se-tuviera
+        type: spot-error
+        tag: b1.subj.imperfeito
+        prompt: "Frase do Martín sobre o bairro ideal. Há um erro."
+        prompt_es: "Frase del Martín sobre el barrio ideal. Hay un error."
+        tokens: ["Se", "a", "gente", "tuviera", "um", "parque", "perto,", "caminharia", "todo", "dia."]
+        wrong: 3
+        corrections: ["tivesse"]
+        rule: "En portugués el imperfecto del subjuntivo nunca termina en *-ra*: usá la forma en *-sse* de *ter*."
+        dims: {person: ele, form: subj}
+        reviewed: true
+
+      - id: b1t3-3-tr-gostaria-morar
+        type: translate
+        tag: b1.subj.imperfeito
+        from: es
+        source: "Me gustaría vivir en una ciudad con más parques."
+        answers: ["Eu gostaria de morar em uma cidade com mais parques.", "Gostaria de morar em uma cidade com mais parques.", "Eu gostaria de morar numa cidade com mais parques.", "Gostaria de morar numa cidade com mais parques."]
+        dims: {person: eu, form: cortesia}
+        errors:
+          - {answer: "Me gostaria morar em uma cidade com mais parques.", rule: "En portugués *gostar* lleva sujeto personal (*eu*) y preposición *de*."}
+        reviewed: true
+
+      - id: b1t3-3-se-podria
+        type: spot-error
+        tag: b1.subj.imperfeito
+        prompt: "Pedido do Leo durante uma palestra. Há um erro."
+        prompt_es: "Pedido del Leo durante una charla. Hay un error."
+        tokens: ["Você", "podria", "falar", "um", "pouco", "mais", "devagar,", "por", "favor?"]
+        wrong: 1
+        corrections: ["poderia"]
+        rule: "En portugués *poder* es regular en condicional: mantiene la *e* del infinitivo antes de *-ia*."
+        dims: {person: ele, form: cortesia}
+        reviewed: true
+
+      - id: b1t3-3-tr-voce-poderia
+        type: translate
+        tag: b1.subj.imperfeito
+        from: es
+        source: "¿Podría decirme dónde queda la biblioteca? (con você)"
+        answers: ["Você poderia me dizer onde fica a biblioteca?", "Você poderia dizer onde fica a biblioteca?"]
+        dims: {person: ele, form: cortesia}
+        errors:
+          - {answer: "Você podria me dizer onde fica a biblioteca?", rule: "*poder* es regular en condicional en portugués y conserva la *e* del infinitivo."}
+        reviewed: true
+
+      - id: b1t3-3-se-faria-condicao
+        type: spot-error
+        tag: b1.subj.imperfeito
+        prompt: "Comentário do Rafa sobre o trânsito da cidade. Há um erro."
+        prompt_es: "Comentario del Rafa sobre el tránsito de la ciudad. Hay un error."
+        tokens: ["Se", "o", "prefeito", "faria", "mais", "ciclovias,", "o", "trânsito", "melhoraria."]
+        wrong: 3
+        corrections: ["fizesse"]
+        rule: "En la cláusula con *se* va el imperfecto del subjuntivo, no el condicional."
+        dims: {person: ele, form: hipotese}
+        reviewed: true
+
+      - id: b1t3-3-tr-como-se-fosse
+        type: translate
+        tag: b1.subj.imperfeito
+        from: es
+        source: "Ella conoce el barrio como si fuera de aquí."
+        answers: ["Ela conhece o bairro como se fosse daqui."]
+        dims: {person: ele, form: como_se}
+        errors:
+          - {answer: "Ela conhece o bairro como se fuera daqui.", rule: "En portugués el imperfecto del subjuntivo de *ser* usa *-sse*, nunca *-ra*."}
+        reviewed: true
+
+      - id: b1t3-3-se-fossemos-acento
+        type: spot-error
+        tag: b1.subj.imperfeito
+        prompt: "Recado da Lea para o grupo antes do passeio. Há um erro."
+        prompt_es: "Mensaje de la Lea para el grupo antes del paseo. Hay un error."
+        tokens: ["Se", "nós", "fossemos", "de", "ônibus,", "gastaríamos", "bem", "menos."]
+        wrong: 2
+        corrections: ["fôssemos"]
+        rule: "La forma de *nós* del imperfecto del subjuntivo de *ir/ser* lleva acento circunflejo obligatorio."
+        dims: {person: nos, form: subj}
+        reviewed: true
+
+      # Reserva
+      - id: b1t3-3-tr-se-soubesse
+        type: translate
+        tag: b1.subj.imperfeito
+        reserve: true
+        from: es
+        source: "Si supiéramos la dirección, iríamos caminando."
+        answers: ["Se nós soubéssemos o endereço, iríamos caminhando.", "Se soubéssemos o endereço, iríamos caminhando.", "Se nós soubéssemos o endereço, nós iríamos caminhando."]
+        dims: {person: nos, form: hipotese}
+        reviewed: true
+
+      - id: b1t3-3-se-tendria
+        type: spot-error
+        tag: b1.subj.imperfeito
+        reserve: true
+        prompt: "Anotação do Tom sobre a qualidade de vida no bairro. Há um erro."
+        prompt_es: "Anotación del Tom sobre la calidad de vida en el barrio. Hay un error."
+        tokens: ["Com", "menos", "barulho,", "o", "bairro", "tendria", "mais", "qualidade", "de", "vida."]
+        wrong: 5
+        corrections: ["teria"]
+        rule: "En portugués *ter* es regular en condicional: se forma directamente desde el infinitivo más *-ia*."
+        dims: {person: ele, form: cond}
+        reviewed: true
+
+      - id: b1t3-3-tr-se-pudessem
+        type: translate
+        tag: b1.subj.imperfeito
+        reserve: true
+        from: es
+        source: "Si ellos pudieran, vivirían cerca de la playa."
+        answers: ["Se eles pudessem, morariam perto da praia.", "Se eles pudessem, eles morariam perto da praia."]
+        dims: {person: eles, form: hipotese}
+        errors:
+          - {answer: "Se eles pudieran, morariam perto da praia.", rule: "En portugués nunca se usa *-ra*: el imperfecto del subjuntivo de *poder* termina en *-ssem*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Reunião de vizinhos e pedidos no bairro", context: "Segunda · 18:30 · você conversa com moradores e funcionários sobre ideias para a cidade", context_es: "Lunes · 18:30 · conversás con vecinos y empleados sobre ideas para la ciudad"}
+    field: sociedade
+    exercises:
+      - id: b1t3-4-sit-prefeitura
+        type: situation
+        scene: {title: "Na associação de moradores", context: "18:35 · você discute propostas de transporte com a Ana", context_es: "18:35 · discutís propuestas de transporte con la Ana"}
+        bubbles:
+          - {who: them, text: "O trânsito na avenida está cada vez pior. O que você acha que mudaria esse cenário?"}
+          - {who: me, text: "Se a prefeitura ___ (investir) mais em transporte público, menos pessoas ___ (usar) o carro todos os dias."}
+        gaps:
+          - tag: b1.subj.imperfeito
+            answers: ["investisse"]
+            dims: {person: ele, form: subj}
+            errors:
+              - {answer: "investiria", rule: "Después de *se* en una hipótesis va el imperfecto del subjuntivo, no el condicional."}
+          - tag: b1.subj.imperfeito
+            answers: ["usariam"]
+            dims: {person: eles, form: cond}
+            errors:
+              - {answer: "usassem", rule: "En la consecuencia de la hipótesis va el condicional."}
+        reviewed: true
+
+      - id: b1t3-4-tf-hipotese-morar
+        type: transform
+        tag: b1.subj.imperfeito
+        source: "Eu tenho tempo e estudo música."
+        instruction: "Transforme em uma hipótese começando com *Se eu* (imperfeito do subjuntivo + condicional)."
+        answers: ["Se eu tivesse tempo, estudaria música.", "Se eu tivesse tempo, eu estudaria música."]
+        dims: {person: eu, form: hipotese}
+        reviewed: true
+
+      - id: b1t3-4-sit-cafe
+        type: situation
+        scene: {title: "No café da praça", context: "19:00 · você faz um pedido educado ao atendente", context_es: "19:00 · hacés un pedido educado al mozo"}
+        bubbles:
+          - {who: them, text: "Boa noite! O que posso servir para você hoje?"}
+          - {who: me, text: "Boa noite! Eu ___ (gostar) de um café coado, e você ___ (poder) trazer um copo de água também?"}
+        gaps:
+          - tag: b1.subj.imperfeito
+            answers: ["gostaria"]
+            dims: {person: eu, form: cortesia}
+            errors:
+              - {answer: "gostasse", rule: "Para expresar un pedido cortés se usa el condicional."}
+          - tag: b1.subj.imperfeito
+            answers: ["poderia"]
+            dims: {person: ele, form: cortesia}
+            errors:
+              - {answer: "podria", rule: "*poder* es regular en condicional y mantiene la *e* del infinitivo."}
+        reviewed: true
+
+      - id: b1t3-4-gap-como-se-saber
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete a comparação com o imperfeito do subjuntivo (saber)."
+        context_es: "Completá la comparación con el imperfecto del subjuntivo (saber)."
+        text: "O Martín explica a história do bairro como se ___ tudo de cor."
+        answers: ["soubesse"]
+        dims: {person: ele, form: como_se}
+        errors:
+          - {answer: "sabesse", rule: "El pretérito perfecto de *saber* es *souberam*, por eso la raíz del subjuntivo es irregular."}
+          - {answer: "saberia", rule: "Después de *como se* va siempre el imperfecto del subjuntivo."}
+        reviewed: true
+
+      - id: b1t3-4-sit-praca
+        type: situation
+        scene: {title: "Planejando a praça do bairro", context: "19:20 · você conversa com a Lea sobre melhorias na praça", context_es: "19:20 · charlás con la Lea sobre mejoras en la plaza"}
+        bubbles:
+          - {who: them, text: "A praça tem sombra boa, mas quase ninguém fica muito tempo ali."}
+          - {who: me, text: "Verdade. Se nós ___ (pôr) mais bancos de madeira, os idosos ___ (ter) um lugar tranquilo para conversar."}
+        gaps:
+          - tag: b1.subj.imperfeito
+            answers: ["puséssemos"]
+            dims: {person: nos, form: subj}
+            errors:
+              - {answer: "pôrmos", rule: "Después de *se* en una hipótesis irreal va el imperfecto del subjuntivo."}
+          - tag: b1.subj.imperfeito
+            answers: ["teriam"]
+            dims: {person: eles, form: cond}
+            errors:
+              - {answer: "tendriam", rule: "*ter* es completamente regular en condicional en portugués."}
+        reviewed: true
+
+      - id: b1t3-4-tf-cortesia-ajudar
+        type: transform
+        tag: b1.subj.imperfeito
+        source: "Você pode me ajudar com este formulário?"
+        instruction: "Deixe o pedido mais cortês usando o condicional."
+        answers: ["Você poderia me ajudar com este formulário?"]
+        dims: {person: ele, form: cortesia}
+        reviewed: true
+
+      - id: b1t3-4-gap-se-vir
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete a hipótese com o imperfeito do subjuntivo (vir)."
+        context_es: "Completá la hipótesis con el imperfecto del subjuntivo (vir)."
+        text: "Se os seus amigos ___ para o Brasil em julho, nós conheceríamos o litoral juntos."
+        answers: ["viessem"]
+        dims: {person: eles, form: subj}
+        errors:
+          - {answer: "vinhessem", rule: "El pretérito perfecto de *vir* es *vieram*, sin *nh*."}
+          - {answer: "viriam", rule: "En la cláusula con *se* va el imperfecto del subjuntivo."}
+        reviewed: true
+
+      - id: b1t3-4-sit-mudanca
+        type: situation
+        scene: {title: "Conversa sobre mudança", context: "19:45 · o Rafa pede uma opinião sobre morar em outra cidade", context_es: "19:45 · el Rafa pide un consejo sobre mudarse a otra ciudad"}
+        bubbles:
+          - {who: them, text: "Estou pensando em sair da capital, mas ainda tenho dúvidas. O que você me aconselha?"}
+          - {who: me, text: "Se você ___ (estar) procurando mais silêncio, eu ___ (dizer) para tentar uma cidade menor no interior."}
+        gaps:
+          - tag: b1.subj.imperfeito
+            answers: ["estivesse"]
+            dims: {person: ele, form: subj}
+            errors:
+              - {answer: "estuviera", rule: "En portugués el imperfecto del subjuntivo de *estar* termina en *-sse*, nunca en *-ra*."}
+          - tag: b1.subj.imperfeito
+            answers: ["diria"]
+            dims: {person: eu, form: cond}
+            errors:
+              - {answer: "dizeria", rule: "*dizer* es irregular en condicional y acorta su raíz."}
+        reviewed: true
+
+      - id: b1t3-4-gap-se-dar
+        type: gap
+        tag: b1.subj.imperfeito
+        context: "Complete a hipótese com o imperfeito do subjuntivo (dar)."
+        context_es: "Completá la hipótesis con el imperfecto del subjuntivo (dar)."
+        text: "Se o horário ___ certo, a gente passaria na livraria antes do jantar."
+        answers: ["desse"]
+        dims: {person: ele, form: subj}
+        errors:
+          - {answer: "dasse", rule: "El pretérito perfecto de *dar* es *deram*, por eso lleva *e*."}
+          - {answer: "daria", rule: "Después de *se* en una hipótesis va el imperfecto del subjuntivo."}
+        reviewed: true
+
+      - id: b1t3-4-dict-cidade
+        type: dictation
+        tag: b1.subj.imperfeito
+        text: "Se tivéssemos mais áreas verdes, a cidade seria muito mais agradável."
+        dims: {person: nos, form: hipotese}
+        reviewed: true
+
+      # Reserva
+      - id: b1t3-4-tf-hipotese-nos
+        type: transform
+        tag: b1.subj.imperfeito
+        reserve: true
+        source: "Nós moramos perto e vamos a pé."
+        instruction: "Transforme em uma hipótese começando com *Se nós* (imperfeito do subjuntivo + condicional)."
+        answers: ["Se nós morássemos perto, iríamos a pé.", "Se nós morássemos perto, nós iríamos a pé."]
+        dims: {person: nos, form: hipotese}
+        reviewed: true
+
+      - id: b1t3-4-gap-se-querer
+        type: gap
+        tag: b1.subj.imperfeito
+        reserve: true
+        context: "Complete a hipótese com o imperfeito do subjuntivo (querer)."
+        context_es: "Completá la hipótesis con el imperfecto del subjuntivo (querer)."
+        text: "Se eles ___ participar do projeto, precisariam se inscrever até sexta."
+        answers: ["quisessem"]
+        dims: {person: eles, form: subj}
+        errors:
+          - {answer: "queressem", rule: "El pretérito perfecto de *querer* es *quiseram*, con *i* y *s*."}
+        reviewed: true
+
+      - id: b1t3-4-dict-cortesia
+        type: dictation
+        tag: b1.subj.imperfeito
+        reserve: true
+        text: "Eu gostaria de morar em um bairro onde as pessoas pudessem caminhar com calma."
+        dims: {person: eu, form: cortesia}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "A cidade onde eu moraria", context: "Segunda · 20:00 · você escreve suas ideias sobre morar no Brasil e melhorar a vida urbana", context_es: "Lunes · 20:00 · escribís tus ideas sobre vivir en Brasil y mejorar la vida urbana"}
+    exercises:
+      - id: b1t3-5-wg-morar-brasil
+        type: writing-guided
+        topic: b1.t3
+        prompt: "Imagine que você pudesse passar um ano morando em uma cidade brasileira. Conte onde moraria e como seria a sua rotina lá."
+        prompt_es: "Imaginá que pudieras pasar un año viviendo en una ciudad brasileña. Contá dónde vivirías y cómo sería tu rutina allá."
+        constraints:
+          - "Usá al menos tres hipótesis con *se + imperfeito do subjuntivo + condicional*."
+          - "Incluí un deseo cortés con *Eu gostaria de...*"
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Recordá usar siempre *-sse* tras *se* (*se eu pudesse*, *se eu morasse*, *se tivesse*)."
+          - "Aprovechá los condicionales regulares (*teria*, *poderia*, *viajaria*) y alguno irregular (*faria*, *diria*)."
+        checklist:
+          - "Ningún imperfecto del subjuntivo termina en *-ra*."
+          - "Usaste el condicional en las consecuencias, sin formas del español como *podria* o *tendria*."
+          - "Incluiste *Eu gostaria de...* y describiste tu rutina imaginaria."
+        model: "Se eu pudesse escolher qualquer cidade do Brasil para morar por um ano, eu escolheria Florianópolis. Eu gostaria de viver perto da praia para começar o dia caminhando na areia. Se eu tivesse um trabalho remoto, faria pausas à tarde para nadar no mar e estudar português com moradores locais. Nos fins de semana, eu viajaria pelas ilhas vizinhas e conheceria praias pequenas. Se meus amigos viessem me visitar, nós alugaríamos uma casa grande e cozinharíamos juntos todas as noites."
+        reviewed: true
+
+      - id: b1t3-5-wg-melhorias-bairro
+        type: writing-guided
+        topic: b1.t3
+        prompt: "Escreva uma mensagem educada para a associação de moradores propondo três melhorias para o seu bairro."
+        prompt_es: "Escribí un mensaje educado para la asociación de vecinos proponiendo tres mejoras para tu barrio."
+        constraints:
+          - "Incluí al menos dos pedidos corteses (*Eu gostaria de...*, *Vocês poderiam...?*)."
+          - "Explicá el beneficio de tus ideas usando al menos dos hipótesis con *se + imperfeito do subjuntivo + condicional*."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Abrí con un saludo cordial (*Olá, pessoal da associação!*) y presentá cada propuesta con claridad."
+          - "Si usás *nós*, revisá el acento en *pudéssemos*, *tivéssemos* o *teríamos*."
+        checklist:
+          - "Los pedidos suenan educados con *gostaria de* y *poderia/poderiam*."
+          - "Cada cláusula con *se* usa imperfeito do subjuntivo en *-sse*."
+          - "El mensaje tiene saludo, tres propuestas concretas y despedida."
+        model: "Olá, pessoal da associação de moradores! Eu gostaria de compartilhar algumas ideias para melhorar o nosso bairro. Se a prefeitura plantasse mais árvores nas calçadas, caminhar durante a tarde seria muito mais agradável. Além disso, se nós tivéssemos uma ciclovia segura até a estação, mais vizinhos deixariam o carro em casa. Vocês poderiam levar essas sugestões para a próxima reunião com a subprefeitura? Eu também gostaria de ajudar na organização de uma feira cultural na praça aos domingos. Agradeço muito pela atenção!"
+        reviewed: true
+
+      - id: b1t3-5-wf-cidade-ideal
+        type: writing-free
+        topic: b1.t3
+        prompt: "Descreva a sua cidade ideal: como seriam as ruas, o transporte, a convivência entre vizinhos e o que você faria no tempo livre se morasse nesse lugar."
+        prompt_es: "Describí tu ciudad ideal: cómo serían las calles, el transporte, la convivencia entre vecinos y qué harías en tu tiempo libre si vivieras en ese lugar."
+        tips:
+          - "Combiná hipótesis (*Se eu morasse lá...*, *Se houvesse...*), condicionales (*seria*, *teria*, *faria*) y al menos una comparación con *como se* + imperfeito do subjuntivo."
+          - "Revisá la concordancia y los acentos de *nós* (*fôssemos*, *pudéssemos*, *viveríamos*)."
+        checklist:
+          - "Usaste imperfeito do subjuntivo en *-sse* después de *se* y de *como se*."
+          - "Conjugaste correctamente los condicionales regulares e irregulares (*faria*, *diria*, *traria*)."
+          - "El texto describe varios aspectos concretos de la ciudad ideal."
+        model: "Na minha cidade ideal, as ruas seriam arborizadas e tranquilas, como se cada bairro fosse um pequeno parque. Se o transporte público funcionasse bem dia e noite, quase ninguém precisaria de carro particular e o silêncio voltaria para as avenidas. Se nós tivéssemos bibliotecas abertas até tarde e praças com música ao vivo, as pessoas passariam muito mais tempo conversando fora de casa. Se eu morasse em um lugar assim, eu faria quase tudo a pé e leria um livro diferente toda semana em algum café da esquina. Com certeza, eu diria que essa cidade traria mais saúde e calma para todo mundo."
+        reviewed: true

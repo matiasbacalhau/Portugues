@@ -1,0 +1,3859 @@
+{
+ "id": "a1.u06",
+ "level": "A1",
+ "title": "O que fiz e o que quero",
+ "topics": [
+  {
+   "topic": "a1.u6.t1",
+   "tags": [
+    "a1.perfeito.regular"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "El *pretérito perfeito* cuenta acciones terminadas en el pasado. Sus terminaciones regulares cambian según el grupo del verbo: **-ar** (*falei, falou, falamos, falaram*), **-er** (*comi, comeu, comemos, comeram*) e **-ir** (*abri, abriu, abrimos, abriram*).",
+     "Ojo con *eu*: en **-ar** termina siempre en **-ei** (*falei, viajei, comprei* — nunca *-é*); en **-er** e **-ir** termina en **-i** sin tilde (*comi, escrevi, abri, dormi* — nunca *-í*).",
+     "En singular (*você / ele / ela / a gente*) termina en **-ou / -eu / -iu** (*falou, comeu, abriu* — nunca *-ó / -ió*). En plural (*vocês / eles / elas*) termina en **-aram / -eram / -iram** con *-m* final (nunca *-aron / -ieron*).",
+     "Tres ajustes de escritura solo en *eu* (para mantener el sonido antes de *-ei*): **-car → -quei** (*fiquei*), **-gar → -guei** (*cheguei*), **-çar → -cei** (*comecei*, sin cedilla)."
+    ],
+    "table": {
+     "head": [
+      "Persona",
+      "-ar (falar)",
+      "-er (comer)",
+      "-ir (abrir)"
+     ],
+     "rows": [
+      [
+       "eu",
+       "falei",
+       "comi",
+       "abri"
+      ],
+      [
+       "você / ele / ela / a gente",
+       "falou",
+       "comeu",
+       "abriu"
+      ],
+      [
+       "nós",
+       "falamos",
+       "comemos",
+       "abrimos"
+      ],
+      [
+       "vocês / eles / elas",
+       "falaram",
+       "comeram",
+       "abriram"
+      ]
+     ]
+    },
+    "more": [
+     "Marcadores típicos de pasado terminado: *ontem* (ayer), *anteontem* (anteayer), *no sábado passado* (el sábado pasado), *na semana passada* (la semana pasada).",
+     "En el Brasil cotidiano, las formas de *nós* (*falamos*, *comemos*, *abrimos*) se escriben igual que en presente: el contexto y los marcadores de tiempo indican que es pasado.",
+     "Los ajustes ortográficos (*-quei, -guei, -cei*) pasan únicamente en *eu*; el resto de las personas queda totalmente regular (*Ele ficou*, *Eles chegaram*, *Nós começamos*).",
+     "En la negación, *não* va siempre antes del verbo (*Ontem eu não trabalhei*, *Eles não saíram cedo*). Las preguntas mantienen el mismo orden (*Você dormiu bem?*)."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Café da manhã na pousada",
+      "context": "Segunda · 8:30 · na cozinha da pousada o grupo toma café e comenta a viagem do fim de semana",
+      "context_es": "Lunes · 8:30 · en la cocina de la pousada el grupo toma café y comenta el viaje del fin de semana"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-1-det-ar",
+       "type": "detective",
+       "tag": "a1.perfeito.regular",
+       "sentences": [
+        {
+         "pt": "Ontem eu falei com a recepcionista.",
+         "highlight": "falei"
+        },
+        {
+         "pt": "No sábado passado o Leo viajou de barco.",
+         "highlight": "viajou"
+        },
+        {
+         "pt": "A gente caminhou até a cachoeira.",
+         "highlight": "caminhou"
+        },
+        {
+         "pt": "Nós nadamos no mar de manhã.",
+         "highlight": "nadamos"
+        },
+        {
+         "pt": "Elas tiraram muitas fotos na ilha.",
+         "highlight": "tiraram"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En los verbos regulares en -ar, el pasado cambia a *-ei* (*eu*), *-ou* (*você/ele/ela/a gente*), *-amos* (*nós*) y *-aram* (*vocês/eles/elas*).",
+         "correct": true
+        },
+        {
+         "text": "En los verbos en -ar, la primera persona termina en *-é* y la tercera del singular en *-ó*, igual que en español."
+        },
+        {
+         "text": "En portugués, *vocês/eles/elas* termina en *-aron* para los verbos en -ar."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Ontem eu ___ frutas na feira. (comprar)",
+         "answers": [
+          "comprei"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "ar"
+         }
+        },
+        {
+         "text": "No sábado a Ana ___ um bolo de cenoura. (preparar)",
+         "answers": [
+          "preparou"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ar"
+         }
+        },
+        {
+         "text": "Eles ___ na areia depois da trilha. (descansar)",
+         "answers": [
+          "descansaram"
+         ],
+         "dims": {
+          "person": "eles",
+          "conj": "ar"
+         }
+        }
+       ],
+       "curiosities": [
+        "Diferencia clave con el español: en portugués la tercera persona del plural termina en *-aram* con *-m*, nunca en *-aron*."
+       ],
+       "reviewed": true,
+       "words": [
+        "bolo",
+        "fruta",
+        "feira",
+        "comprar",
+        "descansar",
+        "preparar",
+        "foto",
+        "barco",
+        "ilha",
+        "trilha",
+        "cachoeira",
+        "mar",
+        "areia",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u6t1-1-det-er-ir",
+       "type": "detective",
+       "tag": "a1.perfeito.regular",
+       "sentences": [
+        {
+         "pt": "Ontem eu comi peixe grelhado no cais.",
+         "highlight": "comi"
+        },
+        {
+         "pt": "O Tom bebeu água de coco na praia.",
+         "highlight": "bebeu"
+        },
+        {
+         "pt": "Nós corremos na beira do mar.",
+         "highlight": "corremos"
+        },
+        {
+         "pt": "A Lea dormiu nove horas depois do passeio.",
+         "highlight": "dormiu"
+        },
+        {
+         "pt": "Eles abriram a janela cedo.",
+         "highlight": "abriram"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los verbos en -er e -ir terminan en *-i* sin tilde en *eu*, en *-eu / -iu* en *você/ele/ela/a gente*, y en *-eram / -iram* en plural.",
+         "correct": true
+        },
+        {
+         "text": "En *eu*, los verbos en -er e -ir llevan tilde en la última letra (*-í*), igual que en español."
+        },
+        {
+         "text": "En *você/ele/ela*, tanto -er como -ir terminan en *-ió*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Ontem à noite eu ___ um cartão-postal para a minha família. (escrever)",
+         "answers": [
+          "escrevi"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "er"
+         }
+        },
+        {
+         "text": "O Rafa ___ a porta da varanda cedo. (abrir)",
+         "answers": [
+          "abriu"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ir"
+         }
+        },
+        {
+         "text": "Vocês ___ bem depois da caminhada? (dormir)",
+         "answers": [
+          "dormiram"
+         ],
+         "dims": {
+          "person": "eles",
+          "conj": "ir"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "praia",
+        "porta",
+        "janela",
+        "varanda",
+        "peixe",
+        "água",
+        "água de coco",
+        "cartão",
+        "família",
+        "escrever",
+        "abrir",
+        "dormir",
+        "hora",
+        "passeio",
+        "mar"
+       ]
+      },
+      {
+       "id": "u6t1-1-ch-eu-ar",
+       "type": "choice",
+       "tag": "a1.perfeito.regular",
+       "prompt": "O Leo conta uma ação dele do fim de semana. Qual frase está certa?",
+       "prompt_es": "El Leo cuenta una acción suya del fin de semana. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Ontem eu viajei de ônibus até o porto.",
+         "correct": true
+        },
+        {
+         "text": "Ontem eu viajé de ônibus até o porto.",
+         "rule": "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."
+        },
+        {
+         "text": "Ontem eu viajou de ônibus até o porto.",
+         "rule": "Esa terminación corresponde a la tercera persona del singular, no a *eu*."
+        },
+        {
+         "text": "Ontem eu viaji de ônibus até o porto.",
+         "rule": "La terminación *-i* es para verbos en -er e -ir, no para verbos en -ar."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus"
+       ]
+      },
+      {
+       "id": "u6t1-1-ch-orto",
+       "type": "choice",
+       "tag": "a1.perfeito.regular",
+       "prompt": "A Ana conta o horário da chegada dela à pousada. Qual frase está certa?",
+       "prompt_es": "La Ana cuenta a qué hora llegó a la pousada. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Ontem eu cheguei bem cedo.",
+         "correct": true
+        },
+        {
+         "text": "Ontem eu chegei bem cedo.",
+         "rule": "En verbos terminados en -gar, hace falta escribir *gu* antes de *-ei* para mantener el sonido."
+        },
+        {
+         "text": "Ontem eu chegé bem cedo.",
+         "rule": "En portugués no se usa *-é* y además hace falta ajustar la ortografía antes de *-ei*."
+        }
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-1-det-orto",
+       "type": "detective",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Ontem eu fiquei na varanda lendo.",
+         "highlight": "fiquei"
+        },
+        {
+         "pt": "No sábado eu cheguei cedo ao porto.",
+         "highlight": "cheguei"
+        },
+        {
+         "pt": "Anteontem eu comecei um livro novo.",
+         "highlight": "comecei"
+        },
+        {
+         "pt": "Na praia eu busquei sombra debaixo da árvore.",
+         "highlight": "busquei"
+        },
+        {
+         "pt": "No almoço eu paguei a conta do grupo.",
+         "highlight": "paguei"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Solo en *eu*, los verbos terminados en -car, -gar y -çar ajustan su escritura antes de *-ei* (*-quei*, *-guei*, *-cei*) para mantener el sonido.",
+         "correct": true
+        },
+        {
+         "text": "Ese cambio de escritura se aplica a todas las personas del pasado."
+        },
+        {
+         "text": "Los verbos en -çar mantienen la cedilla delante de la letra *e*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "No sábado eu ___ violão na varanda. (tocar)",
+         "answers": [
+          "toquei"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "orto"
+         }
+        },
+        {
+         "text": "Ontem eu ___ peixe no restaurante do cais. (almoçar)",
+         "answers": [
+          "almocei"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "orto"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "varanda",
+        "peixe",
+        "restaurante",
+        "livro",
+        "almoço"
+       ]
+      },
+      {
+       "id": "u6t1-1-ch-eles",
+       "type": "choice",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "prompt": "O Rafa conta o passeio do Tom e do Leo no domingo. Qual frase está certa?",
+       "prompt_es": "El Rafa cuenta el paseo del Tom y del Leo el domingo. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "No domingo eles caminharam até a praia deserta.",
+         "correct": true
+        },
+        {
+         "text": "No domingo eles caminharon até a praia deserta.",
+         "rule": "*-aron* es del español: en portugués la tercera persona del plural termina con *-m*."
+        },
+        {
+         "text": "No domingo eles caminhou até a praia deserta.",
+         "rule": "Esa forma es del singular y el sujeto está en plural."
+        }
+       ],
+       "dims": {
+        "person": "eles",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Lembranças do passeio",
+      "context": "Segunda · 9:15 · cada pessoa conta um detalhe da viagem na mesa do café",
+      "context_es": "Lunes · 9:15 · cada persona cuenta un detalle del viaje en la mesa del desayuno"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-2-gap-eu-falar",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito (falar).",
+       "context_es": "Completá en pretérito perfeito (falar).",
+       "text": "Ontem eu ___ com o motorista do barco.",
+       "answers": [
+        "falei"
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "ar"
+       },
+       "errors": [
+        {
+         "answer": "falé",
+         "rule": "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."
+        },
+        {
+         "answer": "falou",
+         "rule": "Esa terminación es para *você/ele/ela*, no para *eu*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "falar",
+        "barco"
+       ]
+      },
+      {
+       "id": "u6t1-2-gap-ele-comer",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito (comer).",
+       "context_es": "Completá en pretérito perfeito (comer).",
+       "text": "No sábado o Tom ___ arroz com feijão no cais.",
+       "answers": [
+        "comeu"
+       ],
+       "dims": {
+        "person": "ele",
+        "conj": "er"
+       },
+       "errors": [
+        {
+         "answer": "comió",
+         "rule": "*-ió* es del español: los verbos en -er usan *-eu* en tercera persona del singular."
+        },
+        {
+         "answer": "comi",
+         "rule": "Esa terminación corresponde a *eu*, no a la tercera persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "arroz",
+        "feijão",
+        "comer"
+       ]
+      },
+      {
+       "id": "u6t1-2-gap-eu-abrir",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito (abrir).",
+       "context_es": "Completá en pretérito perfeito (abrir).",
+       "text": "De manhã cedo eu ___ todas as janelas do quarto.",
+       "answers": [
+        "abri"
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "abriu",
+         "rule": "Esa forma es para *você/ele/ela*, no para *eu*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "janela",
+        "abrir",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u6t1-2-gap-nos-nadar",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito (nadar).",
+       "context_es": "Completá en pretérito perfeito (nadar).",
+       "text": "No sábado passado nós ___ na cachoeira.",
+       "answers": [
+        "nadamos"
+       ],
+       "dims": {
+        "person": "nos",
+        "conj": "ar"
+       },
+       "errors": [
+        {
+         "answer": "nadaram",
+         "rule": "Esa terminación es para *vocês/eles/elas*, no para *nós*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "nadar",
+        "cachoeira"
+       ]
+      },
+      {
+       "id": "u6t1-2-gap-eles-beber",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito (beber).",
+       "context_es": "Completá en pretérito perfeito (beber).",
+       "text": "Depois da trilha, eles ___ suco de maracujá.",
+       "answers": [
+        "beberam"
+       ],
+       "dims": {
+        "person": "eles",
+        "conj": "er"
+       },
+       "errors": [
+        {
+         "answer": "bebieron",
+         "rule": "*-ieron* es del español: en portugués los verbos en -er terminan en *-eram*."
+        },
+        {
+         "answer": "bebeu",
+         "rule": "El sujeto es plural (*eles*), no singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "suco",
+        "beber",
+        "trilha"
+       ]
+      },
+      {
+       "id": "u6t1-2-gap-a-gente-dormir",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete com *a gente* no passado (dormir).",
+       "context_es": "Completá con *a gente* en pasado (dormir).",
+       "text": "Ontem a gente ___ muito bem depois da viagem.",
+       "answers": [
+        "dormiu"
+       ],
+       "dims": {
+        "person": "ele",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "dormimos",
+         "rule": "*a gente* conjuga siempre en tercera persona del singular."
+        },
+        {
+         "answer": "dormió",
+         "rule": "*-ió* es del español: en portugués los verbos en -ir usan *-iu* en singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viagem",
+        "dormir"
+       ]
+      },
+      {
+       "id": "u6t1-2-gap-eu-ficar",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito com ajuste ortográfico (ficar).",
+       "context_es": "Completá en pretérito perfeito con ajuste ortográfico (ficar).",
+       "text": "Na semana passada eu ___ três dias na pousada.",
+       "answers": [
+        "fiquei"
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "errors": [
+        {
+         "answer": "ficei",
+         "rule": "En verbos en -car, la *c* cambia a *qu* antes de *-ei* para mantener el sonido fuerte."
+        },
+        {
+         "answer": "ficou",
+         "rule": "Esa forma es para la tercera persona del singular, no para *eu*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "ficar",
+        "dia",
+        "semana"
+       ]
+      },
+      {
+       "id": "u6t1-2-gap-eu-comecar",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito com ajuste ortográfico (começar).",
+       "context_es": "Completá en pretérito perfeito con ajuste ortográfico (começar).",
+       "text": "Anteontem eu ___ a ler um romance brasileiro.",
+       "answers": [
+        "comecei"
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "errors": [
+        {
+         "answer": "começei",
+         "rule": "En portugués nunca se escribe cedilla antes de la letra *e*."
+        },
+        {
+         "answer": "começou",
+         "rule": "Esa terminación es para *você/ele/ela*, no para *eu*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ler"
+       ]
+      },
+      {
+       "id": "u6t1-2-se-eu-compre",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Mensagem do Leo no grupo da pousada. Há um erro.",
+       "prompt_es": "Mensaje del Leo en el grupo de la pousada. Hay un error.",
+       "tokens": [
+        "Ontem",
+        "eu",
+        "compré",
+        "pão",
+        "fresco",
+        "na",
+        "padaria."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "comprei"
+       ],
+       "rule": "*-é* es del español: en portugués *eu* en verbos terminados en -ar usa *-ei*.",
+       "dims": {
+        "person": "eu",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "pão",
+        "padaria"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-ontem-viajei",
+       "type": "order",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Conte como foi o seu deslocamento pelo mar no dia anterior.",
+       "prompt_es": "Contás cómo fue tu viaje por mar el día anterior.",
+       "chunks": [
+        "de barco",
+        "eu",
+        "ontem",
+        "viajei"
+       ],
+       "answers": [
+        [
+         "ontem",
+         "eu",
+         "viajei",
+         "de barco"
+        ],
+        [
+         "eu",
+         "viajei",
+         "de barco",
+         "ontem"
+        ]
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "barco"
+       ]
+      },
+      {
+       "id": "u6t1-2-se-ela-comio",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Frase do Martín sobre o almoço. Há um erro.",
+       "prompt_es": "Frase del Martín sobre el almuerzo. Hay un error.",
+       "tokens": [
+        "No",
+        "sábado",
+        "a",
+        "Lea",
+        "comió",
+        "peixe",
+        "no",
+        "restaurante."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "comeu"
+       ],
+       "rule": "*-ió* es del español: en portugués la tercera persona del singular en -er termina en *-eu*.",
+       "dims": {
+        "person": "ele",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "peixe",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-eles-abriram",
+       "type": "order",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Conte o que o Tom e o Leo fizeram para ventilar o ambiente.",
+       "prompt_es": "Contás qué hicieron el Tom y el Leo para ventilar el ambiente.",
+       "chunks": [
+        "as janelas",
+        "eles",
+        "abriram",
+        "da sala"
+       ],
+       "answers": [
+        [
+         "eles",
+         "abriram",
+         "as janelas",
+         "da sala"
+        ]
+       ],
+       "dims": {
+        "person": "eles",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": [
+        "janela",
+        "sala"
+       ]
+      },
+      {
+       "id": "u6t1-2-ch-tempo",
+       "type": "choice",
+       "tag": "a1.perfeito.regular",
+       "prompt": "O Martín pergunta para a Ana sobre o descanso dela. Qual frase está certa?",
+       "prompt_es": "El Martín le pregunta a la Ana por su descanso. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Ana, você dormiu bem ontem à noite?",
+         "correct": true
+        },
+        {
+         "text": "Ana, você dormió bem ontem à noite?",
+         "rule": "*-ió* es del español: en portugués los verbos en -ir terminan en *-iu* en tercera persona del singular."
+        },
+        {
+         "text": "Ana, você dormi bem ontem à noite?",
+         "rule": "La terminación *-i* es para *eu*, no para *você*."
+        }
+       ],
+       "dims": {
+        "person": "ele",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": [
+        "noite"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-nos-nao-trabalhamos",
+       "type": "order",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Diga que o grupo teve folga no fim de semana.",
+       "prompt_es": "Decís que el grupo tuvo día libre el fin de semana.",
+       "chunks": [
+        "no domingo",
+        "não",
+        "nós",
+        "trabalhamos"
+       ],
+       "answers": [
+        [
+         "no domingo",
+         "nós",
+         "não",
+         "trabalhamos"
+        ],
+        [
+         "nós",
+         "não",
+         "trabalhamos",
+         "no domingo"
+        ]
+       ],
+       "dims": {
+        "person": "nos",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-2-se-eles-falarom",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "prompt": "Recado do Tom sobre a trilha. Há um erro.",
+       "prompt_es": "Nota del Tom sobre el sendero. Hay un error.",
+       "tokens": [
+        "Eles",
+        "falarom",
+        "com",
+        "o",
+        "guia",
+        "da",
+        "ilha."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "falaram"
+       ],
+       "rule": "En portugués, la tercera persona del plural de los verbos en -ar termina en *-aram*.",
+       "dims": {
+        "person": "eles",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "ilha"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-cheguei-cedo",
+       "type": "order",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "prompt": "Conte em que momento você retornou da rua.",
+       "prompt_es": "Contás en qué momento regresaste de la calle.",
+       "chunks": [
+        "à pousada",
+        "cheguei",
+        "cedo",
+        "eu"
+       ],
+       "answers": [
+        [
+         "eu",
+         "cheguei",
+         "cedo",
+         "à pousada"
+        ]
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada"
+       ]
+      },
+      {
+       "id": "u6t1-2-se-eu-chegei",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "prompt": "Anotação do Martín no caderno. Há um erro.",
+       "prompt_es": "Anotación del Martín en el cuaderno. Hay un error.",
+       "tokens": [
+        "Anteontem",
+        "eu",
+        "chegei",
+        "tarde",
+        "do",
+        "centro."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "cheguei"
+       ],
+       "rule": "En verbos en -gar, la *g* pasa a *gu* antes de *-ei* para conservar el sonido.",
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "reviewed": true,
+       "words": [
+        "centro",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-a-gente-almocou",
+       "type": "order",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "prompt": "Conte onde o grupo teve a refeição do meio-dia.",
+       "prompt_es": "Contás dónde tuvo el almuerzo el grupo.",
+       "chunks": [
+        "no cais",
+        "a gente",
+        "almoçou",
+        "no sábado"
+       ],
+       "answers": [
+        [
+         "no sábado",
+         "a gente",
+         "almoçou",
+         "no cais"
+        ],
+        [
+         "a gente",
+         "almoçou",
+         "no cais",
+         "no sábado"
+        ]
+       ],
+       "dims": {
+        "person": "ele",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Diário da viagem",
+      "context": "Segunda · 10:00 · a Ana publica um resumo do passeio no grupo da pousada",
+      "context_es": "Lunes · 10:00 · la Ana publica un resumen del paseo en el grupo de la pousada"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-3-read-viagem",
+       "type": "reading",
+       "title": "Resumo do nosso fim de semana!",
+       "text": "Oi, pessoal! Que fim de semana incrível na ilha!\nNo sábado de manhã, nós acordamos cedo e pegamos o barco das nove. Eu cheguei ao cais antes de todo mundo e comprei água para a trilha.\nQuando chegamos à praia grande, o Tom e o Leo caminharam até a cachoeira e nadaram lá. Eu e a Lea ficamos na areia: nós escutamos música, bebemos água de coco e conversamos bastante.\nÀ uma da tarde, todo mundo almoçou no restaurante do porto. O Rafa comeu peixe com salada, e a gente gostou muito da comida. Ontem voltamos à pousada cansados, mas dormimos muito bem!\nAna\n",
+       "questions": [
+        {
+         "tag": "a1.perfeito.regular",
+         "prompt": "O que a Ana comprou antes do embarque?",
+         "options": [
+          {
+           "text": "Água para a trilha.",
+           "correct": true
+          },
+          {
+           "text": "Frutas na feira.",
+           "rule": "Ela menciona outra coisa no segundo parágrafo.",
+           "content": true
+          },
+          {
+           "text": "Um livro novo.",
+           "rule": "Ela não fala de livros nessa mensagem.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "ar"
+         }
+        },
+        {
+         "tag": "a1.perfeito.regular",
+         "prompt": "O que o Tom e o Leo fizeram na ilha?",
+         "options": [
+          {
+           "text": "Caminharam até a cachoeira e nadaram.",
+           "correct": true
+          },
+          {
+           "text": "Ficaram na areia escutando música.",
+           "rule": "Esse foi o plano da Ana e da Lea.",
+           "content": true
+          },
+          {
+           "text": "Voltaram cedo para a pousada.",
+           "rule": "Todo mundo voltou apenas no domingo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "eles",
+          "conj": "ar"
+         }
+        },
+        {
+         "tag": "a1.perfeito.regular",
+         "prompt": "Qual prato o Rafa escolheu no restaurante do porto?",
+         "options": [
+          {
+           "text": "Peixe com salada.",
+           "correct": true
+          },
+          {
+           "text": "Apenas água de coco.",
+           "rule": "A Ana e a Lea beberam água de coco na areia.",
+           "content": true
+          },
+          {
+           "text": "Arroz com feijão.",
+           "rule": "O texto menciona outro prato no último parágrafo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "er"
+         }
+        },
+        {
+         "tag": "a1.perfeito.regular",
+         "prompt": "Como terminou o domingo na pousada?",
+         "options": [
+          {
+           "text": "Eles voltaram cansados e dormiram muito bem.",
+           "correct": true
+          },
+          {
+           "text": "Ninguém conseguiu descansar.",
+           "rule": "Veja a última frase antes da assinatura.",
+           "content": true
+          },
+          {
+           "text": "O grupo saiu para jantar no centro.",
+           "rule": "O texto não fala de saída à noite.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "person": "nos",
+          "conj": "ir"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "praia",
+        "peixe",
+        "arroz",
+        "feijão",
+        "salada",
+        "fruta",
+        "água",
+        "água de coco",
+        "feira",
+        "jantar",
+        "descansar",
+        "centro",
+        "restaurante",
+        "semana",
+        "livro",
+        "barco",
+        "ilha",
+        "trilha",
+        "cachoeira",
+        "areia",
+        "manhã",
+        "tarde",
+        "fim",
+        "música"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-eu-falei",
+       "type": "translate",
+       "tag": "a1.perfeito.regular",
+       "from": "es",
+       "source": "Ayer hablé con Ana.",
+       "answers": [
+        "Ontem eu falei com a Ana.",
+        "Ontem falei com a Ana."
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "ar"
+       },
+       "errors": [
+        {
+         "answer": "Ontem eu falé com a Ana.",
+         "rule": "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."
+        },
+        {
+         "answer": "Ontem falé com a Ana.",
+         "rule": "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-se-voce-viajo",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Pergunta da Lea para o Rafa. Há um erro.",
+       "prompt_es": "Pregunta de la Lea para el Rafa. Hay un error.",
+       "tokens": [
+        "Você",
+        "viajó",
+        "no",
+        "sábado",
+        "passado?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "viajou"
+       ],
+       "rule": "*-ó* es del español: en portugués la tercera persona del singular en -ar termina en *-ou*.",
+       "dims": {
+        "person": "ele",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-tr-ele-comeu",
+       "type": "translate",
+       "tag": "a1.perfeito.regular",
+       "from": "es",
+       "source": "El sábado pasado él comió pescado.",
+       "answers": [
+        "No sábado passado ele comeu peixe."
+       ],
+       "dims": {
+        "person": "ele",
+        "conj": "er"
+       },
+       "errors": [
+        {
+         "answer": "No sábado passado ele comió peixe.",
+         "rule": "*-ió* es del español: los verbos en -er terminan en *-eu* en tercera persona del singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "peixe"
+       ]
+      },
+      {
+       "id": "u6t1-3-se-eles-bebieron",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Frase do Martín sobre o grupo. Há um erro.",
+       "prompt_es": "Frase del Martín sobre el grupo. Hay un error.",
+       "tokens": [
+        "Ontem",
+        "eles",
+        "bebieron",
+        "suco",
+        "na",
+        "varanda."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "beberam"
+       ],
+       "rule": "*-ieron* es del español: en portugués la tercera persona del plural de los verbos en -er termina en *-eram*.",
+       "dims": {
+        "person": "eles",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "varanda",
+        "suco"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-eu-abri",
+       "type": "translate",
+       "tag": "a1.perfeito.regular",
+       "from": "es",
+       "source": "Ayer abrí la ventana temprano.",
+       "answers": [
+        "Ontem eu abri a janela cedo.",
+        "Ontem abri a janela cedo."
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": [
+        "janela"
+       ]
+      },
+      {
+       "id": "u6t1-3-se-eu-ficei",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Mensagem do Tom sobre a semana passada. Há um erro.",
+       "prompt_es": "Mensaje del Tom sobre la semana pasada. Hay un error.",
+       "tokens": [
+        "Na",
+        "semana",
+        "passada",
+        "eu",
+        "ficei",
+        "em",
+        "casa."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "fiquei"
+       ],
+       "rule": "En verbos terminados en -car, la *c* pasa a *qu* antes de *-ei*.",
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "reviewed": true,
+       "words": [
+        "casa",
+        "semana"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-eles-caminharam",
+       "type": "translate",
+       "tag": "a1.perfeito.regular",
+       "from": "es",
+       "source": "Ellos caminaron en la playa.",
+       "answers": [
+        "Eles caminharam na praia."
+       ],
+       "dims": {
+        "person": "eles",
+        "conj": "ar"
+       },
+       "errors": [
+        {
+         "answer": "Eles caminharon na praia.",
+         "rule": "*-aron* es del español: en portugués el plural en -ar termina en *-aram*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "u6t1-3-se-eu-comecei",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Anotação do Leo sobre os estudos. Há um erro.",
+       "prompt_es": "Anotación del Leo sobre sus estudios. Hay un error.",
+       "tokens": [
+        "Anteontem",
+        "eu",
+        "começei",
+        "um",
+        "curso",
+        "de",
+        "português."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "comecei"
+       ],
+       "rule": "En portugués nunca se usa cedilla delante de la letra *e*.",
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "reviewed": true,
+       "words": [
+        "curso"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-a-gente-dormiu",
+       "type": "translate",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "from": "es",
+       "source": "Ayer dormimos bien. (con a gente)",
+       "answers": [
+        "Ontem a gente dormiu bem.",
+        "A gente dormiu bem ontem."
+       ],
+       "dims": {
+        "person": "ele",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "Ontem a gente dormimos bem.",
+         "rule": "*a gente* conjuga siempre en tercera persona del singular."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-se-ela-abrio",
+       "type": "spot-error",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "prompt": "Recado do Rafa sobre a manhã. Há um erro.",
+       "prompt_es": "Nota del Rafa sobre la mañana. Hay un error.",
+       "tokens": [
+        "A",
+        "Ana",
+        "abrió",
+        "o",
+        "portão",
+        "da",
+        "pousada."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "abriu"
+       ],
+       "rule": "*-ió* es del español: en portugués los verbos en -ir terminan en *-iu* en singular.",
+       "dims": {
+        "person": "ele",
+        "conj": "ir"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-eu-cheguei",
+       "type": "translate",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "from": "es",
+       "source": "Anteayer llegué temprano.",
+       "answers": [
+        "Anteontem eu cheguei cedo.",
+        "Anteontem cheguei cedo."
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "errors": [
+        {
+         "answer": "Anteontem eu chegei cedo.",
+         "rule": "En verbos en -gar, hace falta agregar *u* antes de *-ei*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Conversas da segunda-feira",
+      "context": "Segunda · 11:00 · você conversa na pousada sobre as atividades do fim de semana",
+      "context_es": "Lunes · 11:00 · charlás en la pousada sobre las actividades del fin de semana"
+     },
+     "field": "viagem",
+     "exercises": [
+      {
+       "id": "u6t1-4-sit-recepcao",
+       "type": "situation",
+       "scene": {
+        "title": "Na recepção da pousada",
+        "context": "11:05 · a recepcionista pergunta sobre o passeio de sábado",
+        "context_es": "11:05 · la recepcionista pregunta por el paseo del sábado"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Bom dia! Vocês aproveitaram bem o sábado na ilha?"
+        },
+        {
+         "who": "me",
+         "text": "Muito! Eu ___ (caminhar) até o mirante e nós ___ (nadar) na cachoeira."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "caminhei"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "ar"
+         },
+         "errors": [
+          {
+           "answer": "caminhé",
+           "rule": "En portugués, *eu* en verbos en -ar termina en *-ei*, nunca en *-é*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "nadamos"
+         ],
+         "dims": {
+          "person": "nos",
+          "conj": "ar"
+         },
+         "errors": [
+          {
+           "answer": "nadaram",
+           "rule": "Esa terminación es para *vocês/eles/elas*, no para *nós*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "nadar",
+        "caminhar",
+        "dia",
+        "ilha",
+        "cachoeira"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-passado-falar",
+       "type": "transform",
+       "tag": "a1.perfeito.regular",
+       "source": "Eu falo com a Lea hoje.",
+       "instruction": "Passe a frase para o pretérito perfeito trocando *hoje* por *ontem*.",
+       "answers": [
+        "Eu falei com a Lea ontem.",
+        "Falei com a Lea ontem.",
+        "Ontem eu falei com a Lea.",
+        "Ontem falei com a Lea."
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-4-sit-cozinha",
+       "type": "situation",
+       "scene": {
+        "title": "Na cozinha da pousada",
+        "context": "11:30 · o Martín pergunta sobre o almoço no cais",
+        "context_es": "11:30 · el Martín pregunta por el almuerzo en el muelle"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Vocês gostaram do restaurante perto do porto?"
+        },
+        {
+         "who": "me",
+         "text": "Sim! Eu ___ (comer) peixe assado e a Ana ___ (beber) suco natural de manga."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "comi"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "er"
+         }
+        },
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "bebeu"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "er"
+         },
+         "errors": [
+          {
+           "answer": "bebió",
+           "rule": "*-ió* es del español: los verbos en -er usan *-eu* en singular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "peixe",
+        "suco",
+        "comer",
+        "beber",
+        "restaurante"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-eles-abrir",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito (abrir).",
+       "context_es": "Completá en pretérito perfeito (abrir).",
+       "text": "Na semana passada eles ___ uma cafeteria perto da praia.",
+       "answers": [
+        "abriram"
+       ],
+       "dims": {
+        "person": "eles",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "abrieron",
+         "rule": "*-ieron* es del español: en portugués los verbos en -ir usan *-iram* en plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "abrir",
+        "semana"
+       ]
+      },
+      {
+       "id": "u6t1-4-sit-varanda",
+       "type": "situation",
+       "scene": {
+        "title": "Na varanda",
+        "context": "12:00 · você conversa com o Rafa sobre a noite de sábado",
+        "context_es": "12:00 · charlás con el Rafa sobre la noche del sábado"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "E depois do barco, vocês saíram para passear no centro?"
+        },
+        {
+         "who": "me",
+         "text": "Não, eu ___ (ficar) na pousada porque estava cansado, e o Tom e o Leo ___ (dormir) cedo."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "fiquei"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "orto"
+         },
+         "errors": [
+          {
+           "answer": "ficei",
+           "rule": "En verbos en -car, la *c* cambia a *qu* antes de *-ei*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "dormiram"
+         ],
+         "dims": {
+          "person": "eles",
+          "conj": "ir"
+         },
+         "errors": [
+          {
+           "answer": "dormieron",
+           "rule": "*-ieron* es del español: en portugués los verbos en -ir usan *-iram* en plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "ficar",
+        "dormir",
+        "centro",
+        "barco"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-passado-eles",
+       "type": "transform",
+       "tag": "a1.perfeito.regular",
+       "source": "Eles escrevem mensagens hoje.",
+       "instruction": "Passe a frase para o pretérito perfeito começando com *Ontem* e tirando *hoje*.",
+       "answers": [
+        "Ontem eles escreveram mensagens."
+       ],
+       "dims": {
+        "person": "eles",
+        "conj": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "mensagem"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-eu-chegar",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Complete no pretérito perfeito com ajuste ortográfico (chegar).",
+       "context_es": "Completá en pretérito perfeito con ajuste ortográfico (chegar).",
+       "text": "Ontem eu ___ ao porto dez minutos antes do barco.",
+       "answers": [
+        "cheguei"
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "errors": [
+        {
+         "answer": "chegei",
+         "rule": "En verbos terminados en -gar, la *g* pasa a *gu* antes de *-ei*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar",
+        "barco",
+        "minuto"
+       ]
+      },
+      {
+       "id": "u6t1-4-sit-mensagem",
+       "type": "situation",
+       "scene": {
+        "title": "Mensagem para a família",
+        "context": "12:30 · você responde uma mensagem de áudio da sua irmã",
+        "context_es": "12:30 · respondés un audio de tu hermana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Oi! Como foi o domingo por aí? Você conseguiu descansar?"
+        },
+        {
+         "who": "me",
+         "text": "Consegui, sim! De manhã eu ___ (começar) um livro novo e à tarde a gente ___ (almoçar) na varanda."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "comecei"
+         ],
+         "dims": {
+          "person": "eu",
+          "conj": "orto"
+         },
+         "errors": [
+          {
+           "answer": "começei",
+           "rule": "En portugués nunca se usa cedilla antes de la letra *e*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.perfeito.regular",
+         "answers": [
+          "almoçou"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ar"
+         },
+         "errors": [
+          {
+           "answer": "almoçamos",
+           "rule": "*a gente* conjuga siempre en tercera persona del singular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "varanda",
+        "descansar",
+        "livro",
+        "manhã",
+        "tarde"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-voce-assistir",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "context": "Pergunte para a Lea no pretérito perfeito (assistir).",
+       "context_es": "Preguntale a la Lea en pretérito perfeito (assistir).",
+       "text": "Lea, você ___ ao filme brasileiro ontem à noite?",
+       "answers": [
+        "assistiu"
+       ],
+       "dims": {
+        "person": "ele",
+        "conj": "ir"
+       },
+       "errors": [
+        {
+         "answer": "assistió",
+         "rule": "*-ió* es del español: los verbos en -ir usan *-iu* en tercera persona del singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "assistir",
+        "filme"
+       ]
+      },
+      {
+       "id": "u6t1-4-dict-sabado",
+       "type": "dictation",
+       "tag": "a1.perfeito.regular",
+       "text": "No sábado passado eu caminhei na praia e comi peixe.",
+       "dims": {
+        "person": "eu",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "peixe"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-passado-nos",
+       "type": "transform",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "source": "Nós compramos frutas hoje.",
+       "instruction": "Passe a frase para o pretérito perfeito trocando *hoje* por *anteontem*.",
+       "answers": [
+        "Nós compramos frutas anteontem.",
+        "Compramos frutas anteontem.",
+        "Anteontem nós compramos frutas.",
+        "Anteontem compramos frutas."
+       ],
+       "dims": {
+        "person": "nos",
+        "conj": "ar"
+       },
+       "reviewed": true,
+       "words": [
+        "fruta"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-eu-pagar",
+       "type": "gap",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "context": "Complete no pretérito perfeito com ajuste ortográfico (pagar).",
+       "context_es": "Completá en pretérito perfeito con ajuste ortográfico (pagar).",
+       "text": "Ontem eu ___ a passagem do barco com cartão.",
+       "answers": [
+        "paguei"
+       ],
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "errors": [
+        {
+         "answer": "pagei",
+         "rule": "En verbos en -gar, hace falta escribir *gu* antes de *-ei*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "cartão",
+        "barco",
+        "passagem"
+       ]
+      },
+      {
+       "id": "u6t1-4-dict-domingo",
+       "type": "dictation",
+       "tag": "a1.perfeito.regular",
+       "reserve": true,
+       "text": "Ontem eu cheguei cedo e dormi muito bem.",
+       "dims": {
+        "person": "eu",
+        "conj": "orto"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Contando o fim de semana",
+      "context": "Segunda · 14:00 · você escreve um relato curto sobre a viagem do fim de semana",
+      "context_es": "Lunes · 14:00 · escribís un relato corto sobre el viaje del fin de semana"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-5-wg-viagem",
+       "type": "writing-guided",
+       "topic": "a1.u6.t1",
+       "prompt": "Conte para um amigo como você passou o fim de semana na pousada com o grupo.",
+       "prompt_es": "Contale a un amigo cómo pasaste el fin de semana en la pousada con el grupo.",
+       "constraints": [
+        "Usá verbos regulares de los tres grupos (-ar, -er e -ir) en pretérito perfeito.",
+        "Incluí al menos dos marcadores de pasado (*ontem*, *no sábado passado*, *anteontem*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Recordá las terminaciones de *eu*: *-ei* (-ar) y *-i* sin tilde (-er/-ir).",
+        "Para *eles/elas* usá *-aram / -eram / -iram* con *-m* final."
+       ],
+       "checklist": [
+        "Conjugaste verbos de -ar, -er e -ir sin mezclar terminaciones del español.",
+        "Usaste al menos dos personas distintas (*eu*, *nós*, *a gente* o *eles*).",
+        "Incluiste marcadores de tiempo pasado."
+       ],
+       "model": "Oi! No sábado passado nós acordamos cedo e viajamos de barco até a ilha. Eu caminhei na praia, nadei na cachoeira e comi peixe com salada no cais. O Tom e o Leo tiraram muitas fotos e beberam água de coco. Ontem a gente voltou à pousada e dormiu muito bem.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-5-wg-ontem",
+       "type": "writing-guided",
+       "topic": "a1.u6.t1",
+       "prompt": "A Ana pediu um resumo rápido do seu domingo. Escreva uma mensagem contando o que você fez e o que evitou fazer.",
+       "prompt_es": "La Ana pidió un resumen rápido de tu domingo. Escribí un mensaje contando qué hiciste y qué evitaste hacer.",
+       "constraints": [
+        "Usá al menos un verbo con ajuste ortográfico en *eu* (*fiquei*, *cheguei* o *comecei*).",
+        "Incluí al menos una negación con *não*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "En *eu*, *-car → -quei*, *-gar → -guei*, *-çar → -cei*.",
+        "*não* va siempre antes del verbo: *Eu não trabalhei*, *Nós não saímos*."
+       ],
+       "checklist": [
+        "Escribiste bien el ajuste ortográfico en *eu*.",
+        "Incluiste al menos una oración negativa.",
+        "Tiene saludo y tono natural de mensaje."
+       ],
+       "model": "Oi, Ana! Ontem eu fiquei na pousada durante a manhã porque não trabalhei. Eu comecei um livro novo na varanda e escrevi uma mensagem para a minha irmã. Depois do almoço eu caminhei um pouco no centro e cheguei cedo para descansar. A gente conversou na sala e dormiu às dez.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-5-wf-semana",
+       "type": "writing-free",
+       "topic": "a1.u6.t1",
+       "prompt": "Escreva um texto curto contando algo marcante da semana passada: onde você ficou, com quem falou, o que comeu e como terminou o dia.",
+       "prompt_es": "Escribí un texto corto contando algo lindo de la semana pasada: dónde te quedaste, con quién hablaste, qué comiste y cómo terminó el día.",
+       "tips": [
+        "Conectá los momentos del día: *De manhã*, *Depois do almoço*, *À noite*.",
+        "Revisá las terminaciones en *eu* (*-ei / -i*) y en plural (*-aram / -eram / -iram*)."
+       ],
+       "checklist": [
+        "Usaste el pretérito perfeito regular sin formas del español (*-é*, *-ó*, *-ió*, *-aron*).",
+        "Incluiste detalles de lugar, comida y compañía.",
+        "El relato tiene principio, desarrollo y cierre claros."
+       ],
+       "model": "Na semana passada eu viajei com meus amigos para o litoral. De manhã nós chegamos cedo e ficamos numa pousada pequena perto do mar. Eu falei com a recepcionista, abri a janela do quarto e descansei um pouco. Depois do almoço a gente caminhou na areia e comeu peixe fresco no restaurante do cais. À noite eu escutei música na varanda e dormi muito tranquilo.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a1.u6.t2",
+   "tags": [
+    "a1.gostar.de"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "**Gostar de** funciona al revés del español *gustar*: el sujeto es la persona que siente el gusto y la preposición *de* es obligatoria (*Eu gosto de café*, *Nós gostamos de viajar* — nunca ~~Me gosta~~).",
+     "Cuando *gostar de* va seguido de un sustantivo con artículo, *de* se contrae: *gosto do Rio* (*de + o*), *gosta da praia* (*de + a*), *gostam dos pratos* (*de + os*), *gosta das frutas* (*de + as*).",
+     "**Precisar de** lleva *de* antes de un sustantivo (*Preciso de ajuda*, *Precisamos do mapa*, *Ela precisa de um casaco*), pero antes de un infinitivo en Brasil va sin preposición (*Preciso estudar*, *Você precisa descansar*).",
+     "**Querer** nunca lleva *de*, ni con sustantivo ni con infinitivo: *Quero um café*, *Queremos conhecer a cidade*. En *eu* es *quero* (sin diptongo *ie*) y en *ele/ela/você* es *quer*."
+    ],
+    "table": {
+     "head": [
+      "Verbo",
+      "Con sustantivo",
+      "Con infinitivo",
+      "Trampa del español"
+     ],
+     "rows": [
+      [
+       "gostar de",
+       "Eu gosto de café / do Rio.",
+       "Nós gostamos de viajar.",
+       "Sujeto = quien gusta (nunca Me gosta)"
+      ],
+      [
+       "precisar (de)",
+       "Preciso de ajuda / do mapa.",
+       "Preciso estudar hoje.",
+       "Sin de ante infinitivo en Brasil"
+      ],
+      [
+       "querer",
+       "Quero um suco de manga.",
+       "Queremos conhecer a praia.",
+       "Nunca lleva de; quero (no quiero)"
+      ],
+      [
+       "gostar (ele / eles)",
+       "A Ana gosta da praia.",
+       "Eles gostam de samba.",
+       "Preposición de obligatoria siempre"
+      ],
+      [
+       "precisar (ele / eles)",
+       "Ela precisa de um casaco.",
+       "Eles precisam descansar.",
+       "En español necesitar no lleva de"
+      ]
+     ]
+    },
+    "more": [
+     "Para un gusto general sin artículo, usá solo *de*: *Eu gosto de música*, *Ela gosta de pão de queijo*. Para algo específico o que lleva artículo en portugués, contraé: *Eu gosto do Brasil*, *Nós gostamos da comida baiana*.",
+     "Con *gostar de*, nunca pongas *me*, *te* o *lhe* como sujeto ni *à* antes del nombre: *A Ana gosta de café* (no ~~À Ana gosta~~ ni ~~Me gosta~~).",
+     "Conjugación de *querer* en presente: *eu quero*, *você/ele/ela quer* (sin *-e* final), *nós queremos*, *vocês/eles/elas querem*.",
+     "En el portugués hablado de Brasil, *precisar* ante infinitivo a veces aparece con *de*, pero la forma más natural y recomendada es *precisar de + sustantivo* y *precisar + infinitivo*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Sabores e planos no Rio",
+      "context": "Sexta · 19:00 · os hóspedes conversam na varanda sobre música, comida e planos para o próximo mês",
+      "context_es": "Viernes · 19:00 · los huéspedes conversan en el balcón sobre música, comida y planes para el próximo mes"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-1-det-gostar",
+       "type": "detective",
+       "tag": "a1.gostar.de",
+       "sentences": [
+        {
+         "pt": "Eu gosto de café forte de manhã.",
+         "highlight": "gosto de"
+        },
+        {
+         "pt": "A Ana gosta da praia de Ipanema.",
+         "highlight": "gosta da"
+        },
+        {
+         "pt": "O Leo gosta do pão de queijo da pousada.",
+         "highlight": "gosta do"
+        },
+        {
+         "pt": "Nós gostamos de ouvir samba na varanda.",
+         "highlight": "gostamos de"
+        },
+        {
+         "pt": "Eles gostam das frutas tropicais do Rio.",
+         "highlight": "gostam das"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Con *gostar*, el sujeto es quien siente el gusto y la preposición *de* es obligatoria (y se contrae con el artículo en *do / da / dos / das*).",
+         "correct": true
+        },
+        {
+         "text": "Con *gostar*, se usa *me / te / lhe* igual que en español y sin preposición."
+        },
+        {
+         "text": "La preposición *de* solo se usa cuando sigue un verbo en infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A Lea ___ suco de maracujá. (gostar + de)",
+         "answers": [
+          "gosta de"
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Eu ___ clima quente do Rio. (gostar + de + o)",
+         "answers": [
+          "gosto do"
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "eu"
+         }
+        },
+        {
+         "text": "Nós ___ caminhar na orla à tarde. (gostar + de)",
+         "answers": [
+          "gostamos de"
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "nos"
+         }
+        }
+       ],
+       "curiosities": [
+        "Nunca digas *Me gosta* en portugués: el sujeto es siempre quien siente el gusto (*Eu gosto de...*, *Eles gostam de...*)."
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "praia",
+        "varanda",
+        "pão",
+        "queijo",
+        "fruta",
+        "café",
+        "suco",
+        "gostar",
+        "caminhar",
+        "manhã",
+        "tarde",
+        "ouvir"
+       ]
+      },
+      {
+       "id": "u6t2-1-det-precisar-querer",
+       "type": "detective",
+       "tag": "a1.gostar.de",
+       "sentences": [
+        {
+         "pt": "Eu preciso de um mapa do metrô.",
+         "highlight": "preciso de"
+        },
+        {
+         "pt": "A Lea precisa descansar depois da viagem.",
+         "highlight": "precisa descansar"
+        },
+        {
+         "pt": "Nós precisamos da chave do quarto.",
+         "highlight": "precisamos da"
+        },
+        {
+         "pt": "O Tom quer um café sem açúcar.",
+         "highlight": "quer um"
+        },
+        {
+         "pt": "Eles querem ficar mais um mês no Rio.",
+         "highlight": "querem ficar"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*Precisar* lleva *de* (o contracción) ante sustantivos, pero va sin preposición ante infinitivos; *querer* nunca lleva *de*.",
+         "correct": true
+        },
+        {
+         "text": "Tanto *precisar* como *querer* exigen siempre la preposición *de*."
+        },
+        {
+         "text": "*Precisar* nunca lleva preposición, ni ante sustantivos ni ante verbos."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Eu ___ ajuda com a mala. (precisar + de)",
+         "answers": [
+          "preciso de"
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "eu"
+         }
+        },
+        {
+         "text": "O Rafa ___ um copo de água fria. (querer)",
+         "answers": [
+          "quer"
+         ],
+         "dims": {
+          "verb": "querer",
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Vocês ___ dormir cedo hoje. (precisar)",
+         "answers": [
+          "precisam"
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "eles"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "chave",
+        "mala",
+        "viagem",
+        "copo",
+        "açúcar",
+        "café",
+        "água",
+        "ficar",
+        "precisar",
+        "querer",
+        "descansar",
+        "dormir",
+        "metrô",
+        "mapa",
+        "mês"
+       ]
+      },
+      {
+       "id": "u6t2-1-ch-gostar-eu",
+       "type": "choice",
+       "tag": "a1.gostar.de",
+       "prompt": "A Ana pergunta ao Leo qual bebida ele prefere no café da manhã. Qual resposta está certa?",
+       "prompt_es": "La Ana le pregunta al Leo qué bebida prefiere en el desayuno. ¿Qué respuesta está bien?",
+       "options": [
+        {
+         "text": "Eu gosto de café com leite.",
+         "correct": true
+        },
+        {
+         "text": "Me gosta o café com leite.",
+         "rule": "En portugués el sujeto es la persona que siente el gusto, nunca un pronombre objeto como *me*."
+        },
+        {
+         "text": "Eu gosto café com leite.",
+         "rule": "Este verbo exige siempre la preposición obligatoria antes del complemento."
+        },
+        {
+         "text": "Eu goste de café com leite.",
+         "rule": "En presente del indicativo, la primera persona singular de *-ar* termina en *-o*."
+        }
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "café",
+        "leite"
+       ]
+      },
+      {
+       "id": "u6t2-1-ch-querer-sem-de",
+       "type": "choice",
+       "tag": "a1.gostar.de",
+       "prompt": "O Martín conta seus planos para o próximo fim de semana na cidade. Qual frase está certa?",
+       "prompt_es": "El Martín cuenta sus planes para el próximo fin de semana en la ciudad. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu quero conhecer o Jardim Botânico.",
+         "correct": true
+        },
+        {
+         "text": "Eu quero de conhecer o Jardim Botânico.",
+         "rule": "El verbo de deseo va directo con el infinitivo, sin preposición."
+        },
+        {
+         "text": "Eu quiero conhecer o Jardim Botânico.",
+         "rule": "En portugués la primera persona singular no lleva diptongo *ie*."
+        }
+       ],
+       "dims": {
+        "verb": "querer",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "jardim"
+       ]
+      },
+      {
+       "id": "u6t2-1-det-contracoes",
+       "type": "detective",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "O Tom gosta do feijão da pousada.",
+         "highlight": "gosta do"
+        },
+        {
+         "pt": "Nós gostamos da música ao vivo.",
+         "highlight": "gostamos da"
+        },
+        {
+         "pt": "Eu preciso dos documentos para o aluguel.",
+         "highlight": "preciso dos"
+        },
+        {
+         "pt": "Ela precisa das chaves do armário.",
+         "highlight": "precisa das"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Cuando el sustantivo lleva artículo definido, la preposición se funde en *do*, *da*, *dos* o *das*.",
+         "correct": true
+        },
+        {
+         "text": "La preposición nunca se une con el artículo después de estos verbos."
+        },
+        {
+         "text": "Solo *gostar* admite contracciones; *precisar* no."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A Ana gosta ___ praias calmas. (de + as)",
+         "answers": [
+          "das"
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "ele"
+         }
+        },
+        {
+         "text": "Nós precisamos ___ horários do ônibus. (de + os)",
+         "answers": [
+          "dos"
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "nos"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "chave",
+        "armário",
+        "documento",
+        "praia",
+        "ônibus",
+        "feijão",
+        "horário",
+        "música"
+       ]
+      },
+      {
+       "id": "u6t2-1-ch-precisar-inf",
+       "type": "choice",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "prompt": "O Leo está cansado depois da trilha e avisa a Ana. Qual frase soa mais natural no Brasil?",
+       "prompt_es": "El Leo está cansado después de la caminata y le avisa a la Ana. ¿Qué frase suena más natural en Brasil?",
+       "options": [
+        {
+         "text": "Preciso descansar um pouco agora.",
+         "correct": true
+        },
+        {
+         "text": "Preciso de um descansar agora.",
+         "rule": "Ante un verbo en infinitivo no hace falta artículo ni preposición."
+        },
+        {
+         "text": "Precisa descansar um pouco agora.",
+         "rule": "Con sujeto *eu* se usa la primera persona del singular."
+        }
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "descansar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Lista para o próximo mês",
+      "context": "Sábado · 10:00 · cada hóspede anota preferências e planos para ficar no Rio",
+      "context_es": "Sábado · 10:00 · cada huésped anota preferencias y planes para quedarse en Río"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-2-gap-eu-gostar-cafe",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *eu* (gostar + preposição).",
+       "context_es": "Completá con *eu* (gostar + preposición).",
+       "text": "De manhã eu ___ pão de queijo quentinho.",
+       "answers": [
+        "gosto de"
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "eu"
+       },
+       "errors": [
+        {
+         "answer": "gosto",
+         "rule": "Este verbo exige siempre una preposición fija antes del complemento."
+        },
+        {
+         "answer": "me gusta",
+         "rule": "En portugués el sujeto es la persona que siente el gusto, sin pronombre objeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pão",
+        "queijo",
+        "gostar",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u6t2-2-gap-ela-gostar-comida",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *a Ana* (gostar + de + a).",
+       "context_es": "Completá con *a Ana* (gostar + de + a).",
+       "text": "A Ana ___ comida caseira do bairro.",
+       "answers": [
+        "gosta da"
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "gosta de a",
+         "rule": "La preposición y el artículo femenino singular se contraen en una sola palabra."
+        },
+        {
+         "answer": "gosta a",
+         "rule": "Falta la preposición obligatoria contraída con el artículo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gostar"
+       ]
+      },
+      {
+       "id": "u6t2-2-gap-eles-gostar-clima",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *eles* (gostar + de + o).",
+       "context_es": "Completá con *eles* (gostar + de + o).",
+       "text": "O Leo e o Tom ___ clima ensolarado daqui.",
+       "answers": [
+        "gostam do"
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "gostam de o",
+         "rule": "La preposición y el artículo masculino singular siempre se contraen."
+        },
+        {
+         "answer": "gostan do",
+         "rule": "En portugués la tercera persona del plural termina en *-am*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gostar"
+       ]
+      },
+      {
+       "id": "u6t2-2-gap-nos-gostar-inf",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *nós* (gostar + preposição).",
+       "context_es": "Completá con *nós* (gostar + preposición).",
+       "text": "Nós ___ cozinhar juntos aos domingos.",
+       "answers": [
+        "gostamos de"
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "gostamos",
+         "rule": "Incluso delante de un infinitivo, la preposición es obligatoria."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gostar",
+        "cozinhar"
+       ]
+      },
+      {
+       "id": "u6t2-2-gap-eu-precisar-ajuda",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *eu* (precisar + preposição).",
+       "context_es": "Completá con *eu* (precisar + preposición).",
+       "text": "Para alugar o quarto, eu ___ ajuda com o contrato.",
+       "answers": [
+        "preciso de"
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "eu"
+       },
+       "errors": [
+        {
+         "answer": "preciso",
+         "rule": "Antes de un sustantivo, este verbo exige la preposición fija."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "precisar"
+       ]
+      },
+      {
+       "id": "u6t2-2-gap-nos-precisar-tel",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *nós* (precisar + de + o).",
+       "context_es": "Completá con *nós* (precisar + de + o).",
+       "text": "Nós ___ telefone da escola de português.",
+       "answers": [
+        "precisamos do"
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "precisamos o",
+         "rule": "Ante sustantivo con artículo masculino, la preposición se contrae con el artículo."
+        },
+        {
+         "answer": "precisamos de o",
+         "rule": "La preposición y el artículo masculino singular siempre se unen."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "precisar"
+       ]
+      },
+      {
+       "id": "u6t2-2-gap-ela-precisar-inf",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *a Lea* (precisar + infinitivo).",
+       "context_es": "Completá con *a Lea* (precisar + infinitivo).",
+       "text": "A Lea ___ renovar o visto esta semana.",
+       "answers": [
+        "precisa"
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "preciso",
+         "rule": "Con tercera persona del singular (*a Lea*), el verbo termina en *-a*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "precisar",
+        "semana"
+       ]
+      },
+      {
+       "id": "u6t2-2-gap-eu-querer",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *eu* (querer).",
+       "context_es": "Completá con *eu* (querer).",
+       "text": "No mês que vem, eu ___ aprender a tocar violão.",
+       "answers": [
+        "quero"
+       ],
+       "dims": {
+        "verb": "querer",
+        "person": "eu"
+       },
+       "errors": [
+        {
+         "answer": "quiero",
+         "rule": "En portugués no hay diptongo *ie* en la primera persona."
+        },
+        {
+         "answer": "quero de",
+         "rule": "Este verbo va directo al infinitivo, sin preposición."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "aprender",
+        "querer",
+        "mês"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-gostar-em",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "prompt": "Bilhete do Martín na geladeira. Há um erro.",
+       "prompt_es": "Nota del Martín en la heladera. Hay un error.",
+       "tokens": [
+        "A",
+        "Lea",
+        "gosta",
+        "em",
+        "café",
+        "gelado."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "de"
+       ],
+       "rule": "El verbo *gostar* rige siempre su preposición fija antes del complemento, nunca *em*.",
+       "dims": {
+        "verb": "gostar",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-nos-gostamos",
+       "type": "order",
+       "tag": "a1.gostar.de",
+       "prompt": "Diga que vocês curtem a praia de manhã.",
+       "prompt_es": "Decí que a ustedes les gusta la playa a la mañana.",
+       "chunks": [
+        "de manhã",
+        "da praia",
+        "gostamos",
+        "nós"
+       ],
+       "answers": [
+        [
+         "nós",
+         "gostamos",
+         "da praia",
+         "de manhã"
+        ]
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-querer-quere",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "prompt": "Frase do Leo sobre o Tom. Há um erro.",
+       "prompt_es": "Frase del Leo sobre el Tom. Hay un error.",
+       "tokens": [
+        "O",
+        "Tom",
+        "quere",
+        "alugar",
+        "uma",
+        "bicicleta",
+        "amanhã."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "quer"
+       ],
+       "rule": "La tercera persona singular de *querer* pierde la *-e* final y queda monosilábica.",
+       "dims": {
+        "verb": "querer",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "bicicleta"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-preciso-mapa",
+       "type": "order",
+       "tag": "a1.gostar.de",
+       "prompt": "Peça um mapa para o passeio.",
+       "prompt_es": "Pedí un mapa para el paseo.",
+       "chunks": [
+        "do bairro",
+        "de um mapa",
+        "eu",
+        "preciso"
+       ],
+       "answers": [
+        [
+         "eu",
+         "preciso",
+         "de um mapa",
+         "do bairro"
+        ]
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "mapa"
+       ]
+      },
+      {
+       "id": "u6t2-2-ch-eles-querem",
+       "type": "choice",
+       "tag": "a1.gostar.de",
+       "prompt": "A Ana conta o que o Leo e o Tom planejam fazer no próximo mês. Qual frase está certa?",
+       "prompt_es": "La Ana cuenta qué planean hacer el Leo y el Tom el próximo mes. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eles querem ficar na pousada mais um mês.",
+         "correct": true
+        },
+        {
+         "text": "Eles querem de ficar na pousada mais um mês.",
+         "rule": "El verbo de deseo nunca lleva preposición antes del infinitivo."
+        },
+        {
+         "text": "Eles quieren ficar na pousada mais um mês.",
+         "rule": "En portugués no existe el diptongo *ie* ni la terminación *-en* en este verbo."
+        }
+       ],
+       "dims": {
+        "verb": "querer",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "ficar",
+        "mês"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-queremos-conhecer",
+       "type": "order",
+       "tag": "a1.gostar.de",
+       "prompt": "Conte o plano de vocês para o domingo.",
+       "prompt_es": "Contá el plan de ustedes para el domingo.",
+       "chunks": [
+        "a feira",
+        "conhecer",
+        "nós",
+        "queremos"
+       ],
+       "answers": [
+        [
+         "nós",
+         "queremos",
+         "conhecer",
+         "a feira"
+        ]
+       ],
+       "dims": {
+        "verb": "querer",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "feira"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-quiero",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "prompt": "Recado do Martín na recepção. Há um erro.",
+       "prompt_es": "Nota del Martín en la recepción. Hay un error.",
+       "tokens": [
+        "Eu",
+        "quiero",
+        "reservar",
+        "o",
+        "quarto",
+        "para",
+        "outubro."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "quero"
+       ],
+       "rule": "Forma del español: en portugués la primera persona singular no lleva diptongo *ie*.",
+       "dims": {
+        "verb": "querer",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "quarto"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-ela-precisa-casaco",
+       "type": "order",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "prompt": "Avise que a Lea está sem roupa de frio.",
+       "prompt_es": "Avisá que la Lea está sin abrigo.",
+       "chunks": [
+        "de um casaco",
+        "precisa",
+        "a Lea",
+        "novo"
+       ],
+       "answers": [
+        [
+         "a Lea",
+         "precisa",
+         "de um casaco",
+         "novo"
+        ]
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "casaco"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-gosta-na",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "prompt": "Comentário do Tom na mesa. Há um erro.",
+       "prompt_es": "Comentario del Tom en la mesa. Hay un error.",
+       "tokens": [
+        "Nós",
+        "gostamos",
+        "na",
+        "música",
+        "do",
+        "Nordeste."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "da"
+       ],
+       "rule": "Este verbo exige la preposición *de* contraída con el artículo femenino, no *em*.",
+       "dims": {
+        "verb": "gostar",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "música"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-eles-precisam-descansar",
+       "type": "order",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "prompt": "Diga que os amigos voltaram cansados do passeio.",
+       "prompt_es": "Decí que los amigos volvieron cansados del paseo.",
+       "chunks": [
+        "hoje",
+        "descansar",
+        "eles",
+        "precisam"
+       ],
+       "answers": [
+        [
+         "eles",
+         "precisam",
+         "descansar",
+         "hoje"
+        ]
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "descansar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "E-mail para ficar mais um mês",
+      "context": "Domingo · 11:00 · a Lea escreve para a Ana sobre gostos e planos no Rio",
+      "context_es": "Domingo · 11:00 · la Lea le escribe a la Ana sobre gustos y planes en Río"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-3-read-planos",
+       "type": "reading",
+       "title": "Mais um mês na Pousada Maré",
+       "text": "Oi, Ana! Tudo bem?\nEstou amando esta temporada aqui. Eu gosto muito da Pousada Maré, do café da manhã com frutas frescas e da música que toca na varanda à noite.\nEu e o Leo queremos ficar mais um mês no Rio para praticar português e conhecer outros bairros. O Leo gosta muito de samba e quer fazer uma aula de percussão perto da Lapa.\nPara o mês que vem, nós precisamos de um quarto um pouco maior, com uma mesa boa para trabalhar. Eu também preciso comprar um ventilador pequeno, porque faz calor à tarde.\nA gente conversa hoje à noite na cozinha?\nUm abraço,\nLea\n",
+       "questions": [
+        {
+         "tag": "a1.gostar.de",
+         "prompt": "Do que a Lea gosta na pousada?",
+         "options": [
+          {
+           "text": "Do café da manhã com frutas e da música na varanda.",
+           "correct": true
+          },
+          {
+           "text": "Da piscina grande e da academia.",
+           "rule": "El texto no menciona piscina ni gimnasio.",
+           "content": true
+          },
+          {
+           "text": "Do silêncio total à noite.",
+           "rule": "Al contrario, le agrada la música que suena en el balcón.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "eu"
+         }
+        },
+        {
+         "tag": "a1.gostar.de",
+         "prompt": "O que a Lea e o Leo querem fazer no próximo mês?",
+         "options": [
+          {
+           "text": "Ficar mais um mês no Rio para praticar português.",
+           "correct": true
+          },
+          {
+           "text": "Voltar para casa na semana que vem.",
+           "rule": "Planean extender su estadía un mes más.",
+           "content": true
+          },
+          {
+           "text": "Mudar para outra cidade do Brasil.",
+           "rule": "Quieren conocer otros barrios de Río, no cambiar de ciudad.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "querer",
+          "person": "nos"
+         }
+        },
+        {
+         "tag": "a1.gostar.de",
+         "prompt": "De que eles precisam no quarto novo?",
+         "options": [
+          {
+           "text": "De mais espaço e de uma mesa boa para trabalhar.",
+           "correct": true
+          },
+          {
+           "text": "De uma cozinha particular dentro do quarto.",
+           "rule": "El texto habla de una mesa para trabajar, no de cocina privada.",
+           "content": true
+          },
+          {
+           "text": "De uma televisão grande.",
+           "rule": "No piden televisor en el mensaje.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "nos"
+         }
+        },
+        {
+         "tag": "a1.gostar.de",
+         "prompt": "Por que a frase «preciso comprar» não usa «de» no texto?",
+         "options": [
+          {
+           "text": "Porque antes de um verbo no infinitivo, *precisar* dispensa a preposição no Brasil.",
+           "correct": true
+          },
+          {
+           "text": "Porque *precisar* nunca usa preposição em português.",
+           "rule": "Antes de un sustantivo sí exige preposición (*precisamos de um quarto*).",
+           "content": true
+          },
+          {
+           "text": "Porque *comprar* é um substantivo masculino.",
+           "rule": "*comprar* es un verbo en infinitivo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "eu"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "quarto",
+        "noite",
+        "café da manhã",
+        "casa",
+        "mesa",
+        "cozinha",
+        "varanda",
+        "fruta",
+        "café",
+        "Brasil",
+        "ficar",
+        "trabalhar",
+        "precisar",
+        "comprar",
+        "fazer",
+        "semana",
+        "aula",
+        "manhã",
+        "tarde",
+        "mês",
+        "música"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-eu-gosto-cafe",
+       "type": "translate",
+       "tag": "a1.gostar.de",
+       "from": "es",
+       "source": "Me gusta el café brasileño.",
+       "answers": [
+        "Eu gosto do café brasileiro.",
+        "Gosto do café brasileiro.",
+        "Eu gosto de café brasileiro.",
+        "Gosto de café brasileiro."
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "eu"
+       },
+       "errors": [
+        {
+         "answer": "Me gosta o café brasileiro.",
+         "rule": "El sujeto es la persona que siente el gusto, sin pronombre *me*."
+        },
+        {
+         "answer": "Eu gosto o café brasileiro.",
+         "rule": "Falta la preposición obligatoria contraída con el artículo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-me-gosta",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "prompt": "Mensagem do Martín sobre o bairro. Há um erro.",
+       "prompt_es": "Mensaje del Martín sobre el barrio. Hay un error.",
+       "tokens": [
+        "Me",
+        "gosto",
+        "muito",
+        "da",
+        "comida",
+        "baiana."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Eu"
+       ],
+       "rule": "Con *gostar*, el sujeto es el pronombre personal recto, nunca *me*.",
+       "dims": {
+        "verb": "gostar",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-3-tr-nos-precisamos-mapa",
+       "type": "translate",
+       "tag": "a1.gostar.de",
+       "from": "es",
+       "source": "Necesitamos un mapa del centro.",
+       "answers": [
+        "Precisamos de um mapa do centro.",
+        "Nós precisamos de um mapa do centro."
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "Precisamos um mapa do centro.",
+         "rule": "Antes de un sustantivo, *precisar* exige la preposición fija."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "centro",
+        "mapa"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-preciso-em",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "prompt": "Bilhete do Leo na recepção. Há um erro.",
+       "prompt_es": "Nota del Leo en la recepción. Hay un error.",
+       "tokens": [
+        "Eu",
+        "preciso",
+        "em",
+        "ajuda",
+        "com",
+        "a",
+        "mala."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "de"
+       ],
+       "rule": "Antes de un sustantivo, *precisar* exige la preposición fija del portugués, nunca *em*.",
+       "dims": {
+        "verb": "precisar",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "mala"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-ela-gosta-viajar",
+       "type": "translate",
+       "tag": "a1.gostar.de",
+       "from": "es",
+       "source": "A Ana le gusta viajar en tren.",
+       "answers": [
+        "A Ana gosta de viajar de trem."
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "A Ana gosta viajar de trem.",
+         "rule": "Delante de un infinitivo, *gostar* también exige su preposición fija."
+        },
+        {
+         "answer": "À Ana gosta de viajar de trem.",
+         "rule": "La persona que siente el gusto es el sujeto, sin preposición delante."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "viajar"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-nos-querem",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "prompt": "Comentário do Rafa no almoço. Há um erro.",
+       "prompt_es": "Comentario del Rafa en el almuerzo. Hay un error.",
+       "tokens": [
+        "Nós",
+        "querem",
+        "experimentar",
+        "o",
+        "açaí",
+        "hoje."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "queremos"
+       ],
+       "rule": "Con *nós*, el verbo *querer* lleva la terminación de primera persona del plural (*-emos*).",
+       "dims": {
+        "verb": "querer",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-3-tr-queremos-praia",
+       "type": "translate",
+       "tag": "a1.gostar.de",
+       "from": "es",
+       "source": "Queremos conocer la playa hoy.",
+       "answers": [
+        "Queremos conhecer a praia hoje.",
+        "Nós queremos conhecer a praia hoje."
+       ],
+       "dims": {
+        "verb": "querer",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "Queremos de conhecer a praia hoje.",
+         "rule": "*querer* nunca lleva preposición antes del infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-gostam-no",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "prompt": "Frase do Tom sobre os amigos. Há um erro.",
+       "prompt_es": "Frase del Tom sobre los amigos. Hay un error.",
+       "tokens": [
+        "Eles",
+        "gostam",
+        "nos",
+        "sucos",
+        "de",
+        "caju",
+        "daqui."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "dos"
+       ],
+       "rule": "Con *gostar*, la preposición *de* se contrae con el artículo masculino plural, nunca con *em*.",
+       "dims": {
+        "verb": "gostar",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "suco"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-voce-precisa-descansar",
+       "type": "translate",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "from": "es",
+       "source": "Necesitás descansar un poco.",
+       "answers": [
+        "Você precisa descansar um pouco.",
+        "Precisa descansar um pouco."
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "Você precisa de um descansar um pouco.",
+         "rule": "Ante infinitivo no se usa artículo ni preposición."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "descansar"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-ele-preciso",
+       "type": "spot-error",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "prompt": "Recado da Ana sobre o Rafa. Há um erro.",
+       "prompt_es": "Nota de la Ana sobre el Rafa. Hay un error.",
+       "tokens": [
+        "O",
+        "Rafa",
+        "preciso",
+        "comprar",
+        "um",
+        "guarda-chuva",
+        "novo."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "precisa"
+       ],
+       "rule": "Con tercera persona singular (*o Rafa*), el verbo en *-ar* termina en *-a*.",
+       "dims": {
+        "verb": "precisar",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "comprar",
+        "guarda-chuva",
+        "chuva"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-eles-gostam-musica",
+       "type": "translate",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "from": "es",
+       "source": "A ellos les gusta la música brasileña.",
+       "answers": [
+        "Eles gostam da música brasileira.",
+        "Eles gostam de música brasileira."
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "Eles gostam a música brasileira.",
+         "rule": "Falta la preposición obligatoria de *gostar*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "música"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "No mercado e no café",
+      "context": "Segunda · 10:30 · você escolhe comidas e organiza compras com a Ana para a semana",
+      "context_es": "Lunes · 10:30 · elegís comidas y organizás compras con la Ana para la semana"
+     },
+     "field": "comida",
+     "exercises": [
+      {
+       "id": "u6t2-4-sit-cafe",
+       "type": "situation",
+       "scene": {
+        "title": "No café da esquina",
+        "context": "10:35 · o atendente pergunta o que você prefere pedir",
+        "context_es": "10:35 · el mozo pregunta qué preferís pedir"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Bom dia! Temos pão de queijo, bolo de fubá e suco natural. O que você vai pedir?"
+        },
+        {
+         "who": "me",
+         "text": "Eu ___ (gostar + de) bolo de fubá, então hoje ___ (querer) uma fatia e um café coado."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "gosto de"
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "eu"
+         },
+         "errors": [
+          {
+           "answer": "gosto",
+           "rule": "Falta la preposición obligatoria después del verbo."
+          }
+         ]
+        },
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "quero"
+         ],
+         "dims": {
+          "verb": "querer",
+          "person": "eu"
+         },
+         "errors": [
+          {
+           "answer": "quiero",
+           "rule": "Sin diptongo *ie* en portugués."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pão",
+        "queijo",
+        "bolo",
+        "café",
+        "suco",
+        "gostar",
+        "querer",
+        "pedir",
+        "dia"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-gostar-nos",
+       "type": "transform",
+       "tag": "a1.gostar.de",
+       "source": "Eu gosto da comida mineira.",
+       "instruction": "Reescreva a frase trocando o sujeito para *nós*.",
+       "answers": [
+        "Nós gostamos da comida mineira.",
+        "Gostamos da comida mineira."
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-4-sit-mercado",
+       "type": "situation",
+       "scene": {
+        "title": "Lista do mercado",
+        "context": "10:50 · a Ana confere o que falta na cozinha da pousada",
+        "context_es": "10:50 · la Ana revisa qué falta en la cocina de la pousada"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O que ainda falta para o almoço de hoje?"
+        },
+        {
+         "who": "me",
+         "text": "Nós ___ (precisar + de) tomates maduros e também ___ (precisar) comprar arroz."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "precisamos de"
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "nos"
+         },
+         "errors": [
+          {
+           "answer": "precisamos",
+           "rule": "Antes de un sustantivo, *precisar* exige preposición."
+          }
+         ]
+        },
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "precisamos"
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "nos"
+         },
+         "errors": [
+          {
+           "answer": "precisamos de",
+           "rule": "Antes de un infinitivo en Brasil no hace falta *de*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tomate",
+        "arroz",
+        "precisar",
+        "comprar",
+        "almoço"
+       ]
+      },
+      {
+       "id": "u6t2-4-gap-leo-gostar-suco",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *o Leo* (gostar + de + o).",
+       "context_es": "Completá con *o Leo* (gostar + de + o).",
+       "text": "O Leo ___ suco de manga bem gelado.",
+       "answers": [
+        "gosta do"
+       ],
+       "dims": {
+        "verb": "gostar",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "gosta de o",
+         "rule": "La preposición y el artículo masculino singular se contraen en una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "suco",
+        "gostar"
+       ]
+      },
+      {
+       "id": "u6t2-4-sit-jantar",
+       "type": "situation",
+       "scene": {
+        "title": "Combinando o jantar",
+        "context": "11:05 · você fala com a Ana sobre os gostos dos amigos",
+        "context_es": "11:05 · hablás con la Ana sobre los gustos de los amigos"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O Tom e a Lea comem peixe ou preferem outra coisa?"
+        },
+        {
+         "who": "me",
+         "text": "Eles ___ (gostar + de) peixe grelhado, mas hoje ___ (querer) provar moqueca."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "gostam de"
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "eles"
+         },
+         "errors": [
+          {
+           "answer": "gostam",
+           "rule": "Este verbo exige siempre la preposición fija."
+          }
+         ]
+        },
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "querem"
+         ],
+         "dims": {
+          "verb": "querer",
+          "person": "eles"
+         },
+         "errors": [
+          {
+           "answer": "quieren",
+           "rule": "En portugués termina en *-em* y no lleva diptongo *ie*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "peixe",
+        "gostar",
+        "querer"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-precisar-ela",
+       "type": "transform",
+       "tag": "a1.gostar.de",
+       "source": "Eu preciso de uma receita nova.",
+       "instruction": "Reescreva a frase trocando o sujeito para *a Ana*.",
+       "answers": [
+        "A Ana precisa de uma receita nova."
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "ele"
+       },
+       "reviewed": true,
+       "words": [
+        "receita"
+       ]
+      },
+      {
+       "id": "u6t2-4-gap-nos-querer",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete com *nós* (querer).",
+       "context_es": "Completá con *nós* (querer).",
+       "text": "No sábado, nós ___ fazer um churrasco no quintal.",
+       "answers": [
+        "queremos"
+       ],
+       "dims": {
+        "verb": "querer",
+        "person": "nos"
+       },
+       "errors": [
+        {
+         "answer": "queremos de",
+         "rule": "Este verbo nunca lleva preposición antes del infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fazer",
+        "querer"
+       ]
+      },
+      {
+       "id": "u6t2-4-sit-padaria",
+       "type": "situation",
+       "scene": {
+        "title": "Na padaria",
+        "context": "11:20 · você escolhe o pão e a sobremesa com o Rafa",
+        "context_es": "11:20 · elegís el pan y el postre con el Rafa"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Qual fruta o pessoal prefere para o café da manhã?"
+        },
+        {
+         "who": "me",
+         "text": "Todo mundo ___ (gostar + de + a) banana com canela, e a gente ___ (precisar + de + o) pão francês fresquinho."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "gosta da"
+         ],
+         "dims": {
+          "verb": "gostar",
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "gostam da",
+           "rule": "*todo mundo* conjuga en tercera persona del singular."
+          }
+         ]
+        },
+        {
+         "tag": "a1.gostar.de",
+         "answers": [
+          "precisa do"
+         ],
+         "dims": {
+          "verb": "precisar",
+          "person": "ele"
+         },
+         "errors": [
+          {
+           "answer": "precisamos do",
+           "rule": "*a gente* conjuga en tercera persona del singular."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café da manhã",
+        "pão",
+        "banana",
+        "fruta",
+        "café",
+        "gostar",
+        "precisar",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u6t2-4-gap-voce-precisar-inf",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "context": "Complete a pergunta com *você* (precisar).",
+       "context_es": "Completá la pregunta con *você* (precisar).",
+       "text": "Você ___ descansar antes do almoço?",
+       "answers": [
+        "precisa"
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "ele"
+       },
+       "errors": [
+        {
+         "answer": "precisas",
+         "rule": "Con *você* se usa la tercera persona del singular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "precisar",
+        "descansar",
+        "almoço"
+       ]
+      },
+      {
+       "id": "u6t2-4-dict-gostos",
+       "type": "dictation",
+       "tag": "a1.gostar.de",
+       "text": "Eu gosto de café forte e preciso comprar frutas hoje.",
+       "dims": {
+        "verb": "gostar",
+        "person": "eu"
+       },
+       "reviewed": true,
+       "words": [
+        "fruta",
+        "café",
+        "comprar"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-querer-eles",
+       "type": "transform",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "source": "Eu quero provar o feijão-tropeiro.",
+       "instruction": "Reescreva a frase trocando o sujeito para *eles*.",
+       "answers": [
+        "Eles querem provar o feijão-tropeiro."
+       ],
+       "dims": {
+        "verb": "querer",
+        "person": "eles"
+       },
+       "reviewed": true,
+       "words": [
+        "feijão"
+       ]
+      },
+      {
+       "id": "u6t2-4-gap-eles-precisar-xicaras",
+       "type": "gap",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "context": "Complete com *eles* (precisar + de + as).",
+       "context_es": "Completá con *eles* (precisar + de + as).",
+       "text": "O Tom e o Leo ___ xícaras limpas para o café.",
+       "answers": [
+        "precisam das"
+       ],
+       "dims": {
+        "verb": "precisar",
+        "person": "eles"
+       },
+       "errors": [
+        {
+         "answer": "precisam as",
+         "rule": "Ante sustantivo con artículo, la preposición obligatoria se contrae con el artículo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "xícara",
+        "café",
+        "precisar"
+       ]
+      },
+      {
+       "id": "u6t2-4-dict-planos",
+       "type": "dictation",
+       "tag": "a1.gostar.de",
+       "reserve": true,
+       "text": "Nós gostamos da pousada e queremos ficar mais um mês.",
+       "dims": {
+        "verb": "gostar",
+        "person": "nos"
+       },
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "ficar",
+        "mês"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Seus gostos e planos",
+      "context": "Segunda · 19:00 · você compartilha suas preferências e planos para o próximo mês",
+      "context_es": "Lunes · 19:00 · compartís tus preferencias y planes para el próximo mes"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-5-wg-gostos",
+       "type": "writing-guided",
+       "topic": "a1.u6.t2",
+       "prompt": "Um novo hóspede chegou na pousada e perguntou do que você gosta em comida, música e passeios. Escreva uma resposta curta.",
+       "prompt_es": "Llegó un nuevo huésped a la pousada y te preguntó qué te gusta en comida, música y paseos. Escribí una respuesta corta.",
+       "constraints": [
+        "Usá *gostar de* al menos tres veces, incluyendo una contracción (*do*, *da*, *dos* o *das*).",
+        "Incluí una negación (*não gosto de*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Acordate: el sujeto es quien siente el gusto (*Eu gosto de...*, nunca *Me gosta*).",
+        "Con artículo definido, contraé: *gosto da praia*, *gosto do café brasileiro*."
+       ],
+       "checklist": [
+        "Usaste *gostar* siempre con la preposición *de* (o contracción).",
+        "Incluiste al menos una contracción (*do / da / dos / das*) y una negación.",
+        "No usaste *me gosta*."
+       ],
+       "model": "Oi! Que bom te conhecer! Eu gosto muito de café forte e de pão de queijo no café da manhã. Também gosto da música brasileira, principalmente de samba e bossa nova. Nos fins de semana, gosto de caminhar perto da praia. Só não gosto de lugares muito barulhentos à noite. E você, do que gosta?",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-5-wg-planos",
+       "type": "writing-guided",
+       "topic": "a1.u6.t2",
+       "prompt": "Escreva uma mensagem para a Ana contando o que você quer fazer no próximo mês no Rio e do que precisa para se organizar.",
+       "prompt_es": "Escribí un mensaje para la Ana contando qué querés hacer el próximo mes en Río y qué necesitás para organizarte.",
+       "constraints": [
+        "Usá *precisar de* + sustantivo y *precisar* + infinitivo (sin *de*).",
+        "Usá *querer* al menos dos veces (sin *de*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Contrastá *preciso de um mapa* (sustantivo) con *preciso estudar* (infinitivo).",
+        "*Querer* nunca lleva *de*: *Quero ficar mais um mês*, *Quero um quarto tranquilo*."
+       ],
+       "checklist": [
+        "Usaste *precisar de* ante sustantivo y *precisar* sin preposición ante infinitivo.",
+        "Usaste *querer* sin *de* y sin diptongo *ie*.",
+        "El mensaje suena natural y claro."
+       ],
+       "model": "Oi, Ana! Eu quero ficar mais um mês aqui na Pousada Maré porque estou adorando a cidade. Para o mês que vem, preciso de um quarto com uma mesa boa para estudar. Também preciso organizar meus horários de aula e descansar um pouco nos fins de semana. Além disso, quero conhecer o Jardim Botânico e experimentar novos restaurantes do bairro.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-5-wf-mes-ideal",
+       "type": "writing-free",
+       "topic": "a1.u6.t2",
+       "prompt": "Imagine um mês perfeito morando em uma cidade do Brasil com seus amigos. Escreva um parágrafo contando do que vocês gostam, o que querem fazer juntos e do que precisam para essa viagem.",
+       "prompt_es": "Imaginá un mes perfecto viviendo en una ciudad de Brasil con tus amigos. Escribí un párrafo contando qué les gusta, qué quieren hacer juntos y qué necesitan para ese viaje.",
+       "tips": [
+        "Combiná *gostar de*, *precisar (de)* y *querer* con distintas personas (*eu*, *nós*, *eles*).",
+        "Cuidá las contracciones (*do*, *da*, *dos*, *das*) y la conjugación *ele quer / eles querem*."
+       ],
+       "checklist": [
+        "Combinaste los tres verbos con sus preposiciones correctas.",
+        "Usaste varias personas (*eu*, *nós*, *eles*).",
+        "No aparecieron calcos del español (*me gosta*, *quiero*, *quere*)."
+       ],
+       "model": "No mês que vem, eu e meus amigos queremos passar trinta dias perto do mar no Brasil. Nós gostamos muito da praia, de comida caseira e de ouvir música ao vivo à noite. O Leo gosta de surfar cedo e quer alugar uma prancha perto da pousada. Para organizar tudo bem, nós precisamos de uma casa grande, de boa internet e de um mercado perto. Também precisamos descansar bastante e aproveitar cada dia sem pressa.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

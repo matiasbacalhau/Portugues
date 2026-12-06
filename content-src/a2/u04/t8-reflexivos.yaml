@@ -1,0 +1,762 @@
+# A2 · Unidade 4 · Tema 8: Verbos reflexivos.
+# Escena: rotina diária, saúde e encontros no Rio (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.person: eu | ele | nos | eles; dims.kind: reflexivo | assimetrico.
+# Trampas para hispanohablantes:
+# - Pronombres reflexivos: *eu me*, *você/ele/ela/a gente se*, *nós nos*, *vocês/eles/elas se*.
+# - *acordar* ("despertarse") y *dormir* ("dormirse") NO son reflexivos en portugués (*Eu acordo às sete*, nunca *Eu me acordo*).
+# - Con *você*, el pronombre estándar es *se* (*Você se sente bem?*), no *te*.
+# - En escritura cuidada, no empezar una oración con el pronombre suelto (*Me*, *Se*, *Nos*): poner sujeto o adverbio/negación antes (*Eu me levanto*, *Não se preocupe!*).
+topic: a2.t8
+tags: [a2.reflexivos]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Los verbos reflexivos llevan un pronombre que concuerda con el sujeto: *eu me*, *você/ele/ela/a gente se*, *nós nos*, *vocês/eles/elas se*."
+    - "Trampa clave para hispanohablantes: *acordar* («despertarse») y *dormir* («dormirse») **no llevan pronombre** en portugués (*Eu acordo às sete*, *Eu durmo cedo* — nunca ~~Eu me acordo~~)."
+    - "Con *você*, el pronombre reflexivo estándar es **se** (*Você se sente bem?*, *Não se preocupe!*), no *te*."
+    - "En Brasil el pronombre suele ir **antes del verbo**, pero al escribir colocá siempre el sujeto o una negación/adverbio delante (*Eu me levanto*, *Nós nos encontramos*, *Nunca me esqueço*)."
+  table:
+    head: ["Sujeito", "Pronome", "Exemplo reflexivo", "Nota para hispanohablantes"]
+    rows:
+      - ["eu", "me", "Eu me levanto às sete.", "Con *acordar* y *dormir*: sin pronombre (*Eu acordo*)."]
+      - ["você / ele / ela", "se", "Você se sente bem hoje?", "Con *você* va *se*, nunca *te*."]
+      - ["a gente", "se", "A gente se encontra no café.", "*a gente* siempre conjuga en 3.ª singular."]
+      - ["nós", "nos", "Nós nos lembramos da rua.", "Verbo en 1.ª plural + *nos*."]
+      - ["vocês / eles / elas", "se", "Eles se divertem no Rio.", "Mismo pronombre *se* en 3.ª plural."]
+  more:
+    - "Verbos reflexivos muy frecuentes en la rutina y el trato diario: *levantar-se*, *sentar-se*, *vestir-se*, *sentir-se*, *chamar-se*, *lembrar-se de*, *esquecer-se de*, *encontrar-se*, *preocupar-se*, *divertir-se*."
+    - "En el portugués hablado de Brasil, verbos como *casar*, *mudar* y *deitar* se usan muchas veces sin pronombre (*Eles casaram*, *Eu mudei de casa*), mientras *sentir-se*, *preocupar-se*, *divertir-se* y *levantar-se* conservan el pronombre."
+    - "Ojo con la preposición *de* en *lembrar-se de* y *esquecer-se de*: *Eu me lembro do nome*, *Ela se esquece da chave*."
+    - "Cuidá la ortografía del presente en portugués (sin diptongación del español): *ele se sente* (no ~~siente~~), *eles se divertem* (no ~~divierten~~), *a gente se senta* (no ~~sienta~~)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Manhã na pousada", context: "Segunda · 08:00 · o pessoal começa o dia no Rio e combina a programação", context_es: "Lunes · 08:00 · el grupo arranca el día en Río y combina el programa"}
+    exercises:
+      - id: a2t8-1-det-pronomes
+        type: detective
+        tag: a2.reflexivos
+        sentences:
+          - {pt: "Eu me levanto às sete todos os dias.", highlight: "me levanto"}
+          - {pt: "Você se sente bem hoje?", highlight: "se sente"}
+          - {pt: "A Ana se veste rápido para trabalhar.", highlight: "se veste"}
+          - {pt: "Nós nos encontramos na praia depois do almoço.", highlight: "nos encontramos"}
+          - {pt: "Eles se divertem muito no Rio.", highlight: "se divertem"}
+        rules:
+          - {text: "El pronombre reflexivo concuerda con el sujeto (*eu me*, *você/ele/ela/a gente se*, *nós nos*, *vocês/eles/elas se*) y en Brasil suele ir antes del verbo.", correct: true}
+          - {text: "Todos los sujetos usan el mismo pronombre reflexivo."}
+          - {text: "Con *você* hay que usar el pronombre *te* igual que con *tu*."}
+        apply:
+          - {text: "A gente ___ bem nesta pousada. (sentir-se)", answers: ["se sente"], dims: {person: ele, kind: reflexivo}}
+          - {text: "Eu ___ na cadeira da varanda. (sentar-se)", answers: ["me sento"], dims: {person: eu, kind: reflexivo}}
+          - {text: "Nós ___ do nome da rua. (lembrar-se)", answers: ["nos lembramos"], dims: {person: nos, kind: reflexivo}}
+        curiosities: ["Con *você*, el pronombre reflexivo estándar es *se* (*Você se sente bem?*), no *te*."]
+        reviewed: true
+
+      - id: a2t8-1-det-assimetrias
+        type: detective
+        tag: a2.reflexivos
+        sentences:
+          - {pt: "Eu acordo às seis e meia sem despertador.", highlight: "acordo"}
+          - {pt: "O Leo dorme cedo durante a semana.", highlight: "dorme"}
+          - {pt: "A Lea se preocupa com a saúde da avó.", highlight: "se preocupa"}
+          - {pt: "Eu sempre me esqueço do guarda-chuva.", highlight: "me esqueço"}
+          - {pt: "Não se preocupe, vai dar tudo certo!", highlight: "se preocupe"}
+        rules:
+          - {text: "Algunos verbos que son reflexivos en español (*despertarse*, *dormirse*) NO llevan pronombre en portugués (*acordar*, *dormir*).", correct: true}
+          - {text: "Todos los verbos que llevan pronombre en español llevan pronombre en portugués."}
+          - {text: "En portugués ningún verbo lleva pronombre reflexivo."}
+        apply:
+          - {text: "O Tom ___ às sete para correr na orla. (acordar)", answers: ["acorda"], dims: {person: ele, kind: assimetrico}}
+          - {text: "Eu ___ muito bem quando chove à noite. (dormir)", answers: ["durmo"], dims: {person: eu, kind: assimetrico}}
+          - {text: "A Ana ___ do horário da consulta. (esquecer-se)", answers: ["se esquece"], dims: {person: ele, kind: reflexivo}}
+        curiosities: ["Nunca digas ~~Eu me acordo~~ ni ~~Eu me durmo~~: en portugués *acordar* y *dormir* van sin pronombre."]
+        reviewed: true
+
+      - id: a2t8-1-ch-acordar
+        type: choice
+        tag: a2.reflexivos
+        prompt: "O Leo quer dizer que abre os olhos às sete da manhã. Qual frase está certa?"
+        prompt_es: "El Leo quiere decir que se despierta a las siete de la mañana. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu acordo às sete da manhã.", correct: true}
+          - {text: "Eu me acordo às sete da manhã.", rule: "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."}
+          - {text: "Eu se acordo às sete da manhã.", rule: "Además de que *acordar* no lleva pronombre, *se* no concuerda con *eu*."}
+        dims: {person: eu, kind: assimetrico}
+        reviewed: true
+
+      - id: a2t8-1-ch-voce-sentir
+        type: choice
+        tag: a2.reflexivos
+        prompt: "A Ana pergunta ao Martín sobre a saúde dele hoje. Qual pergunta está certa?"
+        prompt_es: "La Ana le pregunta al Martín cómo está de salud hoy. ¿Qué pregunta está bien?"
+        options:
+          - {text: "Você se sente bem hoje?", correct: true}
+          - {text: "Você me sente bem hoje?", rule: "Con *você*, el pronombre debe concordar con la tercera persona del singular."}
+          - {text: "Você nos sente bem hoje?", rule: "*nos* corresponde a *nós*, no a *você*."}
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+      # Reserva
+      - id: a2t8-1-det-chamar-encontrar
+        type: detective
+        tag: a2.reflexivos
+        reserve: true
+        sentences:
+          - {pt: "O médico da clínica se chama doutor Carlos.", highlight: "se chama"}
+          - {pt: "Eu me chamo Martín e moro em Copacabana.", highlight: "me chamo"}
+          - {pt: "Vocês se encontram no metrô às nove?", highlight: "se encontram"}
+          - {pt: "A gente se vê na recepção da clínica.", highlight: "se vê"}
+        rules:
+          - {text: "Para presentarse (*chamar-se*) y combinar encuentros (*encontrar-se*, *ver-se*), el pronombre cambia según el sujeto y con *a gente* va en tercera persona singular.", correct: true}
+          - {text: "Con *a gente* hay que usar *nos* delante del verbo."}
+          - {text: "*chamar-se* solo existe en primera persona."}
+        apply:
+          - {text: "Como ela ___? (chamar-se)", answers: ["se chama"], dims: {person: ele, kind: reflexivo}}
+          - {text: "Nós ___ na frente do parque. (encontrar-se)", answers: ["nos encontramos"], dims: {person: nos, kind: reflexivo}}
+        reviewed: true
+
+      - id: a2t8-1-ch-dormir
+        type: choice
+        tag: a2.reflexivos
+        reserve: true
+        prompt: "A Lea está cansada e quer contar que pega no sono rápido. Qual frase está certa?"
+        prompt_es: "La Lea está cansada y quiere contar que se duerme rápido. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu durmo rápido depois do jantar.", correct: true}
+          - {text: "Eu me durmo rápido depois do jantar.", rule: "En portugués, *dormir* no lleva pronombre reflexivo."}
+          - {text: "Eu se durmo rápido depois do jantar.", rule: "*dormir* no es reflexivo y *se* tampoco concuerda con *eu*."}
+        dims: {person: eu, kind: assimetrico}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Rotina do dia a dia", context: "Segunda · 09:00 · cada pessoa conta como organiza a própria rotina", context_es: "Lunes · 09:00 · cada persona cuenta cómo organiza su propia rutina"}
+    exercises:
+      - id: a2t8-2-gap-eu-levantar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o pronome e o verbo (levantar-se)."
+        context_es: "Completá con el pronombre y el verbo (levantar-se)."
+        text: "Todos os dias eu ___ às seis e meia."
+        answers: ["me levanto"]
+        dims: {person: eu, kind: reflexivo}
+        errors:
+          - {answer: "se levanto", rule: "Con *eu*, el pronombre reflexivo es el de primera persona singular."}
+          - {answer: "levanto", rule: "Este verbo lleva pronombre reflexivo antes de la forma conjugada."}
+        reviewed: true
+
+      - id: a2t8-2-gap-voce-sentir
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o pronome e o verbo (sentir-se)."
+        context_es: "Completá con el pronombre y el verbo (sentir-se)."
+        text: "Como você ___ depois do descanso?"
+        answers: ["se sente"]
+        dims: {person: ele, kind: reflexivo}
+        errors:
+          - {answer: "te sente", rule: "Con *você*, el pronombre estándar es el de tercera persona."}
+          - {answer: "se siente", rule: "El presente de *sentir* en portugués no diptonga (*e*, no *ie*)."}
+        reviewed: true
+
+      - id: a2t8-2-gap-nos-encontrar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o pronome e o verbo (encontrar-se)."
+        context_es: "Completá con el pronombre y el verbo (encontrar-se)."
+        text: "À noite nós ___ no restaurante da esquina."
+        answers: ["nos encontramos"]
+        dims: {person: nos, kind: reflexivo}
+        errors:
+          - {answer: "se encontramos", rule: "Con *nós*, el pronombre reflexivo debe concordar con la primera persona plural."}
+        reviewed: true
+
+      - id: a2t8-2-gap-eles-divertir
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o pronome e o verbo (divertir-se)."
+        context_es: "Completá con el pronombre y el verbo (divertir-se)."
+        text: "O Leo e o Tom sempre ___ na aula de samba."
+        answers: ["se divertem"]
+        dims: {person: eles, kind: reflexivo}
+        errors:
+          - {answer: "se divierten", rule: "En portugués *divertir* no diptonga en tercera persona plural."}
+          - {answer: "nos divertem", rule: "Con sujetos en tercera persona plural, el pronombre es el de tercera persona."}
+        reviewed: true
+
+      - id: a2t8-2-gap-eu-acordar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o presente do verbo (acordar — atenção: sem pronome!)."
+        context_es: "Completá con el presente del verbo (acordar — atención: sin pronombre)."
+        text: "No domingo eu ___ mais tarde para descansar."
+        answers: ["acordo"]
+        dims: {person: eu, kind: assimetrico}
+        errors:
+          - {answer: "me acordo", rule: "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."}
+        reviewed: true
+
+      - id: a2t8-2-gap-ela-preocupar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o pronome e o verbo (preocupar-se)."
+        context_es: "Completá con el pronombre y el verbo (preocupar-se)."
+        text: "A Ana não ___ com o trânsito do centro."
+        answers: ["se preocupa"]
+        dims: {person: ele, kind: reflexivo}
+        errors:
+          - {answer: "me preocupa", rule: "Con *ela*, el pronombre debe concordar con la tercera persona."}
+        reviewed: true
+
+      - id: a2t8-2-gap-eu-lembrar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o pronome e o verbo (lembrar-se)."
+        context_es: "Completá con el pronombre y el verbo (lembrar-se)."
+        text: "Eu sempre ___ do nome dos meus alunos."
+        answers: ["me lembro"]
+        dims: {person: eu, kind: reflexivo}
+        errors:
+          - {answer: "se lembro", rule: "Con *eu*, hace falta el pronombre de primera persona singular."}
+        reviewed: true
+
+      - id: a2t8-2-gap-a-gente-sentar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com *a gente* (sentar-se)."
+        context_es: "Completá con *a gente* (sentar-se)."
+        text: "No café, a gente ___ perto da janela."
+        answers: ["se senta"]
+        dims: {person: ele, kind: reflexivo}
+        errors:
+          - {answer: "nos senta", rule: "*a gente* pide pronombre y verbo en tercera persona del singular."}
+          - {answer: "se sienta", rule: "En portugués *sentar* no diptonga (*e*, no *ie*)."}
+        reviewed: true
+
+      - id: a2t8-2-se-eu-se-visto
+        type: spot-error
+        tag: a2.reflexivos
+        prompt: "Frase do Martín sobre a rotina da manhã. Há um erro."
+        prompt_es: "Frase del Martín sobre su rutina matinal. Hay un error."
+        tokens: ["Eu", "se", "visto", "rápido", "antes", "do", "café."]
+        wrong: 1
+        corrections: ["me"]
+        rule: "Con el sujeto *eu*, hace falta el pronombre reflexivo de primera persona singular."
+        dims: {person: eu, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-ord-eu-me-levanto
+        type: order
+        tag: a2.reflexivos
+        prompt: "Diga que você sai da cama cedo todo dia."
+        prompt_es: "Decís que te levantás temprano todos los días."
+        chunks: ["todo dia", "levanto", "cedo", "me", "eu"]
+        answers: [["eu", "me", "levanto", "cedo", "todo dia"]]
+        dims: {person: eu, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-se-nos-se-encontramos
+        type: spot-error
+        tag: a2.reflexivos
+        prompt: "Recado do Leo no grupo da pousada. Há um erro."
+        prompt_es: "Nota del Leo en el grupo de la pousada. Hay un error."
+        tokens: ["Nós", "se", "encontramos", "na", "praia", "às", "dez."]
+        wrong: 1
+        corrections: ["nos"]
+        rule: "Con *nós*, el pronombre reflexivo debe concordar con la primera persona del plural."
+        dims: {person: nos, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-ord-nao-se-preocupe
+        type: order
+        tag: a2.reflexivos
+        prompt: "Acalme o amigo dizendo para ficar tranquilo."
+        prompt_es: "Calmá al amigo diciéndole que no se preocupe."
+        chunks: ["com", "se", "isso", "não", "preocupe"]
+        answers: [["não", "se", "preocupe", "com", "isso"]]
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-ch-esquecer
+        type: choice
+        tag: a2.reflexivos
+        prompt: "O Tom sai correndo sem a chave do quarto. Qual frase está certa?"
+        prompt_es: "El Tom sale apurado sin la llave del cuarto. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu sempre me esqueço da chave!", correct: true}
+          - {text: "Eu sempre se esqueço da chave!", rule: "Con *eu*, el pronombre reflexivo es el de primera persona singular."}
+          - {text: "Eu sempre me olvido da chave!", rule: "*olvidar* es del español; en portugués el verbo es *esquecer-se de*."}
+        dims: {person: eu, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-ord-eles-se-divertem
+        type: order
+        tag: a2.reflexivos
+        prompt: "Conte que o Rafa e a Lea curtem muito o passeio."
+        prompt_es: "Contás que el Rafa y la Lea se divierten mucho en el paseo."
+        chunks: ["muito", "divertem", "no passeio", "eles", "se"]
+        answers: [["eles", "se", "divertem", "muito", "no passeio"]]
+        dims: {person: eles, kind: reflexivo}
+        reviewed: true
+
+      # Reserva
+      - id: a2t8-2-se-voce-te-sente
+        type: spot-error
+        tag: a2.reflexivos
+        reserve: true
+        prompt: "Pergunta da Ana para o Rafa. Há um erro."
+        prompt_es: "Pregunta de la Ana para el Rafa. Hay un error."
+        tokens: ["Você", "te", "sente", "melhor", "agora?"]
+        wrong: 1
+        corrections: ["se"]
+        rule: "Con *você*, el pronombre reflexivo estándar es el de tercera persona, no *te*."
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-ord-nos-nos-lembramos
+        type: order
+        tag: a2.reflexivos
+        reserve: true
+        prompt: "Diga que vocês recordam bem daquele lugar."
+        prompt_es: "Decís que ustedes se acuerdan bien de aquel lugar."
+        chunks: ["daquele lugar", "lembramos", "nós", "bem", "nos"]
+        answers: [["nós", "nos", "lembramos", "bem", "daquele lugar"]]
+        dims: {person: nos, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-se-ela-me-chama
+        type: spot-error
+        tag: a2.reflexivos
+        reserve: true
+        prompt: "Apresentação da nova vizinha. Há um erro."
+        prompt_es: "Presentación de la nueva vecina. Hay un error."
+        tokens: ["A", "minha", "irmã", "me", "chama", "Beatriz."]
+        wrong: 3
+        corrections: ["se"]
+        rule: "El sujeto es *a minha irmã* (tercera persona singular), así que el pronombre reflexivo debe concordar con *ela*."
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-2-ord-a-gente-se-ve
+        type: order
+        tag: a2.reflexivos
+        reserve: true
+        prompt: "Combine de encontrar o pessoal amanhã."
+        prompt_es: "Combinás ver al grupo mañana."
+        chunks: ["amanhã", "vê", "a gente", "se", "no café"]
+        answers: [["a gente", "se", "vê", "amanhã", "no café"], ["a gente", "se", "vê", "no café", "amanhã"]]
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Recado do Martín", context: "Terça · 10:30 · o Martín conta como anda a rotina e a saúde no Rio", context_es: "Martes · 10:30 · el Martín cuenta cómo viene su rutina y su salud en Río"}
+    exercises:
+      - id: a2t8-3-read-rotina
+        type: reading
+        title: "Rotina nova no Rio"
+        text: |
+          Oi, Ana! Tudo bem?
+          Nesta semana eu mudei a minha rotina e já me sinto bem melhor. Agora eu acordo às seis e meia, tomo um banho rápido e já me visto para caminhar na praia. Eu me levanto disposto e vou direto para a orla. Antes eu ficava com dor nas costas, mas o médico da clínica, que se chama doutor Paulo, disse que caminhar cedo ajuda muito.
+          Na volta, eu e a Lea nos encontramos na padaria perto da pousada. A gente se senta na mesa da calçada e toma café com pão na chapa. Eu nunca me esqueço de levar água, porque o calor está forte.
+          À noite eu durmo antes das onze e não me preocupo mais com o trabalho. No sábado, nós todos nos divertimos muito no parque!
+          Um abraço,
+          Martín
+        questions:
+          - tag: a2.reflexivos
+            prompt: "Por que o Martín mudou a rotina nesta semana?"
+            options:
+              - {text: "Para cuidar das costas e melhorar a saúde.", correct: true}
+              - {text: "Porque trocou de pousada no centro.", rule: "El texto dice que cambió su rutina por recomendación médica.", content: true}
+              - {text: "Porque começou um trabalho novo à noite.", rule: "Al contrario: a la noche ya no se preocupa por el trabajo.", content: true}
+            dims: {person: eu, kind: reflexivo}
+          - tag: a2.reflexivos
+            prompt: "Onde o Martín e a Lea se encontram depois da caminhada?"
+            options:
+              - {text: "Na padaria perto da pousada.", correct: true}
+              - {text: "Na clínica do doutor Paulo.", rule: "En la clínica atendió el médico, no es el lugar del desayuno.", content: true}
+              - {text: "No parque da cidade.", rule: "Al parque fueron el sábado.", content: true}
+            dims: {person: nos, kind: reflexivo}
+          - tag: a2.reflexivos
+            prompt: "O que o Martín faz à noite agora?"
+            options:
+              - {text: "Ele dorme antes das onze e não se preocupa com o trabalho.", correct: true}
+              - {text: "Ele caminha na praia com a Lea.", rule: "La caminata en la playa es por la mañana.", content: true}
+              - {text: "Ele vai ao médico da clínica.", rule: "Ya consultó al médico antes de cambiar la rutina.", content: true}
+            dims: {person: eu, kind: assimetrico}
+          - tag: a2.reflexivos
+            prompt: "Na frase «Agora eu acordo às seis e meia», por que o verbo *acordar* não tem pronome?"
+            options:
+              - {text: "Porque em português *acordar* não é verbo reflexivo.", correct: true}
+              - {text: "Porque o pronome só existe no plural.", rule: "En portugués hay pronombres reflexivos en singular y en plural.", content: true}
+              - {text: "Porque só a terceira pessoa usa pronome.", rule: "Todas las personas tienen su pronombre reflexivo cuando el verbo lo pide.", content: true}
+            dims: {person: eu, kind: assimetrico}
+        reviewed: true
+
+      - id: a2t8-3-tr-eu-levanto
+        type: translate
+        tag: a2.reflexivos
+        from: es
+        source: "Me levanto a las siete todos los días."
+        answers: ["Eu me levanto às sete todos os dias."]
+        dims: {person: eu, kind: reflexivo}
+        errors:
+          - {answer: "Eu se levanto às sete todos os dias.", rule: "Con *eu*, el pronombre reflexivo es el de primera persona singular."}
+        reviewed: true
+
+      - id: a2t8-3-se-a-gente-nos
+        type: spot-error
+        tag: a2.reflexivos
+        prompt: "Mensagem do Tom no celular. Há um erro."
+        prompt_es: "Mensaje del Tom en el celular. Hay un error."
+        tokens: ["A", "gente", "nos", "encontra", "na", "estação", "às", "oito."]
+        wrong: 2
+        corrections: ["se"]
+        rule: "Con *a gente*, tanto el verbo como el pronombre reflexivo van en tercera persona del singular."
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-3-tr-eu-acordo
+        type: translate
+        tag: a2.reflexivos
+        from: es
+        source: "Me despierto temprano todos los días."
+        answers: ["Eu acordo cedo todos os dias.", "Acordo cedo todos os dias."]
+        dims: {person: eu, kind: assimetrico}
+        errors:
+          - {answer: "Eu me acordo cedo todos os dias.", rule: "En portugués, *acordar* no lleva pronombre reflexivo."}
+        reviewed: true
+
+      - id: a2t8-3-se-eles-nos
+        type: spot-error
+        tag: a2.reflexivos
+        prompt: "Comentário da Ana sobre os amigos. Há um erro."
+        prompt_es: "Comentario de la Ana sobre los amigos. Hay un error."
+        tokens: ["Eles", "nos", "divertem", "muito", "nas", "férias."]
+        wrong: 1
+        corrections: ["se"]
+        rule: "Con *eles*, el pronombre reflexivo debe concordar con la tercera persona."
+        dims: {person: eles, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-3-tr-voce-sente
+        type: translate
+        tag: a2.reflexivos
+        from: es
+        source: "¿Te sentís bien hoy?"
+        answers: ["Você se sente bem hoje?"]
+        dims: {person: ele, kind: reflexivo}
+        errors:
+          - {answer: "Você te sente bem hoje?", rule: "Con *você*, el pronombre reflexivo es el de tercera persona, no *te*."}
+          - {answer: "Você se siente bem hoje?", rule: "El presente de *sentir* en portugués no diptonga."}
+        reviewed: true
+
+      - id: a2t8-3-se-eu-te-lembro
+        type: spot-error
+        tag: a2.reflexivos
+        prompt: "Frase do Rafa na conversa. Há um erro."
+        prompt_es: "Frase del Rafa en la conversación. Hay un error."
+        tokens: ["Eu", "te", "lembro", "muito", "bem", "daquele", "dia."]
+        wrong: 1
+        corrections: ["me"]
+        rule: "Para hablar de un recuerdo propio con *eu*, el pronombre reflexivo es el de primera persona singular."
+        dims: {person: eu, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-3-tr-nao-preocupe
+        type: translate
+        tag: a2.reflexivos
+        from: es
+        source: "No te preocupes por eso."
+        answers: ["Não se preocupe com isso."]
+        dims: {person: ele, kind: reflexivo}
+        errors:
+          - {answer: "Não te preocupe com isso.", rule: "Con imperativo de *você*, el pronombre reflexivo es el de tercera persona."}
+        reviewed: true
+
+      - id: a2t8-3-se-nos-se-sentamos
+        type: spot-error
+        tag: a2.reflexivos
+        prompt: "Descrição do Leo no café. Há um erro."
+        prompt_es: "Descripción del Leo en el café. Hay un error."
+        tokens: ["Nós", "se", "sentamos", "perto", "da", "porta."]
+        wrong: 1
+        corrections: ["nos"]
+        rule: "Con *nós*, el pronombre reflexivo concuerda con la primera persona del plural."
+        dims: {person: nos, kind: reflexivo}
+        reviewed: true
+
+      # Reserva
+      - id: a2t8-3-tr-eu-durmo
+        type: translate
+        tag: a2.reflexivos
+        reserve: true
+        from: es
+        source: "Me duermo temprano todas las noches."
+        answers: ["Eu durmo cedo todas as noites.", "Durmo cedo todas as noites."]
+        dims: {person: eu, kind: assimetrico}
+        errors:
+          - {answer: "Eu me durmo cedo todas as noites.", rule: "En portugués, *dormir* no lleva pronombre reflexivo."}
+        reviewed: true
+
+      - id: a2t8-3-se-voce-me-esquece
+        type: spot-error
+        tag: a2.reflexivos
+        reserve: true
+        prompt: "Aviso da Lea para o irmão. Há um erro."
+        prompt_es: "Aviso de la Lea para el hermano. Hay un error."
+        tokens: ["Você", "sempre", "me", "esquece", "do", "guarda-chuva."]
+        wrong: 2
+        corrections: ["se"]
+        rule: "Con *você*, el pronombre reflexivo debe concordar con la tercera persona."
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-3-tr-nos-encontramos
+        type: translate
+        tag: a2.reflexivos
+        reserve: true
+        from: es
+        source: "Nos encontramos en la plaza a las seis."
+        answers: ["Nós nos encontramos na praça às seis."]
+        dims: {person: nos, kind: reflexivo}
+        errors:
+          - {answer: "Nós se encontramos na praça às seis.", rule: "Con *nós*, hace falta el pronombre reflexivo de primera persona plural."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Consulta e cuidados no Rio", context: "Quarta · 14:00 · você conversa sobre saúde, sono e rotina no posto de saúde", context_es: "Miércoles · 14:00 · conversás sobre salud, sueño y rutina en el centro de salud"}
+    field: saude
+    exercises:
+      - id: a2t8-4-sit-consulta
+        type: situation
+        scene: {title: "Na recepção da clínica", context: "14:05 · a recepcionista pede seus dados e pergunta como anda o seu dia", context_es: "14:05 · la recepcionista pide tus datos y pregunta cómo anda tu día"}
+        bubbles:
+          - {who: them, text: "Boa tarde! Qual é o seu nome e como está a sua saúde hoje?"}
+          - {who: me, text: "Boa tarde! Eu ___ (chamar-se) Leo e hoje eu não ___ (sentir-se) muito bem."}
+        gaps:
+          - tag: a2.reflexivos
+            answers: ["me chamo"]
+            dims: {person: eu, kind: reflexivo}
+            errors:
+              - {answer: "se chamo", rule: "Con *eu*, el pronombre es el de primera persona singular."}
+          - tag: a2.reflexivos
+            answers: ["me sinto"]
+            dims: {person: eu, kind: reflexivo}
+            errors:
+              - {answer: "me sento", rule: "La primera persona singular de *sentir* es irregular con *i*."}
+              - {answer: "se sinto", rule: "Con *eu*, hace falta el pronombre de primera persona."}
+        reviewed: true
+
+      - id: a2t8-4-tf-nos-levantar
+        type: transform
+        tag: a2.reflexivos
+        source: "Eu me levanto às sete."
+        instruction: "Reescreva a frase trocando o sujeito *eu* por *nós*."
+        answers: ["Nós nos levantamos às sete."]
+        dims: {person: nos, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-4-sit-sono
+        type: situation
+        scene: {title: "No consultório", context: "14:15 · o médico pergunta sobre os seus horários de sono", context_es: "14:15 · el médico pregunta sobre tus horarios de sueño"}
+        bubbles:
+          - {who: them, text: "Você está descansando bem à noite?"}
+          - {who: me, text: "Mais ou menos. Eu ___ (dormir — sem pronome) tarde e ___ (acordar — sem pronome) às seis com dor de cabeça."}
+        gaps:
+          - tag: a2.reflexivos
+            answers: ["durmo"]
+            dims: {person: eu, kind: assimetrico}
+            errors:
+              - {answer: "me durmo", rule: "En portugués *dormir* no es reflexivo."}
+          - tag: a2.reflexivos
+            answers: ["acordo"]
+            dims: {person: eu, kind: assimetrico}
+            errors:
+              - {answer: "me acordo", rule: "En portugués *acordar* no es reflexivo."}
+        reviewed: true
+
+      - id: a2t8-4-gap-eu-preocupar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com o pronome e o verbo (preocupar-se)."
+        context_es: "Completá con el pronombre y el verbo (preocupar-se)."
+        text: "Quando fico gripado, eu ___ com o trabalho."
+        answers: ["me preocupo"]
+        dims: {person: eu, kind: reflexivo}
+        errors:
+          - {answer: "se preocupo", rule: "Con *eu*, el pronombre debe concordar con la primera persona singular."}
+        reviewed: true
+
+      - id: a2t8-4-sit-farmacia
+        type: situation
+        scene: {title: "Na farmácia", context: "14:35 · você fala com a Ana pelo telefone depois da consulta", context_es: "14:35 · hablás con la Ana por teléfono después de la consulta"}
+        bubbles:
+          - {who: them, text: "O médico passou algum remédio? Precisa de ajuda?"}
+          - {who: me, text: "Não ___ (preocupar-se), Ana! Eu já comprei o remédio e não ___ (esquecer-se) de tomar depois do jantar."}
+        gaps:
+          - tag: a2.reflexivos
+            answers: ["se preocupe"]
+            dims: {person: ele, kind: reflexivo}
+            errors:
+              - {answer: "te preocupe", rule: "Con *você*, el pronombre reflexivo es el de tercera persona."}
+          - tag: a2.reflexivos
+            answers: ["me esqueço"]
+            dims: {person: eu, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-4-tf-ela-sentir
+        type: transform
+        tag: a2.reflexivos
+        source: "Eu me sinto cansado depois da corrida."
+        instruction: "Reescreva a frase trocando o sujeito *eu* por *a Lea* (lembre de ajustar o adjetivo)."
+        answers: ["A Lea se sente cansada depois da corrida."]
+        dims: {person: ele, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-4-gap-nos-sentar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete com *nós* (sentar-se)."
+        context_es: "Completá con *nós* (sentar-se)."
+        text: "Na sala de espera, nós ___ perto do ventilador."
+        answers: ["nos sentamos"]
+        dims: {person: nos, kind: reflexivo}
+        errors:
+          - {answer: "se sentamos", rule: "Con *nós*, el pronombre reflexivo es el de primera persona plural."}
+        reviewed: true
+
+      - id: a2t8-4-sit-parque
+        type: situation
+        scene: {title: "Caminhada no parque", context: "17:00 · no dia seguinte você já está melhor e encontra os amigos", context_es: "17:00 · al día siguiente ya estás mejor y encontrás a los amigos"}
+        bubbles:
+          - {who: them, text: "Que bom ver vocês por aqui! Como está o passeio?"}
+          - {who: me, text: "Ótimo! Nós ___ (encontrar-se) aqui todo fim de tarde e a gente sempre ___ (divertir-se) caminhando."}
+        gaps:
+          - tag: a2.reflexivos
+            answers: ["nos encontramos"]
+            dims: {person: nos, kind: reflexivo}
+            errors:
+              - {answer: "se encontramos", rule: "*Eu e o Rafa* equivale a *nós*."}
+          - tag: a2.reflexivos
+            answers: ["se diverte"]
+            dims: {person: ele, kind: reflexivo}
+            errors:
+              - {answer: "nos diverte", rule: "*a gente* pide pronombre y verbo en tercera persona del singular."}
+        reviewed: true
+
+      - id: a2t8-4-gap-voce-lembrar
+        type: gap
+        tag: a2.reflexivos
+        context: "Complete a pergunta com *você* (lembrar-se)."
+        context_es: "Completá la pregunta con *você* (lembrar-se)."
+        text: "Você ___ do nome daquele remédio natural?"
+        answers: ["se lembra"]
+        dims: {person: ele, kind: reflexivo}
+        errors:
+          - {answer: "te lembra", rule: "Con *você*, el pronombre reflexivo es el de tercera persona."}
+        reviewed: true
+
+      - id: a2t8-4-dict-rotina
+        type: dictation
+        tag: a2.reflexivos
+        text: "Eu me levanto cedo, tomo café e não me preocupo com nada."
+        dims: {person: eu, kind: reflexivo}
+        reviewed: true
+
+      # Reserva
+      - id: a2t8-4-tf-eles-vestir
+        type: transform
+        tag: a2.reflexivos
+        reserve: true
+        source: "Eu me visto para a caminhada."
+        instruction: "Reescreva a frase trocando o sujeito *eu* por *eles*."
+        answers: ["Eles se vestem para a caminhada."]
+        dims: {person: eles, kind: reflexivo}
+        reviewed: true
+
+      - id: a2t8-4-gap-ele-dormir
+        type: gap
+        tag: a2.reflexivos
+        reserve: true
+        context: "Complete com o presente do verbo (dormir — atenção: sem pronome!)."
+        context_es: "Completá con el presente del verbo (dormir — atención: sin pronombre)."
+        text: "O Tom ___ oito horas por noite para manter a saúde."
+        answers: ["dorme"]
+        dims: {person: ele, kind: assimetrico}
+        errors:
+          - {answer: "se dorme", rule: "En portugués, *dormir* no lleva pronombre reflexivo."}
+        reviewed: true
+
+      - id: a2t8-4-dict-encontro
+        type: dictation
+        tag: a2.reflexivos
+        reserve: true
+        text: "Nós nos encontramos no parque e a gente se diverte muito."
+        dims: {person: nos, kind: reflexivo}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Diário de rotina e bem-estar", context: "Quinta · 20:00 · você escreve sobre os seus hábitos diários no Rio", context_es: "Jueves · 20:00 · escribís sobre tus hábitos diarios en Río"}
+    exercises:
+      - id: a2t8-5-wg-manha
+        type: writing-guided
+        topic: a2.t8
+        prompt: "Conte para um amigo como é a sua rotina da manhã e o que você faz para cuidar da saúde."
+        prompt_es: "Contale a un amigo cómo es tu rutina de la mañana y qué hacés para cuidar la salud."
+        constraints:
+          - "Usá al menos tres verbos reflexivos (*levantar-se*, *vestir-se*, *sentir-se*, *lembrar-se*)."
+          - "Incluí *acordar* o *dormir* SIN pronombre reflexivo."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Poné el sujeto o un adverbio antes del pronombre: *Eu me levanto*, *Sempre me sinto bem*."
+          - "Acordate: *Eu acordo às sete* (nunca *Eu me acordo*)."
+        checklist:
+          - "Usaste al menos tres verbos reflexivos con el pronombre correcto."
+          - "Usaste *acordar* o *dormir* sin pronombre."
+          - "Ninguna oración empieza con el pronombre suelto."
+        model: "Oi! Durante a semana eu acordo às seis e meia e eu me levanto logo em seguida. Eu me visto com roupa leve e saio para caminhar perto da praia. Depois do exercício, eu sempre me sinto muito bem e com energia. Eu nunca me esqueço de beber bastante água antes de começar a trabalhar. À noite eu durmo cedo para descansar direito."
+        reviewed: true
+
+      - id: a2t8-5-wg-encontro
+        type: writing-guided
+        topic: a2.t8
+        prompt: "Escreva uma mensagem para o Leo combinando um encontro no fim de semana e perguntando como ele anda de saúde."
+        prompt_es: "Escribí un mensaje para el Leo combinando un encuentro el fin de semana y preguntándole cómo anda de salud."
+        constraints:
+          - "Preguntale cómo se siente usando *você se...*."
+          - "Usá *nós nos...* o *a gente se...* para combinar el encuentro."
+          - "Incluí una frase con *não se preocupe*."
+        tips:
+          - "Con *você*, usá *se*: *Você se sente melhor hoje?*"
+          - "Con *a gente*, usá *se* + verbo en 3.ª singular; con *nós*, usá *nos* + verbo en 1.ª plural."
+        checklist:
+          - "Usaste *você se...* (sin *te*)."
+          - "Combinaste el encuentro con *nós nos...* o *a gente se...*."
+          - "Incluiste *não se preocupe* en un contexto natural."
+        model: "Oi, Leo! Você se sente melhor daquela gripe hoje? Não se preocupe com o trabalho, o mais importante é descansar. Se você estiver disposto no sábado, nós nos encontramos na praça às dez para tomar um café. A gente se senta na sombra e conversa com calma. Tenho certeza de que nós nos divertimos bastante!"
+        reviewed: true
+
+      - id: a2t8-5-wf-semana
+        type: writing-free
+        topic: a2.t8
+        prompt: "Escreva um parágrafo contando como você e seus amigos organizam a rotina, cuidam da saúde e passam o tempo livre juntos."
+        prompt_es: "Escribí un párrafo contando cómo vos y tus amigos organizan la rutina, cuidan la salud y pasan el tiempo libre juntos."
+        tips:
+          - "Variá las personas: *eu me*, *ele/ela se*, *nós nos*, *a gente se*, *eles se*."
+          - "Contrastá los verbos reflexivos (*sentir-se*, *lembrar-se*, *divertir-se*) con los no reflexivos (*acordar*, *dormir*)."
+        checklist:
+          - "Variaste las personas y los pronombres reflexivos."
+          - "Usaste *acordar* y *dormir* sin pronombre."
+          - "El texto fluye natural en portugués brasileño."
+        model: "Na nossa pousada todo mundo tem uma rotina bem diferente. Eu acordo às sete, eu me levanto rápido e tomo café na varanda. A Ana também acorda cedo e ela se veste para correr na praia antes do sol ficar forte. No fim da tarde, nós nos encontramos na sala e a gente se senta para conversar sobre o dia. O Tom às vezes se esquece da hora do jantar, mas ninguém se preocupa. Nos fins de semana, todos nós nos divertimos muito juntos e dormimos cedo no domingo."
+        reviewed: true

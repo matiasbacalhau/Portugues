@@ -21,7 +21,7 @@ export function render(ex, el, { submit, onNoAudio }) {
   el.append(
     h('p', { class: 'scene', lang: 'pt-BR' }, h('strong', {}, ex.scene.title), ' · ', rich(ex.scene.context)),
     inSpanish(ex.scene.context_es),
-    h('p', { class: 'muted', lang: 'pt-BR' }, rich(ex.prompt ?? 'Escolha a resposta certa.')),
+    h('p', { class: 'muted', lang: 'pt-BR' }, rich(ex.prompt ?? 'Complete as lacunas.')),
     inSpanish(ex.prompt_es),
     h('div', { class: 'chat' }, bubbles),
     ...inputs, btn,

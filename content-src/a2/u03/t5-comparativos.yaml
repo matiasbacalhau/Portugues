@@ -1,0 +1,767 @@
+# A2 · Unidade 3 · Tema 5: Comparativos e superlativos.
+# Escena: fin de semana en Río de Janeiro — comparando barrios, departamentos, restaurantes y playas (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.grade: sup | inf | igual | irreg | super_rel | super_abs.
+# Trampas para hispanohablantes:
+# - Igualdad con adjetivos/adverbios: *tão ... quanto/como* (NUNCA *tan* del español ni *tanto* antes de adjetivo).
+# - Igualdad con sustantivos/verbos: *tanto/tanta/tantos/tantas ... quanto* (concuerda con el sustantivo; invariable con verbo).
+# - Cuatro irregulares sintéticos: *bom → melhor*, *mau/ruim → pior*, *grande → maior*, *pequeno → menor* (NUNCA *mais bom*, *mais grande*, *mais pequeno*).
+# - Superlativo relativo con *de* (*o mais ... do bairro*, nunca *que*), y absoluto sintético en *-íssimo/a* (*caríssimo*, *bonitíssimo*, *fácil → facílimo*).
+topic: a2.t5
+tags: [a2.comparativos]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Para superioridad e inferioridad se usa *mais ... (do) que* y *menos ... (do) que*: *Este apartamento é mais claro do que o outro*; *Botafogo é menos caro que Ipanema*."
+    - "Para igualdad, usá *tão ... quanto* (o *como*) con adjetivos y adverbios (*O Leme é tão bonito quanto Ipanema*) y *tanto/tanta/tantos/tantas ... quanto* con sustantivos o verbos (*Botafogo tem tantos bares quanto a Lapa*). Nunca *tan*."
+    - "Cuatro adjetivos tienen comparativo irregular obligatorio: *bom → melhor*, *mau/ruim → pior*, *grande → maior*, *pequeno → menor*. Nunca digas ~~mais bom~~, ~~mais grande~~ ni ~~mais pequeno~~."
+    - "El superlativo relativo usa *o/a mais ... de* o *o melhor de* (*o restaurante mais antigo do bairro*); el superlativo absoluto agrega *-íssimo/a* (*caríssimo*, *bonitíssimo*) o *-ílimo* (*fácil → facílimo*)."
+  table:
+    head: ["Grau / Tipo", "Estrutura", "Exemplo"]
+    rows:
+      - ["Superioridade", "mais + adj./adv. + (do) que", "Este apartamento é mais claro do que o outro."]
+      - ["Inferioridade", "menos + adj./adv. + (do) que", "A rua de trás é menos barulhenta que a avenida."]
+      - ["Igualdade (adj./adv.)", "tão + adj./adv. + quanto (como)", "A praia do Leme é tão bonita quanto Ipanema."]
+      - ["Igualdade (subst./verbo)", "tanto(a)(s) + ... + quanto", "Botafogo tem tantos bares quanto a Lapa."]
+      - ["Irregulares", "melhor · pior · maior · menor", "O café daqui é melhor do que o da esquina."]
+      - ["Superlativo relativo", "o/a mais ... de · o melhor de", "Este é o restaurante mais antigo do bairro."]
+      - ["Superlativo absoluto", "adjetivo + -íssimo/a (-ílimo)", "O aluguel na zona sul é caríssimo."]
+  more:
+    - "*do que* y *que* son ambos correctos en Brasil (*mais alto do que* / *mais alto que*), aunque *do que* es la opción más habitual al hablar y escribir."
+    - "Antes de un sustantivo, *tanto* concuerda en género y número (*tanta sombra quanto*, *tantos quartos quanto*); después de un verbo queda invariable (*O Leo caminha tanto quanto a Ana*)."
+    - "Los cuatro comparativos irregulares no cambian de género (*o quarto maior*, *a sala maior*), pero sí tienen plural (*melhores*, *piores*, *maiores*, *menores*)."
+    - "Al formar *-íssimo/a*, el adjetivo pierde la vocal final (*caro → caríssimo*, *bonito → bonitíssimo*) y el acento pasa a la *í* (*rápido → rapidíssimo*); *fácil* y *difícil* hacen *facílimo* y *dificílimo*."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Procurando apartamento no Rio", context: "Sábado · 10:00 · a Ana e o Leo visitam bairros e apartamentos na zona sul", context_es: "Sábado · 10:00 · la Ana y el Leo visitan barrios y departamentos en la zona sur"}
+    exercises:
+      - id: a2t5-1-det-comp
+        type: detective
+        tag: a2.comparativos
+        sentences:
+          - {pt: "Este apartamento é mais claro do que o anterior.", highlight: "mais claro do que"}
+          - {pt: "A rua lateral é menos barulhenta que a avenida.", highlight: "menos barulhenta que"}
+          - {pt: "O Leme é tão bonito quanto Ipanema.", highlight: "tão bonito quanto"}
+          - {pt: "Botafogo tem tantos restaurantes quanto o Flamengo.", highlight: "tantos restaurantes quanto"}
+          - {pt: "O ônibus demora tanto quanto o táxi nesse horário.", highlight: "tanto quanto"}
+        rules:
+          - {text: "Superioridad e inferioridad usan *mais/menos ... (do) que*; la igualdad usa *tão ... quanto* con adjetivos y *tanto(a)(s) ... quanto* con sustantivos o verbos.", correct: true}
+          - {text: "La igualdad con adjetivos se forma con *tanto ... que* igual que con sustantivos."}
+          - {text: "En portugués solo se acepta *que* y nunca *do que* después de *mais* o *menos*."}
+        apply:
+          - {text: "O metrô é ___ rápido do que o ônibus. (superioridade)", answers: ["mais"], dims: {grade: sup}}
+          - {text: "Ipanema é ___ calma quanto o Leme? (igualdade)", answers: ["tão"], dims: {grade: igual}}
+          - {text: "Este bairro é ___ caro do que o Leblon. (inferioridade)", answers: ["menos"], dims: {grade: inf}}
+        curiosities: ["En Brasil se usa muchísimo *tão ... quanto* para comparar cualidades en igualdad (y nunca *tan* como en español)."]
+        reviewed: true
+
+      - id: a2t5-1-det-irreg-super
+        type: detective
+        tag: a2.comparativos
+        sentences:
+          - {pt: "A cozinha deste prédio é maior do que a outra.", highlight: "maior"}
+          - {pt: "O quarto dos fundos é menor, mas muito silencioso.", highlight: "menor"}
+          - {pt: "O café da padaria nova é melhor do que o da esquina.", highlight: "melhor"}
+          - {pt: "Este é o restaurante mais antigo do bairro.", highlight: "o restaurante mais antigo do"}
+          - {pt: "O aluguel perto da praia é caríssimo.", highlight: "caríssimo"}
+        rules:
+          - {text: "*bom*, *mau/ruim*, *grande* y *pequeno* tienen formas comparativas propias; el superlativo absoluto agrega *-íssimo/a* (o *-ílimo*) al adjetivo.", correct: true}
+          - {text: "Todos los adjetivos forman el comparativo agregando *mais* delante, incluidos *grande* y *bom*."}
+          - {text: "El superlativo absoluto en portugués se forma siempre con *muito* y no existe terminación sintética."}
+        apply:
+          - {text: "A sala da Ana é ___ do que a minha. (grande)", answers: ["maior"], dims: {grade: irreg}}
+          - {text: "O café deste bar é ___ do que o de ontem. (bom)", answers: ["melhor"], dims: {grade: irreg}}
+          - {text: "A vista da cobertura é ___! (belo, superlativo absoluto)", answers: ["belíssima"], dims: {grade: super_abs}}
+        reviewed: true
+
+      - id: a2t5-1-ch-irreg
+        type: choice
+        tag: a2.comparativos
+        prompt: "O Leo compara dois apartamentos em Botafogo. Qual frase está certa?"
+        prompt_es: "El Leo compara dos departamentos en Botafogo. ¿Qué frase está bien?"
+        options:
+          - {text: "A sala deste prédio é maior do que a do outro.", correct: true}
+          - {text: "A sala deste prédio é mais grande do que a do outro.", rule: "El adjetivo *grande* tiene una forma comparativa irregular propia y nunca lleva *mais*."}
+          - {text: "A sala deste prédio é mais pequena do que a do outro.", rule: "En portugués no se usa *mais* delante de *pequeno*: existe una forma sintética irregular."}
+          - {text: "A sala deste prédio é mais boa do que a do outro.", rule: "El adjetivo *bom* tiene una forma comparativa irregular y nunca se combina con *mais*."}
+        dims: {grade: irreg}
+        reviewed: true
+
+      - id: a2t5-1-ch-igual
+        type: choice
+        tag: a2.comparativos
+        prompt: "A Lea compara duas praias do Rio. Qual frase de igualdade está certa?"
+        prompt_es: "La Lea compara dos playas de Río. ¿Qué frase de igualdad está bien?"
+        options:
+          - {text: "A praia do Leme é tão bonita quanto a de Ipanema.", correct: true}
+          - {text: "A praia do Leme é tanto bonita quanto a de Ipanema.", rule: "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."}
+          - {text: "A praia do Leme é tão bonita que a de Ipanema.", rule: "En comparaciones de igualdad se cierra con *quanto* o *como*, no con *que*."}
+        dims: {grade: igual}
+        reviewed: true
+
+      # Reserva
+      - id: a2t5-1-det-tanto
+        type: detective
+        tag: a2.comparativos
+        reserve: true
+        sentences:
+          - {pt: "Copacabana tem tantos hotéis quanto Ipanema.", highlight: "tantos hotéis quanto"}
+          - {pt: "Este bairro tem tanta sombra quanto o Jardim Botânico.", highlight: "tanta sombra quanto"}
+          - {pt: "O Rafa caminha tanto quanto a Ana.", highlight: "tanto quanto"}
+          - {pt: "A praia hoje tem tantas pessoas quanto ontem.", highlight: "tantas pessoas quanto"}
+        rules:
+          - {text: "Antes de un sustantivo, *tanto* concuerda en género y número (*tanto/tanta/tantos/tantas*); después de un verbo queda invariable.", correct: true}
+          - {text: "*tanto* nunca cambia de género ni de número en portugués."}
+          - {text: "Antes de un sustantivo se usa *tão* y nunca *tanto*."}
+        apply:
+          - {text: "Botafogo tem ___ parques quanto a Tijuca. (igualdade, plural)", answers: ["tantos"], dims: {grade: igual}}
+          - {text: "A rua nova tem ___ luz quanto a praça. (igualdade, feminino)", answers: ["tanta"], dims: {grade: igual}}
+        reviewed: true
+
+      - id: a2t5-1-ch-super-rel
+        type: choice
+        tag: a2.comparativos
+        reserve: true
+        prompt: "O Tom elogia um restaurante em Copacabana. Qual frase usa o superlativo relativo corretamente?"
+        prompt_es: "El Tom elogia un restaurante en Copacabana. ¿Qué frase usa bien el superlativo relativo?"
+        options:
+          - {text: "Este é o restaurante mais famoso do bairro.", correct: true}
+          - {text: "Este é o restaurante mais famoso que o bairro.", rule: "El superlativo relativo introduce el grupo con la preposición *de* (y sus contracciones), no con *que*."}
+          - {text: "Este é o mais bom restaurante do bairro.", rule: "Con *bom* se usa la forma irregular del superlativo, nunca *mais bom*."}
+        dims: {grade: super_rel}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Comparando opções no mapa", context: "Sábado · 13:00 · o grupo analisa anúncios de imóveis e restaurantes no celular", context_es: "Sábado · 13:00 · el grupo analiza avisos de inmuebles y restaurantes en el celular"}
+    exercises:
+      - id: a2t5-2-gap-mais-que
+        type: gap
+        tag: a2.comparativos
+        context: "Compare o preço dos dois imóveis (superioridade)."
+        context_es: "Compará el precio de los dos inmuebles (superioridad)."
+        text: "O apartamento de Ipanema é ___ (caro) o de Botafogo."
+        answers: ["mais caro do que", "mais caro que"]
+        dims: {grade: sup}
+        errors:
+          - {answer: "caro mais que", rule: "El adverbio de superioridad va siempre delante del adjetivo."}
+          - {answer: "mais caro de que", rule: "En portugués se contrae la preposición con el artículo masculino o se usa directamente *que*."}
+        reviewed: true
+
+      - id: a2t5-2-gap-menos-que
+        type: gap
+        tag: a2.comparativos
+        context: "Compare o barulho das duas ruas (inferioridade)."
+        context_es: "Compará el ruido de las dos calles (inferioridad)."
+        text: "A rua de trás é ___ (barulhenta) a avenida principal."
+        answers: ["menos barulhenta do que", "menos barulhenta que"]
+        dims: {grade: inf}
+        errors:
+          - {answer: "menos barulhenta de que", rule: "En portugués se usa *do que* o directamente *que*, nunca *de que*."}
+        reviewed: true
+
+      - id: a2t5-2-gap-tao-quanto
+        type: gap
+        tag: a2.comparativos
+        context: "Complete a comparação de igualdade com adjetivo."
+        context_es: "Completá la comparación de igualdad con adjetivo."
+        text: "O Flamengo é ___ (tranquilo) o Leme."
+        answers: ["tão tranquilo quanto", "tão tranquilo como"]
+        dims: {grade: igual}
+        errors:
+          - {answer: "tan tranquilo como", rule: "*tan* es del español: en portugués la forma de igualdad con adjetivos lleva diptongo nasal."}
+          - {answer: "tanto tranquilo quanto", rule: "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."}
+        reviewed: true
+
+      - id: a2t5-2-gap-tantos-quanto
+        type: gap
+        tag: a2.comparativos
+        context: "Complete a comparação de igualdade com substantivo plural."
+        context_es: "Completá la comparación de igualdad con sustantivo plural."
+        text: "Botafogo tem ___ (restaurantes) Copacabana."
+        answers: ["tantos restaurantes quanto", "tantos restaurantes como"]
+        dims: {grade: igual}
+        errors:
+          - {answer: "tão restaurantes quanto", rule: "Antes de un sustantivo plural se usa el cuantificador variable en género y número, no *tão*."}
+          - {answer: "tanto restaurantes quanto", rule: "El cuantificador concuerda en número con el sustantivo masculino plural."}
+        reviewed: true
+
+      - id: a2t5-2-gap-melhor
+        type: gap
+        tag: a2.comparativos
+        context: "Use o comparativo irregular de *bom*."
+        context_es: "Usá el comparativo irregular de *bom*."
+        text: "A comida deste bistrô é ___ do que a do outro."
+        answers: ["melhor"]
+        dims: {grade: irreg}
+        errors:
+          - {answer: "mais boa", rule: "Con *bom/boa* nunca se usa *mais*: tiene una forma comparativa sintética propia."}
+          - {answer: "mais bom", rule: "Con *bom* nunca se usa *mais*: tiene una forma comparativa sintética propia."}
+        reviewed: true
+
+      - id: a2t5-2-gap-pior
+        type: gap
+        tag: a2.comparativos
+        context: "Use o comparativo irregular de *ruim*."
+        context_es: "Usá el comparativo irregular de *ruim*."
+        text: "O trânsito às seis da tarde é ___ do que de manhã."
+        answers: ["pior"]
+        dims: {grade: irreg}
+        errors:
+          - {answer: "mais ruim", rule: "Con *ruim* y *mau* se usa la forma comparativa irregular sintética."}
+          - {answer: "mais mau", rule: "Con *mau* se usa la forma comparativa irregular sintética."}
+        reviewed: true
+
+      - id: a2t5-2-gap-menor
+        type: gap
+        tag: a2.comparativos
+        context: "Use o comparativo irregular de *pequeno*."
+        context_es: "Usá el comparativo irregular de *pequeno*."
+        text: "A varanda do quinto andar é ___ do que a do térreo."
+        answers: ["menor"]
+        dims: {grade: irreg}
+        errors:
+          - {answer: "mais pequena", rule: "Con *pequeno/pequena* nunca se usa *mais*: lleva forma irregular sintética."}
+          - {answer: "mais pequeno", rule: "Con *pequeno* nunca se usa *mais*: lleva forma irregular sintética."}
+        reviewed: true
+
+      - id: a2t5-2-gap-facilimo
+        type: gap
+        tag: a2.comparativos
+        context: "Forme o superlativo absoluto sintético de *fácil*."
+        context_es: "Formá el superlativo absoluto sintético de *fácil*."
+        text: "Chegar à praia de metrô é ___."
+        answers: ["facílimo"]
+        dims: {grade: super_abs}
+        errors:
+          - {answer: "facilíssimo", rule: "*fácil* tiene un superlativo absoluto irregular en *-ílimo*."}
+        reviewed: true
+
+      - id: a2t5-2-se-tan
+        type: spot-error
+        tag: a2.comparativos
+        prompt: "Mensagem do Martín sobre o prédio novo. Há um erro."
+        prompt_es: "Mensaje del Martín sobre el edificio nuevo. Hay un error."
+        tokens: ["Este", "prédio", "é", "tan", "silencioso", "quanto", "o", "outro."]
+        wrong: 3
+        corrections: ["tão"]
+        rule: "*tan* es del español: en portugués la igualdad con adjetivos usa diptongo nasal."
+        dims: {grade: igual}
+        reviewed: true
+
+      - id: a2t5-2-ord-maior
+        type: order
+        tag: a2.comparativos
+        prompt: "Compare o tamanho das duas cozinhas."
+        prompt_es: "Comparás el tamaño de las dos cocinas."
+        chunks: ["do que", "a cozinha nova", "é", "a antiga", "maior"]
+        answers: [["a cozinha nova", "é", "maior", "do que", "a antiga"]]
+        dims: {grade: irreg}
+        reviewed: true
+
+      - id: a2t5-2-se-tanto-adj
+        type: spot-error
+        tag: a2.comparativos
+        prompt: "Comentário do Rafa sobre as praias. Há um erro."
+        prompt_es: "Comentario del Rafa sobre las playas. Hay un error."
+        tokens: ["A", "praia", "do", "Leme", "é", "tanto", "bonita", "quanto", "Ipanema."]
+        wrong: 5
+        corrections: ["tão"]
+        rule: "Delante de un adjetivo, el comparativo de igualdad usa la forma corta con diptongo nasal, nunca *tanto*."
+        dims: {grade: igual}
+        reviewed: true
+
+      - id: a2t5-2-ord-super-rel
+        type: order
+        tag: a2.comparativos
+        prompt: "Diga que o Arpoador tem um destaque especial no Rio."
+        prompt_es: "Decís que Arpoador tiene un destaque especial en Río."
+        chunks: ["do Rio", "o Arpoador", "é", "a praia", "mais famosa"]
+        answers: [["o Arpoador", "é", "a praia", "mais famosa", "do Rio"]]
+        dims: {grade: super_rel}
+        reviewed: true
+
+      - id: a2t5-2-ch-super-abs
+        type: choice
+        tag: a2.comparativos
+        prompt: "O Tom provou o prato de peixe e achou ótimo. Como ele usa o superlativo absoluto de *caro* para a conta?"
+        prompt_es: "El Tom probó el plato de pescado y le pareció genial. ¿Cómo usa el superlativo absoluto de *caro* para la cuenta?"
+        options:
+          - {text: "O peixe estava ótimo, mas o restaurante é caríssimo.", correct: true}
+          - {text: "O peixe estava ótimo, mas o restaurante é caroíssimo.", rule: "Antes de agregar *-íssimo*, el adjetivo pierde la vocal final."}
+          - {text: "O peixe estava ótimo, mas o restaurante é mais caríssimo.", rule: "El superlativo en *-íssimo* ya expresa el grado máximo y nunca lleva *mais* delante."}
+        dims: {grade: super_abs}
+        reviewed: true
+
+      - id: a2t5-2-ord-menos-distante
+        type: order
+        tag: a2.comparativos
+        prompt: "Compare a distância entre o centro e dois bairros."
+        prompt_es: "Comparás la distancia entre el centro y dos barrios."
+        chunks: ["do que Ipanema", "menos distante", "o Flamengo", "é"]
+        answers: [["o Flamengo", "é", "menos distante", "do que Ipanema"]]
+        dims: {grade: inf}
+        reviewed: true
+
+      # Reserva
+      - id: a2t5-2-se-que-super
+        type: spot-error
+        tag: a2.comparativos
+        reserve: true
+        prompt: "Nota da Lea sobre uma cafeteria. Há um erro."
+        prompt_es: "Nota de la Lea sobre una cafetería. Hay un error."
+        tokens: ["Este", "é", "o", "melhor", "café", "que", "Botafogo."]
+        wrong: 5
+        corrections: ["de"]
+        rule: "En el superlativo relativo, el grupo se introduce con la preposición correspondiente, nunca con *que*."
+        dims: {grade: super_rel}
+        reviewed: true
+
+      - id: a2t5-2-ord-tanto-quanto
+        type: order
+        tag: a2.comparativos
+        reserve: true
+        prompt: "Compare a quantidade de árvores nos dois lugares."
+        prompt_es: "Comparás la cantidad de árboles en los dos lugares."
+        chunks: ["tantas árvores", "o Jardim Botânico", "quanto o parque", "tem"]
+        answers: [["o Jardim Botânico", "tem", "tantas árvores", "quanto o parque"]]
+        dims: {grade: igual}
+        reviewed: true
+
+      - id: a2t5-2-se-tanto-plural
+        type: spot-error
+        tag: a2.comparativos
+        reserve: true
+        prompt: "Frase do Leo sobre os bares da região. Há um erro."
+        prompt_es: "Frase del Leo sobre los bares de la zona. Hay un error."
+        tokens: ["Botafogo", "tem", "tanto", "bares", "quanto", "a", "Lapa."]
+        wrong: 2
+        corrections: ["tantos"]
+        rule: "Antes de un sustantivo masculino plural, el cuantificador de igualdad concuerda en género y número."
+        dims: {grade: igual}
+        reviewed: true
+
+      - id: a2t5-2-ord-melhor
+        type: order
+        tag: a2.comparativos
+        reserve: true
+        prompt: "Compare o transporte de metrô com o de ônibus."
+        prompt_es: "Comparás el transporte en subte con el de colectivo."
+        chunks: ["do que o ônibus", "o metrô", "é", "melhor"]
+        answers: [["o metrô", "é", "melhor", "do que o ônibus"]]
+        dims: {grade: irreg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Escolhendo o bairro ideal", context: "Sábado · 17:00 · a Ana manda um resumo dos três bairros que visitaram", context_es: "Sábado · 17:00 · la Ana manda un resumen de los tres barrios que visitaron"}
+    exercises:
+      - id: a2t5-3-read-bairros
+        type: reading
+        title: "Qual bairro escolher no Rio?"
+        text: |
+          Oi, pessoal! Visitei três bairros hoje com o Leo e fiz um resumo para ajudar na nossa decisão:
+          Ipanema é lindíssima e tem a praia mais famosa da lista, mas o aluguel lá é caríssimo. Os apartamentos que vimos são menores do que os de Botafogo e custam bem mais.
+          Botafogo é menos caro do que Ipanema e tem tantos restaurantes quanto Copacabana. Além disso, o transporte de metrô lá é melhor para ir ao centro todos os dias.
+          Já o Leme é o bairro mais tranquilo de todos. Ele é tão bonito quanto Ipanema, mas bem menos movimentado à noite. Para quem busca silêncio, o Leme é a melhor opção; para quem quer praticidade no dia a dia, Botafogo vence fácil.
+          Ana
+        questions:
+          - tag: a2.comparativos
+            prompt: "Por que a Ana descarta morar em Ipanema apesar de gostar da praia?"
+            options:
+              - {text: "Porque o aluguel é caríssimo e os apartamentos são menores.", correct: true}
+              - {text: "Porque não há restaurantes no bairro.", rule: "El texto no dice que falten restaurantes en Ipanema.", content: true}
+              - {text: "Porque é o bairro mais silencioso de todos.", rule: "El barrio más silencioso del texto es el Leme.", content: true}
+            dims: {grade: super_abs}
+          - tag: a2.comparativos
+            prompt: "Que vantagem prática Botafogo tem segundo o texto?"
+            options:
+              - {text: "É menos caro do que Ipanema e tem transporte melhor para o centro.", correct: true}
+              - {text: "Tem a praia mais famosa da lista.", rule: "Esa característica corresponde a Ipanema.", content: true}
+              - {text: "É o lugar mais tranquilo à noite.", rule: "El lugar más tranquilo por la noche es el Leme.", content: true}
+            dims: {grade: inf}
+          - tag: a2.comparativos
+            prompt: "Como a Ana descreve o bairro do Leme?"
+            options:
+              - {text: "Tão bonito quanto Ipanema, mas o mais tranquilo de todos.", correct: true}
+              - {text: "Mais movimentado à noite do que Botafogo.", rule: "El texto dice exactamente lo contrario sobre el movimiento nocturno.", content: true}
+              - {text: "Mais caro do que os outros dois bairros.", rule: "El barrio más caro del resumen es Ipanema.", content: true}
+            dims: {grade: igual}
+          - tag: a2.comparativos
+            prompt: "Qual bairro a Ana recomenda para quem quer praticidade no dia a dia?"
+            options:
+              - {text: "Botafogo.", correct: true}
+              - {text: "Ipanema.", rule: "Mirá la última oración del mensaje.", content: true}
+              - {text: "O Leme.", rule: "El Leme es la opción recomendada para quienes buscan silencio.", content: true}
+            dims: {grade: super_rel}
+        reviewed: true
+
+      - id: a2t5-3-tr-mais-barato
+        type: translate
+        tag: a2.comparativos
+        from: es
+        source: "Botafogo es más barato que Ipanema."
+        answers: ["Botafogo é mais barato do que Ipanema.", "Botafogo é mais barato que Ipanema."]
+        dims: {grade: sup}
+        errors:
+          - {answer: "Botafogo é más barato que Ipanema.", rule: "*más* es del español: en portugués lleva diptongo (*i*)."}
+        reviewed: true
+
+      - id: a2t5-3-se-melhor-plural
+        type: spot-error
+        tag: a2.comparativos
+        prompt: "Comentário do Tom sobre os restaurantes do bairro. Há um erro."
+        prompt_es: "Comentario del Tom sobre los restaurantes del barrio. Hay un error."
+        tokens: ["Os", "restaurantes", "daqui", "são", "melhor", "do", "que", "os", "do", "centro."]
+        wrong: 4
+        corrections: ["melhores"]
+        rule: "El comparativo irregular de *bom* concuerda en plural cuando acompaña a un sustantivo plural."
+        dims: {grade: irreg}
+        reviewed: true
+
+      - id: a2t5-3-tr-tao-bonita
+        type: translate
+        tag: a2.comparativos
+        from: es
+        source: "Esta playa es tan bonita como la otra."
+        answers: ["Esta praia é tão bonita quanto a outra.", "Esta praia é tão bonita como a outra.", "Essa praia é tão bonita quanto a outra.", "Essa praia é tão bonita como a outra."]
+        dims: {grade: igual}
+        errors:
+          - {answer: "Esta praia é tan bonita como a outra.", rule: "*tan* es del español: en portugués se usa la forma con diptongo nasal."}
+          - {answer: "Esta praia é tanto bonita quanto a outra.", rule: "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."}
+        reviewed: true
+
+      - id: a2t5-3-se-maior-plural
+        type: spot-error
+        tag: a2.comparativos
+        prompt: "Nota da Lea sobre os quartos do apartamento. Há um erro."
+        prompt_es: "Nota de la Lea sobre los dormitorios del departamento. Hay un error."
+        tokens: ["Os", "quartos", "deste", "prédio", "são", "maior", "do", "que", "os", "do", "outro."]
+        wrong: 5
+        corrections: ["maiores"]
+        rule: "El comparativo irregular de *grande* va en plural con un sujeto plural."
+        dims: {grade: irreg}
+        reviewed: true
+
+      - id: a2t5-3-tr-melhor
+        type: translate
+        tag: a2.comparativos
+        from: es
+        source: "El café de aquí es mejor que el de la esquina."
+        answers: ["O café daqui é melhor do que o da esquina.", "O café daqui é melhor que o da esquina.", "O café de aqui é melhor do que o da esquina.", "O café de aqui é melhor que o da esquina."]
+        dims: {grade: irreg}
+        errors:
+          - {answer: "O café daqui é mais bom do que o da esquina.", rule: "Con *bom* nunca se usa *mais*: lleva forma comparativa irregular."}
+        reviewed: true
+
+      - id: a2t5-3-se-tao-subst
+        type: spot-error
+        tag: a2.comparativos
+        prompt: "Mensagem do Martín sobre o comércio do bairro. Há um erro."
+        prompt_es: "Mensaje del Martín sobre el comercio del barrio. Hay un error."
+        tokens: ["Ipanema", "tem", "tão", "lojas", "quanto", "Copacabana."]
+        wrong: 2
+        corrections: ["tantas"]
+        rule: "Antes de un sustantivo femenino plural se usa el cuantificador variable en género y número, nunca *tão*."
+        dims: {grade: igual}
+        reviewed: true
+
+      - id: a2t5-3-tr-super-rel
+        type: translate
+        tag: a2.comparativos
+        from: es
+        source: "Este es el restaurante más antiguo del barrio."
+        answers: ["Este é o restaurante mais antigo do bairro.", "Esse é o restaurante mais antigo do bairro."]
+        dims: {grade: super_rel}
+        errors:
+          - {answer: "Este é o restaurante mais antigo que o bairro.", rule: "En el superlativo relativo el grupo se introduce con *de* (*do/da*), no con *que*."}
+        reviewed: true
+
+      - id: a2t5-3-se-facilissimo
+        type: spot-error
+        tag: a2.comparativos
+        prompt: "Recado do Rafa sobre o caminho até a praia. Há um erro."
+        prompt_es: "Recado del Rafa sobre el camino hasta la playa. Hay un error."
+        tokens: ["É", "facilíssimo", "chegar", "ao", "Leme", "de", "metrô."]
+        wrong: 1
+        corrections: ["facílimo"]
+        rule: "El superlativo absoluto de *fácil* es irregular y termina en *-ílimo*."
+        dims: {grade: super_abs}
+        reviewed: true
+
+      # Reserva
+      - id: a2t5-3-tr-carissimo
+        type: translate
+        tag: a2.comparativos
+        reserve: true
+        from: es
+        source: "El alquiler en la zona sur es carísimo."
+        answers: ["O aluguel na zona sul é caríssimo."]
+        dims: {grade: super_abs}
+        errors:
+          - {answer: "O aluguel na zona sul é caroíssimo.", rule: "Al formar el superlativo en *-íssimo*, el adjetivo pierde la vocal final."}
+        reviewed: true
+
+      - id: a2t5-3-se-tanto-verbo
+        type: spot-error
+        tag: a2.comparativos
+        reserve: true
+        prompt: "Frase da Ana sobre o Leo. Há um erro."
+        prompt_es: "Frase de la Ana sobre el Leo. Hay un error."
+        tokens: ["O", "Leo", "caminha", "tão", "quanto", "o", "Rafa."]
+        wrong: 3
+        corrections: ["tanto"]
+        rule: "Después de un verbo, la comparación de igualdad usa la forma invariable, no *tão*."
+        dims: {grade: igual}
+        reviewed: true
+
+      - id: a2t5-3-tr-pior
+        type: translate
+        tag: a2.comparativos
+        reserve: true
+        from: es
+        source: "El tránsito hoy está peor que ayer."
+        answers: ["O trânsito hoje está pior do que ontem.", "O trânsito hoje está pior que ontem."]
+        dims: {grade: irreg}
+        errors:
+          - {answer: "O trânsito hoje está mais ruim do que ontem.", rule: "Con *ruim/mau* se usa la forma comparativa irregular sintética."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Decidindo o imóvel e o jantar", context: "Domingo · 12:00 · você compara apartamentos, praias e restaurantes com os amigos", context_es: "Domingo · 12:00 · comparás departamentos, playas y restaurantes con los amigos"}
+    field: lazer
+    exercises:
+      - id: a2t5-4-sit-ap
+        type: situation
+        scene: {title: "Visitando o segundo imóvel", context: "12:15 · você conversa com a Ana na sala", context_es: "12:15 · charlás con la Ana en el living"}
+        bubbles:
+          - {who: them, text: "O que você achou deste apartamento comparado ao de ontem?"}
+          - {who: me, text: "A sala é ___ (grande) do que a outra, e a rua parece ___ (silenciosa, superioridade) também."}
+        gaps:
+          - tag: a2.comparativos
+            answers: ["maior"]
+            dims: {grade: irreg}
+            errors:
+              - {answer: "mais grande", rule: "El comparativo de *grande* es irregular y nunca lleva *mais*."}
+          - tag: a2.comparativos
+            answers: ["mais silenciosa"]
+            dims: {grade: sup}
+            errors:
+              - {answer: "silenciosa mais", rule: "El adverbio de superioridad va siempre delante del adjetivo."}
+        reviewed: true
+
+      - id: a2t5-4-tf-igual
+        type: transform
+        tag: a2.comparativos
+        source: "A praia do Leme é bonita. A praia de Ipanema é bonita."
+        instruction: "Una as duas frases em uma comparação de igualdade usando *quanto*."
+        answers: ["A praia do Leme é tão bonita quanto a praia de Ipanema.", "A praia do Leme é tão bonita quanto a de Ipanema.", "A praia do Leme é tão bonita quanto Ipanema."]
+        dims: {grade: igual}
+        reviewed: true
+
+      - id: a2t5-4-sit-praia
+        type: situation
+        scene: {title: "No calçadão do Leme", context: "14:00 · o Leo pergunta sobre as praias da zona sul", context_es: "14:00 · el Leo pregunta sobre las playas de la zona sur"}
+        bubbles:
+          - {who: them, text: "Você prefere a praia do Leme ou a de Copacabana?"}
+          - {who: me, text: "O Leme é ___ (calmo, superioridade) do que Copacabana, mas a água daqui é ___ (fria, igualdade) a de lá."}
+        gaps:
+          - tag: a2.comparativos
+            answers: ["mais calmo"]
+            dims: {grade: sup}
+            errors:
+              - {answer: "calmo mais", rule: "El adverbio de superioridad va siempre antes del adjetivo."}
+          - tag: a2.comparativos
+            answers: ["tão fria quanto", "tão fria como"]
+            dims: {grade: igual}
+            errors:
+              - {answer: "tanto fria quanto", rule: "Delante de un adjetivo se usa la forma corta de igualdad, no *tanto*."}
+        reviewed: true
+
+      - id: a2t5-4-gap-super-rel
+        type: gap
+        tag: a2.comparativos
+        context: "Complete o superlativo relativo de *bom*."
+        context_es: "Completá el superlativo relativo de *bom*."
+        text: "Para a Lea, este é o ___ restaurante de Botafogo."
+        answers: ["melhor"]
+        dims: {grade: super_rel}
+        errors:
+          - {answer: "mais bom", rule: "El superlativo de *bom* usa la forma irregular sintética."}
+        reviewed: true
+
+      - id: a2t5-4-sit-restaurante
+        type: situation
+        scene: {title: "No bistrô de Botafogo", context: "19:30 · vocês comentam o cardápio e os preços", context_es: "19:30 · comentan la carta y los precios"}
+        bubbles:
+          - {who: them, text: "Gostaram do lugar? Eu achei a comida ótima!"}
+          - {who: me, text: "Sim! O atendimento é ___ (bom) do que no restaurante de ontem, e a conta saiu ___ (cara, inferioridade) do que eu imaginava."}
+        gaps:
+          - tag: a2.comparativos
+            answers: ["melhor"]
+            dims: {grade: irreg}
+            errors:
+              - {answer: "mais bom", rule: "Con *bom* se usa la forma comparativa irregular."}
+          - tag: a2.comparativos
+            answers: ["menos cara"]
+            dims: {grade: inf}
+            errors:
+              - {answer: "mais barata", rule: "La pista pide usar *cara* en grado de inferioridad."}
+        reviewed: true
+
+      - id: a2t5-4-tf-super-abs
+        type: transform
+        tag: a2.comparativos
+        source: "O aluguel em Ipanema é muito caro."
+        instruction: "Reescreva a frase substituindo *muito caro* pelo superlativo absoluto sintético."
+        answers: ["O aluguel em Ipanema é caríssimo."]
+        dims: {grade: super_abs}
+        reviewed: true
+
+      - id: a2t5-4-gap-tantas
+        type: gap
+        tag: a2.comparativos
+        context: "Complete a comparação de igualdade com substantivo feminino plural."
+        context_es: "Completá la comparación de igualdad con sustantivo femenino plural."
+        text: "Esta avenida tem ___ árvores quanto o parque."
+        answers: ["tantas"]
+        dims: {grade: igual}
+        errors:
+          - {answer: "tão", rule: "Antes de un sustantivo se usa el cuantificador variable en género y número, no *tão*."}
+          - {answer: "tanto", rule: "El cuantificador concuerda con *árvores* (femenino plural)."}
+        reviewed: true
+
+      - id: a2t5-4-sit-transporte
+        type: situation
+        scene: {title: "Voltando para casa", context: "21:30 · o Rafa pergunta como foi o caminho de volta", context_es: "21:30 · el Rafa pregunta cómo fue la vuelta"}
+        bubbles:
+          - {who: them, text: "Vocês voltaram de ônibus ou de metrô?"}
+          - {who: me, text: "De metrô, porque hoje o trânsito estava ___ (ruim) do que ontem. Além disso, o trajeto de metrô é ___ (rápido, superlativo absoluto)!"}
+        gaps:
+          - tag: a2.comparativos
+            answers: ["pior"]
+            dims: {grade: irreg}
+            errors:
+              - {answer: "mais ruim", rule: "Con *ruim* se usa la forma comparativa irregular."}
+          - tag: a2.comparativos
+            answers: ["rapidíssimo"]
+            dims: {grade: super_abs}
+        reviewed: true
+
+      - id: a2t5-4-gap-menor
+        type: gap
+        tag: a2.comparativos
+        context: "Use o comparativo irregular de *pequeno*."
+        context_es: "Usá el comparativo irregular de *pequeno*."
+        text: "O banheiro do segundo apartamento é ___ do que o do primeiro."
+        answers: ["menor"]
+        dims: {grade: irreg}
+        errors:
+          - {answer: "mais pequeno", rule: "Con *pequeno* nunca se usa *mais*: lleva forma comparativa irregular."}
+        reviewed: true
+
+      - id: a2t5-4-dict-bairros
+        type: dictation
+        tag: a2.comparativos
+        text: "Botafogo é menos caro do que Ipanema e tão bonito quanto o Leme."
+        dims: {grade: inf}
+        reviewed: true
+
+      # Reserva
+      - id: a2t5-4-tf-super-facil
+        type: transform
+        tag: a2.comparativos
+        reserve: true
+        source: "Ir de metrô ao centro é muito fácil."
+        instruction: "Reescreva a frase substituindo *muito fácil* pelo superlativo absoluto sintético."
+        answers: ["Ir de metrô ao centro é facílimo."]
+        dims: {grade: super_abs}
+        reviewed: true
+
+      - id: a2t5-4-gap-belissima
+        type: gap
+        tag: a2.comparativos
+        reserve: true
+        context: "Forme o superlativo absoluto sintético de *belo* concordando com *vista*."
+        context_es: "Formá el superlativo absoluto sintético de *belo* concordando con *vista*."
+        text: "Da janela da sala, a vista do mar é ___."
+        answers: ["belíssima"]
+        dims: {grade: super_abs}
+        errors:
+          - {answer: "belíssimo", rule: "El superlativo absoluto concuerda en género con *a vista* (femenino)."}
+        reviewed: true
+
+      - id: a2t5-4-dict-irreg
+        type: dictation
+        tag: a2.comparativos
+        reserve: true
+        text: "Este apartamento é maior e melhor do que o outro."
+        dims: {grade: irreg}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Sua escolha no Rio", context: "Domingo · 20:00 · você escreve sua opinião no grupo sobre bairros, praias e restaurantes", context_es: "Domingo · 20:00 · escribís tu opinión en el grupo sobre barrios, playas y restaurantes"}
+    exercises:
+      - id: a2t5-5-wg-bairros
+        type: writing-guided
+        topic: a2.t5
+        prompt: "Compare dois bairros ou duas praias que você conhece (ou imaginou no Rio) para ajudar a Ana a decidir onde morar."
+        prompt_es: "Compará dos barrios o dos playas que conocés (o imaginaste en Río) para ayudar a la Ana a decidir dónde vivir."
+        constraints:
+          - "Usá al menos un comparativo de superioridad o inferioridad (*mais/menos ... do que*)."
+          - "Usá al menos un comparativo de igualdad (*tão ... quanto* o *tanto(s) ... quanto*)."
+          - "Incluí al menos un irregular (*melhor*, *pior*, *maior* o *menor*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Recordá que delante de adjetivos va *tão ... quanto* y delante de sustantivos *tanto(a)(s) ... quanto*."
+          - "Nunca uses *mais bom*, *mais grande* ni *mais pequeno*."
+        checklist:
+          - "Usaste *mais/menos ... (do) que* sin errores."
+          - "Incluiste una comparación de igualdad con *tão* o *tanto(a)(s)*."
+          - "Usaste al menos un comparativo irregular correctamente."
+        model: "Oi, Ana! Entre Botafogo e Ipanema, eu prefiro Botafogo para morar. O aluguel lá é menos caro do que em Ipanema e os apartamentos são maiores. Além disso, o transporte de metrô é melhor para ir ao centro todos os dias. Botafogo tem tantos restaurantes quanto Copacabana e a vista da baía é lindíssima!"
+        reviewed: true
+
+      - id: a2t5-5-wg-restaurantes
+        type: writing-guided
+        topic: a2.t5
+        prompt: "O Tom pediu uma recomendação de restaurante para jantar no sábado. Compare dois lugares e indique o seu favorito."
+        prompt_es: "El Tom pidió una recomendación de restaurante para cenar el sábado. Compará dos lugares e indicá tu favorito."
+        constraints:
+          - "Usá al menos un superlativo relativo (*o/a mais ... de* o *o melhor de*)."
+          - "Usá al menos un superlativo absoluto en *-íssimo/a* o *-ílimo*."
+          - "Compará precios, ambiente o comida entre los dos lugares."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "En el superlativo relativo, conectá el grupo con *de* (*do bairro*, *da cidade*)."
+          - "Para *-íssimo/a*, sacá la vocal final del adjetivo (*caríssimo*, *bonitíssima*)."
+        checklist:
+          - "Incluiste un superlativo relativo con *de*."
+          - "Usaste un superlativo absoluto bien escrito."
+          - "Las comparaciones concuerdan en género y número."
+        model: "Oi, Tom! Eu recomendo o bistrô da rua principal em Botafogo. Ele é o restaurante mais agradável do bairro e a comida é muito melhor do que a do bar da esquina. O outro lugar perto da praia é caríssimo e bem mais barulhento à noite. No bistrô o ambiente é tão tranquilo quanto em casa e chegar lá de metrô é facílimo."
+        reviewed: true
+
+      - id: a2t5-5-wf-cidade
+        type: writing-free
+        topic: a2.t5
+        prompt: "Escreva um texto curto comparando o lugar onde você mora hoje com outro bairro ou cidade que você gosta de visitar: fale de tamanho, transporte, preços, restaurantes e o que considera o melhor e o pior de cada lugar."
+        prompt_es: "Escribí un texto corto comparando el lugar donde vivís hoy con otro barrio o ciudad que te gusta visitar: hablá de tamaño, transporte, precios, restaurantes y lo que considerás mejor y peor de cada lugar."
+        tips:
+          - "Mezclá comparativos de superioridad, inferioridad, igualdad e irregulares."
+          - "Sumá algún superlativo relativo (*o mais ... de*) y alguno absoluto (*caríssimo*, *bonitíssimo*, *facílimo*)."
+        checklist:
+          - "No usaste *tan* ni *más* del español."
+          - "Evitaste *mais bom*, *mais grande* y *mais pequeno*."
+          - "El texto compara ambos lugares de forma clara y natural."
+        model: "O meu bairro atual é menor do que o centro, mas é bem mais silencioso e agradável. Aqui há tantos cafés quanto na região central, e os preços são menos caros do que nos bairros turísticos. O pior ponto é o trânsito na hora do almoço, que às vezes fica pior do que no fim da tarde. Mesmo assim, o parque perto de casa é o lugar mais bonito da cidade e caminhar lá de manhã é facílimo e relaxante."
+        reviewed: true

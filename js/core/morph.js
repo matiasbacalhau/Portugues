@@ -15,7 +15,7 @@ const CONTRACTIONS = {
   a: {o: ['ao'], a: ['à'], os: ['aos'], as: ['às'], um: ['a um'], uma: ['a uma'], uns: ['a uns'], umas: ['a umas']},
 };
 
-export const PREPS = Object.keys(CONTRACTIONS);
+const PREPS = Object.keys(CONTRACTIONS);
 
 // Formas válidas del artículo (con la preposición ya contraída si hay `prep`).
 export function article(det, gender, number = 'sg', prep = null) {

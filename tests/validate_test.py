@@ -14,13 +14,16 @@ def gap(i, tag='a1.nom.mask', **kw):
             'answers': ['der'], 'reviewed': True, **kw}
 
 
+STEP_NAMES = {1: 'Explorar', 2: 'Reconhecer', 3: 'Produzir', 4: 'Combinar', 5: 'Escrever livremente'}
+
+
 def step(n, items, **kw):
     if n == 5:
         ex = [{'id': f'w{i}', 'type': t, 'reviewed': True} for i, t in
               enumerate(['writing-guided', 'writing-guided', 'writing-free'])]
     else:
         ex = [gap(f'{n}-{i}') for i in range(items)]
-    return {'n': n, 'name': 's', 'scene': {'title': 't', 'context': 'c'}, 'exercises': ex, **kw}
+    return {'n': n, 'name': STEP_NAMES[n], 'scene': {'title': 't', 'context': 'c'}, 'exercises': ex, **kw}
 
 
 def minimo():
@@ -178,6 +181,44 @@ class ValidateTest(unittest.TestCase):
                                'questions': [{'tag': 'a1.peor', 'answers': ['x']}]}
         self.assertError(d, 'a1.malo')
         self.assertError(d, 'a1.peor')
+
+    def test_reglas_estructurales_nuevas(self):
+        d = minimo()
+        ejercicios(d, 2)[0] = {'id': 'g_notag', 'type': 'gap', 'reviewed': True, 'answers': ['x']}
+        self.assertError(d, 'g_notag', 'falta tag')
+
+        d = minimo()
+        ejercicios(d, 2)[0] = {'id': 'o_solved', 'type': 'order', 'tag': 'a1.nom.mask', 'reviewed': True,
+                               'chunks': ['a', 'b'], 'answers': [['a', 'b']]}
+        self.assertError(d, 'o_solved', 'resuelto')
+
+        d = minimo()
+        ejercicios(d, 2)[0] = {'id': 's_mismatch', 'type': 'situation', 'reviewed': True,
+                               'bubbles': [{'text': '___ ___'}], 'gaps': [{'tag': 'a1.nom.mask', 'answers': ['a']}]}
+        self.assertError(d, 's_mismatch', '2 huecos', '1 gaps')
+
+        d = minimo()
+        ejercicios(d, 2)[0] = {'id': 'sp_oob', 'type': 'spot-error', 'tag': 'a1.nom.mask', 'reviewed': True,
+                               'tokens': ['a', 'b'], 'wrong': 2, 'corrections': ['c']}
+        self.assertError(d, 'sp_oob', 'fuera de rango')
+
+        d = minimo()
+        ejercicios(d, 1)[0] = {'id': 'det_hl', 'type': 'detective', 'tag': 'a1.nom.mask', 'reviewed': True,
+                               'examples': [{'pt': 'Olá Ana', 'highlight': 'Tchau'}], 'apply': []}
+        self.assertError(d, 'det_hl', 'highlight')
+
+        d = minimo()
+        d['curriculum']['tags']['a1.nom.mask']['examples'] = [{'pt': 'x', 'es': 'y', 'dims': {'other': '1'}}]
+        ejercicios(d, 2)[0]['dims'] = {'kase': 'nom'}
+        self.assertError(d, 'ejemplo contrastante')
+
+        d = minimo()
+        d['templates'] = [{'slot': {'pos': 'noun', 'fields': ['comida']}}]
+        self.assertError(d, 'kueche')
+
+        d = minimo()
+        d['units']['a1.u01']['topics'][0]['steps'][1]['name'] = 'Praticar a forma'
+        self.assertError(d, 'Reconhecer')
 
 
 class CountItemsTest(unittest.TestCase):

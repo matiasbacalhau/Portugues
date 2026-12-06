@@ -1,0 +1,3854 @@
+{
+ "id": "b1.u04",
+ "level": "B1",
+ "title": "Relatar e argumentar",
+ "topics": [
+  {
+   "topic": "b1.t7",
+   "tags": [
+    "b1.discurso.indireto"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Cuando relatamos en pasado lo que alguien dijo, el verbo retrocede un tiempo: presente → imperfeito (*\"Estou pronto\"* → *Ele disse que **estava** pronto*) y perfeito → mais-que-perfeito composto (*\"Viajei\"* → *Ela contou que **tinha viajado***).",
+     "El futuro (*vou sair / sairei*) retrocede a *ia + infinitivo* (muy común en Brasil) o condicional: *Ele explicou que **ia sair** cedo* / *que **sairia** cedo*.",
+     "Las preguntas cerradas se introducen con *perguntar se* (*Ele perguntou **se** eu morava lá*) y las abiertas mantienen el interrogativo (*perguntou **onde / quando** ia ser o evento*).",
+     "Los pedidos en imperativo pasan a *pedir que* + imperfeito do subjuntivo (*A Ana pediu que eu **chegasse** cedo*) o, muy usado en el Brasil cotidiano, *pedir para* + infinitivo (*pediu **para eu chegar** cedo*)."
+    ],
+    "table": {
+     "head": [
+      "Discurso direto",
+      "Discurso indireto (passado)",
+      "Mudança principal"
+     ],
+     "rows": [
+      [
+       "\"Estou cansado.\"",
+       "Ele disse que estava cansado.",
+       "Presente → Imperfeito"
+      ],
+      [
+       "\"Viajei ontem.\"",
+       "Ela contou que tinha viajado no dia anterior.",
+       "Perfeito → tinha + particípio"
+      ],
+      [
+       "\"Vou ligar amanhã.\"",
+       "Ele explicou que ia ligar / ligaria no dia seguinte.",
+       "Futuro → ia + inf / Condicional"
+      ],
+      [
+       "\"Chegue cedo!\"",
+       "A Ana pediu que eu chegasse cedo / para eu chegar cedo.",
+       "Imperativo → Imp. subj. / para + inf."
+      ],
+      [
+       "\"Você mora aqui?\"",
+       "O Leo perguntou se eu morava lá.",
+       "Pergunta → se + ajuste de lugar"
+      ]
+     ]
+    },
+    "more": [
+     "Los marcadores de tiempo y lugar también cambian: *hoje → naquele dia*, *amanhã → no dia seguinte*, *ontem → no dia anterior*, *aqui → lá*.",
+     "Los posesivos y pronombres se ajustan a quien habla: *meu livro → o livro dele / seu livro*, *eu → ele / ela*.",
+     "Diferencia con el español: para el pluscuamperfecto en Brasil casi siempre se usa *tinha + particípio* (*tinha falado*, *tinha visto*), no *havia*.",
+     "Cuando el verbo introductor está en presente (*Ela diz que...*), los tiempos verbales no retroceden: *Ela diz que está cansada*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Depois da entrevista",
+      "context": "Segunda · 10:00 · na redação no Rio, o grupo resume as falas de uma coletiva de imprensa",
+      "context_es": "Lunes · 10:00 · en la redacción en Río, el grupo resume las declaraciones de una conferencia de prensa"
+     },
+     "exercises": [
+      {
+       "id": "b1t7-1-det-tempos",
+       "type": "detective",
+       "tag": "b1.discurso.indireto",
+       "sentences": [
+        {
+         "pt": "A diretora disse que estava otimista com o projeto.",
+         "highlight": "disse que estava"
+        },
+        {
+         "pt": "O engenheiro contou que tinha visitado a obra no dia anterior.",
+         "highlight": "tinha visitado"
+        },
+        {
+         "pt": "A repórter explicou que a prefeitura ia abrir o túnel.",
+         "highlight": "ia abrir"
+        },
+        {
+         "pt": "O prefeito afirmou que o metrô funcionaria no domingo.",
+         "highlight": "funcionaria"
+        },
+        {
+         "pt": "O técnico garantiu que eles tinham resolvido o problema.",
+         "highlight": "tinham resolvido"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Cuando el verbo introductor está en pasado, el presente pasa a imperfeito, el perfeito pasa a *tinha + particípio* y el futuro pasa a *ia + infinitivo* o condicional.",
+         "correct": true
+        },
+        {
+         "text": "Cuando el verbo introductor está en pasado, el verbo de la cita mantiene exactamente el mismo tiempo original."
+        },
+        {
+         "text": "En portugués de Brasil solo se puede usar el condicional para relatar cualquier tiempo verbal."
+        }
+       ],
+       "apply": [
+        {
+         "text": "\"Eu trabalho no centro.\" → Ele disse que ___ no centro. (trabalhar)",
+         "answers": [
+          "trabalhava"
+         ],
+         "dims": {
+          "shift": "pres_imp",
+          "verb": "dizer"
+         }
+        },
+        {
+         "text": "\"Eu comprei os ingressos.\" → Ela contou que ___ os ingressos. (ter + comprar)",
+         "answers": [
+          "tinha comprado"
+         ],
+         "dims": {
+          "shift": "perf_mqp",
+          "verb": "contar"
+         }
+        },
+        {
+         "text": "\"Eu vou enviar o relatório.\" → O Leo explicou que ___ o relatório. (ir + enviar)",
+         "answers": [
+          "ia enviar"
+         ],
+         "dims": {
+          "shift": "fut_ia",
+          "verb": "explicar"
+         }
+        }
+       ],
+       "curiosities": [
+        "En Brasil, *tinha + particípio* es la forma natural del mais-que-perfeito en el habla y el periodismo cotidiano."
+       ],
+       "reviewed": true,
+       "words": [
+        "trabalhar",
+        "comprar",
+        "abrir",
+        "ter",
+        "ir",
+        "centro",
+        "metrô",
+        "ingresso",
+        "dia",
+        "trabalho",
+        "projeto",
+        "problema",
+        "obra",
+        "relatório"
+       ]
+      },
+      {
+       "id": "b1t7-1-det-perguntas-pedidos",
+       "type": "detective",
+       "tag": "b1.discurso.indireto",
+       "sentences": [
+        {
+         "pt": "O jornalista perguntou se a estação abria às seis.",
+         "highlight": "perguntou se"
+        },
+        {
+         "pt": "A Lea perguntou onde ficava o novo estúdio.",
+         "highlight": "perguntou onde"
+        },
+        {
+         "pt": "O editor pediu que eu revisasse a matéria.",
+         "highlight": "pediu que eu revisasse"
+        },
+        {
+         "pt": "A Ana pediu para eu ligar no dia seguinte.",
+         "highlight": "pediu para eu ligar"
+        },
+        {
+         "pt": "O Rafa perguntou quando o programa ia começar.",
+         "highlight": "perguntou quando"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Las preguntas cerradas llevan *se*, las abiertas conservan el interrogativo, y los pedidos usan *pedir que* + imperfeito do subjuntivo o *pedir para* + infinitivo.",
+         "correct": true
+        },
+        {
+         "text": "Todas las preguntas indirectas en portugués llevan *que* en lugar de *se* o del interrogativo."
+        },
+        {
+         "text": "Los pedidos indirectos mantienen siempre el imperativo original sin ningún cambio."
+        }
+       ],
+       "apply": [
+        {
+         "text": "\"Você mora no Rio?\" → O Tom perguntou ___ no Rio. (se + eu + morar)",
+         "answers": [
+          "se eu morava"
+         ],
+         "dims": {
+          "shift": "perg",
+          "verb": "perguntar"
+         }
+        },
+        {
+         "text": "\"Chegue cedo!\" → A Ana pediu que eu ___ cedo. (chegar)",
+         "answers": [
+          "chegasse"
+         ],
+         "dims": {
+          "shift": "imp_subj",
+          "verb": "pedir"
+         }
+        },
+        {
+         "text": "\"Envie a foto!\" → O editor pediu para eu ___ a foto. (enviar)",
+         "answers": [
+          "enviar"
+         ],
+         "dims": {
+          "shift": "imp_subj",
+          "verb": "pedir"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "morar",
+        "chegar",
+        "ligar",
+        "estação",
+        "dia",
+        "foto",
+        "matéria"
+       ]
+      },
+      {
+       "id": "b1t7-1-ch-backshift-perfeito",
+       "type": "choice",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Na entrevista, a cantora falou: \"Gravei o disco ontem.\" Como o Leo relata essa fala no jornal?",
+       "prompt_es": "En la entrevista, la cantante dijo: \"Grabé el disco ayer.\" ¿Cómo relata el Leo esa frase en el diario?",
+       "options": [
+        {
+         "text": "A cantora contou que tinha gravado o disco no dia anterior.",
+         "correct": true
+        },
+        {
+         "text": "A cantora contou que gravava o disco ontem.",
+         "rule": "El pretérito perfeito retrocede al mais-que-perfeito composto y la referencia temporal cambia."
+        },
+        {
+         "text": "A cantora contou que grava o disco no dia anterior.",
+         "rule": "Cuando el relato está en pasado, el verbo principal no queda en presente."
+        },
+        {
+         "text": "A cantora contou que ia gravar o disco ontem.",
+         "rule": "Esa construcción expresa futuro en el pasado, no una acción ya terminada antes."
+        }
+       ],
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "contar"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-1-ch-pedido-imperativo",
+       "type": "choice",
+       "tag": "b1.discurso.indireto",
+       "prompt": "No telefone, a Ana falou para o Martín: \"Espere na recepção!\" Qual relato está certo?",
+       "prompt_es": "Por teléfono, la Ana le dijo al Martín: \"¡Esperá en recepción!\" ¿Qué relato está bien?",
+       "options": [
+        {
+         "text": "A Ana pediu que o Martín esperasse na recepção.",
+         "correct": true
+        },
+        {
+         "text": "A Ana pediu que o Martín espera na recepção.",
+         "rule": "Con *pedir que* en pasado, el verbo va en imperfeito do subjuntivo, no en presente de indicativo."
+        },
+        {
+         "text": "A Ana pediu que o Martín espere na recepção.",
+         "rule": "Como el verbo introductor está en pasado, el subjuntivo retrocede al imperfecto."
+        }
+       ],
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "reviewed": true,
+       "words": [
+        "recepção"
+       ]
+      },
+      {
+       "id": "b1t7-1-det-deiticos",
+       "type": "detective",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Ele disse que o show era naquele dia.",
+         "highlight": "naquele dia"
+        },
+        {
+         "pt": "Ela contou que ia viajar no dia seguinte.",
+         "highlight": "no dia seguinte"
+        },
+        {
+         "pt": "O diretor explicou que tinha chegado no dia anterior.",
+         "highlight": "no dia anterior"
+        },
+        {
+         "pt": "A Lea comentou que trabalhava lá havia dois anos.",
+         "highlight": "trabalhava lá"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Al pasar al discurso indirecto en pasado, los marcadores de tiempo y lugar se adaptan a la nueva perspectiva del narrador.",
+         "correct": true
+        },
+        {
+         "text": "Los marcadores de tiempo como *hoje*, *ontem* y *amanhã* nunca cambian en el discurso indirecto."
+        },
+        {
+         "text": "Solo cambian los verbos; los adverbios de lugar y los posesivos quedan iguales."
+        }
+       ],
+       "apply": [
+        {
+         "text": "\"Eu chego amanhã.\" → Ele disse que chegava ___. (amanhã → indireto)",
+         "answers": [
+          "no dia seguinte"
+         ],
+         "dims": {
+          "shift": "deitico",
+          "verb": "dizer"
+         }
+        },
+        {
+         "text": "\"Eu trabalho aqui.\" → Ela contou que ___ havia dois anos. (trabalhar + aqui → indireto)",
+         "answers": [
+          "trabalhava lá"
+         ],
+         "dims": {
+          "shift": "deitico",
+          "verb": "contar"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "trabalhar",
+        "viajar",
+        "dia",
+        "trabalho",
+        "ano",
+        "show"
+       ]
+      },
+      {
+       "id": "b1t7-1-ch-pergunta-fechada",
+       "type": "choice",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "prompt": "O produtor perguntou ao Rafa: \"Você já leu o roteiro?\" Como o Rafa conta isso depois?",
+       "prompt_es": "El productor le preguntó al Rafa: \"¿Ya leíste el guion?\" ¿Cómo lo cuenta el Rafa después?",
+       "options": [
+        {
+         "text": "O produtor perguntou se eu já tinha lido o roteiro.",
+         "correct": true
+        },
+        {
+         "text": "O produtor perguntou que eu já li o roteiro.",
+         "rule": "Las preguntas cerradas (de sí o no) se introducen con la conjunción condicional, no con *que*."
+        },
+        {
+         "text": "O produtor perguntou se eu já leio o roteiro.",
+         "rule": "Una acción anterior al momento de la pregunta retrocede al mais-que-perfeito composto."
+        }
+       ],
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Anotações da redação",
+      "context": "Segunda · 11:30 · você transcreve falas de ligações e entrevistas para o boletim",
+      "context_es": "Lunes · 11:30 · transcribís frases de llamadas y entrevistas para el boletín"
+     },
+     "exercises": [
+      {
+       "id": "b1t7-2-gap-pres-imp-estar",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Passe o presente para o imperfeito (estar): \"Estou cansado.\"",
+       "context_es": "Pasá el presente a imperfeito (estar): \"Estou cansado.\"",
+       "text": "O técnico disse que ___ cansado depois do jogo.",
+       "answers": [
+        "estava"
+       ],
+       "dims": {
+        "shift": "pres_imp",
+        "verb": "dizer"
+       },
+       "errors": [
+        {
+         "answer": "está",
+         "rule": "Con el verbo introductor en pasado, el presente retrocede a imperfeito."
+        },
+        {
+         "answer": "estaba",
+         "rule": "*estaba* es del español: en portugués la terminación lleva *v*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar",
+        "presente",
+        "jogo"
+       ]
+      },
+      {
+       "id": "b1t7-2-gap-pres-imp-ter",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Passe o presente para o imperfeito (ter): \"Tenho novidades.\"",
+       "context_es": "Pasá el presente a imperfeito (ter): \"Tenho novidades.\"",
+       "text": "A Ana explicou que ___ novidades sobre o festival.",
+       "answers": [
+        "tinha"
+       ],
+       "dims": {
+        "shift": "pres_imp",
+        "verb": "explicar"
+       },
+       "errors": [
+        {
+         "answer": "tem",
+         "rule": "El presente retrocede a imperfeito cuando el verbo introductor está en pasado."
+        },
+        {
+         "answer": "tenía",
+         "rule": "*tenía* es del español: en portugués el imperfecto de *ter* es irregular con *nh*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "presente"
+       ]
+      },
+      {
+       "id": "b1t7-2-gap-perf-mqp-viajar",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Passe o perfeito para o mais-que-perfeito composto (ter + viajar): \"Viajei para Salvador.\"",
+       "context_es": "Pasá el perfeito a mais-que-perfeito composto (ter + viajar): \"Viajei para Salvador.\"",
+       "text": "A Lea contou que ___ para Salvador na semana anterior.",
+       "answers": [
+        "tinha viajado"
+       ],
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "contar"
+       },
+       "errors": [
+        {
+         "answer": "viajou",
+         "rule": "Para marcar anterioridad en el relato pasado, usá el mais-que-perfeito composto."
+        },
+        {
+         "answer": "había viajado",
+         "rule": "*había* es del español: en portugués de Brasil se usa el auxiliar *ter* en imperfeito."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "viajar",
+        "semana"
+       ]
+      },
+      {
+       "id": "b1t7-2-gap-perf-mqp-fazer",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Use o mais-que-perfeito composto (ter + fazer): \"Fiz a entrevista cedo.\"",
+       "context_es": "Usá el mais-que-perfeito composto (ter + fazer): \"Fiz a entrevista cedo.\"",
+       "text": "O Leo garantiu que ___ a entrevista bem cedo.",
+       "answers": [
+        "tinha feito"
+       ],
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "dizer"
+       },
+       "errors": [
+        {
+         "answer": "tinha fazido",
+         "rule": "*fazer* tiene participio irregular en portugués."
+        },
+        {
+         "answer": "fez",
+         "rule": "El pretérito perfeito retrocede al mais-que-perfeito composto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ter",
+        "fazer",
+        "entrevista"
+       ]
+      },
+      {
+       "id": "b1t7-2-gap-fut-ia",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Passe *vou publicar* para o futuro no passado (ir + publicar).",
+       "context_es": "Pasá *vou publicar* al futuro en el pasado (ir + publicar).",
+       "text": "O editor disse que ___ a nota à tarde.",
+       "answers": [
+        "ia publicar",
+        "publicaria"
+       ],
+       "dims": {
+        "shift": "fut_ia",
+        "verb": "dizer"
+       },
+       "errors": [
+        {
+         "answer": "vai publicar",
+         "rule": "En pasado, el futuro próximo retrocede del presente al imperfeito del auxiliar."
+        },
+        {
+         "answer": "ia a publicar",
+         "rule": "En portugués no se escribe *a* entre el auxiliar de movimiento y el infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir",
+        "tarde"
+       ]
+      },
+      {
+       "id": "b1t7-2-gap-imp-subj-falar",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Passe o pedido para o imperfeito do subjuntivo (falar): \"Fale mais devagar!\"",
+       "context_es": "Pasá el pedido al imperfeito do subjuntivo (falar): \"Fale mais devagar!\"",
+       "text": "O apresentador pediu que o convidado ___ mais devagar.",
+       "answers": [
+        "falasse"
+       ],
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "errors": [
+        {
+         "answer": "fale",
+         "rule": "Con *pediu que* en pasado, el subjuntivo va en imperfecto, no en presente."
+        },
+        {
+         "answer": "fala",
+         "rule": "Después de *pediu que* se usa el imperfeito do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "falar"
+       ]
+      },
+      {
+       "id": "b1t7-2-gap-pedir-para",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Complete o pedido indireto com *para* + pronome + infinitivo (chegar): \"Chegue às oito!\"",
+       "context_es": "Completá el pedido indirecto con *para* + pronombre + infinitivo (chegar): \"Chegue às oito!\"",
+       "text": "A diretora pediu ___ às oito no estúdio.",
+       "answers": [
+        "para eu chegar"
+       ],
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "errors": [
+        {
+         "answer": "para mim chegar",
+         "rule": "Antes de un infinitivo con sujeto propio, en portugués se usa el pronombre sujeto, nunca *mim*."
+        },
+        {
+         "answer": "para eu chegue",
+         "rule": "Después de *para* el verbo queda en infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t7-2-gap-deitico-amanha",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Adapte o marcador de tempo de \"O show é amanhã\" para o relato no passado.",
+       "context_es": "Adaptá el marcador de tiempo de \"O show é amanhã\" al relato en pasado.",
+       "text": "O produtor explicou que o show ia ser ___.",
+       "answers": [
+        "no dia seguinte"
+       ],
+       "dims": {
+        "shift": "deitico",
+        "verb": "explicar"
+       },
+       "errors": [
+        {
+         "answer": "amanhã",
+         "rule": "En un relato pasado, la referencia al día posterior cambia a una expresión anclada en ese momento."
+        },
+        {
+         "answer": "no dia anterior",
+         "rule": "Esa expresión corresponde a *ontem*, no a *amanhã*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ser",
+        "tempo",
+        "dia",
+        "show"
+       ]
+      },
+      {
+       "id": "b1t7-2-se-presente-sem-recuo",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Rascunho do Martín sobre uma ligação. Há um erro de tempo verbal.",
+       "prompt_es": "Borrador del Martín sobre una llamada. Hay un error de tiempo verbal.",
+       "tokens": [
+        "A",
+        "Ana",
+        "disse",
+        "que",
+        "está",
+        "ocupada",
+        "naquele",
+        "momento."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "estava"
+       ],
+       "rule": "Con el verbo introductor en pasado y una referencia pasada, el presente retrocede a imperfeito.",
+       "dims": {
+        "shift": "pres_imp",
+        "verb": "dizer"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-2-ord-perguntou-se",
+       "type": "order",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Relate a pergunta do repórter sobre o horário da peça.",
+       "prompt_es": "Relatá la pregunta del reportero sobre el horario de la obra.",
+       "chunks": [
+        "a peça",
+        "o repórter",
+        "começava cedo",
+        "perguntou se"
+       ],
+       "answers": [
+        [
+         "o repórter",
+         "perguntou se",
+         "a peça",
+         "começava cedo"
+        ]
+       ],
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-2-se-pediu-que-presente",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Anotação do Tom sobre um pedido da produtora. Há um erro no verbo.",
+       "prompt_es": "Anotación del Tom sobre un pedido de la productora. Hay un error en el verbo.",
+       "tokens": [
+        "A",
+        "produtora",
+        "pediu",
+        "que",
+        "eu",
+        "mande",
+        "o",
+        "áudio",
+        "logo."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "mandasse"
+       ],
+       "rule": "Con *pediu que* en pasado, el verbo subordinado va en imperfeito do subjuntivo.",
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-2-ord-contou-tinha",
+       "type": "order",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Relate que o entrevistado já morou em Recife.",
+       "prompt_es": "Relatá que el entrevistado ya vivió en Recife.",
+       "chunks": [
+        "tinha morado",
+        "o músico",
+        "em Recife",
+        "contou que"
+       ],
+       "answers": [
+        [
+         "o músico",
+         "contou que",
+         "tinha morado",
+         "em Recife"
+        ]
+       ],
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "contar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-2-ch-pergunta-aberta",
+       "type": "choice",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Na coletiva, o Rafa perguntou: \"Onde vai ser o debate?\" Qual relato está certo?",
+       "prompt_es": "En la conferencia, el Rafa preguntó: \"¿Dónde va a ser el debate?\" ¿Qué relato está bien?",
+       "options": [
+        {
+         "text": "O Rafa perguntou onde ia ser o debate.",
+         "correct": true
+        },
+        {
+         "text": "O Rafa perguntou se onde ia ser o debate.",
+         "rule": "Cuando ya hay un interrogativo (*onde*, *quando*), no se agrega *se*."
+        },
+        {
+         "text": "O Rafa perguntou que onde vai ser o debate.",
+         "rule": "No se agrega *que* antes del interrogativo y el futuro retrocede en pasado."
+        }
+       ],
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "reviewed": true,
+       "words": [
+        "ser",
+        "debate"
+       ]
+      },
+      {
+       "id": "b1t7-2-ord-explicou-ia",
+       "type": "order",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Relate a explicação da Lea sobre o retorno dela.",
+       "prompt_es": "Relatá la explicación de la Lea sobre su regreso.",
+       "chunks": [
+        "no dia seguinte",
+        "a Lea",
+        "ia voltar",
+        "explicou que"
+       ],
+       "answers": [
+        [
+         "a Lea",
+         "explicou que",
+         "ia voltar",
+         "no dia seguinte"
+        ]
+       ],
+       "dims": {
+        "shift": "fut_ia",
+        "verb": "explicar"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-2-se-para-mim",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "prompt": "Recado do Leo no quadro da redação. Há um erro de pronome.",
+       "prompt_es": "Nota del Leo en el pizarrón de la redacción. Hay un error de pronombre.",
+       "tokens": [
+        "O",
+        "chefe",
+        "pediu",
+        "para",
+        "mim",
+        "gravar",
+        "a",
+        "chamada."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "eu"
+       ],
+       "rule": "Cuando el pronombre es el sujeto del infinitivo, en portugués se usa el pronombre recto, nunca *mim*.",
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "reviewed": true,
+       "words": [
+        "chefe"
+       ]
+      },
+      {
+       "id": "b1t7-2-ord-pediu-que",
+       "type": "order",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "prompt": "Relate o pedido do médico durante a entrevista.",
+       "prompt_es": "Relatá el pedido del médico durante la entrevista.",
+       "chunks": [
+        "o médico",
+        "que todos",
+        "pediu",
+        "bebessem água"
+       ],
+       "answers": [
+        [
+         "o médico",
+         "pediu",
+         "que todos",
+         "bebessem água"
+        ]
+       ],
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "reviewed": true,
+       "words": [
+        "água",
+        "médico"
+       ]
+      },
+      {
+       "id": "b1t7-2-se-vai-no-passado",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "prompt": "Frase do boletim de notícias. Há um erro de concordância temporal.",
+       "prompt_es": "Frase del boletín de noticias. Hay un error de concordancia temporal.",
+       "tokens": [
+        "A",
+        "secretária",
+        "disse",
+        "que",
+        "o",
+        "parque",
+        "vai",
+        "abrir",
+        "no",
+        "dia",
+        "seguinte."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "ia"
+       ],
+       "rule": "En un relato pasado con *no dia seguinte*, el auxiliar del futuro próximo retrocede a imperfeito.",
+       "dims": {
+        "shift": "fut_ia",
+        "verb": "dizer"
+       },
+       "reviewed": true,
+       "words": [
+        "abrir",
+        "parque",
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-2-ord-perguntou-quando",
+       "type": "order",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "prompt": "Relate a pergunta da ouvinte na rádio.",
+       "prompt_es": "Relatá la pregunta de la oyente en la radio.",
+       "chunks": [
+        "a linha nova",
+        "a ouvinte",
+        "ia inaugurar",
+        "perguntou quando"
+       ],
+       "answers": [
+        [
+         "a ouvinte",
+         "perguntou quando",
+         "a linha nova",
+         "ia inaugurar"
+        ],
+        [
+         "a ouvinte",
+         "perguntou quando",
+         "ia inaugurar",
+         "a linha nova"
+        ]
+       ],
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Boletim da tarde",
+      "context": "Segunda · 15:00 · a Ana lê o resumo das entrevistas do dia antes do programa ir ao ar",
+      "context_es": "Lunes · 15:00 · la Ana lee el resumen de las entrevistas del día antes de salir al aire"
+     },
+     "exercises": [
+      {
+       "id": "b1t7-3-read-boletim",
+       "type": "reading",
+       "title": "Resumo das ligações da manhã",
+       "text": "Pessoal, aqui vai o resumo das entrevistas de hoje para o jornal das seis:\nPrimeiro, falei com a diretora do Museu do Amanhã. Ela contou que tinha recebido mais de cinco mil visitantes no domingo anterior e explicou que a exposição nova ia ficar aberta até dezembro. Também perguntou se a nossa rádio queria gravar lá na quinta-feira.\nDepois, liguei para o técnico da linha de barcas. Ele disse que o serviço estava funcionando normalmente naquele dia, mas pediu que os passageiros chegassem com quinze minutos de antecedência no feriado.\nPor fim, o Leo conversou com a cantora Marina. Ela avisou que não ia poder vir ao estúdio no dia seguinte porque tinha perdido o voo, e pediu para a gente remarcar a entrevista por telefone.\n",
+       "questions": [
+        {
+         "tag": "b1.discurso.indireto",
+         "prompt": "O que a diretora do museu disse sobre a exposição nova?",
+         "options": [
+          {
+           "text": "Que ficaria aberta até dezembro.",
+           "correct": true
+          },
+          {
+           "text": "Que tinha fechado no domingo anterior.",
+           "rule": "En el domingo anterior recibieron cinco mil visitantes; la muestra sigue abierta.",
+           "content": true
+          },
+          {
+           "text": "Que ia mudar para outro prédio.",
+           "rule": "La directora no mencionó cambio de edificio.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "shift": "fut_ia",
+          "verb": "explicar"
+         }
+        },
+        {
+         "tag": "b1.discurso.indireto",
+         "prompt": "O que o técnico das barcas pediu aos passageiros?",
+         "options": [
+          {
+           "text": "Que chegassem com quinze minutos de antecedência no feriado.",
+           "correct": true
+          },
+          {
+           "text": "Que comprassem o bilhete no dia anterior.",
+           "rule": "El pedido fue sobre llegar con anticipación.",
+           "content": true
+          },
+          {
+           "text": "Que esperassem no estúdio da rádio.",
+           "rule": "El técnico habló de las barcas, no de la radio.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "shift": "imp_subj",
+          "verb": "pedir"
+         }
+        },
+        {
+         "tag": "b1.discurso.indireto",
+         "prompt": "Por que a cantora Marina avisou que não poderia ir ao estúdio?",
+         "options": [
+          {
+           "text": "Porque tinha perdido o voo.",
+           "correct": true
+          },
+          {
+           "text": "Porque estava ocupada no museu.",
+           "rule": "La entrevista del museu era con la directora.",
+           "content": true
+          },
+          {
+           "text": "Porque o serviço de barcas parou.",
+           "rule": "El técnico confirmó que las barcas funcionaban normalmente.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "shift": "perf_mqp",
+          "verb": "dizer"
+         }
+        },
+        {
+         "tag": "b1.discurso.indireto",
+         "prompt": "O que a Marina pediu à equipe da rádio?",
+         "options": [
+          {
+           "text": "Para remarcar a entrevista por telefone.",
+           "correct": true
+          },
+          {
+           "text": "Para gravar no museu na quinta-feira.",
+           "rule": "Esa invitación vino de la directora del museo.",
+           "content": true
+          },
+          {
+           "text": "Para cancelar o programa das seis.",
+           "rule": "Ella propuso hacerla por teléfono, no cancelar el programa.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "shift": "imp_subj",
+          "verb": "pedir"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jornal",
+        "feira",
+        "ficar",
+        "poder",
+        "vir",
+        "dia",
+        "feriado",
+        "minuto",
+        "fim",
+        "museu",
+        "entrevista",
+        "exposição",
+        "serviço"
+       ]
+      },
+      {
+       "id": "b1t7-3-tr-disse-estava",
+       "type": "translate",
+       "tag": "b1.discurso.indireto",
+       "from": "es",
+       "source": "Él dijo que estaba ocupado aquel día.",
+       "answers": [
+        "Ele disse que estava ocupado naquele dia."
+       ],
+       "dims": {
+        "shift": "pres_imp",
+        "verb": "dizer"
+       },
+       "errors": [
+        {
+         "answer": "Ele disse que estaba ocupado naquele dia.",
+         "rule": "*estaba* es del español: el imperfecto en portugués lleva *v*."
+        },
+        {
+         "answer": "Ele disse que está ocupado hoje.",
+         "rule": "En un relato pasado retroceden tanto el verbo como la referencia temporal."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-3-se-havia-espanhol",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Nota do Martín sobre a entrevista com o escritor. Há um erro.",
+       "prompt_es": "Nota del Martín sobre la entrevista con el escritor. Hay un error.",
+       "tokens": [
+        "O",
+        "escritor",
+        "contou",
+        "que",
+        "había",
+        "publicado",
+        "o",
+        "livro",
+        "em",
+        "maio."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "tinha"
+       ],
+       "rule": "*había* es del español: en Brasil el mais-que-perfeito composto se forma con el imperfecto de *ter*.",
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "contar"
+       },
+       "reviewed": true,
+       "words": [
+        "livro"
+       ]
+      },
+      {
+       "id": "b1t7-3-tr-contou-tinha-viajado",
+       "type": "translate",
+       "tag": "b1.discurso.indireto",
+       "from": "es",
+       "source": "Ella contó que había viajado el día anterior.",
+       "answers": [
+        "Ela contou que tinha viajado no dia anterior."
+       ],
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "contar"
+       },
+       "errors": [
+        {
+         "answer": "Ela contou que había viajado no dia anterior.",
+         "rule": "En portugués de Brasil se usa el auxiliar *ter* en imperfeito, no *había*."
+        },
+        {
+         "answer": "Ela contou que viajou ontem.",
+         "rule": "Usá el mais-que-perfeito composto y el marcador de tiempo indirecto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-3-se-perguntou-abre",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Resumo do Tom sobre a ligação de uma ouvinte. Há um erro de tempo verbal.",
+       "prompt_es": "Resumen del Tom sobre la llamada de una oyente. Hay un error de tiempo verbal.",
+       "tokens": [
+        "A",
+        "ouvinte",
+        "perguntou",
+        "se",
+        "o",
+        "posto",
+        "abre",
+        "no",
+        "sábado."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "abria"
+       ],
+       "rule": "En una pregunta indirecta introducida en pasado, el presente retrocede a imperfeito.",
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-3-tr-perguntou-onde",
+       "type": "translate",
+       "tag": "b1.discurso.indireto",
+       "from": "es",
+       "source": "El periodista preguntó dónde iba a ser la reunión.",
+       "answers": [
+        "O jornalista perguntou onde ia ser a reunião.",
+        "O jornalista perguntou onde a reunião ia ser."
+       ],
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "errors": [
+        {
+         "answer": "O jornalista perguntou onde ia a ser a reunião.",
+         "rule": "En portugués nunca va *a* entre el auxiliar de movimiento y el infinitivo."
+        },
+        {
+         "answer": "O jornalista perguntou se onde ia ser a reunião.",
+         "rule": "Con un interrogativo abierto no se agrega *se*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ser",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b1t7-3-se-pediu-subj-presente",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Frase do Rafa no relatório da produção. Há um erro.",
+       "prompt_es": "Frase del Rafa en el informe de producción. Hay un error.",
+       "tokens": [
+        "A",
+        "diretora",
+        "pediu",
+        "que",
+        "nós",
+        "enviemos",
+        "as",
+        "fotos",
+        "no",
+        "dia",
+        "seguinte."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "enviássemos"
+       ],
+       "rule": "Con *pediu que* en pasado, el verbo subordinado va en imperfeito do subjuntivo.",
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "reviewed": true,
+       "words": [
+        "dia",
+        "foto"
+       ]
+      },
+      {
+       "id": "b1t7-3-tr-pediu-chegasse",
+       "type": "translate",
+       "tag": "b1.discurso.indireto",
+       "from": "es",
+       "source": "Ana pidió que yo llegara temprano.",
+       "answers": [
+        "A Ana pediu que eu chegasse cedo.",
+        "Ana pediu que eu chegasse cedo.",
+        "A Ana pediu para eu chegar cedo.",
+        "Ana pediu para eu chegar cedo."
+       ],
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "errors": [
+        {
+         "answer": "A Ana pediu que eu chegue cedo.",
+         "rule": "Con el verbo introductor en pasado, el subjuntivo retrocede al imperfecto."
+        },
+        {
+         "answer": "A Ana pediu para mim chegar cedo.",
+         "rule": "Antes de un infinitivo con sujeto propio, usá el pronombre sujeto, nunca *mim*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      },
+      {
+       "id": "b1t7-3-se-aqui-em-vez-de-la",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "prompt": "Trecho de uma notícia sobre um morador de outra cidade. Há um erro no verbo.",
+       "prompt_es": "Fragmento de una noticia sobre un vecino de otra ciudad. Hay un error en el verbo.",
+       "tokens": [
+        "O",
+        "prefeito",
+        "explicou",
+        "que",
+        "a",
+        "ponte",
+        "fica",
+        "pronta",
+        "no",
+        "mês",
+        "seguinte."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "ficava",
+        "ficaria"
+       ],
+       "rule": "En un relato pasado sobre un evento posterior, el presente retrocede a imperfeito o condicional.",
+       "dims": {
+        "shift": "pres_imp",
+        "verb": "explicar"
+       },
+       "reviewed": true,
+       "words": [
+        "mês",
+        "ponte"
+       ]
+      },
+      {
+       "id": "b1t7-3-tr-explicou-ia-ligar",
+       "type": "translate",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "from": "es",
+       "source": "Leo explicó que iba a llamar al día siguiente.",
+       "answers": [
+        "O Leo explicou que ia ligar no dia seguinte.",
+        "Leo explicou que ia ligar no dia seguinte."
+       ],
+       "dims": {
+        "shift": "fut_ia",
+        "verb": "explicar"
+       },
+       "errors": [
+        {
+         "answer": "O Leo explicou que ia a ligar no dia seguinte.",
+         "rule": "En portugués no se pone *a* antes del infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ligar",
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-3-se-tinha-fazido",
+       "type": "spot-error",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "prompt": "Rascunho de uma entrevista no jornal. Há um erro no particípio.",
+       "prompt_es": "Borrador de una entrevista en el diario. Hay un error en el participio.",
+       "tokens": [
+        "O",
+        "arquiteto",
+        "contou",
+        "que",
+        "tinha",
+        "fazido",
+        "o",
+        "projeto",
+        "em",
+        "dois",
+        "meses."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "feito"
+       ],
+       "rule": "El verbo *fazer* tiene participio irregular en portugués.",
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "contar"
+       },
+       "reviewed": true,
+       "words": [
+        "mês",
+        "projeto"
+       ]
+      },
+      {
+       "id": "b1t7-3-tr-perguntou-se-morava",
+       "type": "translate",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "from": "es",
+       "source": "Ella preguntó si yo vivía allí.",
+       "answers": [
+        "Ela perguntou se eu morava lá.",
+        "Ela perguntou se eu vivia lá."
+       ],
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "errors": [
+        {
+         "answer": "Ela perguntou que eu morava lá.",
+         "rule": "Las preguntas cerradas llevan conjunción condicional, no *que*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "No estúdio da rádio",
+      "context": "Segunda · 17:30 · você repassa as informações das ligações e entrevistas ao vivo",
+      "context_es": "Lunes · 17:30 · repasás la información de las llamadas y entrevistas en vivo"
+     },
+     "field": "sociedade",
+     "exercises": [
+      {
+       "id": "b1t7-4-sit-ligacao-prefeitura",
+       "type": "situation",
+       "scene": {
+        "title": "Ligação da assessoria",
+        "context": "17:35 · a Ana pergunta o que a assessoria respondeu por telefone",
+        "context_es": "17:35 · la Ana pregunta qué respondió prensa por teléfono"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você conseguiu falar com a assessoria sobre a reforma da praça? O que eles disseram?"
+        },
+        {
+         "who": "me",
+         "text": "Consegui! A assessora explicou que a obra ___ (estar) quase pronta e contou que eles ___ (ter + plantar) vinte árvores novas na semana anterior."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "estava"
+         ],
+         "dims": {
+          "shift": "pres_imp",
+          "verb": "explicar"
+         },
+         "errors": [
+          {
+           "answer": "está",
+           "rule": "Con el verbo introductor en pasado, el presente retrocede a imperfeito."
+          },
+          {
+           "answer": "estaba",
+           "rule": "*estaba* es del español: en portugués lleva *v*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "tinham plantado"
+         ],
+         "dims": {
+          "shift": "perf_mqp",
+          "verb": "contar"
+         },
+         "errors": [
+          {
+           "answer": "plantaram",
+           "rule": "Para una acción anterior en el relato pasado, usá el mais-que-perfeito composto."
+          },
+          {
+           "answer": "tinha plantado",
+           "rule": "El sujeto es plural (*eles*)."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar",
+        "falar",
+        "ter",
+        "semana",
+        "praça",
+        "obra"
+       ]
+      },
+      {
+       "id": "b1t7-4-tf-presente-indireto",
+       "type": "transform",
+       "tag": "b1.discurso.indireto",
+       "source": "A Lea falou: \"Eu preciso de mais tempo hoje.\"",
+       "instruction": "Passe para o discurso indireto começando com *A Lea disse que* (adapte o pronome, o verbo e *hoje*).",
+       "answers": [
+        "A Lea disse que precisava de mais tempo naquele dia.",
+        "A Lea disse que ela precisava de mais tempo naquele dia."
+       ],
+       "dims": {
+        "shift": "pres_imp",
+        "verb": "dizer"
+       },
+       "reviewed": true,
+       "words": [
+        "tempo",
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-4-sit-entrevista-transporte",
+       "type": "situation",
+       "scene": {
+        "title": "Reportagem sobre o trânsito",
+        "context": "17:45 · o Leo confere os dados que você anotou na entrevista",
+        "context_es": "17:45 · el Leo revisa los datos que anotaste en la entrevista"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O diretor de trânsito deu alguma previsão para a ciclovia?"
+        },
+        {
+         "who": "me",
+         "text": "Sim, ele garantiu que a equipe ___ (ir + terminar) a pintura na sexta e pediu que os ciclistas ___ (respeitar) a sinalização temporária."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "ia terminar",
+          "terminaria"
+         ],
+         "dims": {
+          "shift": "fut_ia",
+          "verb": "dizer"
+         },
+         "errors": [
+          {
+           "answer": "vai terminar",
+           "rule": "En pasado, el auxiliar del futuro próximo retrocede a imperfeito."
+          },
+          {
+           "answer": "ia a terminar",
+           "rule": "Sin *a* entre el auxiliar y el infinitivo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "respeitassem"
+         ],
+         "dims": {
+          "shift": "imp_subj",
+          "verb": "pedir"
+         },
+         "errors": [
+          {
+           "answer": "respeitem",
+           "rule": "Después de *pediu que* en pasado, usá imperfeito do subjuntivo."
+          },
+          {
+           "answer": "respeitasse",
+           "rule": "El sujeto es plural (*os ciclistas*)."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir"
+       ]
+      },
+      {
+       "id": "b1t7-4-gap-perguntar-quando",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Relate a pergunta no passado: \"Quando a biblioteca abre?\"",
+       "context_es": "Relatá la pregunta en pasado: \"Quando a biblioteca abre?\"",
+       "text": "Uma moradora ligou e ___ a biblioteca abria.",
+       "answers": [
+        "perguntou quando"
+       ],
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "errors": [
+        {
+         "answer": "perguntou se quando",
+         "rule": "No se pone *se* delante de un interrogativo abierto."
+        },
+        {
+         "answer": "perguntou que quando",
+         "rule": "No se agrega *que* antes del interrogativo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-4-sit-recado-convidado",
+       "type": "situation",
+       "scene": {
+        "title": "Recado antes do ar",
+        "context": "17:50 · o Rafa pergunta sobre a ligação do professor convidado",
+        "context_es": "17:50 · el Rafa pregunta por la llamada del profesor invitado"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O professor confirmou presença no debate das seis?"
+        },
+        {
+         "who": "me",
+         "text": "Ligou agora há pouco: perguntou ___ (se + o programa) começava pontualmente e pediu ___ (para + eu + enviar) as perguntas antes."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "se o programa"
+         ],
+         "dims": {
+          "shift": "perg",
+          "verb": "perguntar"
+         },
+         "errors": [
+          {
+           "answer": "que o programa",
+           "rule": "Las preguntas cerradas usan la conjunción condicional, no *que*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "para eu enviar"
+         ],
+         "dims": {
+          "shift": "imp_subj",
+          "verb": "pedir"
+         },
+         "errors": [
+          {
+           "answer": "para mim enviar",
+           "rule": "El sujeto del infinitivo es el pronombre recto, nunca *mim*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "professor",
+        "debate"
+       ]
+      },
+      {
+       "id": "b1t7-4-tf-perfeito-indireto",
+       "type": "transform",
+       "tag": "b1.discurso.indireto",
+       "source": "O Tom disse: \"Eu conversei com a diretora ontem.\"",
+       "instruction": "Passe para o discurso indireto começando com *O Tom contou que* (adapte o pronome, o tempo verbal e *ontem*).",
+       "answers": [
+        "O Tom contou que tinha conversado com a diretora no dia anterior.",
+        "O Tom contou que ele tinha conversado com a diretora no dia anterior."
+       ],
+       "dims": {
+        "shift": "perf_mqp",
+        "verb": "contar"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-4-gap-deitico-hoje",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Adapte o marcador de tempo de \"A reunião é hoje\" para o relato no passado.",
+       "context_es": "Adaptá el marcador de tiempo de \"A reunião é hoje\" al relato en pasado.",
+       "text": "A secretária avisou que a reunião era ___.",
+       "answers": [
+        "naquele dia"
+       ],
+       "dims": {
+        "shift": "deitico",
+        "verb": "dizer"
+       },
+       "errors": [
+        {
+         "answer": "hoje",
+         "rule": "En pasado, el marcador del día presente se adapta a la perspectiva del relato."
+        },
+        {
+         "answer": "nesse dia",
+         "rule": "Para un tiempo lejano del momento del habla se prefiere el demostrativo de distancia."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tempo",
+        "dia",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b1t7-4-sit-pos-programa",
+       "type": "situation",
+       "scene": {
+        "title": "Depois do boletim",
+        "context": "18:30 · você conta para a Lea como foi o retorno dos ouvintes",
+        "context_es": "18:30 · le contás a la Lea cómo fue la devolución de los oyentes"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O programa ficou ótimo! O que os ouvintes falaram nas mensagens?"
+        },
+        {
+         "who": "me",
+         "text": "Vários disseram que ___ (ter + gostar) muito da entrevista e perguntaram ___ (onde + poder) ouvir o episódio gravado."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "tinham gostado"
+         ],
+         "dims": {
+          "shift": "perf_mqp",
+          "verb": "dizer"
+         },
+         "errors": [
+          {
+           "answer": "tinha gostado",
+           "rule": "El sujeto es plural (*vários*)."
+          },
+          {
+           "answer": "gostaram",
+           "rule": "Usá el mais-que-perfeito composto para la acción anterior."
+          }
+         ]
+        },
+        {
+         "tag": "b1.discurso.indireto",
+         "answers": [
+          "onde podiam",
+          "onde poderiam"
+         ],
+         "dims": {
+          "shift": "perg",
+          "verb": "perguntar"
+         },
+         "errors": [
+          {
+           "answer": "onde podem",
+           "rule": "Con el verbo introductor en pasado, el presente retrocede a imperfeito o condicional."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mensagem",
+        "gostar",
+        "ter",
+        "poder",
+        "ouvir",
+        "entrevista"
+       ]
+      },
+      {
+       "id": "b1t7-4-gap-imp-subj-trazer",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "context": "Passe o pedido para o imperfeito do subjuntivo (trazer): \"Traga o documento!\"",
+       "context_es": "Pasá el pedido al imperfeito do subjuntivo (trazer): \"Traga o documento!\"",
+       "text": "O funcionário pediu que o morador ___ o documento original.",
+       "answers": [
+        "trouxesse"
+       ],
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "errors": [
+        {
+         "answer": "traga",
+         "rule": "Con *pediu que* en pasado, el verbo va en imperfeito do subjuntivo."
+        },
+        {
+         "answer": "trazesse",
+         "rule": "*trazer* tiene raíz irregular en el pretérito y en el imperfeito do subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "documento",
+        "trazer"
+       ]
+      },
+      {
+       "id": "b1t7-4-dict-entrevista",
+       "type": "dictation",
+       "tag": "b1.discurso.indireto",
+       "text": "A diretora explicou que a obra ia terminar no dia seguinte e pediu que todos chegassem cedo.",
+       "dims": {
+        "shift": "fut_ia",
+        "verb": "explicar"
+       },
+       "reviewed": true,
+       "words": [
+        "dia",
+        "obra"
+       ]
+      },
+      {
+       "id": "b1t7-4-tf-pedido-indireto",
+       "type": "transform",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "source": "A Ana falou para o Leo: \"Ligue para o estúdio amanhã!\"",
+       "instruction": "Passe para o discurso indireto começando com *A Ana pediu que o Leo* (adapte o verbo e *amanhã*).",
+       "answers": [
+        "A Ana pediu que o Leo ligasse para o estúdio no dia seguinte."
+       ],
+       "dims": {
+        "shift": "imp_subj",
+        "verb": "pedir"
+       },
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t7-4-gap-fut-condicional",
+       "type": "gap",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "context": "Passe *voltaremos* para o futuro no passado (ir + voltar ou condicional de voltar).",
+       "context_es": "Pasá *voltaremos* al futuro en el pasado (ir + voltar o condicional de voltar).",
+       "text": "Os músicos contaram que ___ ao Rio em outubro.",
+       "answers": [
+        "iam voltar",
+        "voltariam"
+       ],
+       "dims": {
+        "shift": "fut_ia",
+        "verb": "contar"
+       },
+       "errors": [
+        {
+         "answer": "vão voltar",
+         "rule": "En pasado, el futuro próximo retrocede a imperfeito del auxiliar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ir"
+       ]
+      },
+      {
+       "id": "b1t7-4-dict-ligacao",
+       "type": "dictation",
+       "tag": "b1.discurso.indireto",
+       "reserve": true,
+       "text": "O repórter perguntou se o museu tinha aberto no dia anterior.",
+       "dims": {
+        "shift": "perg",
+        "verb": "perguntar"
+       },
+       "reviewed": true,
+       "words": [
+        "dia",
+        "museu"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Relatório de redação",
+      "context": "Segunda · 19:00 · você envia o resumo final das entrevistas e ligações do dia",
+      "context_es": "Lunes · 19:00 · enviás el resumen final de las entrevistas y llamadas del día"
+     },
+     "exercises": [
+      {
+       "id": "b1t7-5-wg-entrevista",
+       "type": "writing-guided",
+       "topic": "b1.t7",
+       "prompt": "Você entrevistou a organizadora de um festival cultural no Rio. Escreva uma nota curta para o grupo da redação relatando o que ela disse, o que ela explicou sobre os planos e o que ela pediu.",
+       "prompt_es": "Entrevistaste a la organizadora de un festival cultural en Río. Escribí una nota corta para el grupo de la redacción relatando lo que dijo, lo que explicó sobre los planes y lo que pidió.",
+       "constraints": [
+        "Usá al menos tres verbos introductores distintos (*disse que*, *contou que*, *explicou que*, *perguntou se/onde/quando*, *pediu que/para*).",
+        "Incluí al menos un retroceso a imperfeito, uno a *tinha + particípio* y un pedido en imperfeito do subjuntivo o *para + infinitivo*.",
+        "Usá al menos un marcador temporal adaptado (*naquele dia*, *no dia anterior* o *no dia seguinte*).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Recordá: presente → imperfeito (*estava*), perfeito → *tinha + particípio* (*tinha convidado*), futuro → *ia + infinitivo* (*ia começar*).",
+        "Para pedidos podés alternar *pediu que nós chegássemos* y *pediu para eu enviar*."
+       ],
+       "checklist": [
+        "Todos los verbos retrocedieron correctamente respecto al verbo introductor en pasado.",
+        "Usaste *tinha + particípio* (no *había*) para acciones anteriores.",
+        "Adaptaste tiempos, lugares y posesivos al discurso indirecto."
+       ],
+       "model": "Oi, pessoal! Acabei de entrevistar a organizadora do festival no centro. Ela disse que estava muito feliz com a procura do público e contou que a equipe tinha vendido quase todos os ingressos no dia anterior. Também explicou que os shows iam começar às cinco da tarde no sábado. No final, ela perguntou se a nossa rádio queria transmitir a abertura ao vivo e pediu que a gente chegasse uma hora antes para montar o equipamento.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-5-wg-ligacao",
+       "type": "writing-guided",
+       "topic": "b1.t7",
+       "prompt": "O Leo não pôde atender uma ligação importante de um convidado do programa. Escreva um recado para o Leo contando o que o convidado disse, o que perguntou e o que pediu.",
+       "prompt_es": "El Leo no pudo atender una llamada importante de un invitado del programa. Escribí un mensaje para el Leo contando qué dijo el invitado, qué preguntó y qué pidió.",
+       "constraints": [
+        "Incluí una pregunta indirecta con *perguntou se* o con un interrogativo (*onde*, *quando*).",
+        "Incluí un pedido indirecto con *pediu para* + infinitivo o *pediu que* + imperfeito do subjuntivo.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Si usás *pediu para*, recordá usar *eu* o *você* antes del infinitivo, nunca *mim*.",
+        "Usá *no dia seguinte* para referirte a lo que el invitado llamó *amanhã*."
+       ],
+       "checklist": [
+        "La pregunta indirecta no mezcla *que* con *se* ni con interrogativos.",
+        "El pedido usa imperfeito do subjuntivo o *para* + infinitivo.",
+        "El recado es claro y natural para un colega."
+       ],
+       "model": "Oi, Leo! O professor Carlos ligou enquanto você estava em reunião. Ele disse que tinha terminado de revisar o texto da entrevista e explicou que não ia poder vir ao estúdio no dia seguinte por causa de uma aula. Ele perguntou se nós podíamos gravar por telefone às dez da manhã. Também pediu para você confirmar o horário por mensagem ainda hoje.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t7-5-wf-noticia",
+       "type": "writing-free",
+       "topic": "b1.t7",
+       "prompt": "Escreva uma pequena matéria ou relato sobre uma conversa marcante que você teve recentemente (uma entrevista, uma notícia local ou uma ligação), usando discurso indireto para contar o que a outra pessoa disse, perguntou e pediu.",
+       "prompt_es": "Escribí una pequeña nota o relato sobre una conversación reciente (una entrevista, una noticia local o una llamada), usando discurso indirecto para contar lo que la otra persona dijo, preguntó y pidió.",
+       "tips": [
+        "Variá los verbos de relato: *disse*, *contou*, *explicou*, *comentou*, *perguntou*, *pediu*.",
+        "Revisá que los tiempos y los marcadores (*naquele dia*, *no dia anterior*, *lá*) coincidan con el punto de vista del relato."
+       ],
+       "checklist": [
+        "Usaste discurso indireto en pasado con concordancia verbal correcta.",
+        "Incluiste al menos una pregunta indirecta y un pedido indirecto.",
+        "El texto fluye con naturalidad en português brasileiro."
+       ],
+       "model": "Ontem à tarde conversei por telefone com o diretor do centro cultural do bairro. Ele contou que o espaço tinha reaberto na semana anterior após uma reforma longa. Explicou que o teatro estava funcionando com programação gratuita e que eles iam lançar oficinas de música no mês seguinte. Durante a conversa, ele perguntou se eu conhecia artistas locais interessados em participar e pediu que eu divulgasse o convite entre os meus amigos.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "b1.t8",
+   "tags": [
+    "b1.conectores"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Para marcar **contraste**, además de *mas*, el portugués usa *porém*, *contudo*, *no entanto* y *todavia*. Trampa clave: *todavia* en portugués significa «sin embargo», nunca «todavía» (que se dice *ainda*).",
+     "Para expresar **concesión**, *embora* («aunque») y *mesmo que* exigen siempre **subjuntivo** (*Embora esteja chovendo*). En cambio, *apesar de* va con **sustantivo o infinitivo** (*Apesar da chuva*, *Apesar de estar cansado*).",
+     "Para **causa** usá *porque*, *já que* o *como* (solo al inicio de la oración). Para **consecuencia**, usá *por isso*, *portanto* (en una sola palabra, sin «lo»), *então* o *assim*.",
+     "Para **sumar y ordenar** ideas en un texto, usá *além disso* («además»), *também*, *em primeiro lugar*, *por fim* y *enquanto* («mientras», no «en cuanto»)."
+    ],
+    "table": {
+     "head": [
+      "Función",
+      "Conectores (PT)",
+      "Trampa del español",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "Contraste",
+       "mas, porém, contudo, no entanto, todavia",
+       "todavia = sin embargo (no «todavía» = ainda)",
+       "O ônibus atrasou, porém chegamos a tempo."
+      ],
+      [
+       "Concesión (+ subj.)",
+       "embora, mesmo que",
+       "embora = aunque; exige siempre subjuntivo",
+       "Embora esteja chovendo, o debate continua."
+      ],
+      [
+       "Concesión (+ sust./inf.)",
+       "apesar de",
+       "se contrae con artículo: apesar do / da",
+       "Apesar do trânsito, a Ana chegou cedo."
+      ],
+      [
+       "Causa",
+       "porque, já que, como (inicio)",
+       "como causal solo abre la oración",
+       "Como o metrô parou, fomos a pé."
+      ],
+      [
+       "Consecuencia",
+       "por isso, portanto, então, assim",
+       "portanto = por lo tanto (una sola palabra)",
+       "Faltam ciclovias; portanto, o trânsito piora."
+      ],
+      [
+       "Adición / Secuencia",
+       "além disso, em primeiro lugar, por fim, enquanto",
+       "enquanto = mientras (no «en cuanto» = assim que)",
+       "Além disso, o bairro precisa de mais árvores."
+      ]
+     ]
+    },
+    "more": [
+     "*Porém*, *contudo*, *no entanto* y *todavia* pueden aparecer desplazados entre comas (*O projeto é bom; o custo, porém, é alto*). *Mas* solo va al inicio de la segunda cláusula.",
+     "Falsos amigos frecuentes: *todavia* = «sin embargo» (*ainda* = «todavía»); *enquanto* = «mientras» (*assim que* = «en cuanto»); *embora* como conector = «aunque» (solo en *ir embora* significa «irse»).",
+     "No confundas *porém* (contraste) con *portanto* (consecuencia): ambos empiezan con *por-*, pero cumplen funciones opuestas en la argumentación.",
+     "Para organizar textos de opinión en B1, abrí con *Em primeiro lugar*, agregá argumentos con *Além disso*, contrastá con *No entanto* o *Embora* y cerrá con *Por fim* o *Portanto*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Artigo de opinião no bairro",
+      "context": "Segunda · 19:00 · os vizinhos leem um artigo sobre a mobilidade no Rio",
+      "context_es": "Lunes · 19:00 · los vecinos leen un artículo sobre la movilidad en Río"
+     },
+     "exercises": [
+      {
+       "id": "b1t8-1-det-contraste",
+       "type": "detective",
+       "tag": "b1.conectores",
+       "sentences": [
+        {
+         "pt": "O metrô do Rio é rápido, mas fica lotado às oito.",
+         "highlight": "mas"
+        },
+        {
+         "pt": "O projeto da ciclovia é ótimo, porém custa caro.",
+         "highlight": "porém"
+        },
+        {
+         "pt": "A prefeitura prometeu reformas; no entanto, nada mudou.",
+         "highlight": "no entanto"
+        },
+        {
+         "pt": "A obra atrasou; todavia, o resultado ficou excelente.",
+         "highlight": "todavia"
+        },
+        {
+         "pt": "O debate durou duas horas; contudo, ninguém saiu da sala.",
+         "highlight": "contudo"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Todos esos conectores marcan contraste entre dos ideas; en portugués, *todavia* significa «sin embargo» y no «todavía».",
+         "correct": true
+        },
+        {
+         "text": "Todos esos conectores introducen una consecuencia lógica de la primera oración."
+        },
+        {
+         "text": "*todavia* indica que una situación sigue igual en el tiempo, como en español."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O ônibus passou cheio, ___ eu consegui entrar. (contraste simples)",
+         "answers": [
+          "mas",
+          "porém"
+         ],
+         "dims": {
+          "type": "contraste"
+         }
+        },
+        {
+         "text": "O bairro ganhou um centro cultural; ___, o horário de abertura é curto. (contraste formal, duas palavras)",
+         "answers": [
+          "no entanto"
+         ],
+         "dims": {
+          "type": "contraste"
+         }
+        },
+        {
+         "text": "A chuva não parou ___, precisamos esperar na entrada. (advérbio temporal: até agora)",
+         "answers": [
+          "ainda"
+         ],
+         "dims": {
+          "type": "contraste"
+         }
+        }
+       ],
+       "curiosities": [
+        "*todavia* es un falso amigo clásico: equivale a «sin embargo»; para «todavía» se usa siempre *ainda*."
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "sala",
+        "esperar",
+        "centro",
+        "metrô",
+        "horário",
+        "hora",
+        "chuva",
+        "projeto",
+        "obra",
+        "debate",
+        "resultado"
+       ]
+      },
+      {
+       "id": "b1t8-1-det-concessao",
+       "type": "detective",
+       "tag": "b1.conectores",
+       "sentences": [
+        {
+         "pt": "Embora esteja chovendo, o debate na praça continua.",
+         "highlight": "Embora esteja"
+        },
+        {
+         "pt": "Embora o bilhete seja caro, muita gente depende do ônibus.",
+         "highlight": "Embora o bilhete seja"
+        },
+        {
+         "pt": "Apesar da chuva, a Ana foi à reunião de bicicleta.",
+         "highlight": "Apesar da chuva"
+        },
+        {
+         "pt": "Apesar de morar longe, o Leo sempre chega cedo.",
+         "highlight": "Apesar de morar"
+        },
+        {
+         "pt": "Mesmo que o trânsito piore, o Tom prefere não comprar carro.",
+         "highlight": "Mesmo que o trânsito piore"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*embora* y *mesmo que* exigen siempre verbo en subjuntivo; *apesar de* va seguido de sustantivo o infinitivo.",
+         "correct": true
+        },
+        {
+         "text": "*embora* se combina con indicativo y *apesar de* exige subjuntivo."
+        },
+        {
+         "text": "Las tres expresiones llevan siempre el verbo en infinitivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "___ o transporte tenha problemas, o bairro é ótimo. (concessão + subjuntivo, uma palavra)",
+         "answers": [
+          "Embora"
+         ],
+         "dims": {
+          "type": "concessao"
+         }
+        },
+        {
+         "text": "___ do barulho na rua, a Lea conseguiu estudar. (concessão + substantivo, uma palavra)",
+         "answers": [
+          "Apesar"
+         ],
+         "dims": {
+          "type": "concessao"
+         }
+        },
+        {
+         "text": "Embora ___ tarde, o Rafa revisou o artigo inteiro. (ser — subjuntivo)",
+         "answers": [
+          "seja"
+         ],
+         "dims": {
+          "type": "concessao"
+         }
+        }
+       ],
+       "curiosities": [
+        "A diferencia del español «aunque», que admite indicativo o subjuntivo, *embora* en portugués exige subjuntivo el 100% de las veces."
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "bicicleta",
+        "ser",
+        "morar",
+        "estudar",
+        "comprar",
+        "rua",
+        "chuva",
+        "tarde",
+        "praça",
+        "reunião",
+        "artigo",
+        "problema",
+        "transporte",
+        "debate"
+       ]
+      },
+      {
+       "id": "b1t8-1-ch-todavia",
+       "type": "choice",
+       "tag": "b1.conectores",
+       "prompt": "O Martín quer dizer que o ônibus não chegou até agora na parada. Qual frase está certa?",
+       "prompt_es": "El Martín quiere decir que el colectivo todavía no llegó a la parada. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O ônibus ainda não chegou.",
+         "correct": true
+        },
+        {
+         "text": "O ônibus todavia não chegou.",
+         "rule": "*todavia* en portugués significa «sin embargo», no indica tiempo pendiente."
+        },
+        {
+         "text": "O ônibus porém não chegou.",
+         "rule": "*porém* expresa contraste entre dos ideas, no tiempo."
+        },
+        {
+         "text": "O ônibus enquanto não chegou.",
+         "rule": "*enquanto* equivale a «mientras» y une dos acciones simultáneas."
+        }
+       ],
+       "dims": {
+        "type": "contraste"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus"
+       ]
+      },
+      {
+       "id": "b1t8-1-ch-embora",
+       "type": "choice",
+       "tag": "b1.conectores",
+       "prompt": "A Ana quer expressar uma concessão antes da reunião do bairro. Qual frase está certa?",
+       "prompt_es": "La Ana quiere expresar una concesión antes de la reunión del barrio. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Embora esteja cansada, a Ana vai ao debate.",
+         "correct": true
+        },
+        {
+         "text": "Embora está cansada, a Ana vai ao debate.",
+         "rule": "La conjunción concesiva *embora* exige siempre el verbo en subjuntivo, nunca en indicativo."
+        },
+        {
+         "text": "Apesar de esteja cansada, a Ana vai ao debate.",
+         "rule": "*apesar de* se combina con sustantivo o infinitivo, no con verbo conjugado."
+        },
+        {
+         "text": "Embora cansada estar, a Ana vai ao debate.",
+         "rule": "Después de *embora* hace falta un verbo conjugado en subjuntivo."
+        }
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "estar",
+        "debate"
+       ]
+      },
+      {
+       "id": "b1t8-1-det-causa-conseq",
+       "type": "detective",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "A rua alagou porque choveu a noite inteira.",
+         "highlight": "porque"
+        },
+        {
+         "pt": "Como o metrô parou, o Leo veio a pé.",
+         "highlight": "Como"
+        },
+        {
+         "pt": "Já que você está aqui, assine a petição do bairro.",
+         "highlight": "Já que"
+        },
+        {
+         "pt": "O parque fechou cedo; por isso, voltamos para casa.",
+         "highlight": "por isso"
+        },
+        {
+         "pt": "O orçamento acabou; portanto, a reforma vai esperar.",
+         "highlight": "portanto"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*porque*, *já que* y *como* (al inicio) introducen la causa; *por isso* y *portanto* introducen la consecuencia.",
+         "correct": true
+        },
+        {
+         "text": "*portanto* y *porque* son sinónimos y ambos introducen causas."
+        },
+        {
+         "text": "*como* va siempre al final de la oración para indicar resultado."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O trânsito parou; ___, chegamos atrasados à reunião. (consequência formal, uma palavra)",
+         "answers": [
+          "portanto"
+         ],
+         "dims": {
+          "type": "consequencia"
+         }
+        },
+        {
+         "text": "___ a biblioteca abriu aos domingos, mais jovens estão lendo lá. (causa no início da frase)",
+         "answers": [
+          "Como",
+          "Já que"
+         ],
+         "dims": {
+          "type": "causa"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "casa",
+        "esperar",
+        "rua",
+        "metrô",
+        "parque",
+        "reunião"
+       ]
+      },
+      {
+       "id": "b1t8-1-ch-enquanto",
+       "type": "choice",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "prompt": "O Leo quer ligar duas ações simultâneas na assembleia. Qual frase está certa?",
+       "prompt_es": "El Leo quiere unir dos acciones simultáneas en la asamblea. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Enquanto a Ana falava, o Tom anotava as propostas.",
+         "correct": true
+        },
+        {
+         "text": "Portanto a Ana falava, o Tom anotava as propostas.",
+         "rule": "*portanto* introduce una consecuencia, no simultaneidad."
+        },
+        {
+         "text": "Porém a Ana falava, o Tom anotava as propostas.",
+         "rule": "*porém* marca contraste y no expresa acciones simultáneas."
+        }
+       ],
+       "dims": {
+        "type": "sequencia"
+       },
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Revisando o jornal do bairro",
+      "context": "Terça · 14:00 · você escolhe os termos certos para o boletim comunitário",
+      "context_es": "Martes · 14:00 · elegís los conectores correctos para el boletín comunitario"
+     },
+     "exercises": [
+      {
+       "id": "b1t8-2-gap-embora-subj",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com o verbo *ter* no presente do subjuntivo.",
+       "context_es": "Completá con el verbo *ter* en presente de subjuntivo.",
+       "text": "Embora o bairro ___ muitos ônibus, as linhas atrasam.",
+       "answers": [
+        "tenha"
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "errors": [
+        {
+         "answer": "tem",
+         "rule": "Después de *embora* el verbo va siempre en subjuntivo, nunca en indicativo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "ter",
+        "presente"
+       ]
+      },
+      {
+       "id": "b1t8-2-gap-apesar-de",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com a locução concessiva usada antes de infinitivo (duas palavras).",
+       "context_es": "Completá con la locución concesiva usada antes de infinitivo (dos palabras).",
+       "text": "___ morar perto do centro, a Lea prefere trabalhar de casa.",
+       "answers": [
+        "Apesar de"
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "errors": [
+        {
+         "answer": "Embora",
+         "rule": "Delante de infinitivo se usa la locución concesiva de dos palabras, no *embora*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "morar",
+        "trabalhar",
+        "centro"
+       ]
+      },
+      {
+       "id": "b1t8-2-gap-portanto",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com o conector formal de consequência (uma palavra).",
+       "context_es": "Completá con el conector formal de consecuencia (una palabra).",
+       "text": "A ciclovia liga três bairros; ___, reduz o número de carros.",
+       "answers": [
+        "portanto"
+       ],
+       "dims": {
+        "type": "consequencia"
+       },
+       "errors": [
+        {
+         "answer": "por lo tanto",
+         "rule": "En portugués se escribe en una sola palabra, sin artículo en el medio."
+        },
+        {
+         "answer": "porém",
+         "rule": "*porém* indica contraste, no consecuencia."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-2-gap-porem",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com um conector adversativo de uma palavra (sem usar a conjunção mais curta).",
+       "context_es": "Completá con un conector adversativo de una palabra (no uses *mas*).",
+       "text": "O cinema do bairro é antigo, ___ tem uma programação incrível.",
+       "answers": [
+        "porém",
+        "contudo",
+        "todavia"
+       ],
+       "dims": {
+        "type": "contraste"
+       },
+       "errors": [
+        {
+         "answer": "portanto",
+         "rule": "Hace falta un conector de contraste, no de consecuencia."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "cinema"
+       ]
+      },
+      {
+       "id": "b1t8-2-gap-alem-disso",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com a locução de adição (duas palavras).",
+       "context_es": "Completá con la locución de adición (dos palabras).",
+       "text": "A praça ganhou bancos novos. ___, a prefeitura plantou vinte árvores.",
+       "answers": [
+        "Além disso"
+       ],
+       "dims": {
+        "type": "adicao"
+       },
+       "errors": [
+        {
+         "answer": "Además",
+         "rule": "En portugués se usa una locución de dos palabras para sumar un argumento."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praça",
+        "banco"
+       ]
+      },
+      {
+       "id": "b1t8-2-gap-como-causa",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com o conector causal usado no início da frase (uma palavra).",
+       "context_es": "Completá con el conector causal usado al principio de la frase (una palabra).",
+       "text": "___ o museu estava fechado, o grupo visitou a feira de livros.",
+       "answers": [
+        "Como"
+       ],
+       "dims": {
+        "type": "causa"
+       },
+       "errors": [
+        {
+         "answer": "Porque",
+         "rule": "Al comienzo de la oración causal, el portugués prefiere el conector breve en lugar de *porque*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "feira",
+        "livro",
+        "museu"
+       ]
+      },
+      {
+       "id": "b1t8-2-gap-enquanto",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com o conector de simultaneidade (uma palavra).",
+       "context_es": "Completá con el conector de simultaneidad (una palabra).",
+       "text": "___ uns pedem mais vagas de carro, outros defendem calçadas largas.",
+       "answers": [
+        "Enquanto"
+       ],
+       "dims": {
+        "type": "sequencia"
+       },
+       "errors": [
+        {
+         "answer": "Mientras",
+         "rule": "Esa palabra es del español: en portugués existe un falso amigo que empieza con *en-*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-2-gap-mesmo-que",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com o verbo *custar* no presente do subjuntivo.",
+       "context_es": "Completá con el verbo *custar* en presente de subjuntivo.",
+       "text": "Mesmo que a obra ___ caro, o transporte público precisa melhorar.",
+       "answers": [
+        "custe"
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "errors": [
+        {
+         "answer": "custa",
+         "rule": "Después de *mesmo que* el verbo va siempre en presente de subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente",
+        "transporte",
+        "obra",
+        "público"
+       ]
+      },
+      {
+       "id": "b1t8-2-se-embora-ind",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "prompt": "Frase do Martín no rascunho do artigo. Há um erro.",
+       "prompt_es": "Frase del Martín en el borrador del artículo. Hay un error.",
+       "tokens": [
+        "Embora",
+        "o",
+        "ônibus",
+        "é",
+        "barato,",
+        "o",
+        "serviço",
+        "precisa",
+        "melhorar."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "seja"
+       ],
+       "rule": "La conjunción *embora* exige siempre el verbo en subjuntivo, nunca en indicativo.",
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "serviço"
+       ]
+      },
+      {
+       "id": "b1t8-2-ord-embora",
+       "type": "order",
+       "tag": "b1.conectores",
+       "prompt": "Monte uma frase concessiva sobre o clima e o evento.",
+       "prompt_es": "Armá una frase concesiva sobre el clima y el evento.",
+       "chunks": [
+        "o evento",
+        "chova,",
+        "continua",
+        "embora"
+       ],
+       "answers": [
+        [
+         "embora",
+         "chova,",
+         "o evento",
+         "continua"
+        ]
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "evento"
+       ]
+      },
+      {
+       "id": "b1t8-2-se-todavia-ainda",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "prompt": "Recado do Leo sobre o horário da reunião. Há um erro.",
+       "prompt_es": "Nota del Leo sobre el horario de la reunión. Hay un error.",
+       "tokens": [
+        "A",
+        "Ana",
+        "todavia",
+        "não",
+        "chegou",
+        "à",
+        "associação",
+        "de",
+        "moradores."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "ainda"
+       ],
+       "rule": "En portugués, *todavia* significa «sin embargo»; para el sentido temporal de «todavía» se usa otro adverbio.",
+       "dims": {
+        "type": "contraste"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-2-ord-apesar",
+       "type": "order",
+       "tag": "b1.conectores",
+       "prompt": "Monte uma frase concessiva sobre a distância e a pontualidade do Tom.",
+       "prompt_es": "Armá una frase concesiva sobre la distancia y la puntualidad del Tom.",
+       "chunks": [
+        "longe,",
+        "o Tom",
+        "apesar de",
+        "chegou cedo",
+        "morar"
+       ],
+       "answers": [
+        [
+         "apesar de",
+         "morar",
+         "longe,",
+         "o Tom",
+         "chegou cedo"
+        ]
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "morar"
+       ]
+      },
+      {
+       "id": "b1t8-2-ch-sequencia",
+       "type": "choice",
+       "tag": "b1.conectores",
+       "prompt": "A Lea quer encerrar a lista de propostas no final do texto. Qual frase está certa?",
+       "prompt_es": "La Lea quiere cerrar la lista de propuestas al final del texto. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Por fim, pedimos mais iluminação na praça.",
+         "correct": true
+        },
+        {
+         "text": "Em primeiro lugar, pedimos mais iluminação na praça.",
+         "rule": "Esa expresión abre la enumeración, no la cierra."
+        },
+        {
+         "text": "Embora, pedimos mais iluminação na praça.",
+         "rule": "*embora* introduce una cláusula con subjuntivo, no cierra una secuencia."
+        }
+       ],
+       "dims": {
+        "type": "sequencia"
+       },
+       "reviewed": true,
+       "words": [
+        "fim",
+        "praça"
+       ]
+      },
+      {
+       "id": "b1t8-2-ord-por-isso",
+       "type": "order",
+       "tag": "b1.conectores",
+       "prompt": "Monte uma frase ligando a falta de luz ao cancelamento da sessão.",
+       "prompt_es": "Armá una frase uniendo el corte de luz con la cancelación de la función.",
+       "chunks": [
+        "faltou luz,",
+        "cancelamos",
+        "por isso",
+        "a sessão"
+       ],
+       "answers": [
+        [
+         "faltou luz,",
+         "por isso",
+         "cancelamos",
+         "a sessão"
+        ]
+       ],
+       "dims": {
+        "type": "consequencia"
+       },
+       "reviewed": true,
+       "words": [
+        "luz"
+       ]
+      },
+      {
+       "id": "b1t8-2-se-apesar-subj",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "prompt": "Frase do Tom no mural do bairro. Há um erro.",
+       "prompt_es": "Frase del Tom en el mural del barrio. Hay un error.",
+       "tokens": [
+        "Embora",
+        "da",
+        "chuva,",
+        "a",
+        "feira",
+        "de",
+        "livros",
+        "abriu",
+        "cedo."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Apesar"
+       ],
+       "rule": "Delante de preposición + sustantivo (*da chuva*) se usa la locución concesiva con *de*, no *embora*.",
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "feira",
+        "livro",
+        "chuva"
+       ]
+      },
+      {
+       "id": "b1t8-2-ord-alem-disso",
+       "type": "order",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "prompt": "Monte uma frase somando um novo argumento sobre o parque.",
+       "prompt_es": "Armá una frase sumando un nuevo argumento sobre el parque.",
+       "chunks": [
+        "tem biblioteca",
+        "além disso,",
+        "o parque",
+        "é gratuito;"
+       ],
+       "answers": [
+        [
+         "o parque",
+         "é gratuito;",
+         "além disso,",
+         "tem biblioteca"
+        ]
+       ],
+       "dims": {
+        "type": "adicao"
+       },
+       "reviewed": true,
+       "words": [
+        "parque"
+       ]
+      },
+      {
+       "id": "b1t8-2-se-porem-conseq",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "prompt": "Conclusão da Lea no relatório. Há um erro.",
+       "prompt_es": "Conclusión de la Lea en el informe. Hay un error.",
+       "tokens": [
+        "Choveu",
+        "muito",
+        "ontem,",
+        "porém",
+        "a",
+        "rua",
+        "ficou",
+        "alagada."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "então"
+       ],
+       "rule": "La segunda cláusula es consecuencia de la primera, no contraste: hace falta un conector consecutivo.",
+       "dims": {
+        "type": "consequencia"
+       },
+       "reviewed": true,
+       "words": [
+        "rua"
+       ]
+      },
+      {
+       "id": "b1t8-2-ord-primeiro-lugar",
+       "type": "order",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "prompt": "Monte a primeira proposta da carta aos moradores.",
+       "prompt_es": "Armá la primera propuesta de la carta a los vecinos.",
+       "chunks": [
+        "precisamos",
+        "de mais ônibus",
+        "em primeiro lugar,",
+        "à noite"
+       ],
+       "answers": [
+        [
+         "em primeiro lugar,",
+         "precisamos",
+         "de mais ônibus",
+         "à noite"
+        ]
+       ],
+       "dims": {
+        "type": "sequencia"
+       },
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ônibus"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Coluna de opinião no Rio",
+      "context": "Quarta · 09:00 · o Rafa publica uma crônica sobre o transporte no bairro",
+      "context_es": "Miércoles · 09:00 · el Rafa publica una columna sobre el transporte en el barrio"
+     },
+     "exercises": [
+      {
+       "id": "b1t8-3-read-transporte",
+       "type": "reading",
+       "title": "Menos carros, mais cidade",
+       "text": "O debate sobre a mobilidade no nosso bairro voltou com força nesta semana. Em primeiro lugar, quem pega ônibus todo dia sabe que as linhas do centro atrasam muito. Além disso, faltam abrigos cobertos nas paradas principais.\nMuitos motoristas reclamam das novas faixas exclusivas; no entanto, os dados mostram que os ônibus ficaram vinte por cento mais rápidos. Embora a mudança exija paciência no começo, ela beneficia a maioria dos moradores.\nApesar das críticas nas redes sociais, a associação do bairro decidiu apoiar o projeto. Como a rua principal tem cada vez mais trânsito, ampliar a ciclovia virou prioridade. Enquanto discutimos essas reformas, outras regiões do Rio já reduziram os acidentes.\nO investimento não é pequeno; todavia, o ganho em qualidade de vida compensa. Portanto, vale a pena defender um transporte público eficiente. Por fim, convidamos todos os vizinhos para a reunião de sábado na praça.\n",
+       "questions": [
+        {
+         "tag": "b1.conectores",
+         "prompt": "O que mostram os dados sobre as faixas exclusivas, segundo o texto?",
+         "options": [
+          {
+           "text": "Que os ônibus ficaram vinte por cento mais rápidos.",
+           "correct": true
+          },
+          {
+           "text": "Que o trânsito piorou para todos os moradores.",
+           "rule": "El texto contrasta las quejas con un dato positivo sobre la velocidad del transporte.",
+           "content": true
+          },
+          {
+           "text": "Que o projeto foi cancelado pela associação.",
+           "rule": "Al contrario, la asociación decidió apoyar el proyecto.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "type": "contraste"
+         }
+        },
+        {
+         "tag": "b1.conectores",
+         "prompt": "Por que a ampliação da ciclovia virou prioridade?",
+         "options": [
+          {
+           "text": "Porque a rua principal tem cada vez mais trânsito.",
+           "correct": true
+          },
+          {
+           "text": "Porque os motoristas pediram mais vagas.",
+           "rule": "La causa mencionada es el aumento del tráfico en la calle principal.",
+           "content": true
+          },
+          {
+           "text": "Porque a obra não exige nenhum investimento.",
+           "rule": "El último párrafo aclara que la inversión no es pequeña.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "type": "causa"
+         }
+        },
+        {
+         "tag": "b1.conectores",
+         "prompt": "O que significa o conector «todavia» no último parágrafo?",
+         "options": [
+          {
+           "text": "Introduz um contraste equivalente a «porém» ou «no entanto».",
+           "correct": true
+          },
+          {
+           "text": "Indica que o investimento não chegou até agora.",
+           "rule": "Es el falso amigo clásico: en portugués nunca equivale a «todavía».",
+           "content": true
+          },
+          {
+           "text": "Introduz uma causa do alto custo da obra.",
+           "rule": "Conecta dos ideas opuestas: costo alto frente a mejora de calidad de vida.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "type": "contraste"
+         }
+        },
+        {
+         "tag": "b1.conectores",
+         "prompt": "Qual é a diferença estrutural entre «Embora a mudança exija» e «Apesar das críticas» no texto?",
+         "options": [
+          {
+           "text": "«Embora» pede verbo no subjuntivo; «apesar de» se liga a um substantivo.",
+           "correct": true
+          },
+          {
+           "text": "Os dois exigem verbo no indicativo.",
+           "rule": "Ninguno de los dos lleva indicativo: uno pide subjuntivo y el otro sustantivo o infinitivo.",
+           "content": true
+          },
+          {
+           "text": "«Apesar de» só pode aparecer no final da frase.",
+           "rule": "En el texto mismo abre la oración al principio del tercer párrafo.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "type": "concessao"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "ônibus",
+        "vizinho",
+        "rua",
+        "centro",
+        "dia",
+        "semana",
+        "começo",
+        "fim",
+        "praça",
+        "reunião",
+        "projeto",
+        "mudança",
+        "transporte",
+        "obra",
+        "público",
+        "debate"
+       ]
+      },
+      {
+       "id": "b1t8-3-tr-embora-chuva",
+       "type": "translate",
+       "tag": "b1.conectores",
+       "from": "es",
+       "source": "Aunque esté lloviendo, vamos al debate.",
+       "answers": [
+        "Embora esteja chovendo, vamos ao debate.",
+        "Mesmo que esteja chovendo, vamos ao debate."
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "errors": [
+        {
+         "answer": "Embora está chovendo, vamos ao debate.",
+         "rule": "Después de *embora* el verbo va en subjuntivo, nunca en indicativo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "debate"
+       ]
+      },
+      {
+       "id": "b1t8-3-se-mesmo-que-ind",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "prompt": "Comentário do Tom no fórum do bairro. Há um erro.",
+       "prompt_es": "Comentario del Tom en el foro del barrio. Hay un error.",
+       "tokens": [
+        "Mesmo",
+        "que",
+        "o",
+        "projeto",
+        "demora",
+        "meses,",
+        "nós",
+        "apoiamos",
+        "a",
+        "reforma."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "demore"
+       ],
+       "rule": "La locución *mesmo que* exige presente de subjuntivo, no indicativo.",
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "mês",
+        "projeto"
+       ]
+      },
+      {
+       "id": "b1t8-3-tr-apesar-transito",
+       "type": "translate",
+       "tag": "b1.conectores",
+       "from": "es",
+       "source": "A pesar del tránsito, Ana llegó temprano.",
+       "answers": [
+        "Apesar do trânsito, a Ana chegou cedo.",
+        "Apesar do trânsito, Ana chegou cedo."
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "errors": [
+        {
+         "answer": "Apesar de o trânsito, a Ana chegou cedo.",
+         "rule": "En portugués *de + o* se contrae en *do*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-3-se-enquanto-assim",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "prompt": "Aviso da Ana sobre a abertura do museu. Há um erro.",
+       "prompt_es": "Aviso de la Ana sobre la apertura del museo. Hay un error.",
+       "tokens": [
+        "A",
+        "equipe",
+        "trabalha",
+        "no",
+        "palco",
+        "portanto",
+        "o",
+        "público",
+        "entra",
+        "na",
+        "sala."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "enquanto"
+       ],
+       "rule": "Se trata de dos acciones simultáneas, no de una consecuencia: hace falta el conector equivalente a «mientras».",
+       "dims": {
+        "type": "sequencia"
+       },
+       "reviewed": true,
+       "words": [
+        "sala",
+        "público"
+       ]
+      },
+      {
+       "id": "b1t8-3-tr-portanto",
+       "type": "translate",
+       "tag": "b1.conectores",
+       "from": "es",
+       "source": "El metro cerró; por lo tanto, fuimos a pie.",
+       "answers": [
+        "O metrô fechou; portanto, fomos a pé.",
+        "O metrô fechou, portanto, fomos a pé.",
+        "O metrô fechou; por isso, fomos a pé.",
+        "O metrô fechou, por isso fomos a pé."
+       ],
+       "dims": {
+        "type": "consequencia"
+       },
+       "errors": [
+        {
+         "answer": "O metrô fechou; por lo tanto, fomos a pé.",
+         "rule": "En portugués no se dice *por lo tanto*: existe un conector de una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "metrô"
+       ]
+      },
+      {
+       "id": "b1t8-3-se-embora-custa",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "prompt": "Frase do Martín na carta aberta. Há um erro.",
+       "prompt_es": "Frase del Martín en la carta abierta. Hay un error.",
+       "tokens": [
+        "Embora",
+        "o",
+        "bilhete",
+        "custa",
+        "caro,",
+        "muita",
+        "gente",
+        "usa",
+        "o",
+        "trem."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "custe"
+       ],
+       "rule": "Con *embora*, los verbos en *-ar* toman la terminación *-e* del presente de subjuntivo.",
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-3-tr-alem-disso",
+       "type": "translate",
+       "tag": "b1.conectores",
+       "from": "es",
+       "source": "Además, el centro cultural es gratuito.",
+       "answers": [
+        "Além disso, o centro cultural é gratuito."
+       ],
+       "dims": {
+        "type": "adicao"
+       },
+       "errors": [
+        {
+         "answer": "Además, o centro cultural é gratuito.",
+         "rule": "*además* es del español: en portugués se usa una locución de dos palabras."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "centro"
+       ]
+      },
+      {
+       "id": "b1t8-3-se-todavia-ainda2",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "prompt": "Mensagem da Lea no grupo dos vizinhos. Há um erro.",
+       "prompt_es": "Mensaje de la Lea en el grupo de vecinos. Hay un error.",
+       "tokens": [
+        "A",
+        "prefeitura",
+        "todavia",
+        "não",
+        "respondeu",
+        "ao",
+        "nosso",
+        "pedido",
+        "de",
+        "iluminação."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "ainda"
+       ],
+       "rule": "*todavia* en portugués equivale a «sin embargo»; para decir «todavía» se usa otro adverbio temporal.",
+       "dims": {
+        "type": "contraste"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-3-tr-enquanto",
+       "type": "translate",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "from": "es",
+       "source": "Mientras Leo leía el artículo, Ana preparaba el café.",
+       "answers": [
+        "Enquanto o Leo lia o artigo, a Ana preparava o café.",
+        "Enquanto Leo lia o artigo, Ana preparava o café."
+       ],
+       "dims": {
+        "type": "sequencia"
+       },
+       "errors": [
+        {
+         "answer": "Mientras o Leo lia o artigo, a Ana preparava o café.",
+         "rule": "*mientras* es del español: en portugués se usa el conector de simultaneidad que empieza con *en-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "artigo"
+       ]
+      },
+      {
+       "id": "b1t8-3-se-apesar-inf",
+       "type": "spot-error",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "prompt": "Nota do Rafa sobre a reforma da biblioteca. Há um erro.",
+       "prompt_es": "Nota del Rafa sobre la reforma de la biblioteca. Hay un error.",
+       "tokens": [
+        "Embora",
+        "de",
+        "ter",
+        "pouco",
+        "espaço,",
+        "a",
+        "biblioteca",
+        "recebe",
+        "muitos",
+        "estudantes."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Apesar"
+       ],
+       "rule": "Delante de *de* + infinitivo se usa la locución concesiva con *de*, no *embora*.",
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "estudante",
+        "ter"
+       ]
+      },
+      {
+       "id": "b1t8-3-tr-como-causa",
+       "type": "translate",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "from": "es",
+       "source": "Como llovió mucho, cancelaron el concierto en la plaza.",
+       "answers": [
+        "Como choveu muito, cancelaram o show na praça.",
+        "Como choveu muito, cancelaram o concerto na praça."
+       ],
+       "dims": {
+        "type": "causa"
+       },
+       "errors": [
+        {
+         "answer": "Porque choveu muito, cancelaram o show na praça.",
+         "rule": "Al inicio de la frase causal, el portugués usa el mismo conector breve que el español."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praça",
+        "show"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Assembleia na associação de moradores",
+      "context": "Quinta · 19:30 · você defende melhorias culturais no bairro durante o encontro",
+      "context_es": "Jueves · 19:30 · defendés mejoras culturales en el barrio durante la reunión"
+     },
+     "field": "sociedade",
+     "exercises": [
+      {
+       "id": "b1t8-4-sit-ciclovia",
+       "type": "situation",
+       "scene": {
+        "title": "Debate sobre a ciclovia",
+        "context": "19:35 · o Tom pergunta sua opinião sobre a nova ciclovia",
+        "context_es": "19:35 · el Tom pregunta tu opinión sobre la nueva ciclovía"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você acha que a ciclovia nova está funcionando bem?"
+        },
+        {
+         "who": "me",
+         "text": "___ (concessão + subjuntivo) o trecho seja curto, muita gente já usa todo dia. ___ (adição, duas palavras), reduziu a velocidade dos carros na avenida."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "Embora",
+          "Mesmo que"
+         ],
+         "dims": {
+          "type": "concessao"
+         },
+         "errors": [
+          {
+           "answer": "Apesar de",
+           "rule": "Delante de un verbo conjugado en subjuntivo no se usa *apesar de*."
+          }
+         ]
+        },
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "Além disso"
+         ],
+         "dims": {
+          "type": "adicao"
+         },
+         "errors": [
+          {
+           "answer": "Además",
+           "rule": "En portugués la locución de adición tiene dos palabras."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "b1t8-4-tf-embora-apesar",
+       "type": "transform",
+       "tag": "b1.conectores",
+       "source": "Embora chova forte, a feira cultural acontece na praça.",
+       "instruction": "Reescreva usando «Apesar da chuva forte» no lugar da oração com «Embora».",
+       "answers": [
+        "Apesar da chuva forte, a feira cultural acontece na praça."
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "feira",
+        "chuva",
+        "praça"
+       ]
+      },
+      {
+       "id": "b1t8-4-sit-onibus",
+       "type": "situation",
+       "scene": {
+        "title": "Atraso nos ônibus",
+        "context": "19:45 · a Ana comenta o problema das linhas noturnas",
+        "context_es": "19:45 · la Ana comenta el problema de las líneas nocturnas"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Depois das dez da noite quase não passa ônibus aqui."
+        },
+        {
+         "who": "me",
+         "text": "Pois é! O bairro cresceu muito, ___ (contraste, uma palavra) a frota continuou igual. ___ (consequência, duas palavras), quem trabalha à noite sofre."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "mas",
+          "porém",
+          "contudo",
+          "todavia"
+         ],
+         "dims": {
+          "type": "contraste"
+         },
+         "errors": [
+          {
+           "answer": "portanto",
+           "rule": "Aquí hay un contraste entre dos hechos, no una consecuencia."
+          }
+         ]
+        },
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "Por isso"
+         ],
+         "dims": {
+          "type": "consequencia"
+         },
+         "errors": [
+          {
+           "answer": "Por eso",
+           "rule": "En portugués se usa el demostrativo neutro con doble *s*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "ônibus"
+       ]
+      },
+      {
+       "id": "b1t8-4-gap-no-entanto",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com a locução adversativa formal (duas palavras).",
+       "context_es": "Completá con la locución adversativa formal (dos palabras).",
+       "text": "O transporte melhorou no centro; ___, nos bairros distantes continua lento.",
+       "answers": [
+        "no entanto"
+       ],
+       "dims": {
+        "type": "contraste"
+       },
+       "errors": [
+        {
+         "answer": "sin embargo",
+         "rule": "*sin embargo* es del español: en portugués la locución equivalente empieza con *no*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "centro",
+        "transporte"
+       ]
+      },
+      {
+       "id": "b1t8-4-sit-biblioteca",
+       "type": "situation",
+       "scene": {
+        "title": "Reforma da biblioteca",
+        "context": "19:55 · a Lea pergunta se o projeto cultural vai sair do papel",
+        "context_es": "19:55 · la Lea pregunta si el proyecto cultural va a concretarse"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Com o orçamento apertado, você acha que a biblioteca abre este ano?"
+        },
+        {
+         "who": "me",
+         "text": "___ (concessão + artigo contraído, duas palavras) falta de verba, os voluntários organizaram o acervo. O prédio ___ (advérbio temporal: até agora) precisa de pintura, mas vamos abrir."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "Apesar da"
+         ],
+         "dims": {
+          "type": "concessao"
+         },
+         "errors": [
+          {
+           "answer": "Embora da",
+           "rule": "Con sustantivo se usa la locución concesiva que lleva *de* contraído."
+          }
+         ]
+        },
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "ainda"
+         ],
+         "dims": {
+          "type": "contraste"
+         },
+         "errors": [
+          {
+           "answer": "todavia",
+           "rule": "En portugués *todavia* significa «sin embargo», no indica tiempo pendiente."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "abrir",
+        "ano",
+        "artigo"
+       ]
+      },
+      {
+       "id": "b1t8-4-tf-mas-embora",
+       "type": "transform",
+       "tag": "b1.conectores",
+       "source": "O ingresso é barato, mas pouca gente conhece o teatro.",
+       "instruction": "Reescreva começando com «Embora» (lembre do verbo no subjuntivo).",
+       "answers": [
+        "Embora o ingresso seja barato, pouca gente conhece o teatro."
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "ingresso",
+        "teatro"
+       ]
+      },
+      {
+       "id": "b1t8-4-gap-ja-que",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com a locução causal de duas palavras usada no início da frase.",
+       "context_es": "Completá con la locución causal de dos palabras usada al inicio de la frase.",
+       "text": "___ todos concordam com a proposta, podemos passar à votação.",
+       "answers": [
+        "Já que"
+       ],
+       "dims": {
+        "type": "causa"
+       },
+       "errors": [
+        {
+         "answer": "Ya que",
+         "rule": "En portugués se escribe con *j* y tilde aguda."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "proposta"
+       ]
+      },
+      {
+       "id": "b1t8-4-sit-encerramento",
+       "type": "situation",
+       "scene": {
+        "title": "Fechando as propostas",
+        "context": "20:10 · o Rafa pede um resumo final da sua fala",
+        "context_es": "20:10 · el Rafa pide un resumen final de tu intervención"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Pode resumir a conclusão para a ata da reunião?"
+        },
+        {
+         "who": "me",
+         "text": "Claro. O projeto tem apoio da maioria; ___ (consequência formal, uma palavra), devemos enviá-lo à prefeitura amanhã. ___ (sequência final, duas palavras), agradeço a presença de todos."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "portanto"
+         ],
+         "dims": {
+          "type": "consequencia"
+         },
+         "errors": [
+          {
+           "answer": "por lo tanto",
+           "rule": "En portugués va en una sola palabra, sin artículo."
+          }
+         ]
+        },
+        {
+         "tag": "b1.conectores",
+         "answers": [
+          "Por fim"
+         ],
+         "dims": {
+          "type": "sequencia"
+         },
+         "errors": [
+          {
+           "answer": "Por fin",
+           "rule": "En portugués termina con *-m*, no con *-n*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fim",
+        "reunião",
+        "projeto"
+       ]
+      },
+      {
+       "id": "b1t8-4-gap-embora-faca",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "context": "Complete com o verbo *fazer* no presente do subjuntivo.",
+       "context_es": "Completá con el verbo *fazer* en presente de subjuntivo.",
+       "text": "Embora ___ calor no verão, o parque tem muitas áreas de sombra.",
+       "answers": [
+        "faça"
+       ],
+       "dims": {
+        "type": "concessao"
+       },
+       "errors": [
+        {
+         "answer": "faz",
+         "rule": "Después de *embora* el verbo va siempre en subjuntivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fazer",
+        "parque",
+        "presente"
+       ]
+      },
+      {
+       "id": "b1t8-4-dict-debate",
+       "type": "dictation",
+       "tag": "b1.conectores",
+       "text": "Embora o projeto custe caro, ele melhora o transporte; portanto, merece apoio.",
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": [
+        "projeto",
+        "transporte"
+       ]
+      },
+      {
+       "id": "b1t8-4-tf-porque-como",
+       "type": "transform",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "source": "Cancelamos o passeio porque a ponte fechou.",
+       "instruction": "Reescreva começando pela causa com «Como».",
+       "answers": [
+        "Como a ponte fechou, cancelamos o passeio."
+       ],
+       "dims": {
+        "type": "causa"
+       },
+       "reviewed": true,
+       "words": [
+        "passeio",
+        "ponte"
+       ]
+      },
+      {
+       "id": "b1t8-4-gap-enquanto-sim",
+       "type": "gap",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "context": "Complete com o conector de simultaneidade (uma palavra).",
+       "context_es": "Completá con el conector de simultaneidad (una palabra).",
+       "text": "___ a prefeitura reforma a praça, o mercado funciona na rua ao lado.",
+       "answers": [
+        "Enquanto"
+       ],
+       "dims": {
+        "type": "sequencia"
+       },
+       "errors": [
+        {
+         "answer": "Mientras",
+         "rule": "En portugués el conector de simultaneidad es un falso amigo que empieza con *en-*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mercado",
+        "rua",
+        "praça"
+       ]
+      },
+      {
+       "id": "b1t8-4-dict-concessao",
+       "type": "dictation",
+       "tag": "b1.conectores",
+       "reserve": true,
+       "text": "Apesar do trânsito intenso, a Ana chegou cedo; além disso, trouxe as anotações.",
+       "dims": {
+        "type": "concessao"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Artigo para o boletim do bairro",
+      "context": "Sexta · 18:00 · você escreve um texto de opinião bem estruturado para os moradores",
+      "context_es": "Viernes · 18:00 · escribís un texto de opinión bien estructurado para los vecinos"
+     },
+     "exercises": [
+      {
+       "id": "b1t8-5-wg-transporte",
+       "type": "writing-guided",
+       "topic": "b1.t8",
+       "prompt": "Escreva um breve artigo de opinião para o jornal do bairro sobre o transporte público na sua cidade, conectando argumentos com clareza.",
+       "prompt_es": "Escribí un breve artículo de opinión para el periódico del barrio sobre el transporte público en tu ciudad, conectando argumentos con claridad.",
+       "constraints": [
+        "Usá al menos un conector de contraste (*porém*, *no entanto* o *todavia*).",
+        "Incluí una concesión (*embora* + subjuntivo o *apesar de* + sustantivo/infinitivo).",
+        "Cerrá una idea con un conector de consecuencia (*portanto* o *por isso*).",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Acordate: *embora* exige siempre subjuntivo (*Embora o bilhete seja caro...*).",
+        "No confundas *todavia* («sin embargo») con *ainda* («todavía»)."
+       ],
+       "checklist": [
+        "Incluiste contraste, concesión y consecuencia.",
+        "El verbo después de *embora* está en subjuntivo (o usaste *apesar de* + sustantivo/infinitivo).",
+        "Las comas y los puntos y comas separan bien las ideas."
+       ],
+       "model": "O transporte público do nosso bairro precisa de melhorias urgentes. Embora existam várias linhas de ônibus, os atrasos nos horários de pico são frequentes. Além disso, muitas paradas ainda não têm cobertura para os dias de chuva. A prefeitura anunciou novos veículos; no entanto, o cronograma continua sem data definida. Apesar das dificuldades, os moradores seguem mobilizados na associação. Portanto, é fundamental participar da assembleia de sábado e cobrar soluções concretas.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-5-wg-cultura",
+       "type": "writing-guided",
+       "topic": "b1.t8",
+       "prompt": "Escreva uma carta à associação de moradores propondo criar uma feira cultural ou biblioteca comunitária na praça.",
+       "prompt_es": "Escribí una carta a la asociación de vecinos proponiendo crear una feria cultural o biblioteca comunitaria en la plaza.",
+       "constraints": [
+        "Abrí tus argumentos con *Em primeiro lugar* y sumá otro con *Além disso*.",
+        "Incluí *embora* o *mesmo que* seguido de verbo en subjuntivo.",
+        "Cerrá la carta con *Por fim* o *Portanto*.",
+        "Entre 5 y 7 oraciones."
+       ],
+       "tips": [
+        "Usá *Como* o *Já que* al inicio de una oración para justificar tu propuesta.",
+        "Si usás *apesar de*, recordá la contracción con artículo: *apesar do*, *apesar da*."
+       ],
+       "checklist": [
+        "La carta tiene una secuencia clara de apertura, desarrollo y cierre.",
+        "Usaste correctamente el subjuntivo tras *embora* o *mesmo que*.",
+        "Evitaste falsos amigos del español (*por lo tanto*, *además*, *todavia* temporal)."
+       ],
+       "model": "Prezados vizinhos, escrevo para propor a criação de uma feira cultural mensal na nossa praça. Em primeiro lugar, o espaço fica vazio nos fins de semana e poderia reunir artistas e leitores do bairro. Além disso, uma programação gratuita ajuda a movimentar o comércio local. Embora a organização exija trabalho voluntário, já temos um grupo disposto a ajudar desde o primeiro mês. Como o orçamento da associação é limitado, podemos buscar apoio das livrarias da região. Por fim, peço que este tema entre na pauta da próxima reunião.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t8-5-wf-debate",
+       "type": "writing-free",
+       "topic": "b1.t8",
+       "prompt": "Escolha um tema urbano que gere debate — ciclovias, trabalho remoto, parques ou comércio local — e escreva dois parágrafos defendendo seu ponto de vista com conectores variados.",
+       "prompt_es": "Elegí un tema urbano que genere debate — ciclovías, trabajo remoto, parques o comercio local — y escribí dos párrafos defendiendo tu punto de vista con conectores variados.",
+       "tips": [
+        "Combiná conectores de contraste (*porém*, *no entanto*), concesión (*embora*, *apesar de*), causa (*como*, *já que*) y consecuencia (*portanto*, *por isso*).",
+        "Revisá si usaste *enquanto* para simultaneidad y *ainda* para «todavía»."
+       ],
+       "checklist": [
+        "Los dos párrafos progresan con conectores variados sin repetir siempre *mas* o *e*.",
+        "Todas las oraciones con *embora* y *mesmo que* llevan subjuntivo.",
+        "El texto suena natural en portugués brasileño."
+       ],
+       "model": "Nos últimos anos, o debate sobre a ampliação das ciclovias dividiu opiniões no Rio. Em primeiro lugar, quem pedala diariamente ganha tempo e reduz os gastos com transporte. Além disso, menos carros nas ruas significam menos barulho e ar mais limpo para todos. Muitos comerciantes temem perder vagas de estacionamento; no entanto, experiências em outros bairros mostram que ruas mais calmas atraem mais pedestres. Embora a adaptação leve alguns meses, o benefício coletivo aparece rapidamente.\n\nApesar das críticas iniciais, investir em mobilidade ativa transforma a rotina da cidade. Enquanto algumas avenidas ainda priorizam apenas os automóveis, os bairros que criaram faixas seguras viram o número de acidentes cair. Como o trânsito piora a cada ano, manter o modelo antigo não resolve o problema. Portanto, defender ciclovias bem planejadas é uma forma prática de melhorar a vida urbana. Por fim, cabe aos moradores acompanhar as obras e cobrar manutenção constante.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

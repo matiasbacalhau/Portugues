@@ -22,11 +22,16 @@ let contentPromise;
 const content = () => (contentPromise ??= loadContent());
 const main = document.getElementById('view');
 
+let renderSeq = 0;
 async function render() {
+  const seq = ++renderSeq;
   const { view, params } = parseHash(location.hash);
-  main.replaceChildren();
-  await (views[view] ?? home)(main, { store, content, params });
-  main.focus();
+  const buf = document.createElement('div');
+  await (views[view] ?? home)(buf, { store, content, params });
+  if (seq !== renderSeq) return;
+  main.replaceChildren(...buf.childNodes);
+  window.scrollTo(0, 0);
+  main.focus({ preventScroll: true });
 }
 
 // El service worker nuevo espera hasta que el usuario toca el aviso; después se recarga una sola vez.
@@ -112,4 +117,4 @@ window.addEventListener('online', processLtQueue);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') processLtQueue(); });
 window.addEventListener('pageshow', e => { if (e.persisted) processLtQueue(); });
 store.requestPersist();
-registerSW();
+registerSW().catch(() => {});

@@ -1,0 +1,773 @@
+# B1 · Unidade 1 · Tema 1: Presente do subjuntivo.
+# Escena: organizando una muestra cultural de fotografía en Santa Teresa (Rio) y dando consejos entre amigos.
+# dims.verb: ar | er_ir | eu_stem | irreg; dims.trigger: desejo | duvida | avaliacao | conjuncao.
+# Trampas para hispanohablantes:
+# - Formas con raíz de *eu* propias del portugués: *faça* (no *haga*), *traga* (no *traiga*), *ponha* (no *ponga*),
+#   *possa* (no *pueda*), *durma* (no *duerma*), *peça* (no *pida*), *ouça* (no *oiga*).
+# - Irregulares clave: *seja* (no *sea*), *esteja* (no *esté*), *vá* (no *vaya*), *dê* / *deem*, *saiba* (no *sepa*),
+#   *queira* (no *quiera*), *haja* (no *haya*).
+# - *talvez* antes del verbo y *embora* ("aunque") exigen siempre subjuntivo en portugués.
+topic: b1.t1
+tags: [b1.subj.presente]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El presente del subjuntivo expresa deseos (*espero que*, *quero que*), dudas (*talvez*, *duvido que*, *não acho que*), valoraciones (*é importante que*, *é bom que*) y relaciones con *embora*, *para que* y *antes que*."
+    - "Regla de formación: tomá la forma de *eu* del presente del indicativo, sacá la *-o* y cambiá la vocal: verbos en **-ar → -e / -emos / -em** (*falo → fale*, *chego → chegue*); verbos en **-er / -ir → -a / -amos / -am** (*como → coma*, *faço → faça*, *tenho → tenha*)."
+    - "Conservá los cambios de raíz de *eu* y ajustá la ortografía antes de *-e*: *ficar → fique*, *começar → comece*, *poder → possa*, *dormir → durma*, *pedir → peça*, *ouvir → ouça*, *trazer → traga*, *pôr → ponha*."
+    - "Memorizá los irregulares propios: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira* y *haver → haja*."
+  table:
+    head: ["Verbo (eu presente)", "eu / você / ele(a)", "nós", "vocês / eles(as)"]
+    rows:
+      - ["falar (falo)", "fale", "falemos", "falem"]
+      - ["escrever (escrevo)", "escreva", "escrevamos", "escrevam"]
+      - ["fazer (faço)", "faça", "façamos", "façam"]
+      - ["ter (tenho)", "tenha", "tenhamos", "tenham"]
+      - ["ser (irregular)", "seja", "sejamos", "sejam"]
+      - ["estar (irregular)", "esteja", "estejamos", "estejam"]
+      - ["ir (irregular)", "vá", "vamos", "vão"]
+      - ["dar / saber / querer", "dê / saiba / queira", "demos / saibamos / queiramos", "deem / saibam / queiram"]
+  more:
+    - "Trampas frecuentes desde el español: *faça* (nunca *haga*), *possa* (nunca *pueda*), *traga* (nunca *traiga*), *ponha* (nunca *ponga*), *seja* (nunca *sea*), *esteja* (nunca *esté*) y *vá* (nunca *vaya*)."
+    - "*Talvez* delante del verbo exige subjuntivo en portugués (*Talvez o Leo venha hoje*), a diferencia del español donde admite indicativo."
+    - "*Embora* ('aunque') va siempre con subjuntivo en portugués, incluso para hechos reales: *Embora esteja cansada, a Ana ajuda na montagem.*"
+    - "*Não acho que* y *duvido que* disparan subjuntivo (*Não acho que dê tempo*), mientras que *acho que* afirmativo usa indicativo (*Acho que dá tempo*)."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Preparando a mostra cultural", context: "Quinta · 18:00 · na galeria de Santa Teresa o grupo organiza a exposição de fotografia", context_es: "Jueves · 18:00 · en la galería de Santa Teresa el grupo organiza la exposición de fotografía"}
+    exercises:
+      - id: b1t1-1-det-vogal-trocada
+        type: detective
+        tag: b1.subj.presente
+        sentences:
+          - {pt: "Espero que o Leo fale com o curador hoje.", highlight: "fale"}
+          - {pt: "Quero que vocês cheguem cedo à galeria.", highlight: "cheguem"}
+          - {pt: "É importante que a Lea escreva o convite.", highlight: "escreva"}
+          - {pt: "Prefiro que nós façamos a montagem hoje.", highlight: "façamos"}
+          - {pt: "Peço que eles tragam as molduras novas.", highlight: "tragam"}
+        rules:
+          - {text: "El presente del subjuntivo invierte la vocal a partir de la raíz de *eu*: los verbos en *-ar* toman *-e* y los verbos en *-er / -ir* toman *-a*.", correct: true}
+          - {text: "Todos los verbos del presente del subjuntivo terminan en *-e* sin importar su conjugación."}
+          - {text: "El subjuntivo se forma siempre desde el infinitivo, sin tomar la raíz de la primera persona."}
+        apply:
+          - {text: "Espero que o Rafa ___ o texto do catálogo. (revisar)", answers: ["revise"], dims: {verb: ar, trigger: desejo}}
+          - {text: "Quero que você ___ um café antes da reunião. (tomar)", answers: ["tome"], dims: {verb: ar, trigger: desejo}}
+          - {text: "É bom que a Ana ___ o cartaz ainda hoje. (fazer)", answers: ["faça"], dims: {verb: eu_stem, trigger: avaliacao}}
+        curiosities: ["Los verbos terminados en *-gar*, *-car* y *-çar* ajustan la ortografía antes de *-e*: *chegar → chegue*, *ficar → fique*, *começar → comece*."]
+        reviewed: true
+
+      - id: b1t1-1-det-irregulares
+        type: detective
+        tag: b1.subj.presente
+        sentences:
+          - {pt: "Espero que a abertura seja um sucesso.", highlight: "seja"}
+          - {pt: "Tomara que tudo esteja pronto às sete.", highlight: "esteja"}
+          - {pt: "Talvez o Tom vá de metrô até a Lapa.", highlight: "vá"}
+          - {pt: "Duvido que o Martín saiba o endereço exato.", highlight: "saiba"}
+          - {pt: "Não acho que a luz dê problema hoje.", highlight: "dê"}
+        rules:
+          - {text: "Verbos muy frecuentes como *ser*, *estar*, *ir*, *dar*, *saber* y *querer* tienen formas irregulares propias en presente del subjuntivo.", correct: true}
+          - {text: "Esos verbos usan exactamente las mismas formas escritas que en español."}
+          - {text: "Después de *talvez* y *duvido que*, el verbo se mantiene en presente del indicativo."}
+        apply:
+          - {text: "Espero que o evento ___ muito tranquilo. (ser)", answers: ["seja"], dims: {verb: irreg, trigger: desejo}}
+          - {text: "Tomara que o tempo ___ firme no sábado. (estar)", answers: ["esteja"], dims: {verb: irreg, trigger: desejo}}
+          - {text: "Talvez a Lea ___ ao centro cultural mais tarde. (ir)", answers: ["vá"], dims: {verb: irreg, trigger: duvida}}
+        reviewed: true
+
+      - id: b1t1-1-ch-talvez
+        type: choice
+        tag: b1.subj.presente
+        prompt: "O Rafa não tem certeza sobre a presença do fotógrafo convidado. Qual frase está certa?"
+        prompt_es: "El Rafa no está seguro sobre la presencia del fotógrafo invitado. ¿Qué frase está bien?"
+        options:
+          - {text: "Talvez o fotógrafo venha para a abertura.", correct: true}
+          - {text: "Talvez o fotógrafo vem para a abertura.", rule: "Cuando *talvez* va antes del verbo, en portugués exige presente del subjuntivo."}
+          - {text: "Talvez o fotógrafo vêm para a abertura.", rule: "Además de estar en indicativo, la forma plural no concuerda con el sujeto singular."}
+          - {text: "Talvez o fotógrafo vir para a abertura.", rule: "Después de *talvez* el verbo debe ir conjugado en subjuntivo, nunca en infinitivo."}
+        dims: {verb: eu_stem, trigger: duvida}
+        reviewed: true
+
+      - id: b1t1-1-ch-embora
+        type: choice
+        tag: b1.subj.presente
+        prompt: "Mesmo cansada, a Ana decide ajudar na iluminação. Qual frase usa o modo correto?"
+        prompt_es: "Aunque está cansada, la Ana decide ayudar con la iluminación. ¿Qué frase usa el modo correcto?"
+        options:
+          - {text: "Embora esteja cansada, a Ana ajuda na montagem.", correct: true}
+          - {text: "Embora está cansada, a Ana ajuda na montagem.", rule: "En portugués, *embora* exige siempre subjuntivo, incluso para hechos reales."}
+          - {text: "Embora ser cansada, a Ana ajuda na montagem.", rule: "El verbo debe conjugarse en subjuntivo y expresar un estado temporal."}
+        dims: {verb: irreg, trigger: conjuncao}
+        reviewed: true
+
+      # Reserva
+      - id: b1t1-1-det-raiz-eu
+        type: detective
+        tag: b1.subj.presente
+        reserve: true
+        sentences:
+          - {pt: "Peço que você tenha paciência com o som.", highlight: "tenha"}
+          - {pt: "É importante que o Tom diga a verdade.", highlight: "diga"}
+          - {pt: "Espero que eles possam ficar até o fim.", highlight: "possam"}
+          - {pt: "Prefiro que você ouça a gravação inteira.", highlight: "ouça"}
+        rules:
+          - {text: "Cuando un verbo cambia de raíz en la primera persona del presente del indicativo, conserva esa misma raíz en todo el presente del subjuntivo.", correct: true}
+          - {text: "Solo la primera persona cambia de raíz; las demás vuelven a la raíz del infinitivo."}
+          - {text: "Los verbos en *-er* y *-ir* usan la terminación *-e* cuando tienen raíz irregular."}
+        apply:
+          - {text: "Espero que você ___ tempo para ver as fotos. (ter)", answers: ["tenha"], dims: {verb: eu_stem, trigger: desejo}}
+          - {text: "É importante que o público ___ bem o discurso. (ouvir)", answers: ["ouça"], dims: {verb: eu_stem, trigger: avaliacao}}
+        reviewed: true
+
+      - id: b1t1-1-ch-nao-acho
+        type: choice
+        tag: b1.subj.presente
+        reserve: true
+        prompt: "O Leo duvida que a sala comporte cem convidados. Como ele expressa essa dúvida?"
+        prompt_es: "El Leo duda que la sala tenga lugar para cien invitados. ¿Cómo expresa esa duda?"
+        options:
+          - {text: "Não acho que a sala tenha espaço para cem pessoas.", correct: true}
+          - {text: "Não acho que a sala tem espaço para cem pessoas.", rule: "En forma negativa, *não acho que* expresa duda y exige presente del subjuntivo."}
+          - {text: "Não acho que a sala ter espaço para cem pessoas.", rule: "Después de *não acho que* el verbo va conjugado en subjuntivo, no en infinitivo."}
+        dims: {verb: eu_stem, trigger: duvida}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Lista de tarefas da abertura", context: "Quinta · 20:00 · cada amigo revisa os pedidos para a inauguração", context_es: "Jueves · 20:00 · cada amigo revisa los pedidos para la inauguración"}
+    exercises:
+      - id: b1t1-2-gap-chegar
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete o desejo da Ana sobre o horário (chegar)."
+        context_es: "Completá el deseo de la Ana sobre el horario (chegar)."
+        text: "Espero que vocês ___ antes das seis horas."
+        answers: ["cheguem"]
+        dims: {verb: ar, trigger: desejo}
+        errors:
+          - {answer: "chegem", rule: "Antes de *-e*, la *g* necesita *u* para mantener el mismo sonido."}
+          - {answer: "chegam", rule: "Después de *espero que* se usa presente del subjuntivo, no indicativo."}
+        reviewed: true
+
+      - id: b1t1-2-gap-ficar
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete o pedido sobre a iluminação (ficar)."
+        context_es: "Completá el pedido sobre la iluminación (ficar)."
+        text: "Quero que a galeria ___ bem iluminada."
+        answers: ["fique"]
+        dims: {verb: ar, trigger: desejo}
+        errors:
+          - {answer: "fice", rule: "Los verbos en *-car* cambian *c* por *qu* antes de *-e*."}
+          - {answer: "fica", rule: "Después de *quero que* el verbo va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-2-gap-comecar
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete a recomendação sobre a música (começar)."
+        context_es: "Completá la recomendación sobre la música (começar)."
+        text: "É importante que a música ___ na hora certa."
+        answers: ["comece"]
+        dims: {verb: ar, trigger: avaliacao}
+        errors:
+          - {answer: "começe", rule: "En portugués nunca se escribe *ç* antes de *e*."}
+          - {answer: "começa", rule: "La valoración *é importante que* exige presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-2-gap-fazer
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete o pedido da Lea para o amigo (fazer)."
+        context_es: "Completá el pedido de la Lea para el amigo (fazer)."
+        text: "Peço que você ___ a lista de convidados."
+        answers: ["faça"]
+        dims: {verb: eu_stem, trigger: desejo}
+        errors:
+          - {answer: "faz", rule: "Después de *peço que* el verbo va en subjuntivo, tomando la raíz de *eu*."}
+          - {answer: "faza", rule: "El verbo conserva la *ç* de la primera persona del presente del indicativo."}
+        reviewed: true
+
+      - id: b1t1-2-gap-poder
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete a dúvida sobre o horário do Martín (poder)."
+        context_es: "Completá la duda sobre el horario del Martín (poder)."
+        text: "Duvido que o Martín ___ sair cedo do trabalho."
+        answers: ["possa"]
+        dims: {verb: eu_stem, trigger: duvida}
+        errors:
+          - {answer: "pode", rule: "Después de *duvido que* el verbo va en presente del subjuntivo."}
+          - {answer: "pueda", rule: "*pueda* es del español: en portugués toma la raíz de *eu posso*."}
+        reviewed: true
+
+      - id: b1t1-2-gap-dormir
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete o conselho da Ana para o Leo (dormir)."
+        context_es: "Completá el consejo de la Ana para el Leo (dormir)."
+        text: "A Ana pede que o Leo ___ bem antes do evento."
+        answers: ["durma"]
+        dims: {verb: eu_stem, trigger: desejo}
+        errors:
+          - {answer: "dorme", rule: "Después de *pede que*, el verbo va en presente del subjuntivo."}
+          - {answer: "duerma", rule: "*duerma* es del español: en portugués conserva la *u* de *eu durmo* sin diptongo."}
+        reviewed: true
+
+      - id: b1t1-2-gap-saber
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete a recomendação sobre o endereço (saber)."
+        context_es: "Completá la recomendación sobre la dirección (saber)."
+        text: "É bom que todo mundo ___ onde fica a entrada."
+        answers: ["saiba"]
+        dims: {verb: irreg, trigger: avaliacao}
+        errors:
+          - {answer: "sabe", rule: "La valoración *é bom que* exige presente del subjuntivo."}
+          - {answer: "sepa", rule: "*sepa* es del español: en portugués *saber* tiene forma irregular con diptongo *ai*."}
+        reviewed: true
+
+      - id: b1t1-2-gap-querer
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete a frase sobre a agenda do Tom (querer)."
+        context_es: "Completá la frase sobre la agenda del Tom (querer)."
+        text: "Embora o Tom ___ ajudar, hoje ele está sem tempo."
+        answers: ["queira"]
+        dims: {verb: irreg, trigger: conjuncao}
+        errors:
+          - {answer: "quer", rule: "*embora* exige siempre presente del subjuntivo."}
+          - {answer: "quiera", rule: "*quiera* es del español: en portugués el diptongo es *ei*."}
+        reviewed: true
+
+      - id: b1t1-2-se-ir-vai
+        type: spot-error
+        tag: b1.subj.presente
+        prompt: "Mensagem do Rafa no grupo da exposição. Há um erro."
+        prompt_es: "Mensaje del Rafa en el grupo de la exposición. Hay un error."
+        tokens: ["Talvez", "a", "Lea", "vai", "ao", "evento", "de", "táxi."]
+        wrong: 3
+        corrections: ["vá"]
+        rule: "Cuando *talvez* va antes del verbo, *ir* se conjuga en presente del subjuntivo."
+        dims: {verb: irreg, trigger: duvida}
+        reviewed: true
+
+      - id: b1t1-2-ord-espero-seja
+        type: order
+        tag: b1.subj.presente
+        prompt: "Deseje sucesso para a mostra de fotografia."
+        prompt_es: "Deseás éxito para la muestra de fotografía."
+        chunks: ["a exposição", "seja", "espero que", "um sucesso"]
+        answers: [["espero que", "a exposição", "seja", "um sucesso"]]
+        dims: {verb: irreg, trigger: desejo}
+        reviewed: true
+
+      - id: b1t1-2-se-ser-e
+        type: spot-error
+        tag: b1.subj.presente
+        prompt: "Comentário do Leo sobre a sala. Há um erro."
+        prompt_es: "Comentario del Leo sobre la sala. Hay un error."
+        tokens: ["É", "pena", "que", "o", "espaço", "é", "tão", "pequeno."]
+        wrong: 5
+        corrections: ["seja"]
+        rule: "La valoración *é pena que* exige el verbo *ser* en presente del subjuntivo."
+        dims: {verb: irreg, trigger: avaliacao}
+        reviewed: true
+
+      - id: b1t1-2-ord-antes-que-chova
+        type: order
+        tag: b1.subj.presente
+        prompt: "Avise que é melhor guardar as caixas antes da chuva."
+        prompt_es: "Avisás que es mejor guardar las cajas antes de la lluvia."
+        chunks: ["antes que", "as caixas", "chova", "vamos guardar"]
+        answers: [["vamos guardar", "as caixas", "antes que", "chova"]]
+        dims: {verb: er_ir, trigger: conjuncao}
+        reviewed: true
+
+      - id: b1t1-2-ch-dar-tempo
+        type: choice
+        tag: b1.subj.presente
+        prompt: "O Rafa olha o relógio e desconfia do prazo. Qual frase está certa?"
+        prompt_es: "El Rafa mira el reloj y duda del plazo. ¿Qué frase está bien?"
+        options:
+          - {text: "Não acho que dê tempo de testar o projetor.", correct: true}
+          - {text: "Não acho que dá tempo de testar o projetor.", rule: "En forma negativa, *não acho que* exige presente del subjuntivo."}
+          - {text: "Não acho que de tempo de testar o projetor.", rule: "La forma singular del subjuntivo de *dar* lleva acento circunflejo."}
+        dims: {verb: irreg, trigger: duvida}
+        reviewed: true
+
+      - id: b1t1-2-ord-para-que-vejam
+        type: order
+        tag: b1.subj.presente
+        prompt: "Explique a finalidade das luzes no corredor."
+        prompt_es: "Explicás el objetivo de las luces en el pasillo."
+        chunks: ["as fotos", "para que", "os visitantes", "vejam"]
+        answers: [["para que", "os visitantes", "vejam", "as fotos"]]
+        dims: {verb: eu_stem, trigger: conjuncao}
+        reviewed: true
+
+      # Reserva
+      - id: b1t1-2-se-pedir
+        type: spot-error
+        tag: b1.subj.presente
+        reserve: true
+        prompt: "Sugestão da Ana para o Martín. Há um erro."
+        prompt_es: "Sugerencia de la Ana para el Martín. Hay un error."
+        tokens: ["Prefiro", "que", "você", "pede", "ajuda", "ao", "Rafa."]
+        wrong: 3
+        corrections: ["peça"]
+        rule: "Después de *prefiro que*, el verbo *pedir* toma la raíz de *eu peço* y va en subjuntivo."
+        dims: {verb: eu_stem, trigger: desejo}
+        reviewed: true
+
+      - id: b1t1-2-ord-talvez-traga
+        type: order
+        tag: b1.subj.presente
+        reserve: true
+        prompt: "Diga que o Tom pode levar o violão para o encerramento."
+        prompt_es: "Decís que el Tom tal vez lleve la guitarra para el cierre."
+        chunks: ["o violão", "talvez", "traga", "o Tom"]
+        answers: [["talvez", "o Tom", "traga", "o violão"]]
+        dims: {verb: eu_stem, trigger: duvida}
+        reviewed: true
+
+      - id: b1t1-2-se-por
+        type: spot-error
+        tag: b1.subj.presente
+        reserve: true
+        prompt: "Recado do curador para a equipe. Há um erro."
+        prompt_es: "Nota del curador para el equipo. Hay un error."
+        tokens: ["Quero", "que", "vocês", "põem", "os", "quadros", "na", "parede."]
+        wrong: 3
+        corrections: ["ponham"]
+        rule: "Después de *quero que*, el verbo *pôr* se conjuga en presente del subjuntivo."
+        dims: {verb: eu_stem, trigger: desejo}
+        reviewed: true
+
+      - id: b1t1-2-ord-embora-haja
+        type: order
+        tag: b1.subj.presente
+        reserve: true
+        prompt: "Diga que o grupo vai chegar cedo apesar do trânsito."
+        prompt_es: "Decís que el grupo va a llegar temprano a pesar del tránsito."
+        chunks: ["o grupo", "muito trânsito,", "embora haja", "vai chegar cedo"]
+        answers: [["embora haja", "muito trânsito,", "o grupo", "vai chegar cedo"]]
+        dims: {verb: irreg, trigger: conjuncao}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Recado da curadora", context: "Sexta · 14:00 · a Ana envia as orientações finais no grupo da exposição", context_es: "Viernes · 14:00 · la Ana manda las indicaciones finales en el grupo de la exposición"}
+    exercises:
+      - id: b1t1-3-read-recado
+        type: reading
+        title: "Últimos ajustes para a abertura!"
+        text: |
+          Pessoal, a inauguração é hoje às sete da noite! Quero que todos cheguem à galeria às seis, assim teremos tempo de testar o som e a luz.
+          Embora a previsão indique chuva no fim da tarde, não acho que haja problema com o público. Mesmo assim, peço que o Leo traga mais dois guarda-chuvas grandes para a entrada.
+          O Martín avisou que talvez venha um pouco atrasado por causa do trânsito na Lapa, então prefiro que a Lea faça a apresentação inicial dos artistas.
+          É importante que cada pessoa saiba o roteiro da visita guiada; também quero que ninguém fique sem crachá. Espero que a noite seja inesquecível!
+          Ana
+        questions:
+          - tag: b1.subj.presente
+            prompt: "Por que a Ana quer que o grupo chegue às seis?"
+            options:
+              - {text: "Porque assim terão tempo de testar o som e a luz.", correct: true}
+              - {text: "Porque a inauguração começa às seis.", rule: "La inauguración es a las siete de la noche.", content: true}
+              - {text: "Porque o Martín chega antes de todos.", rule: "El Martín avisó que tal vez llegue tarde.", content: true}
+            dims: {verb: eu_stem, trigger: conjuncao}
+          - tag: b1.subj.presente
+            prompt: "O que a Ana pede ao Leo por causa da previsão do tempo?"
+            options:
+              - {text: "Que traga mais dois guarda-chuvas grandes.", correct: true}
+              - {text: "Que cancele a abertura na galeria.", rule: "Ella no cree que la lluvia impida la llegada del público.", content: true}
+              - {text: "Que faça a apresentação inicial dos artistas.", rule: "Esa tarea se la pide a la Lea.", content: true}
+            dims: {verb: eu_stem, trigger: desejo}
+          - tag: b1.subj.presente
+            prompt: "Por que a Ana prefere que a Lea apresente os artistas?"
+            options:
+              - {text: "Porque o Martín talvez venha atrasado.", correct: true}
+              - {text: "Porque o Martín não conhece os artistas.", rule: "El motivo es el tránsito en Lapa.", content: true}
+              - {text: "Porque a Lea vai sair mais cedo.", rule: "El mensaje no dice eso.", content: true}
+            dims: {verb: eu_stem, trigger: duvida}
+          - tag: b1.subj.presente
+            prompt: "O que a Ana considera importante antes de receber o público?"
+            options:
+              - {text: "Que todos saibam o roteiro e usem crachá.", correct: true}
+              - {text: "Que ninguém entre com guarda-chuva.", rule: "De hecho, pide paraguas grandes para la entrada.", content: true}
+              - {text: "Que o som fique desligado na abertura.", rule: "Van a probar el sonido antes de abrir.", content: true}
+            dims: {verb: irreg, trigger: avaliacao}
+        reviewed: true
+
+      - id: b1t1-3-tr-espero-venha
+        type: translate
+        tag: b1.subj.presente
+        from: es
+        source: "Espero que él venga hoy."
+        answers: ["Espero que ele venha hoje."]
+        dims: {verb: eu_stem, trigger: desejo}
+        errors:
+          - {answer: "Espero que ele vem hoje.", rule: "Después de *espero que*, el verbo *vir* va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-3-se-esteja
+        type: spot-error
+        tag: b1.subj.presente
+        prompt: "Mensagem do Tom sobre o áudio. Há um erro."
+        prompt_es: "Mensaje del Tom sobre el audio. Hay un error."
+        tokens: ["Tomara", "que", "o", "som", "está", "bem", "regulado", "hoje."]
+        wrong: 4
+        corrections: ["esteja"]
+        rule: "Después de *tomara que*, el verbo *estar* se conjuga en presente del subjuntivo."
+        dims: {verb: irreg, trigger: desejo}
+        reviewed: true
+
+      - id: b1t1-3-tr-importante-facam
+        type: translate
+        tag: b1.subj.presente
+        from: es
+        source: "Es importante que ustedes hagan silencio."
+        answers: ["É importante que vocês façam silêncio."]
+        dims: {verb: eu_stem, trigger: avaliacao}
+        errors:
+          - {answer: "É importante que vocês fazem silêncio.", rule: "La valoración *é importante que* exige presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-3-se-haja
+        type: spot-error
+        tag: b1.subj.presente
+        prompt: "Frase da Lea sobre o público. Há um erro."
+        prompt_es: "Frase de la Lea sobre el público. Hay un error."
+        tokens: ["Espero", "que", "há", "muitas", "pessoas", "na", "galeria."]
+        wrong: 2
+        corrections: ["haja"]
+        rule: "Después de *espero que*, el verbo impersonal *haver* usa su forma irregular de subjuntivo."
+        dims: {verb: irreg, trigger: desejo}
+        reviewed: true
+
+      - id: b1t1-3-tr-talvez-saiba
+        type: translate
+        tag: b1.subj.presente
+        from: es
+        source: "Tal vez ella sepa la respuesta."
+        answers: ["Talvez ela saiba a resposta."]
+        dims: {verb: irreg, trigger: duvida}
+        errors:
+          - {answer: "Talvez ela sabe a resposta.", rule: "Con *talvez* antes del verbo, *saber* va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-3-se-venham
+        type: spot-error
+        tag: b1.subj.presente
+        prompt: "Convite do Rafa para a abertura. Há um erro."
+        prompt_es: "Invitación del Rafa para la abertura. Hay un error."
+        tokens: ["Quero", "que", "os", "amigos", "vêm", "para", "a", "festa."]
+        wrong: 4
+        corrections: ["venham"]
+        rule: "Después de *quero que*, el verbo *vir* se conjuga en presente del subjuntivo."
+        dims: {verb: eu_stem, trigger: desejo}
+        reviewed: true
+
+      - id: b1t1-3-tr-embora-chova
+        type: translate
+        tag: b1.subj.presente
+        from: es
+        source: "Aunque llueva, vamos a salir."
+        answers: ["Embora chova, nós vamos sair.", "Embora chova, vamos sair."]
+        dims: {verb: er_ir, trigger: conjuncao}
+        errors:
+          - {answer: "Embora chove, vamos sair.", rule: "*embora* exige siempre el verbo en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-3-se-diga
+        type: spot-error
+        tag: b1.subj.presente
+        prompt: "Recado do Martín para o Leo. Há um erro."
+        prompt_es: "Nota del Martín para el Leo. Hay un error."
+        tokens: ["Peço", "que", "você", "diz", "a", "verdade", "agora."]
+        wrong: 3
+        corrections: ["diga"]
+        rule: "Después de *peço que*, el verbo *dizer* va en presente del subjuntivo."
+        dims: {verb: eu_stem, trigger: desejo}
+        reviewed: true
+
+      # Reserva
+      - id: b1t1-3-tr-duvido-possa
+        type: translate
+        tag: b1.subj.presente
+        reserve: true
+        from: es
+        source: "Dudo que él pueda venir."
+        answers: ["Duvido que ele possa vir."]
+        dims: {verb: eu_stem, trigger: duvida}
+        errors:
+          - {answer: "Duvido que ele pode vir.", rule: "Después de *duvido que*, el verbo *poder* va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-3-se-oucam
+        type: spot-error
+        tag: b1.subj.presente
+        reserve: true
+        prompt: "Anotação da Ana sobre o discurso. Há um erro."
+        prompt_es: "Anotación de la Ana sobre el discurso. Hay un error."
+        tokens: ["É", "bom", "que", "todos", "ouvem", "o", "discurso", "inteiro."]
+        wrong: 4
+        corrections: ["ouçam"]
+        rule: "Después de *é bom que*, el verbo *ouvir* toma la raíz de la primera persona y va en subjuntivo."
+        dims: {verb: eu_stem, trigger: avaliacao}
+        reviewed: true
+
+      - id: b1t1-3-tr-prefiro-fique
+        type: translate
+        tag: b1.subj.presente
+        reserve: true
+        from: es
+        source: "Prefiero que te quedes aquí."
+        answers: ["Prefiro que você fique aqui."]
+        dims: {verb: ar, trigger: desejo}
+        errors:
+          - {answer: "Prefiro que você fica aqui.", rule: "Después de *prefiro que*, el verbo *ficar* va en subjuntivo con cambio ortográfico."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Noite de inauguração no Rio", context: "Sexta · 18:30 · você coordena os detalhes finais na galeria com os amigos", context_es: "Viernes · 18:30 · coordinás los detalles finales en la galería con los amigos"}
+    field: cultura
+    exercises:
+      - id: b1t1-4-sit-recepcao
+        type: situation
+        scene: {title: "Na recepção da galeria", context: "18:35 · você combina a entrada dos convidados com a Ana", context_es: "18:35 · coordinás el ingreso de los invitados con la Ana"}
+        bubbles:
+          - {who: them, text: "Os primeiros visitantes já estão na calçada. Alguma recomendação para a equipe?"}
+          - {who: me, text: "Sim! Quero que todos ___ (ficar) perto da porta principal e espero que o evento ___ (ser) muito acolhedor."}
+        gaps:
+          - tag: b1.subj.presente
+            answers: ["fiquem"]
+            dims: {verb: ar, trigger: desejo}
+            errors:
+              - {answer: "ficam", rule: "Después de *quero que* el verbo va en presente del subjuntivo."}
+              - {answer: "ficem", rule: "Antes de *-e*, *c* cambia a *qu*."}
+          - tag: b1.subj.presente
+            answers: ["seja"]
+            dims: {verb: irreg, trigger: desejo}
+            errors:
+              - {answer: "é", rule: "Después de *espero que*, *ser* usa su forma irregular de subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-tf-espero-chegar
+        type: transform
+        tag: b1.subj.presente
+        source: "O Leo chega cedo à galeria."
+        instruction: "Reescreva a frase começando com *Espero que*."
+        answers: ["Espero que o Leo chegue cedo à galeria."]
+        dims: {verb: ar, trigger: desejo}
+        reviewed: true
+
+      - id: b1t1-4-sit-iluminacao
+        type: situation
+        scene: {title: "Na sala de fotografia", context: "18:50 · você ajusta os quadros e as luzes com o Rafa", context_es: "18:50 · ajustás los cuadros y las luces con el Rafa"}
+        bubbles:
+          - {who: them, text: "A parede do fundo ainda está um pouco escura. O que você sugere?"}
+          - {who: me, text: "Prefiro que você ___ (pôr) mais um refletor aqui, antes que o público ___ (entrar) na sala."}
+        gaps:
+          - tag: b1.subj.presente
+            answers: ["ponha"]
+            dims: {verb: eu_stem, trigger: desejo}
+            errors:
+              - {answer: "põe", rule: "Después de *prefiro que*, el verbo *pôr* va en presente del subjuntivo."}
+              - {answer: "ponga", rule: "*ponga* es del español: en portugués toma la raíz *ponh-*."}
+          - tag: b1.subj.presente
+            answers: ["entre"]
+            dims: {verb: ar, trigger: conjuncao}
+            errors:
+              - {answer: "entra", rule: "Después de *antes que* el verbo va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-gap-embora-estar
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete o comentário do Tom sobre o clima (estar)."
+        context_es: "Completá el comentario del Tom sobre el clima (estar)."
+        text: "Embora ___ chovendo lá fora, a galeria está cheia."
+        answers: ["esteja"]
+        dims: {verb: irreg, trigger: conjuncao}
+        errors:
+          - {answer: "está", rule: "*embora* exige siempre presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-sit-discurso
+        type: situation
+        scene: {title: "Antes da fala inicial", context: "19:15 · a Lea está nervosa com o microfone", context_es: "19:15 · la Lea está nerviosa con el micrófono"}
+        bubbles:
+          - {who: them, text: "Estou um pouco nervosa para apresentar os fotógrafos. E se o microfone falhar?"}
+          - {who: me, text: "Fique calma: duvido que o som ___ (dar) problema hoje. É importante que você ___ (falar) devagar e aproveite o momento."}
+        gaps:
+          - tag: b1.subj.presente
+            answers: ["dê"]
+            dims: {verb: irreg, trigger: duvida}
+            errors:
+              - {answer: "dá", rule: "Después de *duvido que*, el verbo *dar* va en presente del subjuntivo."}
+              - {answer: "de", rule: "La forma singular del subjuntivo de *dar* lleva acento circunflejo."}
+          - tag: b1.subj.presente
+            answers: ["fale"]
+            dims: {verb: ar, trigger: avaliacao}
+            errors:
+              - {answer: "fala", rule: "La valoración *é importante que* exige presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-tf-talvez-trazer
+        type: transform
+        tag: b1.subj.presente
+        source: "O Martín traz os catálogos impressos."
+        instruction: "Reescreva a frase começando com *Talvez*."
+        answers: ["Talvez o Martín traga os catálogos impressos."]
+        dims: {verb: eu_stem, trigger: duvida}
+        reviewed: true
+
+      - id: b1t1-4-gap-para-que-ouvir
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete o pedido da Ana sobre o áudio (ouvir)."
+        context_es: "Completá el pedido de la Ana sobre el audio (ouvir)."
+        text: "Vou aumentar o volume para que todos ___ a entrevista."
+        answers: ["ouçam"]
+        dims: {verb: eu_stem, trigger: conjuncao}
+        errors:
+          - {answer: "ouvem", rule: "Después de *para que*, el verbo *ouvir* toma la raíz de *eu ouço* en subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-sit-pos-evento
+        type: situation
+        scene: {title: "No encerramento da mostra", context: "21:30 · você conversa com o Leo sobre o jantar de comemoração", context_es: "21:30 · charlás con el Leo sobre la cena de festejo"}
+        bubbles:
+          - {who: them, text: "A exposição foi incrível! A gente vai jantar na Lapa após fechar?"}
+          - {who: me, text: "Claro! Só espero que ainda ___ (haver) mesa livre no restaurante; espero também que o Tom ___ (poder) ir com a gente."}
+        gaps:
+          - tag: b1.subj.presente
+            answers: ["haja"]
+            dims: {verb: irreg, trigger: desejo}
+            errors:
+              - {answer: "há", rule: "Después de *espero que*, *haver* usa su forma irregular de subjuntivo."}
+              - {answer: "hajam", rule: "Con sentido de existir, *haver* es impersonal y va siempre en singular."}
+          - tag: b1.subj.presente
+            answers: ["possa"]
+            dims: {verb: eu_stem, trigger: desejo}
+            errors:
+              - {answer: "pode", rule: "Después de *espero que*, *poder* se conjuga en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-gap-nao-acho-ir
+        type: gap
+        tag: b1.subj.presente
+        context: "Complete a dúvida da Lea sobre o transporte (ir)."
+        context_es: "Completá la duda de la Lea sobre el transporte (ir)."
+        text: "Não acho que o Rafa ___ de ônibus tão tarde."
+        answers: ["vá"]
+        dims: {verb: irreg, trigger: duvida}
+        errors:
+          - {answer: "vai", rule: "En forma negativa, *não acho que* exige presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-dict-abertura
+        type: dictation
+        tag: b1.subj.presente
+        text: "Espero que a exposição seja um sucesso e todos possam vir."
+        dims: {verb: irreg, trigger: desejo}
+        reviewed: true
+
+      # Reserva
+      - id: b1t1-4-tf-embora-ter
+        type: transform
+        tag: b1.subj.presente
+        reserve: true
+        source: "Eles têm pouco tempo para montar a sala."
+        instruction: "Reescreva a frase começando com *Embora*."
+        answers: ["Embora eles tenham pouco tempo para montar a sala.", "Embora tenham pouco tempo para montar a sala."]
+        dims: {verb: eu_stem, trigger: conjuncao}
+        reviewed: true
+
+      - id: b1t1-4-gap-querer
+        type: gap
+        tag: b1.subj.presente
+        reserve: true
+        context: "Complete o comentário da Ana sobre os visitantes (querer)."
+        context_es: "Completá el comentario de la Ana sobre los visitantes (querer)."
+        text: "Talvez o público ___ conversar com os artistas no final."
+        answers: ["queira"]
+        dims: {verb: irreg, trigger: duvida}
+        errors:
+          - {answer: "quer", rule: "Cuando *talvez* va antes del verbo, *querer* va en presente del subjuntivo."}
+        reviewed: true
+
+      - id: b1t1-4-dict-conselho
+        type: dictation
+        tag: b1.subj.presente
+        reserve: true
+        text: "É importante que você durma bem antes da viagem."
+        dims: {verb: eu_stem, trigger: avaliacao}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Conselhos e recados do evento", context: "Sábado · 11:00 · você escreve recomendações e desejos para os amigos no Rio", context_es: "Sábado · 11:00 · escribís recomendaciones y deseos para los amigos en Río"}
+    exercises:
+      - id: b1t1-5-wg-organizacao
+        type: writing-guided
+        topic: b1.t1
+        prompt: "Você está ajudando a organizar uma mostra de música e fotografia no centro cultural. Escreva uma mensagem para o grupo com pedidos, desejos e cuidados importantes antes da abertura."
+        prompt_es: "Estás ayudando a organizar una muestra de música y fotografía en el centro cultural. Escribí un mensaje al grupo con pedidos, deseos y cuidados importantes antes de la abertura."
+        constraints:
+          - "Usá al menos cuatro disparadores distintos de subjuntivo (*espero que*, *quero que*, *é importante que*, *antes que*, *para que* o *embora*)."
+          - "Incluí al menos dos verbos irregulares (*seja*, *esteja*, *vá*, *dê*, *saiba*, *queira* o *haja*)."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Invertí la vocal a partir de *eu*: *-ar → -e* (*chegue*, *fique*) y *-er / -ir → -a* (*faça*, *traga*, *venha*)."
+          - "Usá *para que* o *antes que* para conectar tus recomendaciones con naturalidad."
+        checklist:
+          - "Usaste al menos cuatro disparadores distintos de presente del subjuntivo."
+          - "Conjugaste bien al menos dos verbos irregulares en subjuntivo."
+          - "El mensaje tiene tono natural de coordinación entre amigos."
+        model: "Oi, pessoal! Quero que todos cheguem ao centro cultural às seis, assim teremos calma na montagem. É importante que o som esteja testado antes que o público entre na sala. Embora a previsão indique chuva, espero que haja bastante movimento hoje à noite. Peço que o Leo traga os convites extras; também peço que a Lea revise a lista na porta. Tomara que a mostra seja um grande sucesso!"
+        reviewed: true
+
+      - id: b1t1-5-wg-conselho-amigo
+        type: writing-guided
+        topic: b1.t1
+        prompt: "O Martín vai apresentar o primeiro projeto dele em público na semana que vem e pediu seus conselhos. Escreva uma resposta dando recomendações, expressando apoio e comentando possíveis dúvidas."
+        prompt_es: "El Martín va a presentar su primer proyecto en público la semana que viene y te pidió consejos. Escribí una respuesta dando recomendaciones, expresando apoyo y comentando posibles dudas."
+        constraints:
+          - "Usá al menos una expresión de duda (*talvez*, *duvido que* o *não acho que*)."
+          - "Usá al menos dos expresiones de consejo o valoración (*é bom que*, *é importante que*, *prefiro que* o *peço que*)."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Con *talvez* antes del verbo usá siempre subjuntivo: *Talvez você fique nervoso no começo*."
+          - "Evitá calcos del español como *pueda* (*possa*), *sepa* (*saiba*) o *duerma* (*durma*)."
+        checklist:
+          - "Incluiste al menos una estructura de duda con subjuntivo."
+          - "Usaste recomendaciones con subjuntivo bien conjugado."
+          - "No aparecieron formas del español ni verbos en indicativo tras disparadores."
+        model: "Oi, Martín! Fico muito feliz com a sua apresentação. É importante que você durma bem na véspera e chegue com tempo para testar os slides. Talvez você fique um pouco nervoso nos primeiros minutos, mas duvido que alguém perceba. É bom que você fale devagar para que todo mundo ouça bem as suas ideias. Não acho que dê nenhum problema técnico, e espero que você aproveite bastante!"
+        reviewed: true
+
+      - id: b1t1-5-wf-desejos-mes
+        type: writing-free
+        topic: b1.t1
+        prompt: "Escreva um texto curto falando sobre seus desejos, expectativas e dúvidas para os próximos meses: projetos pessoais, viagens, estudos ou encontros com amigos."
+        prompt_es: "Escribí un texto corto hablando sobre tus deseos, expectativas y dudas para los próximos meses: proyectos personales, viajes, estudios o encuentros con amigos."
+        tips:
+          - "Alterná verbos regulares (*fale*, *escreva*, *viaje*) con verbos de raíz irregular (*faça*, *tenha*, *possa*, *seja*, *vá*)."
+          - "Combiná deseos (*espero que*, *tomara que*) con contrastes usando *embora*."
+        checklist:
+          - "Todos los disparadores de deseo, duda, valoración o concesión llevan subjuntivo."
+          - "Combinaste verbos regulares e irregulares con buena ortografía."
+          - "El texto fluye con naturalidad en portugués brasileño."
+        model: "Para os próximos meses, espero que eu tenha mais tempo livre para estudar português e ler livros novos. Embora a rotina no trabalho esteja corrida, quero que meus fins de semana sejam mais tranquilos. Talvez eu vá visitar alguns amigos no Rio e faça um curso de fotografia. Não acho que dê para viajar para longe agora, mas é bom que a gente aproveite os passeios perto de casa. Tomara que tudo saia como planejei!"
+        reviewed: true

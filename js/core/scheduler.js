@@ -39,7 +39,7 @@ export function pickReview(candidates, state, {now, rng, count, excludeTags = []
   return out;
 }
 
-const same3 = (out, ex) => out.length >= 2 && out.at(-1).tag === ex.tag && out.at(-2).tag === ex.tag;
+const same3 = (out, ex) => Boolean(ex.tag) && out.length >= 2 && out.at(-1).tag === ex.tag && out.at(-2).tag === ex.tag;
 
 // Reparte `review` entre `main` conservando el orden de `main`. Búsqueda con retroceso: nunca deja
 // 3 seguidos del mismo tag si existe algún orden válido; `rng` solo decide qué se prueba primero.
@@ -51,7 +51,7 @@ export function interleave(main, review, rng) {
   const dead = new Set();
   const go = i => {
     if (out.length === total) return true;
-    const k = `${i}|${[...used].join(',')}|${out.at(-2)?.tag}|${out.at(-1)?.tag}`;
+    const k = `${i}|${[...used].sort((a, b) => a - b).join(',')}|${out.at(-2)?.tag}|${out.at(-1)?.tag}`;
     if (dead.has(k)) return false;
     const opts = [];
     const seen = new Set();

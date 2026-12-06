@@ -1,0 +1,774 @@
+# A1 · Unidade 2 · Tema 2: Perguntas e negação.
+# Escena: moviéndose por Rio — pedir direcciones, horarios en la estación y charlar con vecinos en el café.
+# dims.kind: yn (sí/no) | wh (palabra interrogativa) | neg (negación) | resposta (respuesta repitiendo el verbo).
+# Trampas para hispanohablantes:
+# - Sin signo de apertura ¿ (solo ? al final).
+# - Negación con *não* (nunca *no* del español); doble negación natural (*não tem nada*, *não sei, não*).
+# - Responder sí/no repitiendo el verbo (*— Você mora aqui? — Moro.*), no solo *Sim*.
+# - Palabras interrogativas: *onde* (nunca *dónde*), *quem*, *quando*, *como*, *qual/quais*, *quanto*, *o que* / *o quê*, *cadê* (informal), *por que* vs *porque*.
+topic: a1.u2.t2
+tags: [a1.interrog]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En portugués las preguntas llevan solo el signo de cierre (*?*), nunca *¿* al principio. Las preguntas de sí/no tienen el mismo orden que una afirmación: cambia solo la entonación (*Você mora aqui?*)."
+    - "En Brasil, una pregunta de sí/no se responde repitiendo el verbo: *— Você fala português? — Falo.* (o *Falo, sim.*). Responder solo *Sim* suena seco."
+    - "Para negar se pone *não* antes del verbo (*Eu não sei*). Con *nada*, *ninguém* o *nunca* después del verbo, *não* se mantiene (*Não tem nada*, *Não conheço ninguém*). En la charla cotidiana también se repite al final para suavizar: *Não sei, não.*"
+    - "Palabras de pregunta: *o que* (qué; *o quê?* al final), *onde* (dónde; *cadê?* informal), *quem* (quién), *quando* (cuándo), *como* (cómo), *qual / quais* (cuál / cuáles), *quanto/a/os/as* (cuánto), *por que* (por qué, separado en pregunta; *porque* junto en respuesta)."
+  table:
+    head: ["Español", "Portugués", "Ejemplo"]
+    rows:
+      - ["¿Qué?", "O que …? / … o quê?", "O que você faz? · Você faz o quê?"]
+      - ["¿Dónde?", "Onde …? / Cadê …?", "Onde fica o metrô? · Cadê a chave?"]
+      - ["¿Quién?", "Quem …?", "Quem é o professor?"]
+      - ["¿Cuándo? / ¿Cómo?", "Quando …? / Como …?", "Quando abre a loja? · Como você vai?"]
+      - ["¿Cuál / Cuáles?", "Qual / Quais …?", "Qual é o endereço?"]
+      - ["¿Por qué? / Porque", "Por que …? / Porque …", "Por que você não vai? · Porque trabalho."]
+      - ["No / nada / nadie", "não … / não … nada / ninguém", "Eu não sei. · Não tem ninguém aqui."]
+  more:
+    - "*é que* en preguntas: en Brasil es muy común reforzar la palabra interrogativa con *é que* (*Onde é que você mora?*, *O que é que tem para comer?*). No cambia el sentido y suena muy natural."
+    - "*Cadê?* viene de *que é de* y reemplaza a *Onde está?* en la lengua hablada: *Cadê o meu celular?*, *Cadê a Ana?*. No lleva verbo detrás."
+    - "*Por que* vs *porque*: igual que en español, separado en pregunta (*Por que você não vem?*) y junto en respuesta (*Porque eu trabalho*)."
+    - "Negación suave al final (*Não vou, não* / *Não gosto, não*): no equivale a una doble negación lógica; al contrario, hace que el rechazo suene más amable."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Na estação de metrô", context: "Segunda · 9:00 · o Leo e a Mia procuram o caminho para o centro", context_es: "Lunes · 9:00 · el Leo y la Mia buscan el camino hacia el centro"}
+    exercises:
+      - id: u2t2-1-det-respostas
+        type: detective
+        tag: a1.interrog
+        sentences:
+          - {pt: "— Você mora aqui no bairro? — Moro, sim.", highlight: "Moro"}
+          - {pt: "— Vocês falam português? — Falamos!", highlight: "Falamos"}
+          - {pt: "— Tem metrô perto da pousada? — Tem.", highlight: "Tem"}
+          - {pt: "— Você vai ao cinema hoje? — Vou!", highlight: "Vou"}
+        rules:
+          - {text: "En Brasil, las preguntas de sí/no se responden repitiendo el verbo conjugado en la persona del que contesta.", correct: true}
+          - {text: "En Brasil siempre se contesta con una sola palabra invariable sin verbo."}
+          - {text: "En la respuesta el verbo queda siempre en infinitivo."}
+        apply:
+          - {text: "— Você gosta de café? — ___, sim!", answers: ["Gosto"], dims: {kind: resposta}}
+          - {text: "— Você trabalha hoje? — ___!", answers: ["Trabalho"], dims: {kind: resposta}}
+          - {text: "— Vocês têm o mapa? — ___!", answers: ["Temos"], dims: {kind: resposta}}
+        curiosities: ["En Brasil responder solo *Sim* a *Você trabalha aqui?* suena cortante; repetir el verbo (*Trabalho*) es la forma natural."]
+        reviewed: true
+
+      - id: u2t2-1-det-negacao
+        type: detective
+        tag: a1.interrog
+        sentences:
+          - {pt: "Eu não sei o endereço.", highlight: "não"}
+          - {pt: "Hoje não tem aula.", highlight: "não"}
+          - {pt: "Não conheço ninguém neste bairro.", highlight: "ninguém"}
+          - {pt: "Eu não bebo nada de álcool.", highlight: "nada"}
+        rules:
+          - {text: "La partícula negativa va antes del verbo y convive con *nada*, *ninguém* o *nunca* después del verbo.", correct: true}
+          - {text: "Cuando aparece *nada* o *ninguém*, desaparece la palabra negativa antes del verbo."}
+          - {text: "La partícula negativa va siempre al final de la oración."}
+        apply:
+          - {text: "Desculpe, eu ___ sei o horário do ônibus.", answers: ["não"], dims: {kind: neg}}
+          - {text: "Na sala ___ tem ninguém agora.", answers: ["não"], dims: {kind: neg}}
+          - {text: "Hoje nós ___ podemos ir ao centro.", answers: ["não"], dims: {kind: neg}}
+        reviewed: true
+
+      - id: u2t2-1-ch-onde
+        type: choice
+        tag: a1.interrog
+        prompt: "Você sai da pousada e procura a estação de metrô. Qual pergunta está certa?"
+        prompt_es: "Salís de la pousada y buscás la estación de subte. ¿Qué pregunta está bien?"
+        options:
+          - {text: "Onde fica a estação de metrô?", correct: true}
+          - {text: "Dónde fica a estação de metrô?", rule: "Esa palabra es del español: en portugués la palabra de lugar empieza sin *d-* y no lleva tilde."}
+          - {text: "¿Onde fica a estação de metrô?", rule: "En portugués nunca se usa el signo de apertura de pregunta."}
+          - {text: "Quando fica a estação de metrô?", rule: "Esa palabra pregunta por el tiempo, no por el lugar."}
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-1-ch-cade
+        type: choice
+        tag: a1.interrog
+        prompt: "Na cozinha, o Leo procura a chave do quarto de jeito informal. Qual frase é natural no Brasil?"
+        prompt_es: "En la cocina, el Leo busca la llave del cuarto de modo informal. ¿Qué frase es natural en Brasil?"
+        options:
+          - {text: "Gente, cadê a chave do quarto?", correct: true}
+          - {text: "Gente, cadê está a chave do quarto?", rule: "*cadê* ya incluye el verbo *está*: nunca va seguido de *está*."}
+          - {text: "Gente, ¿cadê a chave do quarto?", rule: "En portugués nunca se escribe el signo de apertura."}
+        dims: {kind: wh}
+        reviewed: true
+
+      # Reserva
+      - id: u2t2-1-det-interrogativas
+        type: detective
+        tag: a1.interrog
+        reserve: true
+        sentences:
+          - {pt: "Quem é o professor de português?", highlight: "Quem"}
+          - {pt: "Quando abre o mercado?", highlight: "Quando"}
+          - {pt: "Qual é o endereço da pousada?", highlight: "Qual"}
+          - {pt: "Como você vai para o trabalho?", highlight: "Como"}
+        rules:
+          - {text: "Las palabras interrogativas abren la pregunta y nunca llevan tilde gráfica en portugués (ni signo de apertura).", correct: true}
+          - {text: "Todas las palabras interrogativas llevan tilde gráfica, igual que en español."}
+          - {text: "Las palabras interrogativas van siempre al final de la pregunta."}
+        apply:
+          - {text: "___ é o seu nome?", answers: ["Qual"], dims: {kind: wh}}
+          - {text: "___ fica o parque mais perto?", answers: ["Onde"], dims: {kind: wh}}
+        reviewed: true
+
+      - id: u2t2-1-ch-por-que
+        type: choice
+        tag: a1.interrog
+        reserve: true
+        prompt: "A Mia pergunta o motivo de o Tom faltar ao cinema. Qual pergunta está certa?"
+        prompt_es: "La Mia pregunta el motivo por el cual el Tom falta al cine. ¿Qué pregunta está bien?"
+        options:
+          - {text: "Por que você não vai ao cinema?", correct: true}
+          - {text: "Porque você não vai ao cinema?", rule: "En una pregunta, las dos palabras van separadas; juntas se usan para responder."}
+          - {text: "Por que você no vai ao cinema?", rule: "La negación en portugués lleva tilde nasal, no la forma del español."}
+        dims: {kind: wh}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Pedindo informações na rua", context: "Segunda · 10:30 · perguntas rápidas perto da estação central", context_es: "Lunes · 10:30 · preguntas rápidas cerca de la estación central"}
+    exercises:
+      - id: u2t2-2-se-donde
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Mensagem do Leo para a Ana. Há um erro."
+        prompt_es: "Mensaje del Leo para la Ana. Hay un error."
+        tokens: ["Ana,", "dónde", "fica", "a", "padaria", "boa", "do", "bairro?"]
+        wrong: 1
+        corrections: ["onde"]
+        rule: "Esa palabra es del español: en portugués empieza sin *d-* y no lleva tilde."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-ord-nao-sei
+        type: order
+        tag: a1.interrog
+        prompt: "Diga com sinceridade que você desconhece o endereço."
+        prompt_es: "Decís que no sabés la dirección."
+        chunks: ["eu", "o endereço", "não", "sei"]
+        answers: [["eu", "não", "sei", "o endereço"]]
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-2-se-no-falo
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Frase do Tom no balcão da estação. Há um erro."
+        prompt_es: "Frase del Tom en la ventanilla de la estación. Hay un error."
+        tokens: ["Desculpe,", "eu", "no", "entendo", "muito", "bem."]
+        wrong: 2
+        corrections: ["não"]
+        rule: "*no* en portugués significa 'en el': la negación es otra palabra con tilde nasal."
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-2-ord-onde-fica
+        type: order
+        tag: a1.interrog
+        prompt: "Pergunte a localização da estação de metrô."
+        prompt_es: "Preguntás la ubicación de la estación de subte."
+        chunks: ["a estação", "onde", "de metrô?", "fica"]
+        answers: [["onde", "fica", "a estação", "de metrô?"]]
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-se-quien
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Pergunta da Mia no chat. Há um erro."
+        prompt_es: "Pregunta de la Mia en el chat. Hay un error."
+        tokens: ["Quien", "vai", "ao", "parque", "hoje", "à", "tarde?"]
+        wrong: 0
+        corrections: ["Quem"]
+        rule: "Esa palabra es del español: en portugués termina en *-em* y no lleva *i*."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-ord-o-que
+        type: order
+        tag: a1.interrog
+        prompt: "Pergunte ao Rafa os planos dele para o domingo."
+        prompt_es: "Le preguntás al Rafa qué planes tiene el domingo."
+        chunks: ["o que", "no domingo?", "faz", "você"]
+        answers: [["o que", "você", "faz", "no domingo?"]]
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-ch-resposta-neg
+        type: choice
+        tag: a1.interrog
+        prompt: "Alguém pergunta «Você conhece o centro?». Você responde de jeito natural no Brasil."
+        prompt_es: "Alguien te pregunta «Você conhece o centro?». Respondés de forma natural en Brasil."
+        options:
+          - {text: "Ainda não conheço, não.", correct: true}
+          - {text: "Ainda no conheço.", rule: "*no* en portugués significa 'en el', no sirve para negar."}
+          - {text: "Não conheço sim.", rule: "La negación suave al final repite la negación, nunca *sim*."}
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-2-se-cuando
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Pergunta na bilheteria do cinema. Há um erro."
+        prompt_es: "Pregunta en la boletería del cine. Hay un error."
+        tokens: ["Cuando", "começa", "o", "filme", "brasileiro?"]
+        wrong: 0
+        corrections: ["Quando"]
+        rule: "En portugués las palabras interrogativas de tiempo y cantidad se escriben con *qu-*, no con *cu-*."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-ord-nao-tem-ninguem
+        type: order
+        tag: a1.interrog
+        prompt: "Avise que a recepção está vazia agora."
+        prompt_es: "Avisás que la recepción está vacía ahora."
+        chunks: ["não", "na recepção", "tem", "ninguém"]
+        answers: [["não", "tem", "ninguém", "na recepção"], ["na recepção", "não", "tem", "ninguém"]]
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-2-se-cual
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Pergunta do Martín para o Rafa. Há um erro."
+        prompt_es: "Pregunta del Martín al Rafa. Hay un error."
+        tokens: ["Cual", "é", "o", "horário", "da", "aula", "amanhã?"]
+        wrong: 0
+        corrections: ["Qual"]
+        rule: "En portugués se escribe con *qu-* y sin tilde gráfica."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-ord-quanto
+        type: order
+        tag: a1.interrog
+        prompt: "Pergunte o preço do ingresso na bilheteria."
+        prompt_es: "Preguntás el precio de la entrada en la boletería."
+        chunks: ["custa", "quanto", "o ingresso?"]
+        answers: [["quanto", "custa", "o ingresso?"]]
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-se-nada-sin-nao
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Frase do Tom sobre o bar fechado. Há um erro."
+        prompt_es: "Frase del Tom sobre el bar cerrado. Hay un error."
+        tokens: ["Aqui", "no", "tem", "nada", "aberto", "à", "noite."]
+        wrong: 1
+        corrections: ["não"]
+        rule: "*no* es una contracción ('en el'): la negación en portugués lleva tilde nasal."
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-2-ch-resposta-sim
+        type: choice
+        tag: a1.interrog
+        prompt: "A Ana pergunta: «Você gosta de pão de queijo?». Qual resposta soa mais brasileira?"
+        prompt_es: "La Ana pregunta: «Você gosta de pão de queijo?». ¿Qué respuesta suena más brasileña?"
+        options:
+          - {text: "Gosto, sim!", correct: true}
+          - {text: "Gosta, sim!", rule: "En la respuesta el verbo cambia a la persona del que contesta (*eu*)."}
+          - {text: "Gostar, sim!", rule: "En la respuesta se conjuga el verbo, nunca queda en infinitivo."}
+        dims: {kind: resposta}
+        reviewed: true
+
+      - id: u2t2-2-ord-por-que
+        type: order
+        tag: a1.interrog
+        prompt: "Pergunte ao Leo o motivo de faltar à festa."
+        prompt_es: "Le preguntás al Leo por qué falta a la fiesta."
+        chunks: ["você", "por que", "à festa?", "não vai"]
+        answers: [["por que", "você", "não vai", "à festa?"]]
+        dims: {kind: wh}
+        reviewed: true
+
+      # Reserva
+      - id: u2t2-2-se-cuanto
+        type: spot-error
+        tag: a1.interrog
+        reserve: true
+        prompt: "Pergunta na feira. Há um erro."
+        prompt_es: "Pregunta en la feria. Hay un error."
+        tokens: ["Cuanto", "custa", "o", "suco", "de", "laranja?"]
+        wrong: 0
+        corrections: ["Quanto"]
+        rule: "En portugués se escribe con *qu-*, no con *cu-*."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-ord-cade
+        type: order
+        tag: a1.interrog
+        reserve: true
+        prompt: "Pergunte de jeito informal pelo mapa da cidade."
+        prompt_es: "Preguntás de modo informal dónde está el mapa de la ciudad."
+        chunks: ["o mapa", "da cidade?", "cadê"]
+        answers: [["cadê", "o mapa", "da cidade?"]]
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-2-se-nadie
+        type: spot-error
+        tag: a1.interrog
+        reserve: true
+        prompt: "Mensagem da Lea na porta da pousada. Há um erro."
+        prompt_es: "Mensaje de la Lea en la puerta de la pousada. Hay un error."
+        tokens: ["Não", "tem", "nadie", "na", "varanda", "hoje."]
+        wrong: 2
+        corrections: ["ninguém"]
+        rule: "Esa palabra es del español: en portugués 'nadie' es otra palabra terminada en *-ém*."
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-2-ord-como-voce
+        type: order
+        tag: a1.interrog
+        reserve: true
+        prompt: "Pergunte ao Tom o meio de transporte que ele usa."
+        prompt_es: "Le preguntás al Tom cómo llega al trabajo."
+        chunks: ["para o trabalho?", "você", "como", "vai"]
+        answers: [["como", "você", "vai", "para o trabalho?"]]
+        dims: {kind: wh}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "No balcão de informações", context: "Terça · 11:00 · diálogo gravado na estação de metrô", context_es: "Martes · 11:00 · diálogo en el mostrador de la estación de subte"}
+    exercises:
+      - id: u2t2-3-read-estacao
+        type: reading
+        title: "Na estação central"
+        text: |
+          — Bom dia! Onde fica a linha para o centro?
+          — Fica na plataforma dois, lá embaixo.
+          — E quanto custa o bilhete?
+          — Custa sete reais. Você tem cartão ou dinheiro?
+          — Tenho cartão. O metrô fecha cedo hoje?
+          — Fecha não! Hoje funciona até meia-noite. Mas depois das dez não tem ônibus para Santa Teresa.
+          — Entendi, obrigado!
+        questions:
+          - tag: a1.interrog
+            prompt: "Qual é a resposta do atendente sobre o metrô fechar cedo?"
+            options:
+              - {text: "Ele repete o verbo com negação: «Fecha não!».", correct: true}
+              - {text: "Ele diz que o metrô fecha às dez.", rule: "Lo que se corta a las diez es el colectivo a Santa Teresa.", content: true}
+              - {text: "Ele diz «No fecha».", rule: "En portugués no se niega con *no*."}
+            dims: {kind: neg}
+          - tag: a1.interrog
+            prompt: "Como o passageiro responde à pergunta «Você tem cartão ou dinheiro?»?"
+            options:
+              - {text: "Ele repete o verbo: «Tenho cartão».", correct: true}
+              - {text: "Ele responde que não tem dinheiro nem cartão.", rule: "En el texto dice claramente que lleva tarjeta.", content: true}
+              - {text: "Ele responde «Tem cartão».", rule: "En primera persona el verbo cambia a *eu*."}
+            dims: {kind: resposta}
+          - tag: a1.interrog
+            prompt: "O que acaba depois das dez da noite?"
+            options:
+              - {text: "Não tem mais ônibus para Santa Teresa.", correct: true}
+              - {text: "Não tem mais metrô para o centro.", rule: "El subte funciona hasta medianoche.", content: true}
+              - {text: "Não tem ninguém na plataforma dois.", rule: "El texto no dice eso: buscá la frase con *depois das dez*.", content: true}
+            dims: {kind: neg}
+          - tag: a1.interrog
+            prompt: "Que palavra o passageiro usa para saber o preço?"
+            options:
+              - {text: "Ele pergunta com *quanto*.", correct: true}
+              - {text: "Ele pergunta com *quando*.", rule: "*quando* pregunta por el momento, no por el precio.", content: true}
+              - {text: "Ele pergunta com *cuanto*.", rule: "En portugués se escribe con *qu-*."}
+            dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-3-tr-onde-mora
+        type: translate
+        tag: a1.interrog
+        from: es
+        source: "¿Dónde vivís?"
+        answers: ["Onde você mora?", "Onde mora?", "Onde é que você mora?"]
+        dims: {kind: wh}
+        errors:
+          - {answer: "Dónde você mora?", rule: "En portugués la palabra de lugar va sin *d-* y sin tilde."}
+          - {answer: "¿Onde você mora?", rule: "En portugués nunca se usa el signo de apertura *¿*."}
+          - {answer: "Onde você vive?", rule: "Para preguntar dónde está la casa de alguien, se usa *morar*."}
+        reviewed: true
+
+      - id: u2t2-3-se-porque-pregunta
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Mensagem da Ana para o Leo. Há um erro."
+        prompt_es: "Mensaje de la Ana al Leo. Hay un error."
+        tokens: ["Porque", "você", "não", "come", "nada", "hoje?"]
+        wrong: 0
+        corrections: ["Por que"]
+        rule: "En una pregunta se escriben dos palabras separadas; juntas se usan para dar la causa."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-3-tr-nao-gosto
+        type: translate
+        tag: a1.interrog
+        from: es
+        source: "No me gusta el café con azúcar."
+        answers: ["Eu não gosto de café com açúcar.", "Não gosto de café com açúcar.", "Eu não gosto de café com açúcar, não.", "Não gosto de café com açúcar, não."]
+        dims: {kind: neg}
+        errors:
+          - {answer: "No gosto de café com açúcar.", rule: "*no* significa 'en el': la negación en portugués lleva tilde nasal."}
+          - {answer: "Não me gusta café com açúcar.", rule: "En portugués la persona es el sujeto y se usa *gostar de*."}
+        reviewed: true
+
+      - id: u2t2-3-se-que-final
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Pergunta do Rafa na aula. Há um erro."
+        prompt_es: "Pregunta del Rafa en clase. Hay un error."
+        tokens: ["O", "que", "vocês", "falan", "nessa", "situação?"]
+        wrong: 3
+        corrections: ["falam"]
+        rule: "La tercera del plural termina en *-m*, nunca en *-n*."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-3-tr-quem-e
+        type: translate
+        tag: a1.interrog
+        from: es
+        source: "¿Quién es el profesor?"
+        answers: ["Quem é o professor?", "Quem é o professor"]
+        dims: {kind: wh}
+        errors:
+          - {answer: "Quien é o professor?", rule: "En portugués termina en *-em* y no lleva *i*."}
+          - {answer: "¿Quem é o professor?", rule: "En portugués nunca se usa el signo de apertura *¿*."}
+        reviewed: true
+
+      - id: u2t2-3-se-no-tenho-nada
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Resposta do Tom sobre o domingo. Há um erro."
+        prompt_es: "Respuesta del Tom sobre el domingo. Hay un error."
+        tokens: ["Domingo", "eu", "no", "faço", "nada", "de", "especial."]
+        wrong: 2
+        corrections: ["não"]
+        rule: "*no* es una contracción ('en el'): la negación lleva tilde nasal."
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-3-tr-quanto-custa
+        type: translate
+        tag: a1.interrog
+        from: es
+        source: "¿Cuánto cuesta el mapa?"
+        answers: ["Quanto custa o mapa?", "Quanto é o mapa?"]
+        dims: {kind: wh}
+        errors:
+          - {answer: "Cuanto custa o mapa?", rule: "En portugués se escribe con *qu-*, no con *cu-*."}
+          - {answer: "¿Quanto custa o mapa?", rule: "En portugués nunca se usa el signo de apertura *¿*."}
+        reviewed: true
+
+      - id: u2t2-3-se-cade-esta
+        type: spot-error
+        tag: a1.interrog
+        prompt: "Pergunta do Leo na cozinha. Há um erro."
+        prompt_es: "Pregunta del Leo en la cocina. Hay un error."
+        tokens: ["Ana,", "donde", "está", "a", "minha", "mochila?"]
+        wrong: 1
+        corrections: ["onde"]
+        rule: "Esa palabra es del español: en portugués empieza sin *d-*."
+        dims: {kind: wh}
+        reviewed: true
+
+      # Reserva
+      - id: u2t2-3-tr-nao-tem-ninguem
+        type: translate
+        tag: a1.interrog
+        reserve: true
+        from: es
+        source: "No hay nadie en el parque."
+        answers: ["Não tem ninguém no parque.", "Não há ninguém no parque."]
+        dims: {kind: neg}
+        errors:
+          - {answer: "Não tem nadie no parque.", rule: "*nadie* es del español: en portugués es otra palabra terminada en *-ém*."}
+        reviewed: true
+
+      - id: u2t2-3-se-quais-hora
+        type: spot-error
+        tag: a1.interrog
+        reserve: true
+        prompt: "Mensagem da Mia para a recepção. Há um erro."
+        prompt_es: "Mensaje de la Mia a recepción. Hay un error."
+        tokens: ["Cual", "é", "o", "endereço", "do", "restaurante?"]
+        wrong: 0
+        corrections: ["Qual"]
+        rule: "En portugués se escribe con *qu-* y sin tilde gráfica."
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-3-tr-quando-abre
+        type: translate
+        tag: a1.interrog
+        reserve: true
+        from: es
+        source: "¿Cuándo abre el restaurante?"
+        answers: ["Quando abre o restaurante?", "Quando o restaurante abre?"]
+        dims: {kind: wh}
+        errors:
+          - {answer: "Cuando abre o restaurante?", rule: "En portugués se escribe con *qu-*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "No café da esquina", context: "Quarta · 17:00 · você conversa com um vizinho da rua", context_es: "Miércoles · 17:00 · charlás con un vecino de la calle"}
+    field: cidade
+    exercises:
+      - id: u2t2-4-sit-vizinho
+        type: situation
+        scene: {title: "No café", context: "17:00 · um vizinho puxa papo com você", context_es: "17:00 · un vecino te saca charla"}
+        bubbles:
+          - {who: them, text: "Oi! Você mora aqui na rua?"}
+          - {who: me, text: "___, sim! Na Pousada Maré. E você, ___ você trabalha?"}
+        gaps:
+          - tag: a1.interrog
+            answers: ["Moro"]
+            dims: {kind: resposta}
+            errors:
+              - {answer: "Mora", rule: "En la respuesta el verbo cambia a primera persona (*eu*)."}
+              - {answer: "Sim", rule: "En Brasil antes de *, sim* se repite el verbo de la pregunta."}
+          - tag: a1.interrog
+            answers: ["onde", "onde é que"]
+            dims: {kind: wh}
+            errors:
+              - {answer: "dónde", rule: "En portugués la palabra de lugar va sin *d-* y sin tilde."}
+              - {answer: "donde", rule: "En portugués la palabra de lugar va sin *d-*."}
+        reviewed: true
+
+      - id: u2t2-4-tf-negar-cafe
+        type: transform
+        tag: a1.interrog
+        source: "Eu bebo café à noite."
+        instruction: "Passe para a forma negativa."
+        answers: ["Eu não bebo café à noite.", "Não bebo café à noite.", "Eu não bebo café à noite, não.", "Não bebo café à noite, não."]
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-4-sit-cinema
+        type: situation
+        scene: {title: "No café", context: "17:10 · o vizinho dá dicas do bairro", context_es: "17:10 · el vecino te da recomendaciones del barrio"}
+        bubbles:
+          - {who: them, text: "Você conhece o cinema do centro?"}
+          - {who: me, text: "Ainda ___ conheço, não. ___ custa o ingresso lá?"}
+        gaps:
+          - tag: a1.interrog
+            answers: ["não"]
+            dims: {kind: neg}
+            errors:
+              - {answer: "no", rule: "*no* significa 'en el': la negación lleva tilde nasal."}
+          - tag: a1.interrog
+            answers: ["Quanto"]
+            dims: {kind: wh}
+            errors:
+              - {answer: "Cuanto", rule: "En portugués se escribe con *qu-*."}
+              - {answer: "Quando", rule: "*quando* pregunta por el momento, no por el precio."}
+        reviewed: true
+
+      - id: u2t2-4-gap-cade
+        type: gap
+        tag: a1.interrog
+        context: "Você procura o seu celular na mesa e pergunta de jeito informal."
+        context_es: "Buscás tu celular sobre la mesa y preguntás de forma informal."
+        text: "Gente, ___ o meu celular?"
+        answers: ["cadê"]
+        dims: {kind: wh}
+        errors:
+          - {answer: "onde", rule: "Sin verbo *está* detrás, en Brasil se usa la palabra informal que ya lo incluye."}
+        reviewed: true
+
+      - id: u2t2-4-sit-horario
+        type: situation
+        scene: {title: "Na bilheteria", context: "17:30 · você faz perguntas sobre o parque", context_es: "17:30 · hacés preguntas sobre el parque"}
+        bubbles:
+          - {who: me, text: "Com licença, ___ abre o parque no domingo?"}
+          - {who: them, text: "Abre às oito da manhã."}
+          - {who: me, text: "E ___ é o endereço da entrada principal?"}
+        gaps:
+          - tag: a1.interrog
+            answers: ["quando", "a que horas"]
+            dims: {kind: wh}
+            errors:
+              - {answer: "cuando", rule: "En portugués se escribe con *qu-*."}
+          - tag: a1.interrog
+            answers: ["qual"]
+            dims: {kind: wh}
+            errors:
+              - {answer: "cual", rule: "En portugués se escribe con *qu-*."}
+        reviewed: true
+
+      - id: u2t2-4-tf-negar-ninguem
+        type: transform
+        tag: a1.interrog
+        source: "Eu conheço alguém neste bairro."
+        instruction: "Passe para a forma negativa (troque *alguém* pelo contrário)."
+        answers: ["Eu não conheço ninguém neste bairro.", "Não conheço ninguém neste bairro."]
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-4-gap-resposta-falar
+        type: gap
+        tag: a1.interrog
+        context: "O atendente pergunta: «Você fala português?». Responda afirmando do jeito brasileiro."
+        context_es: "El empleado pregunta: «Você fala português?». Respondé afirmativamente al estilo brasileño."
+        text: "___, um pouco!"
+        answers: ["Falo"]
+        dims: {kind: resposta}
+        errors:
+          - {answer: "Fala", rule: "En la respuesta el verbo va en primera persona (*eu*)."}
+          - {answer: "Sim", rule: "Practicá responder repitiendo el verbo conjugado."}
+        reviewed: true
+
+      - id: u2t2-4-sit-festa
+        type: situation
+        scene: {title: "Na pousada", context: "19:00 · o Tom pergunta sobre a festa de sábado", context_es: "19:00 · el Tom pregunta sobre la fiesta del sábado"}
+        bubbles:
+          - {who: them, text: "___ vai à festa com a gente?"}
+          - {who: me, text: "A Mia e o Rafa! O Martín disse que ___ pode ir porque trabalha."}
+        gaps:
+          - tag: a1.interrog
+            answers: ["Quem"]
+            dims: {kind: wh}
+            errors:
+              - {answer: "Quien", rule: "En portugués termina en *-em* y no lleva *i*."}
+          - tag: a1.interrog
+            answers: ["não"]
+            dims: {kind: neg}
+            errors:
+              - {answer: "no", rule: "*no* significa 'en el': la negación lleva tilde nasal."}
+        reviewed: true
+
+      - id: u2t2-4-tf-porque
+        type: transform
+        tag: a1.interrog
+        source: "Você vai ao bar hoje."
+        instruction: "Transforme em pergunta negativa usando o interrogativo de razão ou motivo."
+        answers: ["Por que você não vai ao bar hoje?"]
+        dims: {kind: wh}
+        reviewed: true
+
+      - id: u2t2-4-gap-nada
+        type: gap
+        tag: a1.interrog
+        context: "Domingo chuvoso: você conta que o dia está completamente livre."
+        context_es: "Domingo lluvioso: contás que hoy no hacés nada."
+        text: "Hoje eu não faço ___."
+        answers: ["nada"]
+        dims: {kind: neg}
+        errors:
+          - {answer: "ninguém", rule: "*ninguém* se usa para personas ('nadie'), no para cosas."}
+        reviewed: true
+
+      # Reserva
+      - id: u2t2-4-sit-onibus
+        type: situation
+        reserve: true
+        scene: {title: "No ponto de ônibus", context: "18:00 · você pergunta para uma senhora", context_es: "18:00 · le preguntás a una señora en la parada"}
+        bubbles:
+          - {who: me, text: "Com licença, ___ eu chego à estação de metrô?"}
+          - {who: them, text: "É bem perto, você pode ir a pé."}
+          - {who: me, text: "Ah, ótimo! E ___ custa o ônibus para o centro?"}
+        gaps:
+          - tag: a1.interrog
+            answers: ["como"]
+            dims: {kind: wh}
+          - tag: a1.interrog
+            answers: ["quanto"]
+            dims: {kind: wh}
+            errors:
+              - {answer: "cuanto", rule: "En portugués se escribe con *qu-*."}
+        reviewed: true
+
+      - id: u2t2-4-tf-negar-tem
+        type: transform
+        tag: a1.interrog
+        reserve: true
+        source: "Tem ônibus depois da meia-noite."
+        instruction: "Passe para a forma negativa."
+        answers: ["Não tem ônibus depois da meia-noite."]
+        dims: {kind: neg}
+        reviewed: true
+
+      - id: u2t2-4-gap-resposta-ter
+        type: gap
+        tag: a1.interrog
+        reserve: true
+        context: "A Mia pergunta: «Você tem o endereço do restaurante?». Responda afirmando com o verbo."
+        context_es: "La Mia pregunta: «Você tem o endereço do restaurante?». Respondé afirmativamente repitiendo el verbo."
+        text: "___, está aqui no celular!"
+        answers: ["Tenho"]
+        dims: {kind: resposta}
+        errors:
+          - {answer: "Tem", rule: "En la respuesta el verbo cambia a primera persona (*eu*)."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Mensagens do dia a dia", context: "Quinta · você combina passeios e faz perguntas para o pessoal", context_es: "Jueves · coordinás salidas y hacés consultas con la gente de la pousada"}
+    exercises:
+      - id: u2t2-5-wg-duvidas
+        type: writing-guided
+        topic: a1.u2.t2
+        prompt: "Escreva para a Ana fazendo quatro perguntas sobre um restaurante novo no bairro: onde fica, qual é o horário, quanto custa e quem vai junto."
+        prompt_es: "Escribile a la Ana haciéndole cuatro preguntas sobre un restaurante nuevo en el barrio: dónde queda, cuál es el horario, cuánto cuesta y quién va."
+        constraints:
+          - "Usá al menos 4 palabras interrogativas distintas (*onde*, *qual*, *quanto*, *quem*, *quando*, *como*)."
+          - "Sin signo de apertura *¿*."
+        tips:
+          - "Recordá: *onde* (sin *d-*), *qual* y *quanto* (con *qu-*), *quem* (terminado en *-em*)."
+          - "Solo el signo *?* al final de cada pregunta."
+        checklist:
+          - "Hiciste al menos 4 preguntas con interrogativos distintos."
+          - "Ninguna pregunta lleva *¿*."
+          - "Las palabras interrogativas están bien escritas en portugués."
+        model: "Oi, Ana! Onde fica o restaurante novo do bairro? Qual é o horário de funcionamento? Quanto custa o jantar lá? Quem vai com a gente na sexta?"
+        reviewed: true
+
+      - id: u2t2-5-wg-recusar
+        type: writing-guided
+        topic: a1.u2.t2
+        prompt: "O Tom convidou você para uma festa hoje à noite, mas você está sem tempo. Recuse de jeito educado explicando o motivo e dizendo duas coisas que você não faz hoje."
+        prompt_es: "El Tom te invitó a una fiesta hoy a la noche, pero no tenés tiempo. Rechazá amablemente explicando el motivo y diciendo dos cosas que hoy no hacés."
+        constraints:
+          - "Usá al menos dos frases negativas con *não* (podés sumar *nada*, *ninguém* o *não* al final)."
+          - "Explicá el motivo con *porque*."
+        tips:
+          - "En la respuesta, *porque* va junto; en pregunta, *por que* separado."
+          - "Para suavizar el no: *Hoje eu não posso ir, não.*"
+        checklist:
+          - "Usaste *não* (nunca *no* del español)."
+          - "Explicaste el motivo con *porque*."
+          - "El tono suena educado y natural."
+        model: "Oi, Tom! Obrigado pelo convite, mas hoje eu não posso ir, não. Porque eu tenho aula cedo amanhã e não tenho tempo livre. Hoje eu não saio de casa e não faço nada à noite. A gente vai no sábado!"
+        reviewed: true
+
+      - id: u2t2-5-wf-dialogo
+        type: writing-free
+        topic: a1.u2.t2
+        prompt: "Escreva um diálogo curto (4 a 6 falas) entre você e um funcionário da estação de metrô: pergunte o caminho, o preço e o horário, e responda a uma pergunta dele repetindo o verbo."
+        prompt_es: "Escribí un diálogo corto (4 a 6 intervenciones) entre vos y un empleado de la estación de subte: preguntá el camino, el precio y el horario, y respondé una pregunta suya repitiendo el verbo."
+        tips:
+          - "Al responder una pregunta de sí/no, repetí el verbo (*Tenho*, *Vou*, *Moro*)."
+          - "Podés incluir *não sei* o *não tem* en alguna respuesta."
+        checklist:
+          - "Hay preguntas de lugar, precio u horario sin *¿*."
+          - "Al menos una respuesta repite el verbo de la pregunta."
+          - "Las negaciones usan *não*."
+        model: "Oi, bom dia! Onde fica o trem para o centro? Fica na plataforma dois. Quanto custa o ingresso? Custa sete reais. Você tem cartão? Tenho, sim! O metrô fecha cedo hoje? Não, funciona até meia-noite."
+        reviewed: true

@@ -68,6 +68,7 @@ async function readAll() {
     const s = d.transaction(STORE).objectStore(STORE);
     const keys = s.getAllKeys();
     const values = s.getAll();
+    keys.onerror = () => reject(keys.error);
     values.onsuccess = () => resolve(Object.fromEntries(keys.result.map((k, i) => [k, values.result[i]])));
     values.onerror = () => reject(values.error);
   });

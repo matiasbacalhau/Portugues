@@ -133,13 +133,14 @@ export function scoreGroup(group) {
   return {pct, passed: pct >= PASS, pending, failedRules, ok, bad, points};
 }
 
-// Guarda el intento del grupo y marca como vistos sus ejercicios del tema (no el repaso).
+// Guarda el intento del grupo y marca como vistos sus ejercicios del tema respondidos (no el repaso ni los no contestados).
 export function recordAttempt(progress, group, now) {
   const s = scoreGroup(group);
   const key = stepKey(group.topic, group.step);
   const prev = progress.steps[key] ?? {attempts: [], seen: {}};
   const seen = {...prev.seen};
-  for (const e of group.exercises) if (!e.review) seen[e.id] = now;
+  const answered = new Set((group.results ?? []).map(r => String(r.key).split('#')[0]));
+  for (const e of group.exercises) if (!e.review && answered.has(e.id)) seen[e.id] = now;
   const at = {at: now, pct: s.pct, passed: s.passed, pending: s.pending, ok: s.ok, bad: s.bad, ...(group.step === 5 ? {points: s.points} : {}), group: group.id};
   return {...progress, steps: {...progress.steps, [key]: {attempts: [...prev.attempts, at], seen}}};
 }

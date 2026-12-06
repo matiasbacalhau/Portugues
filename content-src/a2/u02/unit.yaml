@@ -1,0 +1,6 @@
+id: a2.u02
+level: A2
+title: "Contar e conectar"
+topics:
+  - {id: a2.t3, file: t3-perfeito-imperfeito.yaml}
+  - {id: a2.t4, file: t4-pron-objeto.yaml}

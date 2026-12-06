@@ -51,6 +51,8 @@ accepted_words:
   - Montevideo
   - Palermo
   - Rappi
+  - Celpe
+  - Bras
 # Catálogo cerrado del corrector de gramática (proxy/): el modelo solo puede devolver estas categorías.
 # `hint` (inglés) va al modelo y nunca se muestra; `es` lo ve el usuario y nombra la regla sin la forma (regla 3).
 llm_categories:

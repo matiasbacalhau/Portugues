@@ -7,7 +7,10 @@ const KINDS = ['ART'];
 // Una forma con dos géneros (o/a cabeça…) queda fuera: ahí no hay una respuesta única.
 export function nounIndex(lexicon) {
   const seen = new Map();
-  const put = (form, g) => seen.set(form, seen.has(form) && seen.get(form) !== g ? null : g);
+  const put = (form, g) => {
+    const key = String(form).trim().toLocaleLowerCase('pt-BR');
+    seen.set(key, seen.has(key) && seen.get(key) !== g ? null : g);
+  };
   for (const w of lexicon) {
     if (w.pos !== 'noun' || !GENDER[w.article]) continue;
     put(w.lemma, GENDER[w.article]);
@@ -20,7 +23,8 @@ export function nounIndex(lexicon) {
 export function recategorize(error, nouns) {
   const [kind, gender] = String(error.category).split('_');
   if (!nouns || !KINDS.includes(kind) || !['MASC', 'FEM'].includes(gender)) return error;
-  const noun = String(error.noun ?? '').trim().split(/\s+/).pop()?.toLowerCase();
-  const g = nouns.singular.get(noun);
+  const raw = String(error.noun ?? '').trim().toLocaleLowerCase('pt-BR').replace(/\s+/g, ' ');
+  const bare = raw.replace(/^(o|a|os|as|um|uma|uns|umas)\s+/, '');
+  const g = nouns.singular.get(raw) ?? nouns.singular.get(bare) ?? nouns.singular.get(bare.split(' ').pop());
   return g ? {...error, category: `${kind}_${g}`} : error;
 }

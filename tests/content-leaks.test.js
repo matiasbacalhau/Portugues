@@ -9,7 +9,8 @@ import { itemInfo } from '../js/core/runner.js';
 
 const read = (p) => JSON.parse(readFileSync(new URL(`../data/${p}`, import.meta.url)));
 const curriculum = read('curriculum.json');
-const units = readdirSync(new URL('../data/levels/a1/', import.meta.url)).map((f) => read(`levels/a1/${f}`));
+const units = readdirSync(new URL('../data/levels/', import.meta.url))
+  .flatMap((lvl) => readdirSync(new URL(`../data/levels/${lvl}/`, import.meta.url)).map((f) => read(`levels/${lvl}/${f}`)));
 
 const lower = (s) => String(s ?? '').toLocaleLowerCase('pt-BR').normalize('NFC');
 const words = (s) => new Set(lower(s).match(/[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*/gu) ?? []);

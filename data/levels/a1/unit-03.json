@@ -1,0 +1,4004 @@
+{
+ "id": "a1.u03",
+ "level": "A1",
+ "title": "Coisas e lugares",
+ "topics": [
+  {
+   "topic": "a1.u3.t1",
+   "tags": [
+    "a1.possessivos"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "A diferencia del español (*mi*, *tu*, *su* invariables), los posesivos en portugués cambian según el género y el número de la cosa poseída: *meu quarto* / *minha mala*, *meus tênis* / *minhas roupas*.",
+     "En Brasil, *seu / sua / seus / suas* se refiere casi siempre a *você* ('tu / tuyo'): *Sua camisa está aqui* ('Tu camisa está acá').",
+     "Para hablar de una tercera persona ('de él', 'de ella', 'de ellos/as') sin ambigüedad, se pone *dele / dela / deles / delas* **después** del sustantivo: *o casaco dele*, *a jaqueta dela*, *os livros deles*.",
+     "Con *nós* se usa *nosso / nossa / nossos / nossas*; en el habla cotidiana con *a gente*, también es muy común *da gente* después del sustantivo (*a casa da gente*)."
+    ],
+    "table": {
+     "head": [
+      "Poseedor",
+      "Masc. sg.",
+      "Fem. sg.",
+      "Plural",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "eu",
+       "meu",
+       "minha",
+       "meus / minhas",
+       "meu livro · minha camisa"
+      ],
+      [
+       "você",
+       "seu",
+       "sua",
+       "seus / suas",
+       "seu chapéu · sua mala"
+      ],
+      [
+       "ele",
+       "… dele",
+       "… dele",
+       "… dele",
+       "o quarto dele · a blusa dele"
+      ],
+      [
+       "ela",
+       "… dela",
+       "… dela",
+       "… dela",
+       "o sapato dela · a foto dela"
+      ],
+      [
+       "nós",
+       "nosso",
+       "nossa",
+       "nossos / nossas",
+       "nosso mapa · nossa aula"
+      ],
+      [
+       "eles / elas",
+       "… deles / delas",
+       "… deles / delas",
+       "… deles / delas",
+       "os cadernos deles · as chaves delas"
+      ]
+     ]
+    },
+    "more": [
+     "Contraste clave: *meu / minha* y *nosso / nossa* miran el género de la **cosa** (*minha foto*, *meu caderno*); *dele / dela* miran el género de la **persona** (*a mala dele* = la valija de él; *o casaco dela* = el abrigo de ella).",
+     "Artículo antes del posesivo: en Brasil es opcional decir *minha mochila* o *a minha mochila*; las dos formas son correctas. Con *dele/dela* el artículo sí va delante del sustantivo: *o livro dele*, *a caneta dela*.",
+     "Ojo con los cambios de género del español: *o leite* → *meu leite*, *a viagem* → *minha viagem*, *a cor* → *sua cor*, *o nariz* → *meu nariz*.",
+     "En plural con *vocês*, se usa *seus / suas* o *de vocês* detrás del sustantivo (*o quarto de vocês*)."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Roupas na lavanderia",
+      "context": "Quinta · 10:00 · a Ana separa roupas e mochilas misturadas no varal",
+      "context_es": "Jueves · 10:00 · la Ana separa ropa y mochilas mezcladas en la soga"
+     },
+     "exercises": [
+      {
+       "id": "u3t1-1-det-meu-minha",
+       "type": "detective",
+       "tag": "a1.possessivos",
+       "sentences": [
+        {
+         "pt": "Este é o meu casaco.",
+         "highlight": "meu"
+        },
+        {
+         "pt": "Aquela é a minha jaqueta.",
+         "highlight": "minha"
+        },
+        {
+         "pt": "Meus sapatos estão na porta.",
+         "highlight": "Meus"
+        },
+        {
+         "pt": "Minhas camisas estão limpas.",
+         "highlight": "Minhas"
+        },
+        {
+         "pt": "Nossa viagem começa amanhã.",
+         "highlight": "Nossa"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El posesivo antes del sustantivo cambia en género y número para concordar con la cosa poseída.",
+         "correct": true
+        },
+        {
+         "text": "El posesivo en portugués es invariable en género, igual que *mi* en español."
+        },
+        {
+         "text": "El posesivo antes del sustantivo concuerda siempre con el género de quien habla."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Eu perdi ___ (eu) caderno na aula.",
+         "answers": [
+          "meu",
+          "o meu"
+         ],
+         "dims": {
+          "owner": "eu",
+          "gender": "m"
+         }
+        },
+        {
+         "text": "___ (eu) mochila está no quarto.",
+         "answers": [
+          "Minha",
+          "A minha"
+         ],
+         "dims": {
+          "owner": "eu",
+          "gender": "f"
+         }
+        },
+        {
+         "text": "___ (nós) quartos ficam no segundo andar.",
+         "answers": [
+          "Nossos",
+          "Os nossos"
+         ],
+         "dims": {
+          "owner": "nos",
+          "gender": "m"
+         }
+        }
+       ],
+       "curiosities": [
+        "*meu* (masculino) y *minha* (femenino): nunca *mi* como en español."
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "mochila",
+        "viagem",
+        "porta",
+        "aula",
+        "camisa",
+        "sapato",
+        "casaco",
+        "jaqueta",
+        "caderno"
+       ]
+      },
+      {
+       "id": "u3t1-1-det-dele-dela",
+       "type": "detective",
+       "tag": "a1.possessivos",
+       "sentences": [
+        {
+         "pt": "A camisa dele está no varal.",
+         "highlight": "dele"
+        },
+        {
+         "pt": "O guarda-chuva dela está na sala.",
+         "highlight": "dela"
+        },
+        {
+         "pt": "O quarto deles fica lá em cima.",
+         "highlight": "deles"
+        },
+        {
+         "pt": "As fotos delas são ótimas.",
+         "highlight": "delas"
+        },
+        {
+         "pt": "Sua blusa está seca, Ana!",
+         "highlight": "Sua"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Para tercera persona se pone *dele / dela / deles / delas* después del sustantivo, y esa forma concuerda con el poseedor (no con la cosa).",
+         "correct": true
+        },
+        {
+         "text": "*dele* se usa solo con sustantivos masculinos y *dela* solo con sustantivos femeninos."
+        },
+        {
+         "text": "*dele / dela* siempre se colocan antes del sustantivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "O Tom esqueceu o chapéu: é o chapéu ___.",
+         "answers": [
+          "dele"
+         ],
+         "dims": {
+          "owner": "ele",
+          "gender": "m"
+         }
+        },
+        {
+         "text": "A Lea trouxe o livro: é o livro ___.",
+         "answers": [
+          "dela"
+         ],
+         "dims": {
+          "owner": "ela",
+          "gender": "m"
+         }
+        },
+        {
+         "text": "O Tom e o Leo dividem o quarto: é o quarto ___.",
+         "answers": [
+          "deles"
+         ],
+         "dims": {
+          "owner": "eles",
+          "gender": "m"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "sala",
+        "camisa",
+        "chapéu",
+        "guarda-chuva",
+        "blusa",
+        "foto",
+        "livro",
+        "chuva"
+       ]
+      },
+      {
+       "id": "u3t1-1-ch-dela-masc",
+       "type": "choice",
+       "tag": "a1.possessivos",
+       "prompt": "A Mia deixou um casaco na cadeira da sala. Como o Leo avisa a Ana?",
+       "prompt_es": "La Mia dejó un abrigo en la silla del living. ¿Cómo le avisa el Leo a la Ana?",
+       "options": [
+        {
+         "text": "É o casaco dela.",
+         "correct": true
+        },
+        {
+         "text": "É o casaco dele.",
+         "rule": "Esta forma detrás del sustantivo mira el género de la persona (la Mia), no del objeto (*casaco*)."
+        },
+        {
+         "text": "É a dela casaco.",
+         "rule": "La forma de tercera persona con *de* va siempre después del sustantivo."
+        },
+        {
+         "text": "É meu casaco.",
+         "rule": "El abrigo pertenece a la Mia, no a quien habla."
+        }
+       ],
+       "dims": {
+        "owner": "ela",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "casaco"
+       ]
+      },
+      {
+       "id": "u3t1-1-ch-minha-viagem",
+       "type": "choice",
+       "tag": "a1.possessivos",
+       "prompt": "O Leo conta para o Rafa sobre a viagem ao Rio. Qual frase está certa?",
+       "prompt_es": "El Leo le cuenta al Rafa sobre su viaje a Rio. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Minha viagem está sendo ótima!",
+         "correct": true
+        },
+        {
+         "text": "Meu viagem está sendo ótima!",
+         "rule": "*viagem* es femenino en portugués: el posesivo tiene que concordar en femenino."
+        },
+        {
+         "text": "Mi viagem está sendo ótima!",
+         "rule": "*mi* es del español: en portugués el posesivo cambia según el género del sustantivo."
+        }
+       ],
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "viagem"
+       ]
+      },
+      {
+       "id": "u3t1-1-det-seu-sua",
+       "type": "detective",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Leo, seu celular está tocando!",
+         "highlight": "seu"
+        },
+        {
+         "pt": "Mia, sua caneta caiu no chão.",
+         "highlight": "sua"
+        },
+        {
+         "pt": "Tom, seus tênis estão na entrada.",
+         "highlight": "seus"
+        },
+        {
+         "pt": "Ana, suas fotos do parque ficaram lindas.",
+         "highlight": "suas"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Al hablar con *você*, el posesivo va antes del sustantivo y cambia según el género y número de la cosa.",
+         "correct": true
+        },
+        {
+         "text": "Al hablar con *você* el posesivo nunca cambia de género ni de número."
+        },
+        {
+         "text": "Al hablar con *você* el posesivo va siempre después del sustantivo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Rafa, ___ (de você) livro está na mesa.",
+         "answers": [
+          "seu",
+          "o seu"
+         ],
+         "dims": {
+          "owner": "voce",
+          "gender": "m"
+         }
+        },
+        {
+         "text": "Lea, ___ (de você) camiseta está seca.",
+         "answers": [
+          "sua",
+          "a sua"
+         ],
+         "dims": {
+          "owner": "voce",
+          "gender": "f"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "celular",
+        "parque",
+        "camiseta",
+        "tênis",
+        "foto",
+        "livro",
+        "caneta"
+       ]
+      },
+      {
+       "id": "u3t1-1-ch-nosso",
+       "type": "choice",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "prompt": "Você e a Mia procuram o quarto de vocês dois. Qual frase está certa?",
+       "prompt_es": "Vos y la Mia hablan del cuarto compartido de ambos. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Nosso quarto fica perto da varanda.",
+         "correct": true
+        },
+        {
+         "text": "Nossa quarto fica perto da varanda.",
+         "rule": "*quarto* es masculino: el posesivo concuerda con el sustantivo."
+        },
+        {
+         "text": "Nuestro quarto fica perto da varanda.",
+         "rule": "*nuestro* es del español: en portugués lleva doble *s* y sin diptongo."
+        }
+       ],
+       "dims": {
+        "owner": "nos",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "varanda"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Achados e perdidos",
+      "context": "Quinta · 12:00 · na recepção há uma caixa com objetos esquecidos",
+      "context_es": "Jueves · 12:00 · en recepción hay una caja con objetos olvidados"
+     },
+     "exercises": [
+      {
+       "id": "u3t1-2-se-mi-chave",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Mensagem do Leo na recepção. Há um erro.",
+       "prompt_es": "Mensaje del Leo en recepción. Hay un error.",
+       "tokens": [
+        "Ana,",
+        "mi",
+        "chave",
+        "está",
+        "na",
+        "mesa",
+        "da",
+        "sala."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "minha"
+       ],
+       "rule": "*mi* es del español: en portugués el posesivo de primera persona concuerda en femenino con *chave*.",
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "chave",
+        "mesa",
+        "sala"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-camisa-dele",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "prompt": "Avise que a camisa azul pertence ao Tom.",
+       "prompt_es": "Avisás que la camisa azul pertenece al Tom.",
+       "chunks": [
+        "a camisa",
+        "é",
+        "azul",
+        "dele"
+       ],
+       "answers": [
+        [
+         "a camisa",
+         "azul",
+         "é",
+         "dele"
+        ]
+       ],
+       "dims": {
+        "owner": "ele",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "camisa"
+       ]
+      },
+      {
+       "id": "u3t1-2-se-meu-camiseta",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Recado do Martín na lavanderia. Há um erro.",
+       "prompt_es": "Nota del Martín en la lavandería. Hay un error.",
+       "tokens": [
+        "Essa",
+        "é",
+        "a",
+        "meu",
+        "camiseta",
+        "preta."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "minha"
+       ],
+       "rule": "*camiseta* es femenino: el posesivo antes del sustantivo tiene que ir en femenino.",
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "camiseta"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-nossa-aula",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "prompt": "Lembre o horário da aula do grupo.",
+       "prompt_es": "Recordás el horario de la clase del grupo.",
+       "chunks": [
+        "começa",
+        "nossa",
+        "às seis",
+        "aula"
+       ],
+       "answers": [
+        [
+         "nossa",
+         "aula",
+         "começa",
+         "às seis"
+        ]
+       ],
+       "dims": {
+        "owner": "nos",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "aula"
+       ]
+      },
+      {
+       "id": "u3t1-2-se-nuestro",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Mensagem da Mia para o grupo. Há um erro.",
+       "prompt_es": "Mensaje de la Mia para el grupo. Hay un error.",
+       "tokens": [
+        "O",
+        "nuestro",
+        "mapa",
+        "está",
+        "com",
+        "o",
+        "Rafa."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "nosso"
+       ],
+       "rule": "Esa palabra es del español: en portugués se escribe sin diptongo y con doble *s*.",
+       "dims": {
+        "owner": "nos",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "mapa"
+       ]
+      },
+      {
+       "id": "u3t1-2-ch-delas",
+       "type": "choice",
+       "tag": "a1.possessivos",
+       "prompt": "A Mia e a Lea compraram presentes no centro. Como você indica os presentes das duas?",
+       "prompt_es": "La Mia y la Lea compraron regalos en el centro. ¿Cómo señalás los regalos de ellas dos?",
+       "options": [
+        {
+         "text": "São os presentes delas.",
+         "correct": true
+        },
+        {
+         "text": "São os presentes deles.",
+         "rule": "Ambas poseedoras son mujeres (la Mia y la Lea): la forma detrás del sustantivo concuerda con ellas."
+        },
+        {
+         "text": "São as presentes delas.",
+         "rule": "*presente* es masculino en portugués."
+        }
+       ],
+       "dims": {
+        "owner": "eles",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "presente"
+       ]
+      },
+      {
+       "id": "u3t1-2-se-sua-sapato",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Bilhete da Ana para o Tom. Há um erro.",
+       "prompt_es": "Nota de la Ana para el Tom. Hay un error.",
+       "tokens": [
+        "Tom,",
+        "sua",
+        "sapato",
+        "está",
+        "perto",
+        "da",
+        "porta."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "seu"
+       ],
+       "rule": "*sapato* es masculino: el posesivo antes del sustantivo tiene que ir en masculino.",
+       "dims": {
+        "owner": "voce",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "porta",
+        "sapato"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-meus-livros",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "prompt": "Conte onde estão os livros de estudo que pertencem a você.",
+       "prompt_es": "Contás dónde están tus libros de estudio.",
+       "chunks": [
+        "estão",
+        "meus",
+        "na mochila",
+        "livros"
+       ],
+       "answers": [
+        [
+         "meus",
+         "livros",
+         "estão",
+         "na mochila"
+        ]
+       ],
+       "dims": {
+        "owner": "eu",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "mochila",
+        "livro"
+       ]
+      },
+      {
+       "id": "u3t1-2-se-livro-dele-ela",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "A Ana fala sobre o guarda-chuva da Lea. Há um erro.",
+       "prompt_es": "La Ana habla sobre el paraguas de la Lea. Hay un error.",
+       "tokens": [
+        "A",
+        "Lea",
+        "esqueceu",
+        "o",
+        "guarda-chuva",
+        "dele",
+        "aqui."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "dela"
+       ],
+       "rule": "El dueño es la Lea (mujer): la forma detrás del sustantivo concuerda con la poseedora, no con el objeto.",
+       "dims": {
+        "owner": "ela",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "guarda-chuva",
+        "chuva"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-sua-jaqueta",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "prompt": "Avise a Lea onde está a jaqueta.",
+       "prompt_es": "Le avisás a la Lea dónde está su campera.",
+       "chunks": [
+        "na cadeira",
+        "sua",
+        "está",
+        "jaqueta"
+       ],
+       "answers": [
+        [
+         "sua",
+         "jaqueta",
+         "está",
+         "na cadeira"
+        ]
+       ],
+       "dims": {
+        "owner": "voce",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "cadeira",
+        "jaqueta"
+       ]
+      },
+      {
+       "id": "u3t1-2-se-minhas-tenis",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Frase do Leo no quarto. Há um erro.",
+       "prompt_es": "Frase del Leo en el cuarto. Hay un error.",
+       "tokens": [
+        "Cadê",
+        "minhas",
+        "tênis",
+        "de",
+        "corrida?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "meus"
+       ],
+       "rule": "*tênis* es masculino en portugués (aunque 'zapatilla' sea femenino en español).",
+       "dims": {
+        "owner": "eu",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "tênis"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-caderno-dela",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "prompt": "Indique que o caderno na mesa é da Mia.",
+       "prompt_es": "Indicás que el cuaderno de la mesa pertenece a la Mia.",
+       "chunks": [
+        "o caderno",
+        "na mesa",
+        "dela",
+        "está"
+       ],
+       "answers": [
+        [
+         "o caderno",
+         "dela",
+         "está",
+         "na mesa"
+        ]
+       ],
+       "dims": {
+        "owner": "ela",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "caderno"
+       ]
+      },
+      {
+       "id": "u3t1-2-ch-meu-leite",
+       "type": "choice",
+       "tag": "a1.possessivos",
+       "prompt": "Na geladeira da cozinha, você etiqueta o leite que comprou. Qual etiqueta está certa?",
+       "prompt_es": "En la heladera de la cocina etiquetás la leche que compraste. ¿Qué etiqueta está bien?",
+       "options": [
+        {
+         "text": "Meu leite — Leo",
+         "correct": true
+        },
+        {
+         "text": "Minha leite — Leo",
+         "rule": "*leite* es masculino en portugués: el posesivo concuerda en masculino."
+        },
+        {
+         "text": "Mi leite — Leo",
+         "rule": "*mi* es del español: en portugués cambia según el género del sustantivo."
+        }
+       ],
+       "dims": {
+        "owner": "eu",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "leite"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-nossos-amigos",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "prompt": "Conte onde moram os amigos do grupo.",
+       "prompt_es": "Contás dónde viven los amigos del grupo.",
+       "chunks": [
+        "moram",
+        "nossos",
+        "perto",
+        "amigos",
+        "da praia"
+       ],
+       "answers": [
+        [
+         "nossos",
+         "amigos",
+         "moram",
+         "perto",
+         "da praia"
+        ]
+       ],
+       "dims": {
+        "owner": "nos",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "amigo"
+       ]
+      },
+      {
+       "id": "u3t1-2-se-tu-bolsa",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "prompt": "Mensagem da Ana para a Mia. Há um erro.",
+       "prompt_es": "Mensaje de la Ana a la Mia. Hay un error.",
+       "tokens": [
+        "Mia,",
+        "tu",
+        "bolsa",
+        "ficou",
+        "no",
+        "sofá."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "sua"
+       ],
+       "rule": "*tu* es un pronombre sujeto (o del español): en Brasil con *você* se usa el posesivo femenino correspondiente.",
+       "dims": {
+        "owner": "voce",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "bolsa",
+        "sofá"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-chave-deles",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "prompt": "Avise que a chave na recepção pertence ao Tom e ao Leo.",
+       "prompt_es": "Avisás que la llave de recepción pertenece al Tom y al Leo.",
+       "chunks": [
+        "deles",
+        "a chave",
+        "na recepção",
+        "está"
+       ],
+       "answers": [
+        [
+         "a chave",
+         "deles",
+         "está",
+         "na recepção"
+        ]
+       ],
+       "dims": {
+        "owner": "eles",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "chave",
+        "recepção"
+       ]
+      },
+      {
+       "id": "u3t1-2-se-minha-chapeu",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "prompt": "Frase do Rafa na varanda. Há um erro.",
+       "prompt_es": "Frase del Rafa en la varanda. Hay un error.",
+       "tokens": [
+        "Adoro",
+        "minha",
+        "chapéu",
+        "de",
+        "praia."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "meu"
+       ],
+       "rule": "*chapéu* es masculino: el posesivo antes del sustantivo va en masculino.",
+       "dims": {
+        "owner": "eu",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "praia",
+        "chapéu"
+       ]
+      },
+      {
+       "id": "u3t1-2-ord-minhas-fotos",
+       "type": "order",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "prompt": "Mostre onde ficam as fotos do passeio que você tirou.",
+       "prompt_es": "Mostrás dónde están las fotos del paseo que sacaste.",
+       "chunks": [
+        "no celular",
+        "minhas",
+        "estão",
+        "fotos"
+       ],
+       "answers": [
+        [
+         "minhas",
+         "fotos",
+         "estão",
+         "no celular"
+        ]
+       ],
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "celular",
+        "foto"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Lista da lavanderia",
+      "context": "Quinta · 16:00 · a Ana manda um recado no grupo sobre as roupas lavadas",
+      "context_es": "Jueves · 16:00 · la Ana manda un mensaje al grupo sobre la ropa lavada"
+     },
+     "exercises": [
+      {
+       "id": "u3t1-3-read-lavanderia",
+       "type": "reading",
+       "title": "Roupas secas!",
+       "text": "Pessoal, as roupas da manhã já estão secas!\nLeo, sua camisa azul e seus dois pares de meias estão dobrados na recepção. A calça preta do Tom também está lá, com o chapéu dele.\nMia, eu não achei sua jaqueta na lavanderia; acho que a jaqueta dela ficou na sala, perto do sofá — espera, estou falando com você: a sua jaqueta está no sofá!\nE atenção: nossa máquina de lavar funciona até as oito da noite. Quem quiser lavar roupa hoje, pode usar agora.\nAna\n",
+       "questions": [
+        {
+         "tag": "a1.possessivos",
+         "prompt": "Onde estão a camisa e as meias do Leo?",
+         "options": [
+          {
+           "text": "Estão dobradas na recepção.",
+           "correct": true
+          },
+          {
+           "text": "Estão no sofá da sala.",
+           "rule": "En el sofá de la sala está la campera de la Mia.",
+           "content": true
+          },
+          {
+           "text": "Estão na máquina de lavar.",
+           "rule": "La ropa de la mañana ya está seca.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "owner": "voce",
+          "gender": "f"
+         }
+        },
+        {
+         "tag": "a1.possessivos",
+         "prompt": "De quem é o chapéu que está na recepção?",
+         "options": [
+          {
+           "text": "É o chapéu dele (do Tom).",
+           "correct": true
+          },
+          {
+           "text": "É o chapéu do Leo.",
+           "rule": "En el texto aparece junto con el pantalón del Tom.",
+           "content": true
+          },
+          {
+           "text": "É o chapéu dela (da Ana).",
+           "rule": "Buscá la frase que menciona al Tom.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "owner": "ele",
+          "gender": "m"
+         }
+        },
+        {
+         "tag": "a1.possessivos",
+         "prompt": "Por que a Ana corrige «a jaqueta dela» para «a sua jaqueta»?",
+         "options": [
+          {
+           "text": "Porque está falando diretamente com a Mia (*você*).",
+           "correct": true
+          },
+          {
+           "text": "Porque *jaqueta* é masculino.",
+           "rule": "*jaqueta* es femenino.",
+           "content": true
+          },
+          {
+           "text": "Porque a jaqueta pertence à própria Ana.",
+           "rule": "La campera es de la Mia.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "owner": "voce",
+          "gender": "f"
+         }
+        },
+        {
+         "tag": "a1.possessivos",
+         "prompt": "Até que horas funciona a máquina de lavar da pousada?",
+         "options": [
+          {
+           "text": "Até as oito da noite.",
+           "correct": true
+          },
+          {
+           "text": "Até o meio-dia.",
+           "rule": "Buscá la frase con *nossa máquina de lavar*.",
+           "content": true
+          },
+          {
+           "text": "Até a meia-noite.",
+           "rule": "En el texto figura otro horario nocturno.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "owner": "nos",
+          "gender": "f"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "noite",
+        "sofá",
+        "sala",
+        "dia",
+        "roupa",
+        "camisa",
+        "calça",
+        "jaqueta",
+        "chapéu",
+        "meia",
+        "manhã"
+       ]
+      },
+      {
+       "id": "u3t1-3-tr-minha-mochila",
+       "type": "translate",
+       "tag": "a1.possessivos",
+       "from": "es",
+       "source": "Mi mochila está en el cuarto.",
+       "answers": [
+        "Minha mochila está no quarto.",
+        "A minha mochila está no quarto."
+       ],
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "errors": [
+        {
+         "answer": "Meu mochila está no quarto.",
+         "rule": "*mochila* es femenino: el posesivo concuerda en femenino."
+        },
+        {
+         "answer": "Mi mochila está no quarto.",
+         "rule": "*mi* es del español: en portugués el posesivo cambia con el género."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "mochila"
+       ]
+      },
+      {
+       "id": "u3t1-3-se-casaco-dela",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Frase do Rafa sobre a mochila do Tom. Há um erro.",
+       "prompt_es": "Frase del Rafa sobre la mochila del Tom. Hay un error.",
+       "tokens": [
+        "O",
+        "Tom",
+        "saiu",
+        "e",
+        "a",
+        "mochila",
+        "dela",
+        "ficou",
+        "aqui."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "dele"
+       ],
+       "rule": "La mochila pertenece al Tom (varón): la forma detrás del sustantivo concuerda con el poseedor.",
+       "dims": {
+        "owner": "ele",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "mochila"
+       ]
+      },
+      {
+       "id": "u3t1-3-tr-livro-dela",
+       "type": "translate",
+       "tag": "a1.possessivos",
+       "from": "es",
+       "source": "El libro de ella está sobre la mesa.",
+       "answers": [
+        "O livro dela está na mesa.",
+        "O livro dela está sobre a mesa."
+       ],
+       "dims": {
+        "owner": "ela",
+        "gender": "m"
+       },
+       "errors": [
+        {
+         "answer": "O livro dele está na mesa.",
+         "rule": "La poseedora es mujer (*ella*): la forma detrás del sustantivo concuerda con ella."
+        },
+        {
+         "answer": "O livro de ela está na mesa.",
+         "rule": "*de* + *ela* se contrae en una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "livro"
+       ]
+      },
+      {
+       "id": "u3t1-3-se-nossas-quartos",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "E-mail da Ana para os hóspedes. Há um erro.",
+       "prompt_es": "Correo de la Ana a los huéspedes. Hay un error.",
+       "tokens": [
+        "Nossas",
+        "quartos",
+        "têm",
+        "janela",
+        "para",
+        "o",
+        "jardim."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Nossos"
+       ],
+       "rule": "*quartos* es masculino plural: el posesivo tiene que concordar en masculino plural.",
+       "dims": {
+        "owner": "nos",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "quarto",
+        "janela",
+        "jardim"
+       ]
+      },
+      {
+       "id": "u3t1-3-tr-seu-nome",
+       "type": "translate",
+       "tag": "a1.possessivos",
+       "from": "es",
+       "source": "¿Cuál es tu dirección?",
+       "answers": [
+        "Qual é o seu endereço?",
+        "Qual é seu endereço?"
+       ],
+       "dims": {
+        "owner": "voce",
+        "gender": "m"
+       },
+       "errors": [
+        {
+         "answer": "Qual é a sua endereço?",
+         "rule": "*endereço* es masculino en portugués (a diferencia de 'la dirección' en español)."
+        },
+        {
+         "answer": "Qual é tu endereço?",
+         "rule": "En Brasil con *você* se usa el posesivo masculino correspondiente, no *tu*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "endereço"
+       ]
+      },
+      {
+       "id": "u3t1-3-se-meus-canetas",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Recado do Leo na aula do Rafa. Há um erro.",
+       "prompt_es": "Nota del Leo en la clase del Rafa. Hay un error.",
+       "tokens": [
+        "Rafa,",
+        "meus",
+        "canetas",
+        "sumiram",
+        "da",
+        "mesa!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "minhas"
+       ],
+       "rule": "*canetas* es femenino plural: el posesivo antes del sustantivo va en femenino plural.",
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "caneta"
+       ]
+      },
+      {
+       "id": "u3t1-3-tr-nossa-casa",
+       "type": "translate",
+       "tag": "a1.possessivos",
+       "from": "es",
+       "source": "Nuestra casa queda cerca del parque.",
+       "answers": [
+        "Nossa casa fica perto do parque.",
+        "A nossa casa fica perto do parque."
+       ],
+       "dims": {
+        "owner": "nos",
+        "gender": "f"
+       },
+       "errors": [
+        {
+         "answer": "Nosso casa fica perto do parque.",
+         "rule": "*casa* es femenino: el posesivo va en femenino."
+        },
+        {
+         "answer": "Nuestra casa fica perto do parque.",
+         "rule": "*nuestra* es del español."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "casa",
+        "parque"
+       ]
+      },
+      {
+       "id": "u3t1-3-se-amigos-delas",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "prompt": "Comentário da Mia sobre a Lea e a Ana. Há um erro.",
+       "prompt_es": "Comentario de la Mia sobre la Lea y la Ana. Hay un error.",
+       "tokens": [
+        "Os",
+        "amigos",
+        "deles",
+        "moram",
+        "no",
+        "centro."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "delas"
+       ],
+       "rule": "La Lea y la Ana son dos mujeres: la forma detrás del sustantivo concuerda con ellas.",
+       "dims": {
+        "owner": "elas",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "amigo",
+        "centro"
+       ]
+      },
+      {
+       "id": "u3t1-3-tr-quarto-dele",
+       "type": "translate",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "from": "es",
+       "source": "El cuarto de él es chico.",
+       "answers": [
+        "O quarto dele é pequeno."
+       ],
+       "dims": {
+        "owner": "ele",
+        "gender": "m"
+       },
+       "errors": [
+        {
+         "answer": "O quarto de ele é pequeno.",
+         "rule": "*de* + *ele* se contrae en una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "quarto"
+       ]
+      },
+      {
+       "id": "u3t1-3-se-meu-cor",
+       "type": "spot-error",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "prompt": "Comentário da Lea sobre um vestido. Há um erro.",
+       "prompt_es": "Comentario de la Lea sobre un vestido. Hay un error.",
+       "tokens": [
+        "Azul",
+        "é",
+        "meu",
+        "cor",
+        "favorita!"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "minha"
+       ],
+       "rule": "*cor* es femenino en portugués (aunque 'color' sea masculino en español).",
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "cor"
+       ]
+      },
+      {
+       "id": "u3t1-3-tr-meus-amigos",
+       "type": "translate",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "from": "es",
+       "source": "Mis amigos viven en Rosario.",
+       "answers": [
+        "Meus amigos moram em Rosario.",
+        "Os meus amigos moram em Rosario."
+       ],
+       "dims": {
+        "owner": "eu",
+        "gender": "m"
+       },
+       "errors": [
+        {
+         "answer": "Mis amigos moram em Rosario.",
+         "rule": "*mis* es del español: en portugués el posesivo concuerda en masculino plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "amigo"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Arrumando as malas",
+      "context": "Sexta · 18:00 · antes de um passeio de fim de semana, cada um separa as coisas",
+      "context_es": "Viernes · 18:00 · antes de un paseo de fin de semana, cada uno prepara sus cosas"
+     },
+     "field": "roupa",
+     "exercises": [
+      {
+       "id": "u3t1-4-sit-malas",
+       "type": "situation",
+       "scene": {
+        "title": "No quarto",
+        "context": "18:00 · você e o Tom arrumam as mochilas",
+        "context_es": "18:00 · vos y el Tom arman las mochilas"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Leo, essa camiseta verde é sua?"
+        },
+        {
+         "who": "me",
+         "text": "Não, não é ___! Acho que é da Mia: é a camiseta ___."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "minha"
+         ],
+         "dims": {
+          "owner": "eu",
+          "gender": "f"
+         },
+         "errors": [
+          {
+           "answer": "meu",
+           "rule": "*camiseta* es femenino: el posesivo va en femenino."
+          },
+          {
+           "answer": "mía",
+           "rule": "Esa forma es del español."
+          }
+         ]
+        },
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "dela"
+         ],
+         "dims": {
+          "owner": "ela",
+          "gender": "f"
+         },
+         "errors": [
+          {
+           "answer": "dele",
+           "rule": "La Mia es mujer: la forma detrás del sustantivo concuerda con la poseedora."
+          },
+          {
+           "answer": "de ela",
+           "rule": "*de* + *ela* se contrae en una sola palabra."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "camiseta"
+       ]
+      },
+      {
+       "id": "u3t1-4-tf-ela",
+       "type": "transform",
+       "tag": "a1.possessivos",
+       "source": "Meu casaco está no armário.",
+       "instruction": "Agora diga que o casaco é da Lea (use a forma depois do substantivo).",
+       "answers": [
+        "O casaco dela está no armário."
+       ],
+       "dims": {
+        "owner": "ela",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "armário",
+        "casaco"
+       ]
+      },
+      {
+       "id": "u3t1-4-sit-presente",
+       "type": "situation",
+       "scene": {
+        "title": "Na sala",
+        "context": "18:20 · a Ana pergunta pelos presentes da viagem",
+        "context_es": "18:20 · la Ana pregunta por los regalos del viaje"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Que legal esse chapéu! É para o Rafa?"
+        },
+        {
+         "who": "me",
+         "text": "É, sim! É o presente ___. E esses sapatos são ___ para a festa."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "dele"
+         ],
+         "dims": {
+          "owner": "ele",
+          "gender": "m"
+         },
+         "errors": [
+          {
+           "answer": "dela",
+           "rule": "El Rafa es varón: la forma detrás del sustantivo concuerda con él."
+          },
+          {
+           "answer": "de ele",
+           "rule": "*de* + *ele* se contrae en una sola palabra."
+          }
+         ]
+        },
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "meus",
+          "os meus"
+         ],
+         "dims": {
+          "owner": "eu",
+          "gender": "m"
+         },
+         "errors": [
+          {
+           "answer": "minhas",
+           "rule": "*sapatos* es masculino plural."
+          },
+          {
+           "answer": "meu",
+           "rule": "*sapatos* está en plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "festa",
+        "sapato",
+        "chapéu",
+        "presente"
+       ]
+      },
+      {
+       "id": "u3t1-4-gap-nosso",
+       "type": "gap",
+       "tag": "a1.possessivos",
+       "context": "Você e a Mia falam sobre a foto que vocês dois tiraram na praia.",
+       "context_es": "Vos y la Mia hablan de la foto que sacaron juntos en la playa.",
+       "text": "Olha que linda ficou a ___ foto na praia!",
+       "answers": [
+        "nossa"
+       ],
+       "dims": {
+        "owner": "nos",
+        "gender": "f"
+       },
+       "errors": [
+        {
+         "answer": "nosso",
+         "rule": "*foto* es femenino: el posesivo va en femenino."
+        },
+        {
+         "answer": "nuestra",
+         "rule": "Esa palabra es del español."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "praia",
+        "foto"
+       ]
+      },
+      {
+       "id": "u3t1-4-sit-guardachuva",
+       "type": "situation",
+       "scene": {
+        "title": "Na porta",
+        "context": "18:40 · começa a chover antes de sair",
+        "context_es": "18:40 · empieza a llover antes de salir"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Está chovendo! Vocês têm guarda-chuva?"
+        },
+        {
+         "who": "me",
+         "text": "Eu levo o ___ guarda-chuva, e você, onde está a ___ jaqueta?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "meu"
+         ],
+         "dims": {
+          "owner": "eu",
+          "gender": "m"
+         },
+         "errors": [
+          {
+           "answer": "minha",
+           "rule": "*guarda-chuva* es masculino."
+          }
+         ]
+        },
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "sua"
+         ],
+         "dims": {
+          "owner": "voce",
+          "gender": "f"
+         },
+         "errors": [
+          {
+           "answer": "seu",
+           "rule": "*jaqueta* es femenino."
+          },
+          {
+           "answer": "tu",
+           "rule": "Con *você* se usa el posesivo femenino correspondiente."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "jaqueta",
+        "guarda-chuva",
+        "chuva"
+       ]
+      },
+      {
+       "id": "u3t1-4-tf-plural",
+       "type": "transform",
+       "tag": "a1.possessivos",
+       "source": "Minha caneta está no caderno.",
+       "instruction": "Passe *caneta* para o plural.",
+       "answers": [
+        "Minhas canetas estão no caderno.",
+        "As minhas canetas estão no caderno."
+       ],
+       "dims": {
+        "owner": "eu",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "caderno",
+        "caneta"
+       ]
+      },
+      {
+       "id": "u3t1-4-gap-deles",
+       "type": "gap",
+       "tag": "a1.possessivos",
+       "context": "O Tom e o Martín esqueceram os cadernos na mesa da aula.",
+       "context_es": "El Tom y el Martín olvidaron sus cuadernos en la mesa de la clase.",
+       "text": "Os cadernos ___ ficaram na varanda.",
+       "answers": [
+        "deles"
+       ],
+       "dims": {
+        "owner": "eles",
+        "gender": "m"
+       },
+       "errors": [
+        {
+         "answer": "dele",
+         "rule": "Son dos personas (el Tom y el Martín): va en plural."
+        },
+        {
+         "answer": "delas",
+         "rule": "Son varones: la forma detrás del sustantivo concuerda con ellos."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mesa",
+        "varanda",
+        "aula",
+        "caderno"
+       ]
+      },
+      {
+       "id": "u3t1-4-sit-loja",
+       "type": "situation",
+       "scene": {
+        "title": "Na loja",
+        "context": "19:15 · a Lea experimenta um vestido com a Mia",
+        "context_es": "19:15 · la Lea se prueba un vestido con la Mia"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Adorei o vestido da Lea! E as roupas da loja são baratas."
+        },
+        {
+         "who": "me",
+         "text": "Verdade! O vestido ___ é lindo, e as ___ camisas também são ótimas, Ana."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "dela"
+         ],
+         "dims": {
+          "owner": "ela",
+          "gender": "m"
+         },
+         "errors": [
+          {
+           "answer": "dele",
+           "rule": "El vestido es de la Lea (mujer): la forma detrás del sustantivo concuerda con ella."
+          }
+         ]
+        },
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "suas"
+         ],
+         "dims": {
+          "owner": "voce",
+          "gender": "f"
+         },
+         "errors": [
+          {
+           "answer": "seus",
+           "rule": "*camisas* es femenino plural."
+          },
+          {
+           "answer": "sua",
+           "rule": "*camisas* está en plural."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "roupa",
+        "camisa",
+        "vestido",
+        "loja"
+       ]
+      },
+      {
+       "id": "u3t1-4-tf-nos",
+       "type": "transform",
+       "tag": "a1.possessivos",
+       "source": "Meu livro está na sala.",
+       "instruction": "Agora diga que o livro pertence a *nós*.",
+       "answers": [
+        "Nosso livro está na sala.",
+        "O nosso livro está na sala."
+       ],
+       "dims": {
+        "owner": "nos",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "sala",
+        "livro"
+       ]
+      },
+      {
+       "id": "u3t1-4-gap-delas",
+       "type": "gap",
+       "tag": "a1.possessivos",
+       "context": "A Mia e a Lea foram à praia e deixaram as bolsas na recepção.",
+       "context_es": "La Mia y la Lea fueron a la playa y dejaron sus bolsos en recepción.",
+       "text": "As bolsas ___ estão guardadas com a Ana.",
+       "answers": [
+        "delas"
+       ],
+       "dims": {
+        "owner": "eles",
+        "gender": "f"
+       },
+       "errors": [
+        {
+         "answer": "deles",
+         "rule": "Ambas son mujeres (la Mia y la Lea)."
+        },
+        {
+         "answer": "dela",
+         "rule": "Son dos personas: va en plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "recepção",
+        "bolsa",
+        "praia"
+       ]
+      },
+      {
+       "id": "u3t1-4-sit-caderno",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Na varanda",
+        "context": "19:30 · fim da aula do Rafa",
+        "context_es": "19:30 · fin de la clase del Rafa"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Leo, de quem é essa caneta azul?"
+        },
+        {
+         "who": "me",
+         "text": "É ___! E o livro de gramática é do Rafa, é o livro ___."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "minha"
+         ],
+         "dims": {
+          "owner": "eu",
+          "gender": "f"
+         }
+        },
+        {
+         "tag": "a1.possessivos",
+         "answers": [
+          "dele"
+         ],
+         "dims": {
+          "owner": "ele",
+          "gender": "m"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "livro",
+        "caneta"
+       ]
+      },
+      {
+       "id": "u3t1-4-tf-voce",
+       "type": "transform",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "source": "Minhas meias estão secas.",
+       "instruction": "Agora fale com *você*.",
+       "answers": [
+        "Suas meias estão secas.",
+        "As suas meias estão secas."
+       ],
+       "dims": {
+        "owner": "voce",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "meia"
+       ]
+      },
+      {
+       "id": "u3t1-4-gap-nossos",
+       "type": "gap",
+       "tag": "a1.possessivos",
+       "reserve": true,
+       "context": "Você e o Tom conferem os ingressos de vocês dois.",
+       "context_es": "Vos y el Tom revisan las entradas de ambos.",
+       "text": "Os ___ ingressos estão no celular.",
+       "answers": [
+        "nossos"
+       ],
+       "dims": {
+        "owner": "nos",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "celular",
+        "ingresso"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Organizando a pousada",
+      "context": "Sexta · você escreve sobre as coisas do quarto e dos colegas",
+      "context_es": "Viernes · escribís sobre las cosas del cuarto y de los compañeros"
+     },
+     "exercises": [
+      {
+       "id": "u3t1-5-wg-mala",
+       "type": "writing-guided",
+       "topic": "a1.u3.t1",
+       "prompt": "Descreva o que você leva na mala para um fim de semana na praia: roupas, objetos e onde cada coisa está guardada.",
+       "prompt_es": "Describí qué llevás en la valija para un fin de semana en la playa: ropa, objetos y dónde está guardado cada uno.",
+       "constraints": [
+        "Usá posesivos en masculino y en femenino (*meu*, *minha*, *meus*, *minhas*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Revisá el género: *meu tênis*, *meu chapéu*, *minha camiseta*, *minhas roupas*."
+       ],
+       "checklist": [
+        "Combinaste posesivos masculinos y femeninos.",
+        "No usaste *mi* ni *mis* del español.",
+        "Incluiste singular y plural."
+       ],
+       "model": "Minha mala já está pronta para a praia. Eu levo minhas camisetas leves, meu chapéu e meus tênis. Minha toalha e meu livro estão na mochila. Meu celular e minha carteira ficam no bolso da jaqueta.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t1-5-wg-colegas",
+       "type": "writing-guided",
+       "topic": "a1.u3.t1",
+       "prompt": "Escreva sobre os objetos perdidos de três pessoas da pousada (o Tom, a Mia e o grupo todo) usando as formas possessivas certas.",
+       "prompt_es": "Escribí sobre los objetos perdidos de tres personas de la pousada (el Tom, la Mia y todo el grupo) usando los posesivos correctos.",
+       "constraints": [
+        "Incluí *dele*, *dela* y *nosso/nossa*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "*dele/dela* va después del sustantivo y concuerda con el dueño: *a camisa dele*, *o caderno dela*."
+       ],
+       "checklist": [
+        "Usaste *dele*, *dela* y *nosso* o *nossa*.",
+        "*dele/dela* concuerdan con la persona, no con la cosa.",
+        "El texto se entiende sin ambigüedades."
+       ],
+       "model": "Na recepção tem vários objetos esquecidos. A jaqueta dele, do Tom, está na cadeira perto da porta. O caderno dela, da Mia, ficou na mesa da cozinha. Nosso mapa do centro está com a Ana, e nossa chave reserva fica na parede.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t1-5-wf-recado",
+       "type": "writing-free",
+       "topic": "a1.u3.t1",
+       "prompt": "Deixe um recado para um amigo que chega hoje à pousada explicando onde ficam as coisas dele, as suas coisas e os espaços compartilhados do grupo.",
+       "prompt_es": "Dejale una nota a un amigo que llega hoy a la pousada explicándole dónde quedan sus cosas, tus cosas y los espacios compartidos del grupo.",
+       "tips": [
+        "Para hablarle directo a tu amigo usá *seu / sua / seus / suas*.",
+        "Para los espacios de todos, *nosso / nossa*."
+       ],
+       "checklist": [
+        "Usaste posesivos de *eu*, *você* y *nós*.",
+        "Cada posesivo concuerda en género y número con el sustantivo.",
+        "Tiene saludo y cierre natural."
+       ],
+       "model": "Oi, Martín! Bem-vindo à pousada! Sua cama fica perto da janela e seu armário já está aberto. Minhas roupas estão na parte de cima e meus livros ficam na mesa. Nossa cozinha funciona o dia todo e nossa varanda tem uma vista linda. Até mais!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a1.u3.t2",
+   "tags": [
+    "a1.demonstrativos"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "En portugués hay tres series de demostrativos: *este / esta / isto* (cerca de quien habla, muy usado por escrito), *esse / essa / isso* (en el Brasil hablado cubre tanto cerca como media distancia) y *aquele / aquela / aquilo* (lejos).",
+     "Las formas neutras (*isto*, *isso*, *aquilo*) son invariables y **nunca** van delante de un sustantivo: *O que é isso?* (¿Qué es eso?), *Aquilo é caro* (Aquello es caro).",
+     "Con *em* y *de*, los demostrativos se contraen siempre en una sola palabra: *em + esse → nesse*, *em + aquela → naquela*, *de + isso → disso*, *de + aquele → daquele*. Nunca se escriben separados.",
+     "Ojo con la tilde: *esta* (sin tilde) es el demostrativo femenino; *está* (con tilde) es el verbo *estar*."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Variable (m / f)",
+      "Neutro",
+      "em + …",
+      "de + …"
+     ],
+     "rows": [
+      [
+       "Cerca (escrito)",
+       "este / esta · estes / estas",
+       "isto",
+       "neste / nesta / nisto",
+       "deste / desta / disto"
+      ],
+      [
+       "Cerca / medio (BR)",
+       "esse / essa · esses / essas",
+       "isso",
+       "nesse / nessa / nisso",
+       "desse / dessa / disso"
+      ],
+      [
+       "Lejos",
+       "aquele / aquela · aqueles / aquelas",
+       "aquilo",
+       "naquele / naquela / naquilo",
+       "daquele / daquela / daquilo"
+      ]
+     ]
+    },
+    "more": [
+     "En el portugués hablado de Brasil, la gran mayoría de los hablantes usa *esse / essa / isso* incluso para lo que tiene en la mano (*Esse café está quente*). *este / esta / isto* sigue siendo común en avisos, libros y escritura formal.",
+     "Las formas neutras no tienen género ni plural: sirven para señalar algo sin nombrarlo (*O que é aquilo ali?*) o para retomar una idea entera (*Eu gosto disso!*).",
+     "También existe la contracción *a + aquele/aquela → àquele/àquela* (con acento grave), usada en el registro cuidado (*Vou àquele bar*).",
+     "Diferencia con el español: en español *en ese* y *de aquel* van separados; en portugués la contracción (*nesse*, *daquele*) es obligatoria en todos los registros."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Descobrir",
+     "scene": {
+      "title": "Na feira de artesanato",
+      "context": "Sábado · 10:00 · o grupo passeia pelas barracas da praça",
+      "context_es": "Sábado · 10:00 · el grupo pasea por los puestos de la plaza"
+     },
+     "exercises": [
+      {
+       "id": "u3t2-1-det-esse-aquele",
+       "type": "detective",
+       "tag": "a1.demonstrativos",
+       "sentences": [
+        {
+         "pt": "Esse chapéu aqui é lindo.",
+         "highlight": "Esse"
+        },
+        {
+         "pt": "Essa bolsa custa cinquenta reais.",
+         "highlight": "Essa"
+        },
+        {
+         "pt": "Aquele casaco lá atrás é caro.",
+         "highlight": "Aquele"
+        },
+        {
+         "pt": "Aquela loja ali abre aos domingos.",
+         "highlight": "Aquela"
+        },
+        {
+         "pt": "O que é aquilo lá em cima?",
+         "highlight": "aquilo"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los demostrativos distinguen distancia (cerca vs. lejos), concuerdan en género y número con el sustantivo, y tienen una forma neutra para señalar sin nombrar el objeto.",
+         "correct": true
+        },
+        {
+         "text": "En portugués existe una sola palabra demostrativa invariable para cualquier distancia y género."
+        },
+        {
+         "text": "Las formas neutras siempre van delante de un sustantivo masculino."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Moço, quanto custa ___ (perto) queijo?",
+         "answers": [
+          "esse",
+          "este"
+         ],
+         "dims": {
+          "dist": "perto",
+          "gender": "m"
+         }
+        },
+        {
+         "text": "Olha ___ (longe) praia lá embaixo!",
+         "answers": [
+          "aquela"
+         ],
+         "dims": {
+          "dist": "longe",
+          "gender": "f"
+         }
+        },
+        {
+         "text": "Adorei! ___ (perto, neutro) é muito bom!",
+         "answers": [
+          "Isso",
+          "Isto"
+         ],
+         "dims": {
+          "dist": "perto",
+          "kind": "neutro"
+         }
+        }
+       ],
+       "curiosities": [
+        "En el día a día de Brasil, *esse/essa/isso* es la forma estrella para todo lo cercano."
+       ],
+       "reviewed": true,
+       "words": [
+        "bolsa",
+        "praia",
+        "queijo",
+        "real",
+        "casaco",
+        "chapéu",
+        "loja"
+       ]
+      },
+      {
+       "id": "u3t2-1-det-contracoes",
+       "type": "detective",
+       "tag": "a1.demonstrativos",
+       "sentences": [
+        {
+         "pt": "Eu compro pão nessa padaria.",
+         "highlight": "nessa"
+        },
+        {
+         "pt": "Nós moramos nesse bairro.",
+         "highlight": "nesse"
+        },
+        {
+         "pt": "A Mia gosta daquele bar.",
+         "highlight": "daquele"
+        },
+        {
+         "pt": "O preço desse suco está bom.",
+         "highlight": "desse"
+        },
+        {
+         "pt": "Eu não sabia disso!",
+         "highlight": "disso"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Con *em* y *de*, todos los demostrativos (variables y neutros) se contraen en una sola palabra: *n-* para *em* y *d-* para *de*.",
+         "correct": true
+        },
+        {
+         "text": "En portugués *em* y *de* se escriben separados delante de los demostrativos, como en español."
+        },
+        {
+         "text": "Solo los demostrativos femeninos se contraen con *em* y *de*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "A gente almoça ___ (em + esse) restaurante hoje.",
+         "answers": [
+          "nesse",
+          "neste"
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "em"
+         }
+        },
+        {
+         "text": "Eu gosto muito ___ (de + aquela) música.",
+         "answers": [
+          "daquela"
+         ],
+         "dims": {
+          "dist": "longe",
+          "prep": "de"
+         }
+        },
+        {
+         "text": "O Tom precisa ___ (de + isso) para o trabalho.",
+         "answers": [
+          "disso",
+          "disto"
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "de"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pão",
+        "suco",
+        "preço",
+        "padaria",
+        "restaurante",
+        "trabalho",
+        "bar",
+        "música"
+       ]
+      },
+      {
+       "id": "u3t2-1-ch-isso-vs-esse",
+       "type": "choice",
+       "tag": "a1.demonstrativos",
+       "prompt": "A Mia aponta para um prato de queijo na barraca. Qual frase está certa?",
+       "prompt_es": "La Mia señala un plato de queso en el puesto. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu quero esse queijo, por favor.",
+         "correct": true
+        },
+        {
+         "text": "Eu quero isso queijo, por favor.",
+         "rule": "La forma neutra nunca acompaña a un sustantivo: delante de *queijo* va el demostrativo masculino."
+        },
+        {
+         "text": "Eu quero essa queijo, por favor.",
+         "rule": "*queijo* es masculino: el demostrativo concuerda en masculino."
+        },
+        {
+         "text": "Eu quero ese queijo, por favor.",
+         "rule": "Esa grafía es del español: en portugués lleva doble *s*."
+        }
+       ],
+       "dims": {
+        "dist": "perto",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "queijo"
+       ]
+      },
+      {
+       "id": "u3t2-1-ch-nessa",
+       "type": "choice",
+       "tag": "a1.demonstrativos",
+       "prompt": "O Rafa recomenda uma loja bem na frente de vocês. Qual frase está certa?",
+       "prompt_es": "El Rafa recomienda un negocio justo enfrente de ustedes. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Nessa loja tem café ótimo.",
+         "correct": true
+        },
+        {
+         "text": "Em essa loja tem café ótimo.",
+         "rule": "*em* + demostrativo siempre se contraen en una sola palabra."
+        },
+        {
+         "text": "Nesse loja tem café ótimo.",
+         "rule": "*loja* es femenino: la contracción tiene que ir en femenino."
+        }
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": [
+        "café",
+        "loja"
+       ]
+      },
+      {
+       "id": "u3t2-1-det-plurais",
+       "type": "detective",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "sentences": [
+        {
+         "pt": "Esses sapatos são muito confortáveis.",
+         "highlight": "Esses"
+        },
+        {
+         "pt": "Essas frutas estão doces.",
+         "highlight": "Essas"
+        },
+        {
+         "pt": "Aqueles bares na esquina lotam de noite.",
+         "highlight": "Aqueles"
+        },
+        {
+         "pt": "Gosto daquelas camisetas coloridas.",
+         "highlight": "daquelas"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los demostrativos variables (y sus contracciones) toman *-s* en plural para concordar con el sustantivo.",
+         "correct": true
+        },
+        {
+         "text": "Los demostrativos en plural son iguales al singular."
+        },
+        {
+         "text": "En plural desaparece la contracción con *de* y *em*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Quanto custam ___ (perto) tomates?",
+         "answers": [
+          "esses",
+          "estes"
+         ],
+         "dims": {
+          "dist": "perto",
+          "gender": "m"
+         }
+        },
+        {
+         "text": "Olha ___ (longe) roupas na vitrine!",
+         "answers": [
+          "aquelas"
+         ],
+         "dims": {
+          "dist": "longe",
+          "gender": "f"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "noite",
+        "tomate",
+        "fruta",
+        "bar",
+        "roupa",
+        "camiseta",
+        "sapato",
+        "esquina"
+       ]
+      },
+      {
+       "id": "u3t2-1-ch-esta-tilde",
+       "type": "choice",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "prompt": "No aviso escrito na porta da padaria, qual frase está certa?",
+       "prompt_es": "En el cartel escrito en la puerta de la panadería, ¿qué frase está bien?",
+       "options": [
+        {
+         "text": "Esta padaria abre às seis horas.",
+         "correct": true
+        },
+        {
+         "text": "Está padaria abre às seis horas.",
+         "rule": "Con tilde es el verbo *estar*; el demostrativo femenino no lleva tilde."
+        },
+        {
+         "text": "Isto padaria abre às seis horas.",
+         "rule": "La forma neutra nunca acompaña a un sustantivo."
+        }
+       ],
+       "dims": {
+        "dist": "perto",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "padaria",
+        "hora"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Reconhecer",
+     "scene": {
+      "title": "Comprando no mercado",
+      "context": "Sábado · 11:30 · o Leo e a Lea fazem compras no mercado do bairro",
+      "context_es": "Sábado · 11:30 · el Leo y la Lea hacen compras en el supermercado del barrio"
+     },
+     "exercises": [
+      {
+       "id": "u3t2-2-se-ese",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Mensagem do Leo para a Lea no mercado. Há um erro.",
+       "prompt_es": "Mensaje del Leo a la Lea en el mercado. Hay un error.",
+       "tokens": [
+        "Lea,",
+        "ese",
+        "queijo",
+        "está",
+        "em",
+        "promoção!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "esse"
+       ],
+       "rule": "Esa palabra está escrita como en español: en portugués lleva doble *s*.",
+       "dims": {
+        "dist": "perto",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "queijo"
+       ]
+      },
+      {
+       "id": "u3t2-2-ord-nessa-loja",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "prompt": "Recomende o preço das frutas da loja em frente.",
+       "prompt_es": "Recomendás el precio de las frutas del negocio de enfrente.",
+       "chunks": [
+        "nessa loja",
+        "são",
+        "baratas",
+        "as frutas"
+       ],
+       "answers": [
+        [
+         "as frutas",
+         "nessa loja",
+         "são",
+         "baratas"
+        ],
+        [
+         "nessa loja",
+         "as frutas",
+         "são",
+         "baratas"
+        ]
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": [
+        "fruta",
+        "loja"
+       ]
+      },
+      {
+       "id": "u3t2-2-se-em-esse",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Frase do Tom sobre o mercado. Há um erro.",
+       "prompt_es": "Frase del Tom sobre el mercado. Hay un error.",
+       "tokens": [
+        "A",
+        "gente",
+        "sempre",
+        "compra",
+        "nesta",
+        "mercado."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "neste",
+        "nesse"
+       ],
+       "rule": "*mercado* es masculino: la contracción de *em* + demostrativo va en masculino.",
+       "dims": {
+        "dist": "perto",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": [
+        "mercado"
+       ]
+      },
+      {
+       "id": "u3t2-2-ord-aquilo",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "prompt": "Pergunte o que é um objeto longe, no alto da prateleira.",
+       "prompt_es": "Preguntás qué es un objeto lejos, en lo alto de la estantería.",
+       "chunks": [
+        "lá em cima?",
+        "aquilo",
+        "o que",
+        "é"
+       ],
+       "answers": [
+        [
+         "o que",
+         "é",
+         "aquilo",
+         "lá em cima?"
+        ]
+       ],
+       "dims": {
+        "dist": "longe",
+        "kind": "neutro"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-2-se-eso",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Comentário do Martín na fila do caixa. Há um erro.",
+       "prompt_es": "Comentario del Martín en la fila de la caja. Hay un error.",
+       "tokens": [
+        "Nossa,",
+        "eso",
+        "custa",
+        "muito",
+        "caro",
+        "aqui!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "isso"
+       ],
+       "rule": "Esa palabra es del español: en portugués el neutro cercano empieza con *i-* y lleva doble *s*.",
+       "dims": {
+        "dist": "perto",
+        "kind": "neutro"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-2-ch-gosto-disso",
+       "type": "choice",
+       "tag": "a1.demonstrativos",
+       "prompt": "A Ana prepara pão de queijo quentinho. Você comenta que adora comer pão de queijo de manhã.",
+       "prompt_es": "La Ana prepara pão de queijo calentito. Comentás que te encanta eso.",
+       "options": [
+        {
+         "text": "Eu gosto muito disso!",
+         "correct": true
+        },
+        {
+         "text": "Eu gosto muito de isso!",
+         "rule": "*de* + demostrativo neutro siempre se contrae en una sola palabra."
+        },
+        {
+         "text": "Eu gosto muito desse!",
+         "rule": "Cuando te referís a una idea sin sustantivo, se usa la forma neutra contraída con *de*."
+        }
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-2-se-aquel",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Frase da Mia apontando para um restaurante longe. Há um erro.",
+       "prompt_es": "Frase de la Mia señalando un restaurante lejos. Hay un error.",
+       "tokens": [
+        "Aquel",
+        "restaurante",
+        "lá",
+        "na",
+        "esquina",
+        "é",
+        "ótimo."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Aquele"
+       ],
+       "rule": "Esa forma es del español: en portugués termina en *-e*.",
+       "dims": {
+        "dist": "longe",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "restaurante",
+        "esquina"
+       ]
+      },
+      {
+       "id": "u3t2-2-ord-daquele",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "prompt": "Diga que você adora o café do bar lá da praça.",
+       "prompt_es": "Decís que te gusta el café del bar de aquella plaza.",
+       "chunks": [
+        "eu",
+        "daquele bar",
+        "do café",
+        "gosto"
+       ],
+       "answers": [
+        [
+         "eu",
+         "gosto",
+         "do café",
+         "daquele bar"
+        ]
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": [
+        "café",
+        "bar"
+       ]
+      },
+      {
+       "id": "u3t2-2-se-isso-cesta",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Pergunta do Leo na entrada do mercado. Há um erro.",
+       "prompt_es": "Pregunta del Leo en la entrada del mercado. Hay un error.",
+       "tokens": [
+        "Eu",
+        "posso",
+        "pegar",
+        "isso",
+        "cesta",
+        "aqui?"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "essa",
+        "esta"
+       ],
+       "rule": "La forma neutra nunca acompaña a un sustantivo: delante de *cesta* (femenino) va la forma femenina.",
+       "dims": {
+        "dist": "perto",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "cesta"
+       ]
+      },
+      {
+       "id": "u3t2-2-ord-naquela-rua",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "prompt": "Avise que há uma farmácia lá na rua ao fundo.",
+       "prompt_es": "Avisás que hay una farmacia en aquella calle del fondo.",
+       "chunks": [
+        "uma farmácia",
+        "naquela rua",
+        "tem"
+       ],
+       "answers": [
+        [
+         "tem",
+         "uma farmácia",
+         "naquela rua"
+        ],
+        [
+         "naquela rua",
+         "tem",
+         "uma farmácia"
+        ]
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": [
+        "farmácia",
+        "rua"
+       ]
+      },
+      {
+       "id": "u3t2-2-se-esta-verbo",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Cartaz no balcão da padaria. Há um erro.",
+       "prompt_es": "Cartel en el mostrador de la panadería. Hay un error.",
+       "tokens": [
+        "Está",
+        "padaria",
+        "aceita",
+        "cartão",
+        "e",
+        "dinheiro."
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Esta",
+        "Essa"
+       ],
+       "rule": "Con tilde es el verbo *estar*: delante de *padaria* va el demostrativo femenino sin tilde.",
+       "dims": {
+        "dist": "perto",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "dinheiro",
+        "cartão",
+        "padaria"
+       ]
+      },
+      {
+       "id": "u3t2-2-ord-desse-suco",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "prompt": "Pergunte o valor do suco na vitrine.",
+       "prompt_es": "Preguntás el precio del jugo de la vidriera.",
+       "chunks": [
+        "qual",
+        "desse suco?",
+        "é",
+        "o preço"
+       ],
+       "answers": [
+        [
+         "qual",
+         "é",
+         "o preço",
+         "desse suco?"
+        ]
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": [
+        "suco",
+        "preço"
+       ]
+      },
+      {
+       "id": "u3t2-2-ch-naquele",
+       "type": "choice",
+       "tag": "a1.demonstrativos",
+       "prompt": "O Tom aponta para um prédio longe, do outro lado do parque. Qual frase está certa?",
+       "prompt_es": "El Tom señala un edificio lejos, del otro lado del parque. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "O Rafa mora naquele apartamento ali.",
+         "correct": true
+        },
+        {
+         "text": "O Rafa mora em aquele apartamento ali.",
+         "rule": "*em* + demostrativo siempre se contrae en una sola palabra."
+        },
+        {
+         "text": "O Rafa mora naquela apartamento ali.",
+         "rule": "*apartamento* es masculino: la contracción va en masculino."
+        }
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": [
+        "apartamento"
+       ]
+      },
+      {
+       "id": "u3t2-2-ord-isso-legal",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "prompt": "Reaja com entusiasmo à ideia da Mia.",
+       "prompt_es": "Reaccionás con entusiasmo a la idea de la Mia.",
+       "chunks": [
+        "muito",
+        "isso",
+        "legal!",
+        "é"
+       ],
+       "answers": [
+        [
+         "isso",
+         "é",
+         "muito",
+         "legal!"
+        ]
+       ],
+       "dims": {
+        "dist": "perto",
+        "kind": "neutro"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-2-se-esa",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "prompt": "Mensagem da Lea no mercado. Há um erro.",
+       "prompt_es": "Mensaje de la Lea en el mercado. Hay un error.",
+       "tokens": [
+        "Leo,",
+        "esa",
+        "banana",
+        "está",
+        "muito",
+        "madura."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "essa"
+       ],
+       "rule": "En portugués se escribe con doble *s*.",
+       "dims": {
+        "dist": "perto",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "banana"
+       ]
+      },
+      {
+       "id": "u3t2-2-ord-aqueles",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "prompt": "Aponte os pães lá atrás na padaria.",
+       "prompt_es": "Señalás los panes allá al fondo de la panadería.",
+       "chunks": [
+        "pães",
+        "quero",
+        "aqueles",
+        "eu"
+       ],
+       "answers": [
+        [
+         "eu",
+         "quero",
+         "aqueles",
+         "pães"
+        ]
+       ],
+       "dims": {
+        "dist": "longe",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "pão"
+       ]
+      },
+      {
+       "id": "u3t2-2-se-aquello",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "prompt": "Pergunta do Martín no parque. Há um erro.",
+       "prompt_es": "Pregunta del Martín en el parque. Hay un error.",
+       "tokens": [
+        "O",
+        "que",
+        "é",
+        "aquello",
+        "perto",
+        "da",
+        "árvore?"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "aquilo"
+       ],
+       "rule": "Esa palabra es del español: en portugués el neutro lejano termina en *-ilo*.",
+       "dims": {
+        "dist": "longe",
+        "kind": "neutro"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-2-ord-dessa-feira",
+       "type": "order",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "prompt": "Diga que você gosta das frutas da feira do bairro.",
+       "prompt_es": "Decís que te gustan las frutas de esta feria.",
+       "chunks": [
+        "das frutas",
+        "dessa feira",
+        "eu",
+        "gosto"
+       ],
+       "answers": [
+        [
+         "eu",
+         "gosto",
+         "das frutas",
+         "dessa feira"
+        ]
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": [
+        "fruta",
+        "feira"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Aplicar no contexto",
+     "scene": {
+      "title": "Dicas de compras no bairro",
+      "context": "Sábado · 14:00 · a Ana deixa um bilhete com dicas de lojas perto da pousada",
+      "context_es": "Sábado · 14:00 · la Ana deja una nota con recomendaciones de negocios cerca de la pousada"
+     },
+     "exercises": [
+      {
+       "id": "u3t2-3-read-compras",
+       "type": "reading",
+       "title": "Onde comprar no bairro",
+       "text": "Oi, pessoal! Se vocês precisarem fazer compras hoje, aqui vão três dicas:\nNesta rua, bem perto da pousada, tem uma padaria pequena. O pão de queijo dessa padaria é famoso no bairro inteiro!\nNaquela praça lá embaixo fica a feira de sábado. Eu sempre compro frutas e legumes naquela feira porque o preço é ótimo.\nE na esquina tem uma farmácia grande que abre até meia-noite. Mas atenção: nessa farmácia eles só aceitam cartão, não aceitam dinheiro. Lembre disso antes de sair!\nAna\n",
+       "questions": [
+        {
+         "tag": "a1.demonstrativos",
+         "prompt": "Onde fica a padaria famosa pelo pão de queijo?",
+         "options": [
+          {
+           "text": "Nesta rua, bem perto da pousada.",
+           "correct": true
+          },
+          {
+           "text": "Naquela praça lá embaixo.",
+           "rule": "En aquella plaza de abajo queda la feria del sábado.",
+           "content": true
+          },
+          {
+           "text": "Na esquina, até meia-noite.",
+           "rule": "En la esquina está la farmacia.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "em"
+         }
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "prompt": "O que a Ana compra na feira da praça?",
+         "options": [
+          {
+           "text": "Frutas e legumes.",
+           "correct": true
+          },
+          {
+           "text": "Pão de queijo.",
+           "rule": "El pão de queijo es de la panadería de la calle.",
+           "content": true
+          },
+          {
+           "text": "Remédios com cartão.",
+           "rule": "Eso corresponde a la farmacia de la esquina.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "dist": "longe",
+          "prep": "em"
+         }
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "prompt": "O que a Ana pede para lembrar com «Lembre disso»?",
+         "options": [
+          {
+           "text": "Que a farmácia só aceita cartão.",
+           "correct": true
+          },
+          {
+           "text": "Que a padaria fecha às oito.",
+           "rule": "El texto no dice que la panadería cierre a las ocho.",
+           "content": true
+          },
+          {
+           "text": "Que a feira funciona no domingo.",
+           "rule": "La feria es los sábados.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "de"
+         }
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "prompt": "Por que o texto usa *naquela feira* para falar da praça?",
+         "options": [
+          {
+           "text": "Porque a praça fica longe («lá embaixo») e *em + aquela* se contrai.",
+           "correct": true
+          },
+          {
+           "text": "Porque *feira* é masculino.",
+           "rule": "*feira* es femenino.",
+           "content": true
+          },
+          {
+           "text": "Porque *naquela* é a forma neutra invariável.",
+           "rule": "*naquela* es femenino singular; la forma neutra sería *naquilo*.",
+           "content": true
+          }
+         ],
+         "dims": {
+          "dist": "longe",
+          "prep": "em"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pousada",
+        "noite",
+        "pão",
+        "queijo",
+        "legume",
+        "fruta",
+        "preço",
+        "dinheiro",
+        "cartão",
+        "farmácia",
+        "padaria",
+        "feira",
+        "fazer",
+        "sair",
+        "rua",
+        "meia",
+        "esquina",
+        "praça",
+        "remédio"
+       ]
+      },
+      {
+       "id": "u3t2-3-tr-nesse-mercado",
+       "type": "translate",
+       "tag": "a1.demonstrativos",
+       "from": "es",
+       "source": "En ese supermercado todo es barato.",
+       "answers": [
+        "Nesse mercado tudo é barato.",
+        "Nesse supermercado tudo é barato.",
+        "Neste mercado tudo é barato.",
+        "Neste supermercado tudo é barato."
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "em"
+       },
+       "errors": [
+        {
+         "answer": "Em esse mercado tudo é barato.",
+         "rule": "*em* + demostrativo siempre se contrae en una sola palabra."
+        },
+        {
+         "answer": "Nessa mercado tudo é barato.",
+         "rule": "*mercado* es masculino."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "mercado"
+       ]
+      },
+      {
+       "id": "u3t2-3-se-desse-padaria",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Comentário do Tom sobre o pão. Há um erro.",
+       "prompt_es": "Comentario del Tom sobre el pan. Hay un error.",
+       "tokens": [
+        "O",
+        "pão",
+        "desse",
+        "padaria",
+        "é",
+        "muito",
+        "bom."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "dessa",
+        "desta"
+       ],
+       "rule": "*padaria* es femenino: la contracción de *de* + demostrativo va en femenino.",
+       "dims": {
+        "dist": "perto",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": [
+        "pão",
+        "padaria"
+       ]
+      },
+      {
+       "id": "u3t2-3-tr-que-es-eso",
+       "type": "translate",
+       "tag": "a1.demonstrativos",
+       "from": "es",
+       "source": "¿Qué es eso?",
+       "answers": [
+        "O que é isso?",
+        "Que é isso?",
+        "O que é isto?"
+       ],
+       "dims": {
+        "dist": "perto",
+        "kind": "neutro"
+       },
+       "errors": [
+        {
+         "answer": "O que é eso?",
+         "rule": "*eso* es del español: el neutro en portugués empieza con *i-* y lleva doble *s*."
+        },
+        {
+         "answer": "O que é esse?",
+         "rule": "Sin un sustantivo detrás, para preguntar 'qué es eso' se usa la forma neutra."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-3-se-aquela-precos",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Mensagem da Mia na feira. Há um erro.",
+       "prompt_es": "Mensaje de la Mia en la feria. Hay un error.",
+       "tokens": [
+        "Olha",
+        "aquela",
+        "preços",
+        "lá",
+        "na",
+        "barraca!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "aqueles"
+       ],
+       "rule": "*preços* es masculino plural: el demostrativo concuerda en masculino plural.",
+       "dims": {
+        "dist": "longe",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "preço"
+       ]
+      },
+      {
+       "id": "u3t2-3-tr-aquella-farmacia",
+       "type": "translate",
+       "tag": "a1.demonstrativos",
+       "from": "es",
+       "source": "Aquella farmacia abre los domingos.",
+       "answers": [
+        "Aquela farmácia abre aos domingos.",
+        "Aquela farmácia abre nos domingos."
+       ],
+       "dims": {
+        "dist": "longe",
+        "gender": "f"
+       },
+       "errors": [
+        {
+         "answer": "Aquella farmácia abre aos domingos.",
+         "rule": "Esa grafía es del español: en portugués se escribe con una sola *l*."
+        },
+        {
+         "answer": "Aquele farmácia abre aos domingos.",
+         "rule": "*farmácia* es femenino."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "farmácia"
+       ]
+      },
+      {
+       "id": "u3t2-3-se-gosto-de-aquilo",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Frase do Leo na padaria. Há um erro.",
+       "prompt_es": "Frase del Leo en la panadería. Hay un error.",
+       "tokens": [
+        "Eu",
+        "gosto",
+        "muito",
+        "desse",
+        "fruta",
+        "aqui."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "dessa",
+        "desta"
+       ],
+       "rule": "*fruta* es femenino: la contracción con *de* va en femenino.",
+       "dims": {
+        "dist": "perto",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": [
+        "fruta"
+       ]
+      },
+      {
+       "id": "u3t2-3-tr-gosto-daquele",
+       "type": "translate",
+       "tag": "a1.demonstrativos",
+       "from": "es",
+       "source": "Me gusta aquel restaurante.",
+       "answers": [
+        "Eu gosto daquele restaurante.",
+        "Gosto daquele restaurante."
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "de"
+       },
+       "errors": [
+        {
+         "answer": "Eu gosto de aquele restaurante.",
+         "rule": "*de* + demostrativo siempre se contrae en una sola palabra."
+        },
+        {
+         "answer": "Eu gosto daquela restaurante.",
+         "rule": "*restaurante* es masculino."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "restaurante"
+       ]
+      },
+      {
+       "id": "u3t2-3-se-nisso-lista",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "prompt": "Nota da Lea sobre as compras. Há um erro.",
+       "prompt_es": "Nota de la Lea sobre las compras. Hay un error.",
+       "tokens": [
+        "Falta",
+        "arroz",
+        "nisso",
+        "lista",
+        "de",
+        "compras."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "nessa",
+        "nesta"
+       ],
+       "rule": "La forma neutra nunca acompaña a un sustantivo: delante de *lista* (femenino) va la contracción femenina.",
+       "dims": {
+        "dist": "perto",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": [
+        "arroz",
+        "lista"
+       ]
+      },
+      {
+       "id": "u3t2-3-tr-naquela-loja",
+       "type": "translate",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "from": "es",
+       "source": "En aquella tienda venden café.",
+       "answers": [
+        "Naquela loja vendem café.",
+        "Naquela loja eles vendem café."
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "em"
+       },
+       "errors": [
+        {
+         "answer": "Em aquela loja vendem café.",
+         "rule": "*em* + demostrativo siempre se contrae en una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "loja"
+       ]
+      },
+      {
+       "id": "u3t2-3-se-esses-cestas",
+       "type": "spot-error",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "prompt": "Aviso na entrada do mercado. Há um erro.",
+       "prompt_es": "Cartel en la entrada del mercado. Hay un error.",
+       "tokens": [
+        "Use",
+        "esses",
+        "cestas",
+        "para",
+        "compras",
+        "pequenas."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "essas",
+        "estas"
+       ],
+       "rule": "*cestas* es femenino plural: el demostrativo concuerda en femenino plural.",
+       "dims": {
+        "dist": "perto",
+        "gender": "f"
+       },
+       "reviewed": true,
+       "words": [
+        "cesta"
+       ]
+      },
+      {
+       "id": "u3t2-3-tr-aquilo-caro",
+       "type": "translate",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "from": "es",
+       "source": "Aquello es muy caro.",
+       "answers": [
+        "Aquilo é muito caro."
+       ],
+       "dims": {
+        "dist": "longe",
+        "kind": "neutro"
+       },
+       "errors": [
+        {
+         "answer": "Aquello é muito caro.",
+         "rule": "Esa palabra es del español: en portugués termina en *-ilo*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Produzir com apoio",
+     "scene": {
+      "title": "Na feira e na padaria",
+      "context": "Domingo · 9:30 · você faz compras para o café da manhã da pousada",
+      "context_es": "Domingo · 9:30 · hacés compras para el desayuno de la pousada"
+     },
+     "field": "compras",
+     "exercises": [
+      {
+       "id": "u3t2-4-sit-feira",
+       "type": "situation",
+       "scene": {
+        "title": "Na feira",
+        "context": "9:30 · você pede frutas na barraca da frente",
+        "context_es": "9:30 · pedís frutas en el puesto que tenés enfrente"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Bom dia! Qual fruta você vai levar hoje?"
+        },
+        {
+         "who": "me",
+         "text": "Quero ___ (perto) mangas aqui. E o que é ___ (longe, neutro) lá atrás?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "essas",
+          "estas"
+         ],
+         "dims": {
+          "dist": "perto",
+          "gender": "f"
+         },
+         "errors": [
+          {
+           "answer": "esses",
+           "rule": "*mangas* es femenino plural."
+          },
+          {
+           "answer": "essa",
+           "rule": "*mangas* está en plural."
+          }
+         ]
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "aquilo"
+         ],
+         "dims": {
+          "dist": "longe",
+          "kind": "neutro"
+         },
+         "errors": [
+          {
+           "answer": "aquello",
+           "rule": "Esa palabra es del español."
+          },
+          {
+           "answer": "aquele",
+           "rule": "Sin sustantivo detrás, para señalar algo lejano sin nombrarlo se usa la forma neutra."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fruta",
+        "dia"
+       ]
+      },
+      {
+       "id": "u3t2-4-tf-em-padaria",
+       "type": "transform",
+       "tag": "a1.demonstrativos",
+       "source": "Essa padaria faz pão ótimo.",
+       "instruction": "Reescreva começando com *em* + o demonstrativo: «___ tem pão ótimo.»",
+       "answers": [
+        "Nessa padaria tem pão ótimo.",
+        "Nesta padaria tem pão ótimo."
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": [
+        "pão",
+        "padaria"
+       ]
+      },
+      {
+       "id": "u3t2-4-sit-padaria",
+       "type": "situation",
+       "scene": {
+        "title": "Na padaria",
+        "context": "9:50 · você paga no caixa",
+        "context_es": "9:50 · pagás en la caja"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Deu vinte reais. Você quer a nota fiscal?"
+        },
+        {
+         "who": "me",
+         "text": "Quero, sim! Eu preciso ___ (de + isso) para dividir a conta. E ___ (perto) bolo na vitrine custa quanto?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "disso",
+          "disto"
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "de"
+         },
+         "errors": [
+          {
+           "answer": "de isso",
+           "rule": "*de* + demostrativo neutro siempre se contrae en una sola palabra."
+          }
+         ]
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "esse",
+          "este"
+         ],
+         "dims": {
+          "dist": "perto",
+          "gender": "m"
+         },
+         "errors": [
+          {
+           "answer": "essa",
+           "rule": "*bolo* es masculino."
+          },
+          {
+           "answer": "isso",
+           "rule": "La forma neutra nunca va delante de un sustantivo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "bolo",
+        "real",
+        "nota fiscal",
+        "dividir"
+       ]
+      },
+      {
+       "id": "u3t2-4-gap-naquela",
+       "type": "gap",
+       "tag": "a1.demonstrativos",
+       "context": "Você aponta para uma farmácia longe, no fim da rua (em + aquela).",
+       "context_es": "Señalás una farmacia lejos, al final de la calle (em + aquela).",
+       "text": "A Mia trabalha ___ farmácia lá na esquina.",
+       "answers": [
+        "naquela"
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "em"
+       },
+       "errors": [
+        {
+         "answer": "em aquela",
+         "rule": "*em* + demostrativo siempre se contrae en una sola palabra."
+        },
+        {
+         "answer": "naquele",
+         "rule": "*farmácia* es femenino."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "farmácia",
+        "rua",
+        "fim",
+        "esquina"
+       ]
+      },
+      {
+       "id": "u3t2-4-sit-mercado",
+       "type": "situation",
+       "scene": {
+        "title": "No mercado",
+        "context": "10:15 · você conversa com a Lea sobre os preços",
+        "context_es": "10:15 · charlás con la Lea sobre los precios"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "O preço do queijo subiu muito aqui."
+        },
+        {
+         "who": "me",
+         "text": "É verdade, ___ (em + esse) mercado está caro. Eu prefiro comprar ___ (em + aquela) feira do parque."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "nesse",
+          "neste"
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "em"
+         },
+         "errors": [
+          {
+           "answer": "em esse",
+           "rule": "*em* + demostrativo siempre se contrae en una sola palabra."
+          },
+          {
+           "answer": "nessa",
+           "rule": "*mercado* es masculino."
+          }
+         ]
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "naquela"
+         ],
+         "dims": {
+          "dist": "longe",
+          "prep": "em"
+         },
+         "errors": [
+          {
+           "answer": "em aquela",
+           "rule": "*em* + demostrativo siempre se contrae en una sola palabra."
+          },
+          {
+           "answer": "naquele",
+           "rule": "*feira* es femenino."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "queijo",
+        "mercado",
+        "preço",
+        "feira",
+        "comprar",
+        "parque"
+       ]
+      },
+      {
+       "id": "u3t2-4-tf-de-queijo",
+       "type": "transform",
+       "tag": "a1.demonstrativos",
+       "source": "Aquele queijo é muito bom.",
+       "instruction": "Reescreva com *eu gosto de* + o demonstrativo.",
+       "answers": [
+        "Eu gosto daquele queijo.",
+        "Gosto daquele queijo."
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": [
+        "queijo"
+       ]
+      },
+      {
+       "id": "u3t2-4-gap-isso",
+       "type": "gap",
+       "tag": "a1.demonstrativos",
+       "context": "O Tom conta uma novidade boa e você reage (forma neutra de perto).",
+       "context_es": "El Tom cuenta una buena noticia y reaccionás (forma neutra cercana).",
+       "text": "Que ótimo! ___ é uma notícia maravilhosa!",
+       "answers": [
+        "Isso",
+        "Isto"
+       ],
+       "dims": {
+        "dist": "perto",
+        "kind": "neutro"
+       },
+       "errors": [
+        {
+         "answer": "Eso",
+         "rule": "Esa palabra es del español: en portugués empieza con *i-* y lleva doble *s*."
+        },
+        {
+         "answer": "Esse",
+         "rule": "Cuando retomás una idea entera sin sustantivo detrás, va la forma neutra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "notícia"
+       ]
+      },
+      {
+       "id": "u3t2-4-sit-caixa",
+       "type": "situation",
+       "scene": {
+        "title": "Na loja",
+        "context": "10:40 · escolhendo um presente para a Ana",
+        "context_es": "10:40 · eligiendo un regalo para la Ana"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Você prefere a xícara branca ou o copo azul lá no fundo?"
+        },
+        {
+         "who": "me",
+         "text": "Eu gosto mais ___ (de + essa) xícara aqui, mas ___ (longe) copo também é bonito."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "dessa",
+          "desta"
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "de"
+         },
+         "errors": [
+          {
+           "answer": "de essa",
+           "rule": "*de* + demostrativo siempre se contrae en una sola palabra."
+          },
+          {
+           "answer": "desse",
+           "rule": "*xícara* es femenino."
+          }
+         ]
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "aquele"
+         ],
+         "dims": {
+          "dist": "longe",
+          "gender": "m"
+         },
+         "errors": [
+          {
+           "answer": "aquel",
+           "rule": "En portugués termina en *-e*."
+          },
+          {
+           "answer": "aquela",
+           "rule": "*copo* es masculino."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "copo",
+        "xícara"
+       ]
+      },
+      {
+       "id": "u3t2-4-tf-plural",
+       "type": "transform",
+       "tag": "a1.demonstrativos",
+       "source": "Esse preço está ótimo.",
+       "instruction": "Passe a frase para o plural.",
+       "answers": [
+        "Esses preços estão ótimos."
+       ],
+       "dims": {
+        "dist": "perto",
+        "gender": "m"
+       },
+       "reviewed": true,
+       "words": [
+        "preço"
+       ]
+      },
+      {
+       "id": "u3t2-4-gap-daquela",
+       "type": "gap",
+       "tag": "a1.demonstrativos",
+       "context": "Você elogia o atendimento de uma padaria longe (de + aquela).",
+       "context_es": "Elogiás la atención de una panadería lejos (de + aquela).",
+       "text": "Eu gosto muito do pão ___ padaria lá na praça.",
+       "answers": [
+        "daquela"
+       ],
+       "dims": {
+        "dist": "longe",
+        "prep": "de"
+       },
+       "errors": [
+        {
+         "answer": "de aquela",
+         "rule": "*de* + demostrativo siempre se contrae en una sola palabra."
+        },
+        {
+         "answer": "daquele",
+         "rule": "*padaria* es femenino."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "pão",
+        "padaria",
+        "praça"
+       ]
+      },
+      {
+       "id": "u3t2-4-sit-lista",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Na cozinha",
+        "context": "11:00 · conferindo as compras",
+        "context_es": "11:00 · revisando las compras"
+       },
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Onde você comprou esse café tão cheiroso?"
+        },
+        {
+         "who": "me",
+         "text": "Comprei ___ (em + aquela) loja pequena do centro. Você gosta ___ (de + esse) tipo?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "naquela"
+         ],
+         "dims": {
+          "dist": "longe",
+          "prep": "em"
+         }
+        },
+        {
+         "tag": "a1.demonstrativos",
+         "answers": [
+          "desse",
+          "deste"
+         ],
+         "dims": {
+          "dist": "perto",
+          "prep": "de"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "café",
+        "centro",
+        "loja"
+       ]
+      },
+      {
+       "id": "u3t2-4-tf-isso-neutro",
+       "type": "transform",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "source": "Eu gosto de café sem açúcar.",
+       "instruction": "Substitua «café sem açúcar» por *de* + o demonstrativo neutro de perto.",
+       "answers": [
+        "Eu gosto disso.",
+        "Gosto disso.",
+        "Eu gosto disto.",
+        "Gosto disto."
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "de"
+       },
+       "reviewed": true,
+       "words": [
+        "açúcar",
+        "café"
+       ]
+      },
+      {
+       "id": "u3t2-4-gap-nisso",
+       "type": "gap",
+       "tag": "a1.demonstrativos",
+       "reserve": true,
+       "context": "A Ana dá uma boa ideia e você diz que pensa na mesma coisa (em + isso).",
+       "context_es": "La Ana da una buena idea y decís que pensás en eso (em + isso).",
+       "text": "Boa ideia! Eu também penso ___.",
+       "answers": [
+        "nisso",
+        "nisto"
+       ],
+       "dims": {
+        "dist": "perto",
+        "prep": "em"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Guia do bairro",
+      "context": "Domingo · você recomenda lojas e lugares do bairro para um novo hóspede",
+      "context_es": "Domingo · recomendás negocios y lugares del barrio a un huésped nuevo"
+     },
+     "exercises": [
+      {
+       "id": "u3t2-5-wg-feira",
+       "type": "writing-guided",
+       "topic": "a1.u3.t2",
+       "prompt": "Conte sobre uma visita à feira ou ao mercado do bairro: o que você compra perto e o que chama a atenção mais longe.",
+       "prompt_es": "Contá una visita a la feria o al mercado del barrio: qué comprás cerca y qué llama la atención más lejos.",
+       "constraints": [
+        "Usá al menos dos demostrativos variables (*esse/essa*, *aquele/aquela*) y dos contracciones (*nesse/nessa*, *desse/dessa*, *naquele/naquela* o *daquele/daquela*).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Nunca escribas *em esse* ni *de aquele*: siempre *nesse* y *daquele*."
+       ],
+       "checklist": [
+        "Combinaste distancia cercana (*esse/essa*) y lejana (*aquele/aquela*).",
+        "Usaste al menos dos contracciones correctas con *em* o *de*.",
+        "Sin palabras del español (*ese*, *aquel*, *eso*)."
+       ],
+       "model": "Hoje eu vou à feira do bairro com a Mia. Nessa feira as frutas são frescas e o preço é ótimo. Eu gosto muito desse queijo branco da primeira barraca. Aquela padaria lá na esquina também faz um pão ótimo, e eu sempre compro café naquela rua.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-5-wg-opiniao",
+       "type": "writing-guided",
+       "topic": "a1.u3.t2",
+       "prompt": "Compare dois lugares do bairro (um perto da pousada e outro mais longe) e diga do que você gosta em cada um usando também formas neutras (*isso*, *disso*, *aquilo*).",
+       "prompt_es": "Compará dos lugares del barrio (uno cerca de la pousada y otro más lejos) y contá qué te gusta de cada uno usando también formas neutras (*isso*, *disso*, *aquilo*).",
+       "constraints": [
+        "Usá al menos una forma neutra (*isso*, *aquilo*, *disso* o *nisso*).",
+        "Usá al menos una contracción con *em* y una con *de*."
+       ],
+       "tips": [
+        "Recordá: *isso* y *aquilo* nunca van delante de un sustantivo."
+       ],
+       "checklist": [
+        "Incluiste al menos una forma neutra bien usada.",
+        "Cada contracción concuerda con su sustantivo.",
+        "El texto compara dos lugares claramente."
+       ],
+       "model": "Nesse café perto da pousada o ambiente é tranquilo e eu gosto muito disso. Aquele bar lá na praça tem música ao vivo toda sexta. Eu gosto daquele lugar porque o pessoal é muito simpático. Isso faz o bairro ficar bem animado!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t2-5-wf-dicas",
+       "type": "writing-free",
+       "topic": "a1.u3.t2",
+       "prompt": "Escreva uma mensagem com dicas de compras para um amigo que visita o Rio pela primeira vez: diga em qual loja ir, o que comprar lá e o que evitar.",
+       "prompt_es": "Escribí un mensaje con consejos de compras para un amigo que visita Rio por primera vez: decile a qué negocio ir, qué comprar ahí y qué evitar.",
+       "tips": [
+        "Usá *nesse/nessa*, *naquele/naquela*, *desse/dessa* y *isso* para sonar bien natural."
+       ],
+       "checklist": [
+        "Usaste demostrativos y contracciones correctamente.",
+        "Distinguiste bien *esta* (sin tilde) de *está* (con tilde).",
+        "Suena a mensaje real para un amigo."
+       ],
+       "model": "Oi, Leo! Se você precisa fazer compras no bairro, vai nessa padaria da rua principal: o café desse lugar é maravilhoso. Naquela farmácia da esquina eles só aceitam cartão, então lembre disso antes de ir. E na feira de sábado você encontra frutas baratas, isso ajuda muito na viagem. Até mais!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

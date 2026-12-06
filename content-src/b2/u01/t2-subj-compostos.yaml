@@ -1,0 +1,766 @@
+# B2 · Unidade 1 · Tema 2: Tempos compostos do subjuntivo.
+# Escena: balanço de decisões passadas, resultados de eventos e marcos de projeto no Rio (Ana, Leo, Lea, Tom, Rafa, Martín).
+# dims.tense: perfeito | mqp | futuro; dims.person: eu | ele | nos | eles.
+# Trampas para hispanohablantes:
+# - Em português brasileiro moderno, o auxiliar dos tempos compostos do subjuntivo é sempre *ter* (não *haver*).
+# - O particípio com *ter* é sempre invariável em gênero e número (*tenham enviado*, nunca ~~enviadas~~).
+# - O futuro composto do subjuntivo (*tiver / tivermos / tiverem* + particípio) não existe no espanhol moderno, que usa *haya + participio* (*Quando você tiver terminado* vs. *Cuando hayas terminado*).
+# - Acento agudo obrigatório em *tivéssemos* (proparoxítona).
+topic: b2.t2
+tags: [b2.subj.compostos]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Los tres tiempos compuestos del subjuntivo en portugués se arman siempre con el auxiliar **ter** (nunca *haver*, a diferencia del español *haber*) + **particípio invariable**: *Espero que você **tenha terminado***, *Se nós **tivéssemos revisado***, *Quando eles **tiverem enviado***."
+    - "**Pretérito perfeito composto** (*tenha, tenhamos, tenham* + particípio): expresa un hecho concluido evaluado desde el presente, con duda, deseo o concesión (*Duvido que ela tenha recebido o e-mail*; *Embora tenhamos trabalhado muito*)."
+    - "**Mais-que-perfeito composto** (*tivesse, tivéssemos, tivessem* + particípio): expresa hipótesis irreales en el pasado o deseos no realizados (*Se tivéssemos reservado a sala antes, ninguém teria ficado de fora*)."
+    - "**Futuro composto** (*tiver, tivermos, tiverem* + particípio): principal trampa para hispanohablantes. Donde el español usa *cuando hayas terminado*, el portugués exige futuro composto: *Quando você **tiver terminado***."
+  table:
+    head: ["Tiempo compuesto", "Auxiliar *ter* (eu / ele / nós / eles)", "Uso principal", "Ejemplo"]
+    rows:
+      - ["Pretérito perfeito composto", "tenha / tenha / tenhamos / tenham", "Hecho concluido con duda, deseo o concesión en el presente", "Espero que a Ana tenha enviado o relatório."]
+      - ["Mais-que-perfeito composto", "tivesse / tivesse / tivéssemos / tivessem", "Condición irreal en el pasado (con *se*) o lamento", "Se tivéssemos revisado os dados, evitaríamos o erro."]
+      - ["Futuro composto", "tiver / tiver / tivermos / tiverem", "Acción futura anterior a otra (con *quando, assim que, se*)", "Assim que eles tiverem fechado o orçamento, avisaremos o grupo."]
+      - ["Trampa del español", "nunca *haya / hubiera* ni *tenha* tras *quando*", "Se usa *ter* (no *haver*) y *tiver* para anterioridad futura", "Quando você tiver lido (no ~~haya lido~~ ni ~~tenha lido~~)."]
+  more:
+    - "Con el auxiliar *ter*, el participio es siempre **invariable** (masculino singular), sin importar el sujeto ni el complemento: *Espero que **elas** tenham **terminado** as tarefas* (nunca ~~terminadas~~)."
+    - "Los participios irregulares más frecuentes se combinan igual con *ter*: *feito* (*fazer*), *visto* (*ver*), *dito* (*dizer*), *escrito* (*escrever*), *aberto* (*abrir*), *posto* (*pôr*), *vindo* (*vir*)."
+    - "Cuidá la tilde aguda en la primera persona del plural del mais-que-perfeito: *nós **tivéssemos*** (esdrújula, siempre acentuada)."
+    - "En condicionales irreales del pasado, el mais-que-perfeito composto del subjuntivo suele combinarse con el futuro do pretérito composto: *Se o Leo **tivesse avisado**, nós **teríamos esperado***."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Balanço do festival no Rio", context: "Segunda-feira · 10:00 · a equipe analisa os resultados do encontro cultural na pousada", context_es: "Lunes · 10:00 · el equipo analiza los resultados del encuentro cultural en la pousada"}
+    exercises:
+      - id: b2t2-1-det-perfeito-mqp
+        type: detective
+        tag: b2.subj.compostos
+        sentences:
+          - {pt: "Espero que a Ana tenha enviado o relatório final.", highlight: "tenha enviado"}
+          - {pt: "Duvido que eles tenham esquecido o horário da reunião.", highlight: "tenham esquecido"}
+          - {pt: "Embora tenhamos enfrentado atrasos, o público gostou muito.", highlight: "tenhamos enfrentado"}
+          - {pt: "Se nós tivéssemos reservado o salão maior, todos teriam entrado.", highlight: "tivéssemos reservado"}
+          - {pt: "Tomara que o Leo tivesse avisado antes da mudança.", highlight: "tivesse avisado"}
+        rules:
+          - {text: "Los tiempos compuestos del subjuntivo usan el auxiliar *ter* (no *haver*) + participio invariable: *tenha/tenhamos/tenham* para hechos evaluados desde el presente y *tivesse/tivéssemos/tivessem* para hipótesis irreales en el pasado.", correct: true}
+          - {text: "En portugués brasileño, el auxiliar obligatorio del subjuntivo compuesto es *haver*, igual que en español."}
+          - {text: "El participio concuerda en género y número con el sujeto de la oración."}
+        apply:
+          - {text: "Espero que o Rafa ___ confirmado a reserva do auditório. (ter — perfeito composto do subjuntivo)", answers: ["tenha"], dims: {tense: perfeito, person: ele}}
+          - {text: "Se nós ___ revisado o cronograma ontem, não haveria atraso. (ter — mais-que-perfeito composto do subjuntivo)", answers: ["tivéssemos"], dims: {tense: mqp, person: nos}}
+          - {text: "Duvido que eles ___ ignorado a mensagem da Ana. (ter — perfeito composto do subjuntivo)", answers: ["tenham"], dims: {tense: perfeito, person: eles}}
+        curiosities: ["En portugués brasileño, *ter* reemplazó a *haver* en los tiempos compuestos del subjuntivo: *tenha feito*, *tivesse visto*, *tivermos fechado*."]
+        reviewed: true
+
+      - id: b2t2-1-det-futuro-comp
+        type: detective
+        tag: b2.subj.compostos
+        sentences:
+          - {pt: "Quando você tiver terminado a planilha, mande no grupo.", highlight: "tiver terminado"}
+          - {pt: "Assim que nós tivermos fechado o orçamento, abriremos as inscrições.", highlight: "tivermos fechado"}
+          - {pt: "Logo que eles tiverem revisado o texto, podemos publicar.", highlight: "tiverem revisado"}
+          - {pt: "Se eu tiver concluído a ata até as cinco, envio hoje mesmo.", highlight: "tiver concluído"}
+          - {pt: "Quando a Lea tiver organizado as fotos, faremos a postagem.", highlight: "tiver organizado"}
+        rules:
+          - {text: "Para una acción futura concluida antes de otra (con *quando, assim que, logo que, se*), el portugués usa el futuro composto del subjuntivo (*tiver / tivermos / tiverem* + participio), nunca *tenha*.", correct: true}
+          - {text: "Después de *quando* y *assim que*, el portugués usa *tenha* + participio, exactamente como el español *haya*."}
+          - {text: "El futuro composto del subjuntivo solo existe en la tercera persona del singular."}
+        apply:
+          - {text: "Quando o Tom ___ enviado os arquivos, avise a equipe. (ter — futuro comp. subj.)", answers: ["tiver"], dims: {tense: futuro, person: ele}}
+          - {text: "Assim que nós ___ definido a nova data, publicaremos o convite. (ter — futuro comp. subj.)", answers: ["tivermos"], dims: {tense: futuro, person: nos}}
+          - {text: "Logo que vocês ___ aprovado o orçamento, o projeto começa. (ter — futuro comp. subj.)", answers: ["tiverem"], dims: {tense: futuro, person: eles}}
+        reviewed: true
+
+      - id: b2t2-1-ch-espero-tenha
+        type: choice
+        tag: b2.subj.compostos
+        prompt: "A Ana quer saber se o Leo recebeu a planilha final do encontro. Qual frase soa natural e correta em português brasileiro?"
+        prompt_es: "La Ana quiere expresar que espera que el Leo haya recibido la planilla final del encuentro. ¿Qué frase suena natural y correcta en portugués brasileño?"
+        options:
+          - {text: "Espero que o Leo tenha recebido a planilha final.", correct: true}
+          - {text: "Espero que o Leo haja recebido a planilha final.", rule: "En portugués brasileño moderno, el auxiliar de los tiempos compuestos del subjuntivo es *ter*, no *haver*."}
+          - {text: "Espero que o Leo tenha recebida a planilha final.", rule: "Con el auxiliar *ter*, el participio es siempre invariable en género y número."}
+          - {text: "Espero que o Leo tiver recebido a planilha final.", rule: "Después de *espero que* se usa el pretérito perfeito composto, no el futuro composto."}
+        dims: {tense: perfeito, person: ele}
+        reviewed: true
+
+      - id: b2t2-1-ch-quando-tiver
+        type: choice
+        tag: b2.subj.compostos
+        prompt: "O Rafa pede ao Martín que avise assim que finalizar o orçamento da oficina. Qual opção está certa?"
+        prompt_es: "El Rafa le pide al Martín que avise apenas termine el presupuesto del taller. ¿Qué opción está bien?"
+        options:
+          - {text: "Avise a equipe quando você tiver fechado o orçamento.", correct: true}
+          - {text: "Avise a equipe quando você tenha fechado o orçamento.", rule: "Con *quando* referido a una acción futura anterior a otra, el portugués exige el futuro composto del subjuntivo, no el pretérito perfeito composto."}
+          - {text: "Avise a equipe quando você tivesse fechado o orçamento.", rule: "El mais-que-perfeito composto expresa hipótesis pasadas irreales, no una condición futura."}
+        dims: {tense: futuro, person: ele}
+        reviewed: true
+
+      # Reserva
+      - id: b2t2-1-det-invariavel
+        type: detective
+        tag: b2.subj.compostos
+        reserve: true
+        sentences:
+          - {pt: "Ainda bem que a Ana tenha feito a lista de convidados.", highlight: "tenha feito"}
+          - {pt: "Se elas tivessem visto o aviso, não teriam atrasado.", highlight: "tivessem visto"}
+          - {pt: "Quando vocês tiverem escrito o resumo, enviem por e-mail.", highlight: "tiverem escrito"}
+          - {pt: "Espero que o Martín tenha aberto a pasta compartilhada.", highlight: "tenha aberto"}
+        rules:
+          - {text: "Tanto los participios regulares como los irregulares (*feito, visto, escrito, aberto*) permanecen invariables después del auxiliar *ter*.", correct: true}
+          - {text: "Los participios irregulares cambian al femenino cuando el sujeto es femenino."}
+          - {text: "Con *ter*, no se pueden usar participios irregulares como *feito* o *visto*."}
+        apply:
+          - {text: "Ainda bem que o Tom tenha ___ o relatório ontem. (fazer)", answers: ["feito"], dims: {tense: perfeito, person: ele}}
+          - {text: "Quando a Lea tiver ___ todas as mensagens, ela responde. (ler)", answers: ["lido"], dims: {tense: futuro, person: ele}}
+        reviewed: true
+
+      - id: b2t2-1-ch-se-tivessem
+        type: choice
+        tag: b2.subj.compostos
+        reserve: true
+        prompt: "O grupo lamenta não ter reservado o salão com antecedência. Qual frase expressa essa hipótese irreal no passado?"
+        prompt_es: "El grupo lamenta no haber reservado el salón con anticipación. ¿Qué frase expresa esa hipótesis irreal en el pasado?"
+        options:
+          - {text: "Se eles tivessem reservado o salão antes, o evento teria sido maior.", correct: true}
+          - {text: "Se eles tenham reservado o salão antes, o evento teria sido maior.", rule: "Para una condición irreal en el pasado con *se*, hace falta el mais-que-perfeito composto del subjuntivo."}
+          - {text: "Se eles tiverem reservado o salão antes, o evento teria sido maior.", rule: "El futuro composto sirve para condiciones futuras posibles, no para hechos pasados que no ocurrieron."}
+        dims: {tense: mqp, person: eles}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Revisão das etapas do projeto", context: "Segunda-feira · 11:30 · cada pessoa confere prazos e decisões da equipe", context_es: "Lunes · 11:30 · cada persona revisa plazos y decisiones del equipo"}
+    exercises:
+      - id: b2t2-2-gap-perf-eu-enviar
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o pretérito perfeito composto do subjuntivo (ter + enviar)."
+        context_es: "Completá con el pretérito perfeito composto del subjuntivo (ter + enviar)."
+        text: "Duvido que eu ___ o arquivo errado ontem."
+        answers: ["tenha enviado"]
+        dims: {tense: perfeito, person: eu}
+        errors:
+          - {answer: "haja enviado", rule: "En portugués brasileño se usa el auxiliar *ter*, no *haver*."}
+          - {answer: "tiver enviado", rule: "Después de *duvido que* corresponde el pretérito perfeito composto, no el futuro composto."}
+        reviewed: true
+
+      - id: b2t2-2-gap-perf-nos-decidir
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o pretérito perfeito composto do subjuntivo (ter + decidir)."
+        context_es: "Completá con el pretérito perfeito composto del subjuntivo (ter + decidir)."
+        text: "Que bom que nós ___ mudar a data do encontro!"
+        answers: ["tenhamos decidido"]
+        dims: {tense: perfeito, person: nos}
+        errors:
+          - {answer: "tivéssemos decidido", rule: "Después de *que bom que* evaluando un hecho real del pasado, se usa el pretérito perfeito composto."}
+          - {answer: "hajamos decidido", rule: "El auxiliar habitual en portugués brasileño es *ter*."}
+        reviewed: true
+
+      - id: b2t2-2-gap-perf-eles-fazer
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o pretérito perfeito composto do subjuntivo (ter + fazer)."
+        context_es: "Completá con el pretérito perfeito composto del subjuntivo (ter + fazer)."
+        text: "Espero que eles ___ todas as correções no texto."
+        answers: ["tenham feito"]
+        dims: {tense: perfeito, person: eles}
+        errors:
+          - {answer: "tenham fazido", rule: "El verbo *fazer* tiene participio irregular."}
+          - {answer: "tenham feitas", rule: "Con el auxiliar *ter*, el participio es siempre invariable."}
+        reviewed: true
+
+      - id: b2t2-2-gap-mqp-ele-avisar
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o mais-que-perfeito composto do subjuntivo (ter + avisar)."
+        context_es: "Completá con el mais-que-perfeito composto del subjuntivo (ter + avisar)."
+        text: "Se o Leo ___ mais cedo, teríamos mudado a sala."
+        answers: ["tivesse avisado"]
+        dims: {tense: mqp, person: ele}
+        errors:
+          - {answer: "tenha avisado", rule: "En una condición irreal del pasado con *se*, hace falta el mais-que-perfeito composto."}
+          - {answer: "houvesse avisado", rule: "En portugués brasileño actual se prefiere el auxiliar *ter*."}
+        reviewed: true
+
+      - id: b2t2-2-gap-mqp-nos-revisar
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o mais-que-perfeito composto do subjuntivo (ter + revisar)."
+        context_es: "Completá con el mais-que-perfeito composto del subjuntivo (ter + revisar)."
+        text: "Se nós ___ os números ontem, evitaríamos o atraso."
+        answers: ["tivéssemos revisado"]
+        dims: {tense: mqp, person: nos}
+        errors:
+          - {answer: "tenhamos revisado", rule: "Para una hipótesis pasada irreal con *se*, se usa el mais-que-perfeito composto."}
+        reviewed: true
+
+      - id: b2t2-2-gap-mqp-eles-abrir
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o mais-que-perfeito composto do subjuntivo (ter + abrir)."
+        context_es: "Completá con el mais-que-perfeito composto del subjuntivo (ter + abrir)."
+        text: "Tomara que eles ___ o formulário antes do prazo."
+        answers: ["tivessem aberto"]
+        dims: {tense: mqp, person: eles}
+        errors:
+          - {answer: "tivessem abrido", rule: "El verbo *abrir* tiene participio irregular."}
+          - {answer: "tenham aberto", rule: "Aquí se pide el mais-que-perfeito composto para un deseo pasado."}
+        reviewed: true
+
+      - id: b2t2-2-gap-fut-voce-terminar
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o futuro composto do subjuntivo (ter + terminar)."
+        context_es: "Completá con el futuro composto del subjuntivo (ter + terminar)."
+        text: "Quando você ___ a apresentação, compartilhe o link com o grupo."
+        answers: ["tiver terminado"]
+        dims: {tense: futuro, person: ele}
+        errors:
+          - {answer: "tenha terminado", rule: "Con *quando* para anterioridad futura, el portugués exige el futuro composto, no el pretérito perfeito composto."}
+        reviewed: true
+
+      - id: b2t2-2-gap-fut-nos-fechar
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o futuro composto do subjuntivo (ter + fechar)."
+        context_es: "Completá con el futuro composto del subjuntivo (ter + fechar)."
+        text: "Assim que nós ___ o contrato, começaremos a divulgação."
+        answers: ["tivermos fechado"]
+        dims: {tense: futuro, person: nos}
+        errors:
+          - {answer: "tenhamos fechado", rule: "Después de *assim que* en sentido futuro, va el futuro composto del subjuntivo."}
+        reviewed: true
+
+      - id: b2t2-2-se-haja
+        type: spot-error
+        tag: b2.subj.compostos
+        prompt: "Mensagem do Martín sobre a sala do encontro. Há um erro de auxiliar."
+        prompt_es: "Mensaje del Martín sobre la sala del encuentro. Hay un error de auxiliar."
+        tokens: ["Espero", "que", "o", "Rafa", "haja", "confirmado", "a", "reserva", "da", "sala."]
+        wrong: 4
+        corrections: ["tenha"]
+        rule: "En portugués brasileño, los tiempos compostos del subjuntivo usan el auxiliar *ter* (no *haver*)."
+        dims: {tense: perfeito, person: ele}
+        reviewed: true
+
+      - id: b2t2-2-ord-espero-tenha
+        type: order
+        tag: b2.subj.compostos
+        prompt: "Expresse a esperança de que a Ana já mandou o documento."
+        prompt_es: "Expresá la esperanza de que la Ana ya haya mandado el documento."
+        chunks: ["o relatório", "enviado", "tenha", "espero que", "a Ana"]
+        answers: [["espero que", "a Ana", "tenha", "enviado", "o relatório"]]
+        dims: {tense: perfeito, person: ele}
+        reviewed: true
+
+      - id: b2t2-2-se-quando-tenha
+        type: spot-error
+        tag: b2.subj.compostos
+        prompt: "Instrução da Ana no grupo do projeto. Há um erro de tempo verbal."
+        prompt_es: "Instrucción de la Ana en el grupo del proyecto. Hay un error de tiempo verbal."
+        tokens: ["Quando", "vocês", "tenham", "revisado", "os", "slides,", "enviem", "para", "a", "Ana."]
+        wrong: 2
+        corrections: ["tiverem"]
+        rule: "Con *quando* referido a una acción futura anterior a otra, el portugués usa el futuro composto del subjuntivo."
+        dims: {tense: futuro, person: eles}
+        reviewed: true
+
+      - id: b2t2-2-ord-se-tivessemos
+        type: order
+        tag: b2.subj.compostos
+        prompt: "Monte a condição irreal no passado sobre a decisão do grupo."
+        prompt_es: "Armá la condición irreal en el pasado sobre la decisión del grupo."
+        chunks: ["a tempo", "tivéssemos", "se", "decidido", "nós"]
+        answers: [["se", "nós", "tivéssemos", "decidido", "a tempo"]]
+        dims: {tense: mqp, person: nos}
+        reviewed: true
+
+      - id: b2t2-2-ch-part-invariavel
+        type: choice
+        tag: b2.subj.compostos
+        prompt: "O Tom comenta sobre as anotações da Ana e da Lea. Qual frase está correta?"
+        prompt_es: "El Tom comenta sobre las anotaciones de la Ana y la Lea. ¿Qué frase está correcta?"
+        options:
+          - {text: "Acredito que a Ana e a Lea já tenham concluído as anotações.", correct: true}
+          - {text: "Acredito que a Ana e a Lea já tenham concluídas as anotações.", rule: "Con el auxiliar *ter*, el participio permanece siempre invariable."}
+          - {text: "Acredito que a Ana e a Lea já tiverem concluído as anotações.", rule: "Con *acredito que* no corresponde el futuro composto, sino el pretérito perfeito composto."}
+        dims: {tense: perfeito, person: eles}
+        reviewed: true
+
+      - id: b2t2-2-ord-quando-tiver
+        type: order
+        tag: b2.subj.compostos
+        prompt: "Monte a condição futura sobre a redação do texto."
+        prompt_es: "Armá la condición futura sobre la redacción del texto."
+        chunks: ["tiver", "o texto", "quando", "você", "escrito"]
+        answers: [["quando", "você", "tiver", "escrito", "o texto"]]
+        dims: {tense: futuro, person: ele}
+        reviewed: true
+
+      # Reserva
+      - id: b2t2-2-se-tivessemos-sem-acento
+        type: spot-error
+        tag: b2.subj.compostos
+        reserve: true
+        prompt: "Comentário do Leo sobre o conselho do Tom. Há um erro de acentuação."
+        prompt_es: "Comentario del Leo sobre el consejo del Tom. Hay un error de acentuación."
+        tokens: ["Se", "nós", "tivessemos", "ouvido", "o", "Tom,", "o", "evento", "teria", "sido", "melhor."]
+        wrong: 2
+        corrections: ["tivéssemos"]
+        rule: "La primera persona del plural del mais-que-perfeito del subjuntivo es esdrújula y lleva tilde aguda obligatoria."
+        dims: {tense: mqp, person: nos}
+        reviewed: true
+
+      - id: b2t2-2-ord-assim-tiverem
+        type: order
+        tag: b2.subj.compostos
+        reserve: true
+        prompt: "Monte a oração sobre o cumprimento do prazo."
+        prompt_es: "Armá la oración sobre el cumplimiento del plazo."
+        chunks: ["tiverem", "o prazo", "assim que", "cumprido", "eles"]
+        answers: [["assim que", "eles", "tiverem", "cumprido", "o prazo"]]
+        dims: {tense: futuro, person: eles}
+        reviewed: true
+
+      - id: b2t2-2-se-part-feminino
+        type: spot-error
+        tag: b2.subj.compostos
+        reserve: true
+        prompt: "Nota do Rafa sobre a lista de convidados. Há um erro de concordância."
+        prompt_es: "Nota del Rafa sobre la lista de invitados. Hay un error de concordancia."
+        tokens: ["Duvido", "que", "ela", "tenha", "enviada", "a", "lista", "para", "todos."]
+        wrong: 4
+        corrections: ["enviado"]
+        rule: "El participio acompañado del auxiliar *ter* es siempre invariable (masculino singular)."
+        dims: {tense: perfeito, person: ele}
+        reviewed: true
+
+      - id: b2t2-2-ord-embora-tenham
+        type: order
+        tag: b2.subj.compostos
+        reserve: true
+        prompt: "Monte a oração concessiva sobre o esforço da equipe."
+        prompt_es: "Armá la oración concesiva sobre el esfuerzo del equipo."
+        chunks: ["muito", "trabalhado", "embora", "tenham", "eles"]
+        answers: [["embora", "eles", "tenham", "trabalhado", "muito"]]
+        dims: {tense: perfeito, person: eles}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Ata da reunião de avaliação", context: "Terça-feira · 09:30 · a Ana manda o resumo oficial do projeto no e-mail da equipe", context_es: "Martes · 09:30 · la Ana manda el resumen oficial del proyecto por correo al equipo"}
+    exercises:
+      - id: b2t2-3-read-ata
+        type: reading
+        title: "Balanço do Encontro Cultural no Rio"
+        text: |
+          Pessoal, bom dia!
+          Segue o resumo da nossa reunião de avaliação sobre o Encontro Cultural na pousada.
+          Embora tenhamos enfrentado alguns imprevistos com o som na sexta-feira, espero que todos tenham ficado satisfeitos com o resultado geral. Mais de oitenta pessoas participaram das oficinas.
+          No balanço técnico, ficou claro que, se tivéssemos confirmado o equipamento com uma semana de antecedência, não teríamos perdido tempo na abertura. Também concordamos que, caso o Martín tivesse chegado na quinta-feira, a tradução do material teria ficado pronta antes da primeira palestra.
+          Para a próxima edição, combinamos dois prazos: assim que vocês tiverem revisado o relatório de atividades, vamos enviá-lo aos parceiros; e quando o Rafa tiver fechado as contas do trimestre, abriremos a agenda de novembro.
+          Um abraço,
+          Ana
+        questions:
+          - tag: b2.subj.compostos
+            prompt: "Qual problema teria sido evitado com mais antecedência, segundo a ata?"
+            options:
+              - {text: "A perda de tempo na abertura por causa do equipamento de som.", correct: true}
+              - {text: "A baixa participação do público nas oficinas.", rule: "El texto dice que más de ochenta personas participaron.", content: true}
+              - {text: "O cancelamento da agenda de novembro.", rule: "La agenda de novembro sigue en pie para la próxima edición.", content: true}
+            dims: {tense: mqp, person: nos}
+          - tag: b2.subj.compostos
+            prompt: "O que acontecerá quando o Rafa concluir o fechamento das contas?"
+            options:
+              - {text: "A equipe abrirá a agenda de novembro.", correct: true}
+              - {text: "O Martín traduzirá o material da palestra.", rule: "La traducción era de la edición pasada.", content: true}
+              - {text: "O relatório será descartado.", rule: "El informe se enviará a los socios.", content: true}
+            dims: {tense: futuro, person: ele}
+          - tag: b2.subj.compostos
+            prompt: "Por que a Ana escreveu «assim que vocês tiverem revisado» em vez de «tenham revisado»?"
+            options:
+              - {text: "Porque indica uma ação futura que precisa terminar antes do envio aos parceiros.", correct: true}
+              - {text: "Porque expressa uma hipótese irreal sobre o passado.", rule: "Las hipótesis irreales del pasado usan el mais-que-perfeito composto.", content: true}
+              - {text: "Porque «assim que» nunca aceita o auxiliar *ter*.", rule: "El futuro composto se construye justamente con *ter*.", content: true}
+            dims: {tense: futuro, person: eles}
+          - tag: b2.subj.compostos
+            prompt: "Que valor tem a expressão «Embora tenhamos enfrentado alguns imprevistos»?"
+            options:
+              - {text: "Concessão sobre um fato já ocorrido que não impediu o bom resultado.", correct: true}
+              - {text: "Condição futura que ainda depende de aprovação.", rule: "Los imprevistos ya ocurrieron el viernes.", content: true}
+              - {text: "Lamento sobre algo que nunca aconteceu.", rule: "El texto afirma que los imprevistos sí ocurrieron.", content: true}
+            dims: {tense: perfeito, person: nos}
+        reviewed: true
+
+      - id: b2t2-3-tr-espero-tenha
+        type: translate
+        tag: b2.subj.compostos
+        from: es
+        source: "Espero que Ana haya enviado el informe."
+        answers: ["Espero que a Ana tenha enviado o relatório.", "Espero que Ana tenha enviado o relatório."]
+        dims: {tense: perfeito, person: ele}
+        errors:
+          - {answer: "Espero que a Ana haja enviado o relatório.", rule: "En portugués brasileño se usa el auxiliar *ter*, no *haver*."}
+          - {answer: "Espero que a Ana tiver enviado o relatório.", rule: "Después de *espero que* corresponde el pretérito perfeito composto."}
+        reviewed: true
+
+      - id: b2t2-3-se-haja-dito
+        type: spot-error
+        tag: b2.subj.compostos
+        prompt: "Comentário da Lea sobre a reunião. Há um erro de auxiliar."
+        prompt_es: "Comentario de la Lea sobre la reunión. Hay un error de auxiliar."
+        tokens: ["Não", "acredito", "que", "o", "Tom", "haja", "dito", "isso", "na", "reunião."]
+        wrong: 5
+        corrections: ["tenha"]
+        rule: "En portugués brasileño moderno, el auxiliar del subjuntivo compuesto es *ter*, no *haver*."
+        dims: {tense: perfeito, person: ele}
+        reviewed: true
+
+      - id: b2t2-3-tr-se-tivessemos
+        type: translate
+        tag: b2.subj.compostos
+        from: es
+        source: "Si hubiéramos revisado el contrato, habríamos evitado el error."
+        answers: ["Se tivéssemos revisado o contrato, teríamos evitado o erro.", "Se nós tivéssemos revisado o contrato, teríamos evitado o erro."]
+        dims: {tense: mqp, person: nos}
+        errors:
+          - {answer: "Se houvéssemos revisado o contrato, teríamos evitado o erro.", rule: "En portugués brasileño habitual se emplea el auxiliar *ter*."}
+        reviewed: true
+
+      - id: b2t2-3-se-se-tenham-chegado
+        type: spot-error
+        tag: b2.subj.compostos
+        prompt: "Observação do Rafa sobre a abertura do evento. Há um erro de tempo verbal."
+        prompt_es: "Observación del Rafa sobre la apertura del evento. Hay un error de tiempo verbal."
+        tokens: ["Se", "eles", "tenham", "chegado", "mais", "cedo,", "teriam", "visto", "a", "abertura."]
+        wrong: 2
+        corrections: ["tivessem"]
+        rule: "En una condición irreal del pasado con *se*, hace falta el mais-que-perfeito composto del subjuntivo."
+        dims: {tense: mqp, person: eles}
+        reviewed: true
+
+      - id: b2t2-3-tr-quando-tiver
+        type: translate
+        tag: b2.subj.compostos
+        from: es
+        source: "Cuando hayas terminado el texto, avisa al grupo."
+        answers: ["Quando você tiver terminado o texto, avise o grupo.", "Quando tiver terminado o texto, avise o grupo."]
+        dims: {tense: futuro, person: ele}
+        errors:
+          - {answer: "Quando você tenha terminado o texto, avise o grupo.", rule: "Con *quando* para una acción futura anterior a otra, el portugués exige el futuro composto del subjuntivo."}
+        reviewed: true
+
+      - id: b2t2-3-se-assim-tenhamos
+        type: spot-error
+        tag: b2.subj.compostos
+        prompt: "Aviso do Leo no grupo das fotos. Há um erro de tempo verbal."
+        prompt_es: "Aviso del Leo en el grupo de fotos. Hay un error de tiempo verbal."
+        tokens: ["Assim", "que", "nós", "tenhamos", "organizado", "as", "fotos,", "publicaremos", "o", "álbum."]
+        wrong: 3
+        corrections: ["tivermos"]
+        rule: "Después de *assim que* con valor futuro, corresponde el futuro composto del subjuntivo."
+        dims: {tense: futuro, person: nos}
+        reviewed: true
+
+      - id: b2t2-3-tr-duvido-tenham
+        type: translate
+        tag: b2.subj.compostos
+        from: es
+        source: "Dudo que ellos hayan visto el mensaje."
+        answers: ["Duvido que eles tenham visto a mensagem.", "Duvido de que eles tenham visto a mensagem."]
+        dims: {tense: perfeito, person: eles}
+        errors:
+          - {answer: "Duvido que eles hajam visto a mensagem.", rule: "En portugués brasileño el auxiliar es *ter*, no *haver*."}
+          - {answer: "Duvido que eles tenham vista a mensagem.", rule: "El participio con *ter* es siempre invariable."}
+        reviewed: true
+
+      - id: b2t2-3-se-part-plural
+        type: spot-error
+        tag: b2.subj.compostos
+        prompt: "Elogio da Ana ao grupo de estudos. Há um erro de concordância."
+        prompt_es: "Elogio de la Ana al grupo de estudios. Hay un error de concordancia."
+        tokens: ["Que", "bom", "que", "vocês", "tenham", "escolhidos", "um", "tema", "tão", "relevante!"]
+        wrong: 5
+        corrections: ["escolhido"]
+        rule: "Con el auxiliar *ter*, el participio no varía en plural."
+        dims: {tense: perfeito, person: eles}
+        reviewed: true
+
+      # Reserva
+      - id: b2t2-3-tr-assim-tiverem
+        type: translate
+        tag: b2.subj.compostos
+        reserve: true
+        from: es
+        source: "En cuanto hayan cerrado el presupuesto, empezaremos."
+        answers: ["Assim que tiverem fechado o orçamento, começaremos.", "Assim que eles tiverem fechado o orçamento, começaremos.", "Assim que vocês tiverem fechado o orçamento, começaremos."]
+        dims: {tense: futuro, person: eles}
+        errors:
+          - {answer: "Assim que tenham fechado o orçamento, começaremos.", rule: "Con *assim que* en futuro, el portugués usa el futuro composto del subjuntivo."}
+        reviewed: true
+
+      - id: b2t2-3-se-tiver-ontem
+        type: spot-error
+        tag: b2.subj.compostos
+        reserve: true
+        prompt: "Comentário do Tom sobre o e-mail de ontem. Há um erro de tempo verbal."
+        prompt_es: "Comentario del Tom sobre el correo de ayer. Hay un error de tiempo verbal."
+        tokens: ["Se", "a", "Lea", "tiver", "aberto", "o", "e-mail", "ontem,", "saberia", "da", "mudança."]
+        wrong: 3
+        corrections: ["tivesse"]
+        rule: "Una hipótesis irreal sobre el pasado (*ontem*, *saberia*) exige el mais-que-perfeito composto del subjuntivo."
+        dims: {tense: mqp, person: ele}
+        reviewed: true
+
+      - id: b2t2-3-tr-embora-tenhamos
+        type: translate
+        tag: b2.subj.compostos
+        reserve: true
+        from: es
+        source: "Aunque hayamos trabajado mucho, faltan algunos detalles."
+        answers: ["Embora tenhamos trabalhado muito, faltam alguns detalhes.", "Embora nós tenhamos trabalhado muito, faltam alguns detalhes."]
+        dims: {tense: perfeito, person: nos}
+        errors:
+          - {answer: "Embora tivermos trabalhado muito, faltam alguns detalhes.", rule: "Después de *embora* para un hecho ya realizado, va el pretérito perfeito composto."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Reunião de encerramento do trimestre", context: "Quarta-feira · 14:00 · o grupo discute metas, aprendizados e próximos passos na sala de estudos", context_es: "Miércoles · 14:00 · el grupo discute metas, aprendizajes y próximos pasos en la sala de estudios"}
+    field: academico
+    exercises:
+      - id: b2t2-4-sit-relatorio
+        type: situation
+        scene: {title: "Os gráficos da pesquisa", context: "14:05 · a Ana pergunta sobre o envio dos dados", context_es: "14:05 · la Ana pregunta por el envío de los datos"}
+        bubbles:
+          - {who: them, text: "Você já viu se o Leo e o Tom mandaram os gráficos da pesquisa?"}
+          - {who: me, text: "Ainda não olhei o e-mail, mas espero que eles ___ (ter + enviar) tudo ontem. Assim que eu ___ (ter + revisar) os dados, mando o documento final."}
+        gaps:
+          - tag: b2.subj.compostos
+            answers: ["tenham enviado"]
+            dims: {tense: perfeito, person: eles}
+            errors:
+              - {answer: "hajam enviado", rule: "En portugués brasileño se usa el auxiliar *ter*, no *haver*."}
+          - tag: b2.subj.compostos
+            answers: ["tiver revisado"]
+            dims: {tense: futuro, person: eu}
+            errors:
+              - {answer: "tenha revisado", rule: "Después de *assim que* con valor futuro, corresponde el futuro composto del subjuntivo."}
+        reviewed: true
+
+      - id: b2t2-4-tf-mqp-condicional
+        type: transform
+        tag: b2.subj.compostos
+        source: "Nós não confirmamos o horário com o auditório e o evento atrasou."
+        instruction: "Reescreva como uma hipótese irreal no passado iniciando com *Se nós...* (use o mais-que-perfeito composto do subjuntivo)."
+        answers: ["Se nós tivéssemos confirmado o horário com o auditório, o evento não teria atrasado.", "Se nós tivéssemos confirmado o horário com o auditório, o evento não atrasaria."]
+        dims: {tense: mqp, person: nos}
+        reviewed: true
+
+      - id: b2t2-4-sit-atraso
+        type: situation
+        scene: {title: "Divulgação do seminário", context: "14:15 · o Rafa avalia o alcance do evento", context_es: "14:15 · el Rafa evalúa el alcance del evento"}
+        bubbles:
+          - {who: them, text: "A divulgação do seminário começou tarde demais, né?"}
+          - {who: me, text: "Concordo. Se a equipe ___ (ter + publicar) o convite duas semanas antes, mais pessoas teriam participado. Mesmo assim, fico feliz que o público ___ (ter + gostar) das palestras."}
+        gaps:
+          - tag: b2.subj.compostos
+            answers: ["tivesse publicado"]
+            dims: {tense: mqp, person: ele}
+            errors:
+              - {answer: "tenha publicado", rule: "Para una condición irreal del pasado con *se*, hace falta el mais-que-perfeito composto."}
+          - tag: b2.subj.compostos
+            answers: ["tenha gostado"]
+            dims: {tense: perfeito, person: ele}
+            errors:
+              - {answer: "tiver gostado", rule: "Después de *fico feliz que* evaluando un hecho ocurrido, va el pretérito perfeito composto."}
+        reviewed: true
+
+      - id: b2t2-4-gap-fut-tiverem
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o futuro composto do subjuntivo (ter + concluir)."
+        context_es: "Completá con el futuro composto del subjuntivo (ter + concluir)."
+        text: "Os certificados serão enviados assim que os participantes ___ todas as atividades."
+        answers: ["tiverem concluído"]
+        dims: {tense: futuro, person: eles}
+        errors:
+          - {answer: "tenham concluído", rule: "Con *assim que* en sentido futuro, el portugués usa el futuro composto del subjuntivo."}
+        reviewed: true
+
+      - id: b2t2-4-sit-prazos
+        type: situation
+        scene: {title: "Próxima oficina", context: "14:25 · a Lea pergunta sobre o calendário", context_es: "14:25 · la Lea pregunta por el calendario"}
+        bubbles:
+          - {who: them, text: "Quando podemos abrir as inscrições para a próxima oficina?"}
+          - {who: me, text: "Só quando nós ___ (ter + definir) o calendário completo. Se o Rafa ___ (ter + fechar) a parceria com a biblioteca até sexta, já divulgamos na segunda."}
+        gaps:
+          - tag: b2.subj.compostos
+            answers: ["tivermos definido"]
+            dims: {tense: futuro, person: nos}
+            errors:
+              - {answer: "tenhamos definido", rule: "Con *quando* para una acción futura anterior a otra, se usa el futuro composto."}
+          - tag: b2.subj.compostos
+            answers: ["tiver fechado"]
+            dims: {tense: futuro, person: ele}
+            errors:
+              - {answer: "tivesse fechado", rule: "Aquí se trata de una condición futura posible, no de una hipótesis irreal del pasado."}
+        reviewed: true
+
+      - id: b2t2-4-tf-fut-comp
+        type: transform
+        tag: b2.subj.compostos
+        source: "Você termina a leitura do artigo e depois escreve o resumo."
+        instruction: "Una as duas ações iniciando com *Quando você...* (use o futuro composto do subjuntivo)."
+        answers: ["Quando você tiver terminado a leitura do artigo, escreva o resumo.", "Quando você tiver terminado a leitura do artigo, escreve o resumo.", "Quando você tiver terminado a leitura do artigo, você escreve o resumo."]
+        dims: {tense: futuro, person: ele}
+        reviewed: true
+
+      - id: b2t2-4-gap-perf-tenhamos
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o pretérito perfeito composto do subjuntivo (ter + cometer)."
+        context_es: "Completá con el pretérito perfeito composto del subjuntivo (ter + cometer)."
+        text: "Embora nós ___ alguns erros no começo, o balanço final foi muito positivo."
+        answers: ["tenhamos cometido"]
+        dims: {tense: perfeito, person: nos}
+        errors:
+          - {answer: "tivermos cometido", rule: "Después de *embora* referido a un hecho pasado real, va el pretérito perfeito composto."}
+        reviewed: true
+
+      - id: b2t2-4-sit-balanco
+        type: situation
+        scene: {title: "A tradução do programa", context: "14:35 · o Tom pergunta sobre o arquivo do Martín", context_es: "14:35 · el Tom pregunta por el archivo del Martín"}
+        bubbles:
+          - {who: them, text: "O Martín conseguiu entregar a tradução do programa antes da palestra?"}
+          - {who: me, text: "Conseguiu, sim! Ainda bem que ele ___ (ter + fazer) uma cópia de segurança, porque o computador travou. Se ele não ___ (ter + guardar) o arquivo na nuvem, teríamos perdido tudo."}
+        gaps:
+          - tag: b2.subj.compostos
+            answers: ["tenha feito"]
+            dims: {tense: perfeito, person: ele}
+            errors:
+              - {answer: "tenha fazido", rule: "El verbo *fazer* tiene participio irregular."}
+          - tag: b2.subj.compostos
+            answers: ["tivesse guardado"]
+            dims: {tense: mqp, person: ele}
+            errors:
+              - {answer: "tenha guardado", rule: "En una condición irreal del pasado con *se*, corresponde el mais-que-perfeito composto."}
+        reviewed: true
+
+      - id: b2t2-4-gap-mqp-tivessem
+        type: gap
+        tag: b2.subj.compostos
+        context: "Complete com o mais-que-perfeito composto do subjuntivo (ter + planejar)."
+        context_es: "Completá con el mais-que-perfeito composto del subjuntivo (ter + planejar)."
+        text: "Se eles ___ o orçamento com mais calma, não faltaria verba agora."
+        answers: ["tivessem planejado"]
+        dims: {tense: mqp, person: eles}
+        errors:
+          - {answer: "tenham planejado", rule: "Para una hipótesis pasada no realizada con *se*, se usa el mais-que-perfeito composto."}
+        reviewed: true
+
+      - id: b2t2-4-dict-reuniao
+        type: dictation
+        tag: b2.subj.compostos
+        text: "Espero que eles tenham enviado o relatório, e quando você tiver lido tudo, conversaremos."
+        dims: {tense: perfeito, person: eles}
+        reviewed: true
+
+      # Reserva
+      - id: b2t2-4-tf-perf-comp
+        type: transform
+        tag: b2.subj.compostos
+        reserve: true
+        source: "A Lea já escreveu a ata da reunião."
+        instruction: "Reescreva expressando esperança com *Espero que...* (use o pretérito perfeito composto do subjuntivo)."
+        answers: ["Espero que a Lea já tenha escrito a ata da reunião.", "Espero que a Lea tenha escrito a ata da reunião."]
+        dims: {tense: perfeito, person: ele}
+        reviewed: true
+
+      - id: b2t2-4-gap-perf-tenha-visto
+        type: gap
+        tag: b2.subj.compostos
+        reserve: true
+        context: "Complete com o pretérito perfeito composto do subjuntivo (ter + ver)."
+        context_es: "Completá con el pretérito perfeito composto del subjuntivo (ter + ver)."
+        text: "Duvido que o Tom ___ a última versão da planilha."
+        answers: ["tenha visto"]
+        dims: {tense: perfeito, person: ele}
+        errors:
+          - {answer: "tenha vido", rule: "El verbo *ver* tiene participio irregular."}
+        reviewed: true
+
+      - id: b2t2-4-dict-balanco
+        type: dictation
+        tag: b2.subj.compostos
+        reserve: true
+        text: "Se tivéssemos reservado a sala maior, todos teriam participado do debate."
+        dims: {tense: mqp, person: nos}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Relatório final do projeto", context: "Quinta-feira · 17:00 · hora de registrar aprendizados e próximos passos por escrito", context_es: "Jueves · 17:00 · hora de registrar aprendizajes y próximos pasos por escrito"}
+    exercises:
+      - id: b2t2-5-wg-balanco
+        type: writing-guided
+        topic: b2.t2
+        prompt: "Escreva um e-mail curto para a Ana fazendo o balanço de um evento ou projeto que sua equipe organizou recentemente."
+        prompt_es: "Escribí un correo breve a la Ana haciendo el balance de un evento o proyecto que tu equipo organizó recientemente."
+        constraints:
+          - "Usá al menos un *pretérito perfeito composto do subjuntivo* (*espero que tenham...*, *embora tenhamos...*)."
+          - "Usá al menos un *mais-que-perfeito composto do subjuntivo* (*se tivéssemos...*)."
+          - "Usá al menos un *futuro composto do subjuntivo* (*quando tivermos...* o *assim que você tiver...*)."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Recordá usar siempre *ter* como auxiliar (nunca *haver*) y mantener el participio invariable."
+          - "Poné tilde aguda en *tivéssemos*."
+        checklist:
+          - "Incluiste los tres tiempos compostos del subjuntivo."
+          - "Usaste *tiver / tivermos / tiverem* (y no *tenha*) después de *quando* o *assim que* en futuro."
+          - "Todos los participios están en masculino singular invariable."
+        model: "Oi, Ana! Embora tenhamos enfrentado alguns atrasos na preparação do encontro, espero que toda a equipe tenha ficado satisfeita com o resultado. O público participou bastante e os debates renderam boas ideias. Ainda assim, se tivéssemos confirmado o equipamento de som com mais antecedência, a abertura teria começado no horário exato. Para a próxima edição, assim que nós tivermos fechado o orçamento, já vamos reservar o auditório. Quando você tiver revisado a ata final, podemos enviá-la aos parceiros."
+        reviewed: true
+
+      - id: b2t2-5-wg-decisao
+        type: writing-guided
+        topic: b2.t2
+        prompt: "Conte para o Rafa sobre uma decisão importante que você tomou nos estudos ou no trabalho, refletindo sobre o que teria acontecido de outro modo e quais são seus próximos passos."
+        prompt_es: "Contale al Rafa sobre una decisión importante que tomaste en tus estudios o trabajo, reflexionando sobre qué habría pasado de otro modo y cuáles son tus próximos pasos."
+        constraints:
+          - "Incluí dos hipótesis irreales en el pasado con *se* + *mais-que-perfeito composto*."
+          - "Incluí un plazo o meta futura con *quando* o *assim que* + *futuro composto*."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Combiná *se eu tivesse + particípio* con *teria + particípio*."
+          - "Usá participios irregulares si encajan (*feito, visto, escrito, aberto*)."
+        checklist:
+          - "Usaste *tivesse / tivéssemos* para las hipótesis irreales."
+          - "Usaste *tiver* para la condición futura anterior."
+          - "El texto fluye con claridad y coherencia."
+        model: "Oi, Rafa! Estava pensando na decisão de mudar de área no ano passado. Embora eu tenha sentido insegurança no início, hoje vejo que foi a melhor escolha. Se eu não tivesse feito aquele curso intensivo no Rio, não teria conseguido entrar no projeto atual. Além disso, se nós não tivéssemos aberto espaço para trocar experiências no grupo, eu teria desistido no primeiro mês. Agora meu objetivo é entregar a pesquisa do semestre; assim que eu tiver concluído a revisão final, quero tirar uma semana de descanso."
+        reviewed: true
+
+      - id: b2t2-5-wf-cronica
+        type: writing-free
+        topic: b2.t2
+        prompt: "Escreva um texto de balanço pessoal ou profissional sobre uma meta marcante: avalie o que já foi conquistado, imagine o que teria mudado com outras escolhas e defina o que fará assim que concluir a etapa atual."
+        prompt_es: "Escribí un texto de balance personal o profesional sobre una meta importante: evaluá lo que ya se logró, imaginá qué habría cambiado con otras elecciones y definí qué vas a hacer apenas concluyas la etapa actual."
+        tips:
+          - "Alterná los tres tiempos compostos del subjuntivo para mostrar matices de duda, concesión, hipótesis pasada y anterioridad futura."
+          - "Revisá que no se cuele ningún *haya* o *hubiera* del español ni concordancias indebidas en el participio."
+        checklist:
+          - "Usaste el auxiliar *ter* en todas las formas compuestas."
+          - "Distinguiste bien *tenha* (presente/pasado reciente), *tivesse* (hipótesis irreal) y *tiver* (futuro anterior)."
+          - "El registro es natural para nivel B2 en portugués brasileño."
+        model: "Chegar ao final deste trimestre no Rio foi um marco importante para o nosso grupo. Embora tenhamos começado o projeto com recursos limitados, espero que todos tenham percebido o quanto evoluímos desde o primeiro encontro. Olhando para trás, percebo que várias escolhas pequenas fizeram diferença: se não tivéssemos escutado as críticas dos participantes na primeira oficina, talvez tivéssemos repetido os mesmos erros de organização. Também duvido que a divulgação tenha alcançado tanta gente apenas por acaso, pois a equipe trabalhou com muita constância. Agora estamos na fase de documentar cada aprendizado. Assim que tivermos publicado o relatório completo, vamos celebrar juntos e planejar os desafios do próximo semestre."
+        reviewed: true

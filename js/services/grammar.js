@@ -1,4 +1,4 @@
-// Cliente del corrector de gramática (proxy/, un Cloudflare Worker): marca los errores que LanguageTool deja pasar (casos, artículos, verbos).
+// Cliente del corrector de gramática (proxy/, un Cloudflare Worker): marca los errores que LanguageTool deja pasar (artículos, contracciones, verbos).
 // El texto se envía al Worker y de ahí al proveedor (Claude o Gemini). Con API vacía, la app corrige solo con LanguageTool.
 // La URL se completa recién cuando el bench (tools/grammar_bench.mjs) da 0 falsos positivos.
 const API = 'https://portugues-grammar.matiasbacalhau.workers.dev/';

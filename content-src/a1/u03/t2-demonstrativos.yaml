@@ -1,0 +1,766 @@
+# A1 · Unidade 3 · Tema 2: Demonstrativos (este, esse, aquele, isso).
+# Escena: sábado de compras en la feria de Santa Teresa y paseo por el centro de Rio.
+# dims.dist: perto | longe; dims.gender: m | f; dims.kind: neutro; dims.prep: em | de.
+# Trampas para hispanohablantes:
+# - En Brasil hablado, *esse/essa/isso* cubre cerca y distancia media (*este/esta/isto* es más formal/escrito); *aquele/aquela/aquilo* = lejos.
+# - Neutros (*isto*, *isso*, *aquilo*) son invariables y NUNCA modifican un sustantivo (*Isso é caro*, nunca *isso livro*).
+# - Contracciones obligatorias con *em* y *de*: *nesse/nessa/nisso*, *desse/dessa/disso*, *naquele/naquela/naquilo*, *daquele/daquela/daquilo* (nunca *em esse*, *de aquele*).
+# - *esta* (demostrativo, sin tilde) ≠ *está* (verbo estar, con tilde).
+topic: a1.u3.t2
+tags: [a1.demonstrativos]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "En portugués hay tres series de demostrativos: *este / esta / isto* (cerca de quien habla, muy usado por escrito), *esse / essa / isso* (en el Brasil hablado cubre tanto cerca como media distancia) y *aquele / aquela / aquilo* (lejos)."
+    - "Las formas neutras (*isto*, *isso*, *aquilo*) son invariables y **nunca** van delante de un sustantivo: *O que é isso?* (¿Qué es eso?), *Aquilo é caro* (Aquello es caro)."
+    - "Con *em* y *de*, los demostrativos se contraen siempre en una sola palabra: *em + esse → nesse*, *em + aquela → naquela*, *de + isso → disso*, *de + aquele → daquele*. Nunca se escriben separados."
+    - "Ojo con la tilde: *esta* (sin tilde) es el demostrativo femenino; *está* (con tilde) es el verbo *estar*."
+  table:
+    head: ["", "Variable (m / f)", "Neutro", "em + …", "de + …"]
+    rows:
+      - ["Cerca (escrito)", "este / esta · estes / estas", "isto", "neste / nesta / nisto", "deste / desta / disto"]
+      - ["Cerca / medio (BR)", "esse / essa · esses / essas", "isso", "nesse / nessa / nisso", "desse / dessa / disso"]
+      - ["Lejos", "aquele / aquela · aqueles / aquelas", "aquilo", "naquele / naquela / naquilo", "daquele / daquela / daquilo"]
+  more:
+    - "En el portugués hablado de Brasil, la gran mayoría de los hablantes usa *esse / essa / isso* incluso para lo que tiene en la mano (*Esse café está quente*). *este / esta / isto* sigue siendo común en avisos, libros y escritura formal."
+    - "Las formas neutras no tienen género ni plural: sirven para señalar algo sin nombrarlo (*O que é aquilo ali?*) o para retomar una idea entera (*Eu gosto disso!*)."
+    - "También existe la contracción *a + aquele/aquela → àquele/àquela* (con acento grave), usada en el registro cuidado (*Vou àquele bar*)."
+    - "Diferencia con el español: en español *en ese* y *de aquel* van separados; en portugués la contracción (*nesse*, *daquele*) es obligatoria en todos los registros."
+
+steps:
+  # ───────────────────────────── Etapa 1 ─────────────────────────────
+  - n: 1
+    name: "Descobrir"
+    scene: {title: "Na feira de artesanato", context: "Sábado · 10:00 · o grupo passeia pelas barracas da praça", context_es: "Sábado · 10:00 · el grupo pasea por los puestos de la plaza"}
+    exercises:
+      - id: u3t2-1-det-esse-aquele
+        type: detective
+        tag: a1.demonstrativos
+        sentences:
+          - {pt: "Esse chapéu aqui é lindo.", highlight: "Esse"}
+          - {pt: "Essa bolsa custa cinquenta reais.", highlight: "Essa"}
+          - {pt: "Aquele casaco lá atrás é caro.", highlight: "Aquele"}
+          - {pt: "Aquela loja ali abre aos domingos.", highlight: "Aquela"}
+          - {pt: "O que é aquilo lá em cima?", highlight: "aquilo"}
+        rules:
+          - {text: "Los demostrativos distinguen distancia (cerca vs. lejos), concuerdan en género y número con el sustantivo, y tienen una forma neutra para señalar sin nombrar el objeto.", correct: true}
+          - {text: "En portugués existe una sola palabra demostrativa invariable para cualquier distancia y género."}
+          - {text: "Las formas neutras siempre van delante de un sustantivo masculino."}
+        apply:
+          - {text: "Moço, quanto custa ___ (perto) queijo?", answers: ["esse", "este"], dims: {dist: perto, gender: m}}
+          - {text: "Olha ___ (longe) praia lá embaixo!", answers: ["aquela"], dims: {dist: longe, gender: f}}
+          - {text: "Adorei! ___ (perto, neutro) é muito bom!", answers: ["Isso", "Isto"], dims: {dist: perto, kind: neutro}}
+        curiosities: ["En el día a día de Brasil, *esse/essa/isso* es la forma estrella para todo lo cercano."]
+        reviewed: true
+
+      - id: u3t2-1-det-contracoes
+        type: detective
+        tag: a1.demonstrativos
+        sentences:
+          - {pt: "Eu compro pão nessa padaria.", highlight: "nessa"}
+          - {pt: "Nós moramos nesse bairro.", highlight: "nesse"}
+          - {pt: "A Mia gosta daquele bar.", highlight: "daquele"}
+          - {pt: "O preço desse suco está bom.", highlight: "desse"}
+          - {pt: "Eu não sabia disso!", highlight: "disso"}
+        rules:
+          - {text: "Con *em* y *de*, todos los demostrativos (variables y neutros) se contraen en una sola palabra: *n-* para *em* y *d-* para *de*.", correct: true}
+          - {text: "En portugués *em* y *de* se escriben separados delante de los demostrativos, como en español."}
+          - {text: "Solo los demostrativos femeninos se contraen con *em* y *de*."}
+        apply:
+          - {text: "A gente almoça ___ (em + esse) restaurante hoje.", answers: ["nesse", "neste"], dims: {dist: perto, prep: em}}
+          - {text: "Eu gosto muito ___ (de + aquela) música.", answers: ["daquela"], dims: {dist: longe, prep: de}}
+          - {text: "O Tom precisa ___ (de + isso) para o trabalho.", answers: ["disso", "disto"], dims: {dist: perto, prep: de}}
+        reviewed: true
+
+      - id: u3t2-1-ch-isso-vs-esse
+        type: choice
+        tag: a1.demonstrativos
+        prompt: "A Mia aponta para um prato de queijo na barraca. Qual frase está certa?"
+        prompt_es: "La Mia señala un plato de queso en el puesto. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu quero esse queijo, por favor.", correct: true}
+          - {text: "Eu quero isso queijo, por favor.", rule: "La forma neutra nunca acompaña a un sustantivo: delante de *queijo* va el demostrativo masculino."}
+          - {text: "Eu quero essa queijo, por favor.", rule: "*queijo* es masculino: el demostrativo concuerda en masculino."}
+          - {text: "Eu quero ese queijo, por favor.", rule: "Esa grafía es del español: en portugués lleva doble *s*."}
+        dims: {dist: perto, gender: m}
+        reviewed: true
+
+      - id: u3t2-1-ch-nessa
+        type: choice
+        tag: a1.demonstrativos
+        prompt: "O Rafa recomenda uma loja bem na frente de vocês. Qual frase está certa?"
+        prompt_es: "El Rafa recomienda un negocio justo enfrente de ustedes. ¿Qué frase está bien?"
+        options:
+          - {text: "Nessa loja tem café ótimo.", correct: true}
+          - {text: "Em essa loja tem café ótimo.", rule: "*em* + demostrativo siempre se contraen en una sola palabra."}
+          - {text: "Nesse loja tem café ótimo.", rule: "*loja* es femenino: la contracción tiene que ir en femenino."}
+        dims: {dist: perto, prep: em}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-1-det-plurais
+        type: detective
+        tag: a1.demonstrativos
+        reserve: true
+        sentences:
+          - {pt: "Esses sapatos são muito confortáveis.", highlight: "Esses"}
+          - {pt: "Essas frutas estão doces.", highlight: "Essas"}
+          - {pt: "Aqueles bares na esquina lotam de noite.", highlight: "Aqueles"}
+          - {pt: "Gosto daquelas camisetas coloridas.", highlight: "daquelas"}
+        rules:
+          - {text: "Los demostrativos variables (y sus contracciones) toman *-s* en plural para concordar con el sustantivo.", correct: true}
+          - {text: "Los demostrativos en plural son iguales al singular."}
+          - {text: "En plural desaparece la contracción con *de* y *em*."}
+        apply:
+          - {text: "Quanto custam ___ (perto) tomates?", answers: ["esses", "estes"], dims: {dist: perto, gender: m}}
+          - {text: "Olha ___ (longe) roupas na vitrine!", answers: ["aquelas"], dims: {dist: longe, gender: f}}
+        reviewed: true
+
+      - id: u3t2-1-ch-esta-tilde
+        type: choice
+        tag: a1.demonstrativos
+        reserve: true
+        prompt: "No aviso escrito na porta da padaria, qual frase está certa?"
+        prompt_es: "En el cartel escrito en la puerta de la panadería, ¿qué frase está bien?"
+        options:
+          - {text: "Esta padaria abre às seis horas.", correct: true}
+          - {text: "Está padaria abre às seis horas.", rule: "Con tilde es el verbo *estar*; el demostrativo femenino no lleva tilde."}
+          - {text: "Isto padaria abre às seis horas.", rule: "La forma neutra nunca acompaña a un sustantivo."}
+        dims: {dist: perto, gender: f}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 2 ─────────────────────────────
+  - n: 2
+    name: "Reconhecer"
+    scene: {title: "Comprando no mercado", context: "Sábado · 11:30 · o Leo e a Lea fazem compras no mercado do bairro", context_es: "Sábado · 11:30 · el Leo y la Lea hacen compras en el supermercado del barrio"}
+    exercises:
+      - id: u3t2-2-se-ese
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Mensagem do Leo para a Lea no mercado. Há um erro."
+        prompt_es: "Mensaje del Leo a la Lea en el mercado. Hay un error."
+        tokens: ["Lea,", "ese", "queijo", "está", "em", "promoção!"]
+        wrong: 1
+        corrections: ["esse"]
+        rule: "Esa palabra está escrita como en español: en portugués lleva doble *s*."
+        dims: {dist: perto, gender: m}
+        reviewed: true
+
+      - id: u3t2-2-ord-nessa-loja
+        type: order
+        tag: a1.demonstrativos
+        prompt: "Recomende o preço das frutas da loja em frente."
+        prompt_es: "Recomendás el precio de las frutas del negocio de enfrente."
+        chunks: ["nessa loja", "são", "baratas", "as frutas"]
+        answers: [["as frutas", "nessa loja", "são", "baratas"], ["nessa loja", "as frutas", "são", "baratas"]]
+        dims: {dist: perto, prep: em}
+        reviewed: true
+
+      - id: u3t2-2-se-em-esse
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Frase do Tom sobre o mercado. Há um erro."
+        prompt_es: "Frase del Tom sobre el mercado. Hay un error."
+        tokens: ["A", "gente", "sempre", "compra", "nesta", "mercado."]
+        wrong: 4
+        corrections: ["neste", "nesse"]
+        rule: "*mercado* es masculino: la contracción de *em* + demostrativo va en masculino."
+        dims: {dist: perto, prep: em}
+        reviewed: true
+
+      - id: u3t2-2-ord-aquilo
+        type: order
+        tag: a1.demonstrativos
+        prompt: "Pergunte o que é um objeto longe, no alto da prateleira."
+        prompt_es: "Preguntás qué es un objeto lejos, en lo alto de la estantería."
+        chunks: ["lá em cima?", "aquilo", "o que", "é"]
+        answers: [["o que", "é", "aquilo", "lá em cima?"]]
+        dims: {dist: longe, kind: neutro}
+        reviewed: true
+
+      - id: u3t2-2-se-eso
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Comentário do Martín na fila do caixa. Há um erro."
+        prompt_es: "Comentario del Martín en la fila de la caja. Hay un error."
+        tokens: ["Nossa,", "eso", "custa", "muito", "caro", "aqui!"]
+        wrong: 1
+        corrections: ["isso"]
+        rule: "Esa palabra es del español: en portugués el neutro cercano empieza con *i-* y lleva doble *s*."
+        dims: {dist: perto, kind: neutro}
+        reviewed: true
+
+      - id: u3t2-2-ch-gosto-disso
+        type: choice
+        tag: a1.demonstrativos
+        prompt: "A Ana prepara pão de queijo quentinho. Você comenta que adora comer pão de queijo de manhã."
+        prompt_es: "La Ana prepara pão de queijo calentito. Comentás que te encanta eso."
+        options:
+          - {text: "Eu gosto muito disso!", correct: true}
+          - {text: "Eu gosto muito de isso!", rule: "*de* + demostrativo neutro siempre se contrae en una sola palabra."}
+          - {text: "Eu gosto muito desse!", rule: "Cuando te referís a una idea sin sustantivo, se usa la forma neutra contraída con *de*."}
+        dims: {dist: perto, prep: de}
+        reviewed: true
+
+      - id: u3t2-2-se-aquel
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Frase da Mia apontando para um restaurante longe. Há um erro."
+        prompt_es: "Frase de la Mia señalando un restaurante lejos. Hay un error."
+        tokens: ["Aquel", "restaurante", "lá", "na", "esquina", "é", "ótimo."]
+        wrong: 0
+        corrections: ["Aquele"]
+        rule: "Esa forma es del español: en portugués termina en *-e*."
+        dims: {dist: longe, gender: m}
+        reviewed: true
+
+      - id: u3t2-2-ord-daquele
+        type: order
+        tag: a1.demonstrativos
+        prompt: "Diga que você adora o café do bar lá da praça."
+        prompt_es: "Decís que te gusta el café del bar de aquella plaza."
+        chunks: ["eu", "daquele bar", "do café", "gosto"]
+        answers: [["eu", "gosto", "do café", "daquele bar"]]
+        dims: {dist: longe, prep: de}
+        reviewed: true
+
+      - id: u3t2-2-se-isso-cesta
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Pergunta do Leo na entrada do mercado. Há um erro."
+        prompt_es: "Pregunta del Leo en la entrada del mercado. Hay un error."
+        tokens: ["Eu", "posso", "pegar", "isso", "cesta", "aqui?"]
+        wrong: 3
+        corrections: ["essa", "esta"]
+        rule: "La forma neutra nunca acompaña a un sustantivo: delante de *cesta* (femenino) va la forma femenina."
+        dims: {dist: perto, gender: f}
+        reviewed: true
+
+      - id: u3t2-2-ord-naquela-rua
+        type: order
+        tag: a1.demonstrativos
+        prompt: "Avise que há uma farmácia lá na rua ao fundo."
+        prompt_es: "Avisás que hay una farmacia en aquella calle del fondo."
+        chunks: ["uma farmácia", "naquela rua", "tem"]
+        answers: [["tem", "uma farmácia", "naquela rua"], ["naquela rua", "tem", "uma farmácia"]]
+        dims: {dist: longe, prep: em}
+        reviewed: true
+
+      - id: u3t2-2-se-esta-verbo
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Cartaz no balcão da padaria. Há um erro."
+        prompt_es: "Cartel en el mostrador de la panadería. Hay un error."
+        tokens: ["Está", "padaria", "aceita", "cartão", "e", "dinheiro."]
+        wrong: 0
+        corrections: ["Esta", "Essa"]
+        rule: "Con tilde es el verbo *estar*: delante de *padaria* va el demostrativo femenino sin tilde."
+        dims: {dist: perto, gender: f}
+        reviewed: true
+
+      - id: u3t2-2-ord-desse-suco
+        type: order
+        tag: a1.demonstrativos
+        prompt: "Pergunte o valor do suco na vitrine."
+        prompt_es: "Preguntás el precio del jugo de la vidriera."
+        chunks: ["qual", "desse suco?", "é", "o preço"]
+        answers: [["qual", "é", "o preço", "desse suco?"]]
+        dims: {dist: perto, prep: de}
+        reviewed: true
+
+      - id: u3t2-2-ch-naquele
+        type: choice
+        tag: a1.demonstrativos
+        prompt: "O Tom aponta para um prédio longe, do outro lado do parque. Qual frase está certa?"
+        prompt_es: "El Tom señala un edificio lejos, del otro lado del parque. ¿Qué frase está bien?"
+        options:
+          - {text: "O Rafa mora naquele apartamento ali.", correct: true}
+          - {text: "O Rafa mora em aquele apartamento ali.", rule: "*em* + demostrativo siempre se contrae en una sola palabra."}
+          - {text: "O Rafa mora naquela apartamento ali.", rule: "*apartamento* es masculino: la contracción va en masculino."}
+        dims: {dist: longe, prep: em}
+        reviewed: true
+
+      - id: u3t2-2-ord-isso-legal
+        type: order
+        tag: a1.demonstrativos
+        prompt: "Reaja com entusiasmo à ideia da Mia."
+        prompt_es: "Reaccionás con entusiasmo a la idea de la Mia."
+        chunks: ["muito", "isso", "legal!", "é"]
+        answers: [["isso", "é", "muito", "legal!"]]
+        dims: {dist: perto, kind: neutro}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-2-se-esa
+        type: spot-error
+        tag: a1.demonstrativos
+        reserve: true
+        prompt: "Mensagem da Lea no mercado. Há um erro."
+        prompt_es: "Mensaje de la Lea en el mercado. Hay un error."
+        tokens: ["Leo,", "esa", "banana", "está", "muito", "madura."]
+        wrong: 1
+        corrections: ["essa"]
+        rule: "En portugués se escribe con doble *s*."
+        dims: {dist: perto, gender: f}
+        reviewed: true
+
+      - id: u3t2-2-ord-aqueles
+        type: order
+        tag: a1.demonstrativos
+        reserve: true
+        prompt: "Aponte os pães lá atrás na padaria."
+        prompt_es: "Señalás los panes allá al fondo de la panadería."
+        chunks: ["pães", "quero", "aqueles", "eu"]
+        answers: [["eu", "quero", "aqueles", "pães"]]
+        dims: {dist: longe, gender: m}
+        reviewed: true
+
+      - id: u3t2-2-se-aquello
+        type: spot-error
+        tag: a1.demonstrativos
+        reserve: true
+        prompt: "Pergunta do Martín no parque. Há um erro."
+        prompt_es: "Pregunta del Martín en el parque. Hay un error."
+        tokens: ["O", "que", "é", "aquello", "perto", "da", "árvore?"]
+        wrong: 3
+        corrections: ["aquilo"]
+        rule: "Esa palabra es del español: en portugués el neutro lejano termina en *-ilo*."
+        dims: {dist: longe, kind: neutro}
+        reviewed: true
+
+      - id: u3t2-2-ord-dessa-feira
+        type: order
+        tag: a1.demonstrativos
+        reserve: true
+        prompt: "Diga que você gosta das frutas da feira do bairro."
+        prompt_es: "Decís que te gustan las frutas de esta feria."
+        chunks: ["das frutas", "dessa feira", "eu", "gosto"]
+        answers: [["eu", "gosto", "das frutas", "dessa feira"]]
+        dims: {dist: perto, prep: de}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 3 ─────────────────────────────
+  - n: 3
+    name: "Aplicar no contexto"
+    scene: {title: "Dicas de compras no bairro", context: "Sábado · 14:00 · a Ana deixa um bilhete com dicas de lojas perto da pousada", context_es: "Sábado · 14:00 · la Ana deja una nota con recomendaciones de negocios cerca de la pousada"}
+    exercises:
+      - id: u3t2-3-read-compras
+        type: reading
+        title: "Onde comprar no bairro"
+        text: |
+          Oi, pessoal! Se vocês precisarem fazer compras hoje, aqui vão três dicas:
+          Nesta rua, bem perto da pousada, tem uma padaria pequena. O pão de queijo dessa padaria é famoso no bairro inteiro!
+          Naquela praça lá embaixo fica a feira de sábado. Eu sempre compro frutas e legumes naquela feira porque o preço é ótimo.
+          E na esquina tem uma farmácia grande que abre até meia-noite. Mas atenção: nessa farmácia eles só aceitam cartão, não aceitam dinheiro. Lembre disso antes de sair!
+          Ana
+        questions:
+          - tag: a1.demonstrativos
+            prompt: "Onde fica a padaria famosa pelo pão de queijo?"
+            options:
+              - {text: "Nesta rua, bem perto da pousada.", correct: true}
+              - {text: "Naquela praça lá embaixo.", rule: "En aquella plaza de abajo queda la feria del sábado.", content: true}
+              - {text: "Na esquina, até meia-noite.", rule: "En la esquina está la farmacia.", content: true}
+            dims: {dist: perto, prep: em}
+          - tag: a1.demonstrativos
+            prompt: "O que a Ana compra na feira da praça?"
+            options:
+              - {text: "Frutas e legumes.", correct: true}
+              - {text: "Pão de queijo.", rule: "El pão de queijo es de la panadería de la calle.", content: true}
+              - {text: "Remédios com cartão.", rule: "Eso corresponde a la farmacia de la esquina.", content: true}
+            dims: {dist: longe, prep: em}
+          - tag: a1.demonstrativos
+            prompt: "O que a Ana pede para lembrar com «Lembre disso»?"
+            options:
+              - {text: "Que a farmácia só aceita cartão.", correct: true}
+              - {text: "Que a padaria fecha às oito.", rule: "El texto no dice que la panadería cierre a las ocho.", content: true}
+              - {text: "Que a feira funciona no domingo.", rule: "La feria es los sábados.", content: true}
+            dims: {dist: perto, prep: de}
+          - tag: a1.demonstrativos
+            prompt: "Por que o texto usa *naquela feira* para falar da praça?"
+            options:
+              - {text: "Porque a praça fica longe («lá embaixo») e *em + aquela* se contrai.", correct: true}
+              - {text: "Porque *feira* é masculino.", rule: "*feira* es femenino.", content: true}
+              - {text: "Porque *naquela* é a forma neutra invariável.", rule: "*naquela* es femenino singular; la forma neutra sería *naquilo*.", content: true}
+            dims: {dist: longe, prep: em}
+        reviewed: true
+
+      - id: u3t2-3-tr-nesse-mercado
+        type: translate
+        tag: a1.demonstrativos
+        from: es
+        source: "En ese supermercado todo es barato."
+        answers: ["Nesse mercado tudo é barato.", "Nesse supermercado tudo é barato.", "Neste mercado tudo é barato.", "Neste supermercado tudo é barato."]
+        dims: {dist: perto, prep: em}
+        errors:
+          - {answer: "Em esse mercado tudo é barato.", rule: "*em* + demostrativo siempre se contrae en una sola palabra."}
+          - {answer: "Nessa mercado tudo é barato.", rule: "*mercado* es masculino."}
+        reviewed: true
+
+      - id: u3t2-3-se-desse-padaria
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Comentário do Tom sobre o pão. Há um erro."
+        prompt_es: "Comentario del Tom sobre el pan. Hay un error."
+        tokens: ["O", "pão", "desse", "padaria", "é", "muito", "bom."]
+        wrong: 2
+        corrections: ["dessa", "desta"]
+        rule: "*padaria* es femenino: la contracción de *de* + demostrativo va en femenino."
+        dims: {dist: perto, prep: de}
+        reviewed: true
+
+      - id: u3t2-3-tr-que-es-eso
+        type: translate
+        tag: a1.demonstrativos
+        from: es
+        source: "¿Qué es eso?"
+        answers: ["O que é isso?", "Que é isso?", "O que é isto?"]
+        dims: {dist: perto, kind: neutro}
+        errors:
+          - {answer: "O que é eso?", rule: "*eso* es del español: el neutro en portugués empieza con *i-* y lleva doble *s*."}
+          - {answer: "O que é esse?", rule: "Sin un sustantivo detrás, para preguntar 'qué es eso' se usa la forma neutra."}
+        reviewed: true
+
+      - id: u3t2-3-se-aquela-precos
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Mensagem da Mia na feira. Há um erro."
+        prompt_es: "Mensaje de la Mia en la feria. Hay un error."
+        tokens: ["Olha", "aquela", "preços", "lá", "na", "barraca!"]
+        wrong: 1
+        corrections: ["aqueles"]
+        rule: "*preços* es masculino plural: el demostrativo concuerda en masculino plural."
+        dims: {dist: longe, gender: m}
+        reviewed: true
+
+      - id: u3t2-3-tr-aquella-farmacia
+        type: translate
+        tag: a1.demonstrativos
+        from: es
+        source: "Aquella farmacia abre los domingos."
+        answers: ["Aquela farmácia abre aos domingos.", "Aquela farmácia abre nos domingos."]
+        dims: {dist: longe, gender: f}
+        errors:
+          - {answer: "Aquella farmácia abre aos domingos.", rule: "Esa grafía es del español: en portugués se escribe con una sola *l*."}
+          - {answer: "Aquele farmácia abre aos domingos.", rule: "*farmácia* es femenino."}
+        reviewed: true
+
+      - id: u3t2-3-se-gosto-de-aquilo
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Frase do Leo na padaria. Há um erro."
+        prompt_es: "Frase del Leo en la panadería. Hay un error."
+        tokens: ["Eu", "gosto", "muito", "desse", "fruta", "aqui."]
+        wrong: 3
+        corrections: ["dessa", "desta"]
+        rule: "*fruta* es femenino: la contracción con *de* va en femenino."
+        dims: {dist: perto, prep: de}
+        reviewed: true
+
+      - id: u3t2-3-tr-gosto-daquele
+        type: translate
+        tag: a1.demonstrativos
+        from: es
+        source: "Me gusta aquel restaurante."
+        answers: ["Eu gosto daquele restaurante.", "Gosto daquele restaurante."]
+        dims: {dist: longe, prep: de}
+        errors:
+          - {answer: "Eu gosto de aquele restaurante.", rule: "*de* + demostrativo siempre se contrae en una sola palabra."}
+          - {answer: "Eu gosto daquela restaurante.", rule: "*restaurante* es masculino."}
+        reviewed: true
+
+      - id: u3t2-3-se-nisso-lista
+        type: spot-error
+        tag: a1.demonstrativos
+        prompt: "Nota da Lea sobre as compras. Há um erro."
+        prompt_es: "Nota de la Lea sobre las compras. Hay un error."
+        tokens: ["Falta", "arroz", "nisso", "lista", "de", "compras."]
+        wrong: 2
+        corrections: ["nessa", "nesta"]
+        rule: "La forma neutra nunca acompaña a un sustantivo: delante de *lista* (femenino) va la contracción femenina."
+        dims: {dist: perto, prep: em}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-3-tr-naquela-loja
+        type: translate
+        tag: a1.demonstrativos
+        reserve: true
+        from: es
+        source: "En aquella tienda venden café."
+        answers: ["Naquela loja vendem café.", "Naquela loja eles vendem café."]
+        dims: {dist: longe, prep: em}
+        errors:
+          - {answer: "Em aquela loja vendem café.", rule: "*em* + demostrativo siempre se contrae en una sola palabra."}
+        reviewed: true
+
+      - id: u3t2-3-se-esses-cestas
+        type: spot-error
+        tag: a1.demonstrativos
+        reserve: true
+        prompt: "Aviso na entrada do mercado. Há um erro."
+        prompt_es: "Cartel en la entrada del mercado. Hay un error."
+        tokens: ["Use", "esses", "cestas", "para", "compras", "pequenas."]
+        wrong: 1
+        corrections: ["essas", "estas"]
+        rule: "*cestas* es femenino plural: el demostrativo concuerda en femenino plural."
+        dims: {dist: perto, gender: f}
+        reviewed: true
+
+      - id: u3t2-3-tr-aquilo-caro
+        type: translate
+        tag: a1.demonstrativos
+        reserve: true
+        from: es
+        source: "Aquello es muy caro."
+        answers: ["Aquilo é muito caro."]
+        dims: {dist: longe, kind: neutro}
+        errors:
+          - {answer: "Aquello é muito caro.", rule: "Esa palabra es del español: en portugués termina en *-ilo*."}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 4 ─────────────────────────────
+  - n: 4
+    name: "Produzir com apoio"
+    scene: {title: "Na feira e na padaria", context: "Domingo · 9:30 · você faz compras para o café da manhã da pousada", context_es: "Domingo · 9:30 · hacés compras para el desayuno de la pousada"}
+    field: compras
+    exercises:
+      - id: u3t2-4-sit-feira
+        type: situation
+        scene: {title: "Na feira", context: "9:30 · você pede frutas na barraca da frente", context_es: "9:30 · pedís frutas en el puesto que tenés enfrente"}
+        bubbles:
+          - {who: them, text: "Bom dia! Qual fruta você vai levar hoje?"}
+          - {who: me, text: "Quero ___ (perto) mangas aqui. E o que é ___ (longe, neutro) lá atrás?"}
+        gaps:
+          - tag: a1.demonstrativos
+            answers: ["essas", "estas"]
+            dims: {dist: perto, gender: f}
+            errors:
+              - {answer: "esses", rule: "*mangas* es femenino plural."}
+              - {answer: "essa", rule: "*mangas* está en plural."}
+          - tag: a1.demonstrativos
+            answers: ["aquilo"]
+            dims: {dist: longe, kind: neutro}
+            errors:
+              - {answer: "aquello", rule: "Esa palabra es del español."}
+              - {answer: "aquele", rule: "Sin sustantivo detrás, para señalar algo lejano sin nombrarlo se usa la forma neutra."}
+        reviewed: true
+
+      - id: u3t2-4-tf-em-padaria
+        type: transform
+        tag: a1.demonstrativos
+        source: "Essa padaria faz pão ótimo."
+        instruction: "Reescreva começando com *em* + o demonstrativo: «___ tem pão ótimo.»"
+        answers: ["Nessa padaria tem pão ótimo.", "Nesta padaria tem pão ótimo."]
+        dims: {dist: perto, prep: em}
+        reviewed: true
+
+      - id: u3t2-4-sit-padaria
+        type: situation
+        scene: {title: "Na padaria", context: "9:50 · você paga no caixa", context_es: "9:50 · pagás en la caja"}
+        bubbles:
+          - {who: them, text: "Deu vinte reais. Você quer a nota fiscal?"}
+          - {who: me, text: "Quero, sim! Eu preciso ___ (de + isso) para dividir a conta. E ___ (perto) bolo na vitrine custa quanto?"}
+        gaps:
+          - tag: a1.demonstrativos
+            answers: ["disso", "disto"]
+            dims: {dist: perto, prep: de}
+            errors:
+              - {answer: "de isso", rule: "*de* + demostrativo neutro siempre se contrae en una sola palabra."}
+          - tag: a1.demonstrativos
+            answers: ["esse", "este"]
+            dims: {dist: perto, gender: m}
+            errors:
+              - {answer: "essa", rule: "*bolo* es masculino."}
+              - {answer: "isso", rule: "La forma neutra nunca va delante de un sustantivo."}
+        reviewed: true
+
+      - id: u3t2-4-gap-naquela
+        type: gap
+        tag: a1.demonstrativos
+        context: "Você aponta para uma farmácia longe, no fim da rua (em + aquela)."
+        context_es: "Señalás una farmacia lejos, al final de la calle (em + aquela)."
+        text: "A Mia trabalha ___ farmácia lá na esquina."
+        answers: ["naquela"]
+        dims: {dist: longe, prep: em}
+        errors:
+          - {answer: "em aquela", rule: "*em* + demostrativo siempre se contrae en una sola palabra."}
+          - {answer: "naquele", rule: "*farmácia* es femenino."}
+        reviewed: true
+
+      - id: u3t2-4-sit-mercado
+        type: situation
+        scene: {title: "No mercado", context: "10:15 · você conversa com a Lea sobre os preços", context_es: "10:15 · charlás con la Lea sobre los precios"}
+        bubbles:
+          - {who: them, text: "O preço do queijo subiu muito aqui."}
+          - {who: me, text: "É verdade, ___ (em + esse) mercado está caro. Eu prefiro comprar ___ (em + aquela) feira do parque."}
+        gaps:
+          - tag: a1.demonstrativos
+            answers: ["nesse", "neste"]
+            dims: {dist: perto, prep: em}
+            errors:
+              - {answer: "em esse", rule: "*em* + demostrativo siempre se contrae en una sola palabra."}
+              - {answer: "nessa", rule: "*mercado* es masculino."}
+          - tag: a1.demonstrativos
+            answers: ["naquela"]
+            dims: {dist: longe, prep: em}
+            errors:
+              - {answer: "em aquela", rule: "*em* + demostrativo siempre se contrae en una sola palabra."}
+              - {answer: "naquele", rule: "*feira* es femenino."}
+        reviewed: true
+
+      - id: u3t2-4-tf-de-queijo
+        type: transform
+        tag: a1.demonstrativos
+        source: "Aquele queijo é muito bom."
+        instruction: "Reescreva com *eu gosto de* + o demonstrativo."
+        answers: ["Eu gosto daquele queijo.", "Gosto daquele queijo."]
+        dims: {dist: longe, prep: de}
+        reviewed: true
+
+      - id: u3t2-4-gap-isso
+        type: gap
+        tag: a1.demonstrativos
+        context: "O Tom conta uma novidade boa e você reage (forma neutra de perto)."
+        context_es: "El Tom cuenta una buena noticia y reaccionás (forma neutra cercana)."
+        text: "Que ótimo! ___ é uma notícia maravilhosa!"
+        answers: ["Isso", "Isto"]
+        dims: {dist: perto, kind: neutro}
+        errors:
+          - {answer: "Eso", rule: "Esa palabra es del español: en portugués empieza con *i-* y lleva doble *s*."}
+          - {answer: "Esse", rule: "Cuando retomás una idea entera sin sustantivo detrás, va la forma neutra."}
+        reviewed: true
+
+      - id: u3t2-4-sit-caixa
+        type: situation
+        scene: {title: "Na loja", context: "10:40 · escolhendo um presente para a Ana", context_es: "10:40 · eligiendo un regalo para la Ana"}
+        bubbles:
+          - {who: them, text: "Você prefere a xícara branca ou o copo azul lá no fundo?"}
+          - {who: me, text: "Eu gosto mais ___ (de + essa) xícara aqui, mas ___ (longe) copo também é bonito."}
+        gaps:
+          - tag: a1.demonstrativos
+            answers: ["dessa", "desta"]
+            dims: {dist: perto, prep: de}
+            errors:
+              - {answer: "de essa", rule: "*de* + demostrativo siempre se contrae en una sola palabra."}
+              - {answer: "desse", rule: "*xícara* es femenino."}
+          - tag: a1.demonstrativos
+            answers: ["aquele"]
+            dims: {dist: longe, gender: m}
+            errors:
+              - {answer: "aquel", rule: "En portugués termina en *-e*."}
+              - {answer: "aquela", rule: "*copo* es masculino."}
+        reviewed: true
+
+      - id: u3t2-4-tf-plural
+        type: transform
+        tag: a1.demonstrativos
+        source: "Esse preço está ótimo."
+        instruction: "Passe a frase para o plural."
+        answers: ["Esses preços estão ótimos."]
+        dims: {dist: perto, gender: m}
+        reviewed: true
+
+      - id: u3t2-4-gap-daquela
+        type: gap
+        tag: a1.demonstrativos
+        context: "Você elogia o atendimento de uma padaria longe (de + aquela)."
+        context_es: "Elogiás la atención de una panadería lejos (de + aquela)."
+        text: "Eu gosto muito do pão ___ padaria lá na praça."
+        answers: ["daquela"]
+        dims: {dist: longe, prep: de}
+        errors:
+          - {answer: "de aquela", rule: "*de* + demostrativo siempre se contrae en una sola palabra."}
+          - {answer: "daquele", rule: "*padaria* es femenino."}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-4-sit-lista
+        type: situation
+        reserve: true
+        scene: {title: "Na cozinha", context: "11:00 · conferindo as compras", context_es: "11:00 · revisando las compras"}
+        bubbles:
+          - {who: them, text: "Onde você comprou esse café tão cheiroso?"}
+          - {who: me, text: "Comprei ___ (em + aquela) loja pequena do centro. Você gosta ___ (de + esse) tipo?"}
+        gaps:
+          - tag: a1.demonstrativos
+            answers: ["naquela"]
+            dims: {dist: longe, prep: em}
+          - tag: a1.demonstrativos
+            answers: ["desse", "deste"]
+            dims: {dist: perto, prep: de}
+        reviewed: true
+
+      - id: u3t2-4-tf-isso-neutro
+        type: transform
+        tag: a1.demonstrativos
+        reserve: true
+        source: "Eu gosto de café sem açúcar."
+        instruction: "Substitua «café sem açúcar» por *de* + o demonstrativo neutro de perto."
+        answers: ["Eu gosto disso.", "Gosto disso.", "Eu gosto disto.", "Gosto disto."]
+        dims: {dist: perto, prep: de}
+        reviewed: true
+
+      - id: u3t2-4-gap-nisso
+        type: gap
+        tag: a1.demonstrativos
+        reserve: true
+        context: "A Ana dá uma boa ideia e você diz que pensa na mesma coisa (em + isso)."
+        context_es: "La Ana da una buena idea y decís que pensás en eso (em + isso)."
+        text: "Boa ideia! Eu também penso ___."
+        answers: ["nisso", "nisto"]
+        dims: {dist: perto, prep: em}
+        reviewed: true
+
+  # ───────────────────────────── Etapa 5 ─────────────────────────────
+  - n: 5
+    name: "Escrever livremente"
+    scene: {title: "Guia do bairro", context: "Domingo · você recomenda lojas e lugares do bairro para um novo hóspede", context_es: "Domingo · recomendás negocios y lugares del barrio a un huésped nuevo"}
+    exercises:
+      - id: u3t2-5-wg-feira
+        type: writing-guided
+        topic: a1.u3.t2
+        prompt: "Conte sobre uma visita à feira ou ao mercado do bairro: o que você compra perto e o que chama a atenção mais longe."
+        prompt_es: "Contá una visita a la feria o al mercado del barrio: qué comprás cerca y qué llama la atención más lejos."
+        constraints:
+          - "Usá al menos dos demostrativos variables (*esse/essa*, *aquele/aquela*) y dos contracciones (*nesse/nessa*, *desse/dessa*, *naquele/naquela* o *daquele/daquela*)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "Nunca escribas *em esse* ni *de aquele*: siempre *nesse* y *daquele*."
+        checklist:
+          - "Combinaste distancia cercana (*esse/essa*) y lejana (*aquele/aquela*)."
+          - "Usaste al menos dos contracciones correctas con *em* o *de*."
+          - "Sin palabras del español (*ese*, *aquel*, *eso*)."
+        model: "Hoje eu vou à feira do bairro com a Mia. Nessa feira as frutas são frescas e o preço é ótimo. Eu gosto muito desse queijo branco da primeira barraca. Aquela padaria lá na esquina também faz um pão ótimo, e eu sempre compro café naquela rua."
+        reviewed: true
+
+      - id: u3t2-5-wg-opiniao
+        type: writing-guided
+        topic: a1.u3.t2
+        prompt: "Compare dois lugares do bairro (um perto da pousada e outro mais longe) e diga do que você gosta em cada um usando também formas neutras (*isso*, *disso*, *aquilo*)."
+        prompt_es: "Compará dos lugares del barrio (uno cerca de la pousada y otro más lejos) y contá qué te gusta de cada uno usando también formas neutras (*isso*, *disso*, *aquilo*)."
+        constraints:
+          - "Usá al menos una forma neutra (*isso*, *aquilo*, *disso* o *nisso*)."
+          - "Usá al menos una contracción con *em* y una con *de*."
+        tips:
+          - "Recordá: *isso* y *aquilo* nunca van delante de un sustantivo."
+        checklist:
+          - "Incluiste al menos una forma neutra bien usada."
+          - "Cada contracción concuerda con su sustantivo."
+          - "El texto compara dos lugares claramente."
+        model: "Nesse café perto da pousada o ambiente é tranquilo e eu gosto muito disso. Aquele bar lá na praça tem música ao vivo toda sexta. Eu gosto daquele lugar porque o pessoal é muito simpático. Isso faz o bairro ficar bem animado!"
+        reviewed: true
+
+      - id: u3t2-5-wf-dicas
+        type: writing-free
+        topic: a1.u3.t2
+        prompt: "Escreva uma mensagem com dicas de compras para um amigo que visita o Rio pela primeira vez: diga em qual loja ir, o que comprar lá e o que evitar."
+        prompt_es: "Escribí un mensaje con consejos de compras para un amigo que visita Rio por primera vez: decile a qué negocio ir, qué comprar ahí y qué evitar."
+        tips:
+          - "Usá *nesse/nessa*, *naquele/naquela*, *desse/dessa* y *isso* para sonar bien natural."
+        checklist:
+          - "Usaste demostrativos y contracciones correctamente."
+          - "Distinguiste bien *esta* (sin tilde) de *está* (con tilde)."
+          - "Suena a mensaje real para un amigo."
+        model: "Oi, Leo! Se você precisa fazer compras no bairro, vai nessa padaria da rua principal: o café desse lugar é maravilhoso. Naquela farmácia da esquina eles só aceitam cartão, então lembre disso antes de ir. E na feira de sábado você encontra frutas baratas, isso ajuda muito na viagem. Até mais!"
+        reviewed: true

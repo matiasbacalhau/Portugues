@@ -69,16 +69,29 @@
   "slot": {
    "pos": "noun",
    "fields": [
+    "academico",
     "bebidas",
     "casa",
+    "cidade",
     "comida",
     "comodos",
     "compras",
     "cozinha",
+    "cultura",
+    "ideias",
+    "lazer",
+    "midia",
     "moveis",
     "objetos",
+    "paises",
     "pessoas",
-    "pousada"
+    "pousada",
+    "roupa",
+    "saude",
+    "sociedade",
+    "tempo",
+    "trabalho",
+    "viagem"
    ]
   }
  },
@@ -167,7 +180,7 @@
   "verb": "estar",
   "tag_prefix": "a1.estar.presente",
   "context": "Mensagens da tarde: ninguém na pousada.",
-  "context_es": "Mensajes de la tarde: nadie está en la pousada.",
+  "context_es": "Mensajes de la tarde: nadie en la pousada.",
   "text": "{subject} ___ na praia agora."
  },
  {
@@ -176,7 +189,7 @@
   "verb": "estar",
   "tag_prefix": "a1.estar.presente",
   "context": "21:00 e o jantar ainda não ficou pronto.",
-  "context_es": "Las 21:00 y la cena todavía no está lista.",
+  "context_es": "Las 21:00 y la cena sigue demorada.",
   "text": "{subject} ___ com muita fome."
  },
  {
@@ -232,5 +245,50 @@
   "context": "A Ana distribui os quartos: são poucos e todo mundo compartilha.",
   "context_es": "La Ana reparte los cuartos: hay pocos y todos comparten.",
   "text": "{subject} ___ o quarto com uma amiga."
+ },
+ {
+  "id": "tpl-irr-ter",
+  "kind": "presente",
+  "verb": "ter",
+  "tag_prefix": "a1.presente.irregular",
+  "context": "Na saída da pousada: cada pessoa confere se está com o mapa do metrô.",
+  "context_es": "Al salir de la pousada: cada uno revisa si lleva el mapa del subte.",
+  "text": "{subject} ___ o mapa do metrô."
+ },
+ {
+  "id": "tpl-irr-ir",
+  "kind": "presente",
+  "verb": "ir",
+  "tag_prefix": "a1.presente.irregular",
+  "context": "Sábado de manhã: planos para passear pela cidade.",
+  "context_es": "Sábado a la mañana: planes para salir por la ciudad.",
+  "text": "{subject} ___ ao centro de metrô."
+ },
+ {
+  "id": "tpl-irr-fazer",
+  "kind": "presente",
+  "verb": "fazer",
+  "tag_prefix": "a1.presente.irregular",
+  "context": "Turnos da cozinha: quem prepara a comida hoje à noite.",
+  "context_es": "Turnos de la cocina: quién prepara la comida hoy a la noche.",
+  "text": "{subject} ___ o jantar na sexta."
+ },
+ {
+  "id": "tpl-irr-poder",
+  "kind": "presente",
+  "verb": "poder",
+  "tag_prefix": "a1.presente.irregular",
+  "context": "Combinando o horário da aula com o Rafa.",
+  "context_es": "Coordinando el horario de la clase con el Rafa.",
+  "text": "{subject} ___ chegar às seis horas."
+ },
+ {
+  "id": "tpl-irr-querer",
+  "kind": "presente",
+  "verb": "querer",
+  "tag_prefix": "a1.presente.irregular",
+  "context": "Sexta à noite: o grupo decide o programa do fim de semana.",
+  "context_es": "Viernes a la noche: el grupo decide el programa del fin de semana.",
+  "text": "{subject} ___ assistir a um filme hoje."
  }
 ]

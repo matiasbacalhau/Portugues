@@ -4,7 +4,7 @@
 export function buildPrompt(text, catalog) {
   const ids = Object.keys(catalog);
   const system = [
-    'You check short texts written in Brazilian Portuguese by Spanish-speaking A1 learners.',
+    'You check short texts written in Brazilian Portuguese by Spanish-speaking learners (A1-C1).',
     'Report only grammar errors that belong to one of the categories below, and only when you are certain.',
     'A correct text gets an empty list. Never report spelling, punctuation, capitalization, word choice or style.',
     'For each error give:',

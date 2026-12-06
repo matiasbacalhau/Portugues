@@ -13,7 +13,7 @@ export function result(key, tag, ok, {rule = null, rule_pt = null, notice = null
 export const keyFor = (ex, n) => `${ex.id}#${n}`;
 
 export const EVALUATED_OK = 'Lo que practica este ejercicio está bien: el error está en lo subrayado, que es de otro tema.';
-export const EVALUATED_OK_PT = 'O tema deste exercício está certo: o erro está na parte sublinhada.';
+const EVALUATED_OK_PT = 'O tema deste exercício está certo: o erro está na parte sublinhada.';
 
 // Devolución de cada tipo de error que no es de gramática (classify.js). Nombran el tipo, nunca la respuesta (regla 3).
 export const TYPED = {

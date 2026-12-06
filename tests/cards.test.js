@@ -171,3 +171,24 @@ test('withoutAudio: la situación de escucha se saltea (null), como el dictado',
   const seen = {id: 's', type: 'situation'};
   assert.equal(withoutAudio(seen, {lexicon}), seen);
 });
+
+test('pickCards nivel 3: campos nuevos (roupa/academico), Portugal/Cuba, ser/estar y chover impersonal', () => {
+  const srs = srsOf(['jaqueta', 'relatório', 'Portugal'], {jaqueta: {rung: 3}, 'relatório': {rung: 3}, Portugal: {rung: 3}});
+  const out = pickCards(srs, opts({mastery: genero}));
+  assert.equal(out.length, 3);
+  assert.equal(out[0].type, 'gap');
+  assert.equal(out[1].type, 'gap');
+  assert.equal(out[2].type, 'card');
+  assert.deepEqual(out[2].vocab, {lemma: 'Portugal', rung: 3, mode: 'read'});
+
+  // ser nivel 3 funciona aunque a1.presente.regular aún no esté desbloqueado
+  const serSrs = srsOf(['ser'], {ser: {rung: 3}});
+  const serMastery = mastery({'a1.pron.sujeito': 0.8, 'a1.ser.presente': 0.5});
+  const [serEx] = pickCards(serSrs, opts({mastery: serMastery, topic: {...topic, tags: []}}));
+  assert.equal(serEx.tag, 'a1.ser.presente');
+
+  // chover es impersonal: solo persona ele
+  const chuvaSrs = srsOf(['chover'], {chover: {rung: 3}});
+  const chuvaGaps = Array.from({length: 12}, (_, s) => pickCards(chuvaSrs, opts({mastery: mastery(presente), rng: seeded(s * 7919 + 13)}))[0]);
+  assert.ok(chuvaGaps.every((g) => g.dims.person === 'ele' && g.answers[0] === 'chove'));
+});

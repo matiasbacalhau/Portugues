@@ -6,15 +6,7 @@ import { present } from './morph.js';
 import { countItems } from './checks/index.js';
 import { itemInfo, containsAnswer } from './runner.js';
 import { pickDictation, revealing } from './dictation.js';
-
-function shuffled(list, rng) {
-  const a = [...list];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
+import { shuffled } from './random.js';
 
 // 3 traducciones distintas de otras palabras: primero del mismo campo y clase, luego de la misma clase, luego del mismo
 // campo, luego cualquiera (así un sustantivo no lleva un verbo de distractor si hay sustantivos de sobra).
@@ -50,7 +42,11 @@ const pick = (list, rng) => list[Math.floor(rng() * list.length)];
 const asLevel3 = (ex, lemma) => ({...ex, id: `card3:${ex.id}`, review: true, vocab: {lemma, rung: 3, mode: 'read'}});
 
 // Sustantivo: una plantilla de artículos con lugar para el lema; si ninguna sirve, la genérica (`card_only`).
-function nounGap(word, templates, usable, rng) {
+// Países sin artículo (`article: null`, p. ej. Portugal/Cuba): tarjeta escrita de nivel 2 contabilizada en nivel 3.
+function nounGap(word, templates, lexicon, usable, rng) {
+  if (word.article === null) {
+    return {...makeCard(word, {rung: 2, mode: 'read', lexicon, rng}), id: `card3:noun:${word.lemma}`, vocab: {lemma: word.lemma, rung: 3, mode: 'read'}};
+  }
   const from = (tpls) => tpls.flatMap((t) => instancesOf(t, [word])).filter((e) => usable(e.tag));
   const articles = templates.filter((t) => !t.kind);
   const regular = from(articles.filter((t) => !t.card_only));
@@ -66,13 +62,14 @@ const PERSONS = Object.keys(SUBJECTS);
 // en los demás, la persona con forma irregular cuenta para a1.presente.irregular.
 function verbGap(word, usable, rng) {
   const tagOf = (p) => word.tag ?? (word.irregular?.[p] !== undefined ? 'a1.presente.irregular' : 'a1.presente.regular');
-  const persons = PERSONS.filter((p) => usable(tagOf(p)));
+  const allowed = word.impersonal ? ['ele'] : PERSONS;
+  const persons = allowed.filter((p) => usable(tagOf(p)));
   if (!persons.length) return null;
   const person = pick(persons, rng);
   return asLevel3({
-    id: `verb:${word.lemma}`, type: 'gap', tag: tagOf(person), context: 'Conjugá el verbo entre paréntesis.',
-    text: `${SUBJECTS[person]} ___ (${word.lemma}) …`, answers: present(word, person), dims: {person}, verb: word.lemma,
-    generated: true,
+    id: `verb:${word.lemma}`, type: 'gap', tag: tagOf(person), context: 'Conjugue o verbo entre parênteses.', context_es: 'Conjugá el verbo entre paréntesis.',
+    text: word.impersonal ? `Hoje ___ (${word.lemma}) …` : `${SUBJECTS[person]} ___ (${word.lemma}) …`,
+    answers: present(word, person), dims: {person}, verb: word.lemma, generated: true,
   }, word.lemma);
 }
 
@@ -111,14 +108,14 @@ export function pickCards(srs, {now, rng, lexicon, templates, topic, groupExerci
     if (out.some((c) => c.type === 'dictation' && c.lemmas.includes(lemma))) continue;
     const entry = srs[lemma];
     let rung = entry.rung;
-    if (rung === 3 && word.pos === 'verb' && !tagUnlocked('a1.presente.regular', mastery, curriculum)) rung = 2;
+    if (rung === 3 && word.pos === 'verb' && !tagUnlocked(word.tag ?? 'a1.presente.regular', mastery, curriculum)) rung = 2;
     let ex = null;
     if (rung === 3 && audio && entry.listenUnlocked?.[3] && rng() < 0.5) {
       const reveals = revealing([...groupExercises, ...out]);
       const d = pickDictation(pool, srs, {rng, exclude: (e) => !e.lemmas.includes(lemma) || reveals(e) || e.lemmas.some((l) => shown.has(l))});
       if (d) ex = {...d, vocab: {lemma, rung: 3, mode: 'listen'}};
     }
-    if (!ex && rung === 3) ex = word.pos === 'verb' ? verbGap(word, usable, rng) : nounGap(word, templates, usable, rng);
+    if (!ex && rung === 3) ex = word.pos === 'verb' ? verbGap(word, usable, rng) : nounGap(word, templates, lexicon, usable, rng);
     else if (!ex) {
       const mode = audio && entry.listenUnlocked?.[rung] && rng() < 0.5 ? 'listen' : 'read';
       ex = makeCard(word, {rung, mode, lexicon, rng});
