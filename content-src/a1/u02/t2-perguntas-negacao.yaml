@@ -13,9 +13,9 @@ hides: []
 ficha:
   short:
     - "En portugués las preguntas llevan solo el signo de cierre (*?*), nunca *¿* al principio. Las preguntas de sí/no tienen el mismo orden que una afirmación: cambia solo la entonación (*Você mora aqui?*)."
-    - "En Brasil, una pregunta de sí/no se responde repitiendo el verbo: *— Você fala português? — Falo.* (o *Falo, sim.*). Responder solo *Sim* suena seco."
-    - "Para negar se pone *não* antes del verbo (*Eu não sei*). Con *nada*, *ninguém* o *nunca* después del verbo, *não* se mantiene (*Não tem nada*, *Não conheço ninguém*). En la charla cotidiana también se repite al final para suavizar: *Não sei, não.*"
-    - "Palabras de pregunta: *o que* (qué; *o quê?* al final), *onde* (dónde; *cadê?* informal), *quem* (quién), *quando* (cuándo), *como* (cómo), *qual / quais* (cuál / cuáles), *quanto/a/os/as* (cuánto), *por que* (por qué, separado en pregunta; *porque* junto en respuesta)."
+    - "Tip de uso: en Brasil, una pregunta de sí/no suele responderse repitiendo el verbo: *— Você fala português? — Falo.* (o *Falo, sim.*). Responder solo *Sim* es gramatical, pero puede sonar seco."
+    - "Para negar se pone *não* antes del verbo (*Eu não sei*). Con *nada*, *ninguém* o *nunca* después del verbo, *não* se mantiene (*Não tem nada*, *Não conheço ninguém*). En la charla cotidiana también se repite al final: *Não sei, não.*"
+    - "Palabras de pregunta: *o que* (qué; *o quê?* al final), *onde* (dónde; *cadê?* informal), *quem* (quién), *quando* (cuándo), *como* (cómo), *qual / quais* (cuál / cuáles), *quanto/a/os/as* (cuánto), *por que* (por qué, separado en pregunta; *por quê?* al final; *porque* junto en respuesta)."
   table:
     head: ["Español", "Portugués", "Ejemplo"]
     rows:
@@ -29,8 +29,8 @@ ficha:
   more:
     - "*é que* en preguntas: en Brasil es muy común reforzar la palabra interrogativa con *é que* (*Onde é que você mora?*, *O que é que tem para comer?*). No cambia el sentido y suena muy natural."
     - "*Cadê?* viene de *que é de* y reemplaza a *Onde está?* en la lengua hablada: *Cadê o meu celular?*, *Cadê a Ana?*. No lleva verbo detrás."
-    - "*Por que* vs *porque*: igual que en español, separado en pregunta (*Por que você não vem?*) y junto en respuesta (*Porque eu trabalho*)."
-    - "Negación suave al final (*Não vou, não* / *Não gosto, não*): no equivale a una doble negación lógica; al contrario, hace que el rechazo suene más amable."
+    - "*Por que* vs *porque*: en preguntas va separado al inicio o en medio (*Por que você não vem?*) y lleva circunflejo al final o antes de puntuación (*Você não vem por quê?*); en la respuesta o causa va junto (*Porque eu trabalho*)."
+    - "Negación al final (*Não vou, não* / *Não gosto, não*): no equivale a una doble negación lógica; según el tono, suaviza o refuerza el rechazo."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -47,7 +47,7 @@ steps:
           - {pt: "— Tem metrô perto da pousada? — Tem.", highlight: "Tem"}
           - {pt: "— Você vai ao cinema hoje? — Vou!", highlight: "Vou"}
         rules:
-          - {text: "En Brasil, las preguntas de sí/no se responden repitiendo el verbo conjugado en la persona del que contesta.", correct: true}
+          - {text: "Tip de uso: en Brasil, las preguntas de sí/no suelen responderse repitiendo el verbo conjugado en la persona del que contesta.", correct: true}
           - {text: "En Brasil siempre se contesta con una sola palabra invariable sin verbo."}
           - {text: "En la respuesta el verbo queda siempre en infinitivo."}
         apply:
@@ -67,7 +67,7 @@ steps:
           - {pt: "Eu não bebo nada de álcool.", highlight: "nada"}
         rules:
           - {text: "La partícula negativa va antes del verbo y convive con *nada*, *ninguém* o *nunca* después del verbo.", correct: true}
-          - {text: "Cuando aparece *nada* o *ninguém*, desaparece la palabra negativa antes del verbo."}
+          - {text: "Cuando aparece *nada* o *ninguém* después del verbo, desaparece la palabra negativa antes del verbo."}
           - {text: "La partícula negativa va siempre al final de la oración."}
         apply:
           - {text: "Desculpe, eu ___ sei o horário do ônibus.", answers: ["não"], dims: {kind: neg}}
@@ -111,7 +111,7 @@ steps:
           - {pt: "Qual é o endereço da pousada?", highlight: "Qual"}
           - {pt: "Como você vai para o trabalho?", highlight: "Como"}
         rules:
-          - {text: "Las palabras interrogativas abren la pregunta y nunca llevan tilde gráfica en portugués (ni signo de apertura).", correct: true}
+          - {text: "En portugués no hay signo de apertura (*¿*) ni tilde especial solo por ser interrogativo: únicamente llevan acento si lo piden las reglas generales (*o quê?*, *por quê?*, *cadê?*).", correct: true}
           - {text: "Todas las palabras interrogativas llevan tilde gráfica, igual que en español."}
           - {text: "Las palabras interrogativas van siempre al final de la pregunta."}
         apply:
@@ -127,7 +127,7 @@ steps:
         prompt_es: "La Mia pregunta el motivo por el cual el Tom falta al cine. ¿Qué pregunta está bien?"
         options:
           - {text: "Por que você não vai ao cinema?", correct: true}
-          - {text: "Porque você não vai ao cinema?", rule: "En una pregunta, las dos palabras van separadas; juntas se usan para responder."}
+          - {text: "Porque você não vai ao cinema?", rule: "En una pregunta al inicio o medio de frase, las dos palabras van separadas (sin circunflejo); juntas se usan para responder."}
           - {text: "Por que você no vai ao cinema?", rule: "La negación en portugués lleva tilde nasal, no la forma del español."}
         dims: {kind: wh}
         reviewed: true
@@ -394,12 +394,11 @@ steps:
         tag: a1.interrog
         from: es
         source: "¿Dónde vivís?"
-        answers: ["Onde você mora?", "Onde mora?", "Onde é que você mora?"]
+        answers: ["Onde você mora?", "Onde mora?", "Onde é que você mora?", "Onde você vive?"]
         dims: {kind: wh}
         errors:
           - {answer: "Dónde você mora?", rule: "En portugués la palabra de lugar va sin *d-* y sin tilde."}
           - {answer: "¿Onde você mora?", rule: "En portugués nunca se usa el signo de apertura *¿*."}
-          - {answer: "Onde você vive?", rule: "Para preguntar dónde está la casa de alguien, se usa *morar*."}
         reviewed: true
 
       - id: u2t2-3-se-porque-pregunta
@@ -410,7 +409,7 @@ steps:
         tokens: ["Porque", "você", "não", "come", "nada", "hoje?"]
         wrong: 0
         corrections: ["Por que"]
-        rule: "En una pregunta se escriben dos palabras separadas; juntas se usan para dar la causa."
+        rule: "Al inicio de una pregunta se escriben dos palabras separadas; juntas se usan para dar la causa."
         dims: {kind: wh}
         reviewed: true
 
@@ -434,7 +433,7 @@ steps:
         tokens: ["O", "que", "vocês", "falan", "nessa", "situação?"]
         wrong: 3
         corrections: ["falam"]
-        rule: "La tercera del plural termina en *-m*, nunca en *-n*."
+        rule: "En este verbo la tercera del plural termina en *-m*, nunca en *-n*."
         dims: {kind: wh}
         reviewed: true
 
@@ -482,7 +481,7 @@ steps:
         tokens: ["Ana,", "donde", "está", "a", "minha", "mochila?"]
         wrong: 1
         corrections: ["onde"]
-        rule: "Esa palabra es del español: en portugués empieza sin *d-*."
+        rule: "Para preguntar por un lugar, en portugués va sin *d-* inicial (*donde* solo existe en registro literario con sentido de 'de donde')."
         dims: {kind: wh}
         reviewed: true
 
@@ -542,7 +541,7 @@ steps:
             dims: {kind: resposta}
             errors:
               - {answer: "Mora", rule: "En la respuesta el verbo cambia a primera persona (*eu*)."}
-              - {answer: "Sim", rule: "En Brasil antes de *, sim* se repite el verbo de la pregunta."}
+              - {answer: "Sim", rule: "Antes de *, sim* la respuesta natural en Brasil repite el verbo de la pregunta."}
           - tag: a1.interrog
             answers: ["onde", "onde é que"]
             dims: {kind: wh}
@@ -749,7 +748,7 @@ steps:
           - "Usá al menos dos frases negativas con *não* (podés sumar *nada*, *ninguém* o *não* al final)."
           - "Explicá el motivo con *porque*."
         tips:
-          - "En la respuesta, *porque* va junto; en pregunta, *por que* separado."
+          - "En la respuesta, *porque* va junto; al inicio de pregunta, *por que* separado (y *por quê?* al final)."
           - "Para suavizar el no: *Hoje eu não posso ir, não.*"
         checklist:
           - "Usaste *não* (nunca *no* del español)."

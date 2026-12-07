@@ -15,7 +15,7 @@ ficha:
     - "En portugués, el futuro más usado todos los días se forma con *ir* en presente + el **infinitivo directo**, **sin *a*** en el medio: *Eu vou estudar*, *Ela vai cozinhar*, *Nós vamos viajar*."
     - "Nunca pongas *a* como en español: ~~vou a sair~~ es incorrecto; siempre *vou sair*."
     - "El segundo verbo nunca se conjuga: queda siempre en infinitivo (*Vocês vão comer*, *A gente vai nadar*)."
-    - "Si ya hablás de desplazarte a un lugar, evitá repetir *ir*: en vez de ~~vou ir à praia~~, en Brasil se dice directo *Vou à praia* o *Vou para a praia*."
+    - "Tip de uso: si ya hablás de desplazarte a un lugar, suele evitarse repetir *ir* en el uso cuidado de Brasil: en vez de *vou ir à praia*, se dice directo *Vou à praia* o *Vou para a praia*."
   table:
     head: ["Persona", "ir (presente)", "+ infinitivo", "Ejemplo"]
     rows:
@@ -52,7 +52,7 @@ steps:
           - {text: "Eu ___ viajar no feriado. (ir)", answers: ["vou"], dims: {person: eu, form: afirm}}
           - {text: "O Tom ___ nadar na cachoeira. (ir)", answers: ["vai"], dims: {person: ele, form: afirm}}
           - {text: "Nós ___ caminhar na areia. (ir)", answers: ["vamos"], dims: {person: nos, form: afirm}}
-        curiosities: ["Diferencia clave con el español: en portugués nunca va *a* antes del infinitivo."]
+        curiosities: ["Diferencia clave con el español: en el futuro próximo no va *a* entre el auxiliar y el infinitivo."]
         reviewed: true
 
       - id: u4t1-1-det-neg-perg
@@ -66,7 +66,7 @@ steps:
           - {pt: "O Leo e o Rafa vão descansar.", highlight: "vão descansar"}
         rules:
           - {text: "En la negación, *não* va antes del verbo auxiliar; en preguntas y respuestas el segundo verbo queda siempre en infinitivo.", correct: true}
-          - {text: "En la negación, *não* se coloca entre el verbo auxiliar y el infinitivo."}
+          - {text: "En la negación, *não* se coloca entre el auxiliar y el infinitivo en esta perífrasis de futuro."}
           - {text: "En las preguntas el verbo auxiliar se conjuga igual para *você* y *vocês*."}
         apply:
           - {text: "Eles ___ assistir ao filme hoje. (ir)", answers: ["vão"], dims: {person: eles, form: afirm}}
@@ -81,7 +81,7 @@ steps:
         prompt_es: "El Leo cuenta su plan para mañana a la mañana. ¿Qué frase está bien?"
         options:
           - {text: "Amanhã eu vou estudar na varanda.", correct: true}
-          - {text: "Amanhã eu vou a estudar na varanda.", rule: "En portugués no se pone *a* entre el verbo auxiliar y el infinitivo."}
+          - {text: "Amanhã eu vou a estudar na varanda.", rule: "En portugués no se pone *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."}
           - {text: "Amanhã eu vou estudo na varanda.", rule: "El segundo verbo queda siempre en infinitivo, sin conjugar."}
           - {text: "Amanhã eu vai estudar na varanda.", rule: "El verbo auxiliar tiene que concordar con la primera persona del singular."}
         dims: {person: eu, form: afirm}
@@ -127,7 +127,7 @@ steps:
         options:
           - {text: "No domingo a gente vai descansar aqui.", correct: true}
           - {text: "No domingo a gente vamos descansar aqui.", rule: "*a gente* conjuga siempre en tercera persona del singular."}
-          - {text: "No domingo a gente vai a descansar aqui.", rule: "En portugués no se agrega *a* antes del infinitivo."}
+          - {text: "No domingo a gente vai a descansar aqui.", rule: "En portugués no se agrega *a* antes del infinitivo en esta perífrasis de futuro."}
         dims: {person: ele, form: afirm}
         reviewed: true
 
@@ -158,7 +158,7 @@ steps:
         answers: ["vai cozinhar"]
         dims: {person: ele, form: afirm}
         errors:
-          - {answer: "vai a cozinhar", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+          - {answer: "vai a cozinhar", rule: "Sin *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."}
           - {answer: "va cozinhar", rule: "*va* es del español: la tercera persona del singular lleva diptongo en portugués."}
         reviewed: true
 
@@ -171,7 +171,7 @@ steps:
         answers: ["vamos visitar"]
         dims: {person: nos, form: afirm}
         errors:
-          - {answer: "vamos a visitar", rule: "En portugués nunca se pone *a* antes del infinitivo."}
+          - {answer: "vamos a visitar", rule: "En el futuro próximo nunca se pone *a* entre los dos verbos."}
         reviewed: true
 
       - id: u4t1-2-gap-eles-sair
@@ -197,7 +197,7 @@ steps:
         dims: {person: ele, form: afirm}
         errors:
           - {answer: "vamos fazer", rule: "*a gente* conjuga en tercera persona del singular."}
-          - {answer: "vai a fazer", rule: "Sin *a* antes del infinitivo."}
+          - {answer: "vai a fazer", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-2-gap-eu-nao-trabalhar
@@ -210,7 +210,7 @@ steps:
         dims: {person: eu, form: neg}
         errors:
           - {answer: "vou não trabalhar", rule: "La negación va siempre delante del verbo auxiliar."}
-          - {answer: "não vou a trabalhar", rule: "En portugués no se usa *a* antes del infinitivo."}
+          - {answer: "não vou a trabalhar", rule: "En el futuro próximo no va *a* entre los dos verbos."}
         reviewed: true
 
       - id: u4t1-2-gap-voce-comprar
@@ -222,7 +222,7 @@ steps:
         answers: ["vai comprar"]
         dims: {person: ele, form: perg}
         errors:
-          - {answer: "vai a comprar", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+          - {answer: "vai a comprar", rule: "Sin *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."}
           - {answer: "vas comprar", rule: "*você* usa la tercera persona del singular, nunca *vas*."}
         reviewed: true
 
@@ -289,7 +289,7 @@ steps:
         prompt_es: "El cielo está bien azul. ¿Cómo comenta la Ana sobre el clima del paseo?"
         options:
           - {text: "Hoje vai fazer muito sol!", correct: true}
-          - {text: "Hoje vai a fazer muito sol!", rule: "En portugués no se usa *a* antes del infinitivo."}
+          - {text: "Hoje vai a fazer muito sol!", rule: "En el futuro próximo no va *a* entre los dos verbos."}
           - {text: "Hoje vai faz muito sol!", rule: "El segundo verbo queda siempre en infinitivo."}
         dims: {person: ele, form: afirm}
         reviewed: true
@@ -406,8 +406,8 @@ steps:
         answers: ["Amanhã eu vou estudar português.", "Amanhã vou estudar português."]
         dims: {person: eu, form: afirm}
         errors:
-          - {answer: "Amanhã eu vou a estudar português.", rule: "En portugués nunca va *a* entre el verbo auxiliar y el infinitivo."}
-          - {answer: "Amanhã vou a estudar português.", rule: "En portugués nunca va *a* entre el verbo auxiliar y el infinitivo."}
+          - {answer: "Amanhã eu vou a estudar português.", rule: "En portugués nunca va *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."}
+          - {answer: "Amanhã vou a estudar português.", rule: "En portugués nunca va *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-3-se-vai-trabalha
@@ -430,7 +430,7 @@ steps:
         answers: ["Nós vamos visitar a ilha.", "Vamos visitar a ilha."]
         dims: {person: nos, form: afirm}
         errors:
-          - {answer: "Nós vamos a visitar a ilha.", rule: "Sin *a* antes del infinitivo en portugués."}
+          - {answer: "Nós vamos a visitar a ilha.", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro en portugués."}
         reviewed: true
 
       - id: u4t1-3-se-eles-vai
@@ -504,7 +504,7 @@ steps:
         dims: {person: ele, form: afirm}
         errors:
           - {answer: "Hoje a gente vamos descansar na praia.", rule: "*a gente* conjuga en tercera persona del singular."}
-          - {answer: "Hoje a gente vai a descansar na praia.", rule: "Sin *a* antes del infinitivo."}
+          - {answer: "Hoje a gente vai a descansar na praia.", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-3-se-vamos-dormimos
@@ -529,7 +529,7 @@ steps:
         answers: ["Amanhã não vai chover.", "Não vai chover amanhã."]
         dims: {person: ele, form: neg}
         errors:
-          - {answer: "Amanhã não vai a chover.", rule: "En portugués nunca va *a* antes del infinitivo."}
+          - {answer: "Amanhã não vai a chover.", rule: "En portugués nunca va *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
   # ───────────────────────────── Etapa 4 ─────────────────────────────
@@ -549,12 +549,12 @@ steps:
             answers: ["vou comprar"]
             dims: {person: eu, form: afirm}
             errors:
-              - {answer: "vou a comprar", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+              - {answer: "vou a comprar", rule: "Sin *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."}
           - tag: a1.ir.infinitivo
             answers: ["vão esperar"]
             dims: {person: eles, form: afirm}
             errors:
-              - {answer: "vão a esperar", rule: "Sin *a* antes del infinitivo."}
+              - {answer: "vão a esperar", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
               - {answer: "vai esperar", rule: "El sujeto es plural (el Tom y el Leo)."}
         reviewed: true
 
@@ -583,7 +583,7 @@ steps:
             answers: ["vamos subir"]
             dims: {person: nos, form: neg}
             errors:
-              - {answer: "vamos a subir", rule: "Sin *a* antes del infinitivo."}
+              - {answer: "vamos a subir", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-4-gap-a-gente-nadar
@@ -596,7 +596,7 @@ steps:
         dims: {person: ele, form: afirm}
         errors:
           - {answer: "vamos nadar", rule: "*a gente* conjuga en tercera persona del singular."}
-          - {answer: "vai a nadar", rule: "Sin *a* antes del infinitivo."}
+          - {answer: "vai a nadar", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-4-sit-almoco
@@ -610,12 +610,12 @@ steps:
             answers: ["vou pedir"]
             dims: {person: eu, form: afirm}
             errors:
-              - {answer: "vou a pedir", rule: "Sin *a* antes del infinitivo."}
+              - {answer: "vou a pedir", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
           - tag: a1.ir.infinitivo
             answers: ["vai comer"]
             dims: {person: ele, form: afirm}
             errors:
-              - {answer: "vai a comer", rule: "Sin *a* antes del infinitivo."}
+              - {answer: "vai a comer", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-4-tf-futuro-eles
@@ -636,7 +636,7 @@ steps:
         answers: ["vai ligar"]
         dims: {person: ele, form: perg}
         errors:
-          - {answer: "vai a ligar", rule: "En portugués no se usa *a* antes del infinitivo."}
+          - {answer: "vai a ligar", rule: "En el futuro próximo no va *a* entre los dos verbos."}
         reviewed: true
 
       - id: u4t1-4-sit-volta
@@ -650,12 +650,12 @@ steps:
             answers: ["não vou sair"]
             dims: {person: eu, form: neg}
             errors:
-              - {answer: "não vou a sair", rule: "Sin *a* antes del infinitivo."}
+              - {answer: "não vou a sair", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
           - tag: a1.ir.infinitivo
             answers: ["vão assistir"]
             dims: {person: eles, form: afirm}
             errors:
-              - {answer: "vão a assistir", rule: "Sin *a* antes del infinitivo."}
+              - {answer: "vão a assistir", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-4-gap-nos-voltar
@@ -667,7 +667,7 @@ steps:
         answers: ["vamos voltar"]
         dims: {person: nos, form: afirm}
         errors:
-          - {answer: "vamos a voltar", rule: "Sin *a* antes del infinitivo."}
+          - {answer: "vamos a voltar", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-4-dict-passeio
@@ -698,7 +698,7 @@ steps:
         answers: ["vão ler"]
         dims: {person: eles, form: afirm}
         errors:
-          - {answer: "vão a ler", rule: "Sin *a* antes del infinitivo."}
+          - {answer: "vão a ler", rule: "Sin *a* antes del infinitivo en esta perífrasis de futuro."}
         reviewed: true
 
       - id: u4t1-4-dict-chover
@@ -747,7 +747,7 @@ steps:
           - "Podés cerrar combinando un encuentro con *vamos* + infinitivo."
         checklist:
           - "Conjugaste bien *ir* según cada persona."
-          - "No pusiste *a* antes del infinitivo ni repetiste *vou ir*."
+          - "No pusiste *a* antes del infinitivo en esta perífrasis de futuro ni repetiste *vou ir*."
           - "Tiene saludo y cierre natural."
         model: "Oi, Ana! No próximo feriado eu vou viajar para a montanha com a minha irmã. Nós vamos fazer uma trilha e visitar uma cachoeira. Ela vai tirar muitas fotos e eu vou cozinhar à noite na casa. Quando a gente voltar, vamos jantar juntos na pousada!"
         reviewed: true

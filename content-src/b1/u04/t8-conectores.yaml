@@ -14,7 +14,7 @@ hides: []
 ficha:
   short:
     - "Para marcar **contraste**, además de *mas*, el portugués usa *porém*, *contudo*, *no entanto* y *todavia*. Trampa clave: *todavia* en portugués significa «sin embargo», nunca «todavía» (que se dice *ainda*)."
-    - "Para expresar **concesión**, *embora* («aunque») y *mesmo que* exigen siempre **subjuntivo** (*Embora esteja chovendo*). En cambio, *apesar de* va con **sustantivo o infinitivo** (*Apesar da chuva*, *Apesar de estar cansado*)."
+    - "Para expresar **concesión**, *embora* («aunque») y *mesmo que* seguidos de verbo conjugado exigen **subjuntivo** (*Embora esteja chovendo*). En cambio, *apesar de* se combina con **sustantivo, pronombre, adjetivo o infinitivo** (*Apesar da chuva*, *Apesar de estar cansado*; con verbo conjugado necesita *que*: *apesar de que*)."
     - "Para **causa** usá *porque*, *já que* o *como* (solo al inicio de la oración). Para **consecuencia**, usá *por isso*, *portanto* (en una sola palabra, sin «lo»), *então* o *assim*."
     - "Para **sumar y ordenar** ideas en un texto, usá *além disso* («además»), *também*, *em primeiro lugar*, *por fim* y *enquanto* («mientras», no «en cuanto»)."
   table:
@@ -68,14 +68,14 @@ steps:
           - {pt: "Apesar de morar longe, o Leo sempre chega cedo.", highlight: "Apesar de morar"}
           - {pt: "Mesmo que o trânsito piore, o Tom prefere não comprar carro.", highlight: "Mesmo que o trânsito piore"}
         rules:
-          - {text: "*embora* y *mesmo que* exigen siempre verbo en subjuntivo; *apesar de* va seguido de sustantivo o infinitivo.", correct: true}
+          - {text: "*embora* y *mesmo que* seguidos de verbo conjugado exigen subjuntivo; *apesar de* va seguido de sustantivo, pronombre, adjetivo o infinitivo.", correct: true}
           - {text: "*embora* se combina con indicativo y *apesar de* exige subjuntivo."}
           - {text: "Las tres expresiones llevan siempre el verbo en infinitivo."}
         apply:
           - {text: "___ o transporte tenha problemas, o bairro é ótimo. (concessão + subjuntivo, uma palavra)", answers: ["Embora"], dims: {type: concessao}}
           - {text: "___ do barulho na rua, a Lea conseguiu estudar. (concessão + substantivo, uma palavra)", answers: ["Apesar"], dims: {type: concessao}}
           - {text: "Embora ___ tarde, o Rafa revisou o artigo inteiro. (ser — subjuntivo)", answers: ["seja"], dims: {type: concessao}}
-        curiosities: ["A diferencia del español «aunque», que admite indicativo o subjuntivo, *embora* en portugués exige subjuntivo el 100% de las veces."]
+        curiosities: ["A diferencia del español «aunque», que admite indicativo o subjuntivo, *embora* seguido de verbo conjugado en portugués exige subjuntivo (también aparece en cláusulas sin verbo como *Embora cansada...*)."]
         reviewed: true
 
       - id: b1t8-1-ch-todavia
@@ -98,8 +98,8 @@ steps:
         prompt_es: "La Ana quiere expresar una concesión antes de la reunión del barrio. ¿Qué frase está bien?"
         options:
           - {text: "Embora esteja cansada, a Ana vai ao debate.", correct: true}
-          - {text: "Embora está cansada, a Ana vai ao debate.", rule: "La conjunción concesiva *embora* exige siempre el verbo en subjuntivo, nunca en indicativo."}
-          - {text: "Apesar de esteja cansada, a Ana vai ao debate.", rule: "*apesar de* se combina con sustantivo o infinitivo, no con verbo conjugado."}
+          - {text: "Embora está cansada, a Ana vai ao debate.", rule: "La conjunción concesiva *embora* seguida de verbo conjugado exige subjuntivo, nunca indicativo."}
+          - {text: "Apesar de esteja cansada, a Ana vai ao debate.", rule: "*apesar de* (sin *que*) se combina con sustantivo, pronombre, adjetivo o infinitivo, no con verbo conjugado."}
           - {text: "Embora cansada estar, a Ana vai ao debate.", rule: "Después de *embora* hace falta un verbo conjugado en subjuntivo."}
         dims: {type: concessao}
         reviewed: true
@@ -151,7 +151,7 @@ steps:
         answers: ["tenha"]
         dims: {type: concessao}
         errors:
-          - {answer: "tem", rule: "Después de *embora* el verbo va siempre en subjuntivo, nunca en indicativo."}
+          - {answer: "tem", rule: "Después de *embora* seguido de verbo conjugado, el verbo va en modo subjuntivo, no en indicativo."}
         reviewed: true
 
       - id: b1t8-2-gap-apesar-de
@@ -185,7 +185,7 @@ steps:
         context: "Complete com um conector adversativo de uma palavra (sem usar a conjunção mais curta)."
         context_es: "Completá con un conector adversativo de una palabra (no uses *mas*)."
         text: "O cinema do bairro é antigo, ___ tem uma programação incrível."
-        answers: ["porém", "contudo", "todavia"]
+        answers: ["porém", "contudo", "todavia", "entretanto"]
         dims: {type: contraste}
         errors:
           - {answer: "portanto", rule: "Hace falta un conector de contraste, no de consecuencia."}
@@ -236,7 +236,7 @@ steps:
         answers: ["custe"]
         dims: {type: concessao}
         errors:
-          - {answer: "custa", rule: "Después de *mesmo que* el verbo va siempre en presente de subjuntivo."}
+          - {answer: "custa", rule: "Después de *mesmo que* el verbo va en modo subjuntivo (presente aquí por el marco temporal)."}
         reviewed: true
 
       - id: b1t8-2-se-embora-ind
@@ -247,7 +247,7 @@ steps:
         tokens: ["Embora", "o", "ônibus", "é", "barato,", "o", "serviço", "precisa", "melhorar."]
         wrong: 3
         corrections: ["seja"]
-        rule: "La conjunción *embora* exige siempre el verbo en subjuntivo, nunca en indicativo."
+        rule: "La conjunción *embora* seguida de verbo conjugado exige modo subjuntivo, nunca indicativo."
         dims: {type: concessao}
         reviewed: true
 
@@ -338,7 +338,7 @@ steps:
         prompt_es: "Conclusión de la Lea en el informe. Hay un error."
         tokens: ["Choveu", "muito", "ontem,", "porém", "a", "rua", "ficou", "alagada."]
         wrong: 3
-        corrections: ["então"]
+        corrections: ["então", "portanto", "assim", "logo"]
         rule: "La segunda cláusula es consecuencia de la primera, no contraste: hace falta un conector consecutivo."
         dims: {type: consequencia}
         reviewed: true
@@ -417,7 +417,7 @@ steps:
         tokens: ["Mesmo", "que", "o", "projeto", "demora", "meses,", "nós", "apoiamos", "a", "reforma."]
         wrong: 4
         corrections: ["demore"]
-        rule: "La locución *mesmo que* exige presente de subjuntivo, no indicativo."
+        rule: "La locución *mesmo que* exige modo subjuntivo (presente en esta oración), no indicativo."
         dims: {type: concessao}
         reviewed: true
 
@@ -570,7 +570,7 @@ steps:
           - {who: me, text: "Pois é! O bairro cresceu muito, ___ (contraste, uma palavra) a frota continuou igual. ___ (consequência, duas palavras), quem trabalha à noite sofre."}
         gaps:
           - tag: b1.conectores
-            answers: ["mas", "porém", "contudo", "todavia"]
+            answers: ["mas", "porém", "contudo", "todavia", "entretanto"]
             dims: {type: contraste}
             errors:
               - {answer: "portanto", rule: "Aquí hay un contraste entre dos hechos, no una consecuencia."}
@@ -661,7 +661,7 @@ steps:
         answers: ["faça"]
         dims: {type: concessao}
         errors:
-          - {answer: "faz", rule: "Después de *embora* el verbo va siempre en subjuntivo."}
+          - {answer: "faz", rule: "Después de *embora* seguido de verbo conjugado, el verbo va en subjuntivo."}
         reviewed: true
 
       - id: b1t8-4-dict-debate
@@ -719,7 +719,7 @@ steps:
           - "Cerrá una idea con un conector de consecuencia (*portanto* o *por isso*)."
           - "Entre 5 y 7 oraciones."
         tips:
-          - "Acordate: *embora* exige siempre subjuntivo (*Embora o bilhete seja caro...*)."
+          - "Acordate: *embora* seguido de verbo conjugado exige subjuntivo (*Embora o bilhete seja caro...*)."
           - "No confundas *todavia* («sin embargo») con *ainda* («todavía»)."
         checklist:
           - "Incluiste contraste, concesión y consecuencia."

@@ -13,9 +13,9 @@
    "ficha": {
     "short": [
      "Las locuciones de lugar terminadas en *de* (**perto de**, **longe de**, **em cima de**, **embaixo de**, **ao lado de**, **atrás de**, **dentro de**, **fora de**) se contraen siempre con el artículo: *perto da pousada*, *ao lado do mercado*, *em cima da mesa*.",
-     "Con los días de la semana, el portugués usa siempre *em* + artículo (**na segunda**, **na sexta**, **no sábado**, **no domingo**); nunca se usa el artículo suelto como en español (~~o sábado~~).",
-     "Para las partes del día se dice **de manhã**, **à tarde** (o *de tarde*) y **à noite** (o *de noite*), nunca ~~por a manhã~~.",
-     "Las horas exactas llevan *a* + artículo con crase (**às oito**, **à uma**), y los intervalos usan **das ... às ...** (*das nove às seis*), además de **desde**, **até** y **durante**."
+     "Para situar un evento en un día puntual de la semana, el portugués usa *em* + artículo (**na segunda**, **na sexta**, **no sábado**, **no domingo**), no el artículo solo como en español (con hábito semanal va *aos sábados / às segundas*; en intervalos, *de segunda a sexta*).",
+     "Para las partes del día se dice **de manhã** (o **pela manhã**), **à tarde** (o *de tarde / pela tarde*) y **à noite** (o *de noite / pela noite*), nunca sin contraer ~~por a manhã~~.",
+     "Las horas exactas introducidas por *a* antes de número femenino llevan crase (**às oito**, **à uma**; pero **ao meio-dia**), y los intervalos usan **das ... às ...** (*das nove às seis*), además de **desde**, **até** y **durante**."
     ],
     "table": {
      "head": [
@@ -290,7 +290,7 @@
         },
         {
          "text": "O sábado nós vamos visitar a feira.",
-         "rule": "En portugués los días de la semana nunca van con artículo solo: requieren *em* + artículo."
+         "rule": "Para situar una salida en un día puntual de la semana, en portugués hace falta *em* + artículo."
         },
         {
          "text": "Em o sábado nós vamos visitar a feira.",
@@ -611,7 +611,8 @@
        "context_es": "Completá con la primera parte del día.",
        "text": "A Lea sempre corre no parque ___. (manhã)",
        "answers": [
-        "de manhã"
+        "de manhã",
+        "pela manhã"
        ],
        "dims": {
         "kind": "tempo",
@@ -620,7 +621,7 @@
        "errors": [
         {
          "answer": "por a manhã",
-         "rule": "En portugués no se traduce literal del español; se usa *de*."
+         "rule": "Sin contraer *por + a* es incorrecto; contraé la preposición con el artículo o usá la preposición fija de parte del día."
         },
         {
          "answer": "na manhã",
@@ -686,7 +687,7 @@
        "corrections": [
         "No"
        ],
-       "rule": "Los días de la semana en portugués llevan *em* + artículo, nunca el artículo solo.",
+       "rule": "Para ubicar un evento en un día puntual de la semana se usa *em* + artículo.",
        "dims": {
         "kind": "tempo",
         "form": "dia"
@@ -745,7 +746,7 @@
        "corrections": [
         "às"
        ],
-       "rule": "Delante de las horas exactas hace falta el acento grave de crase.",
+       "rule": "Con la preposición *a* delante de una hora femenina exacta hace falta el acento grave de crase.",
        "dims": {
         "kind": "tempo",
         "form": "hora"
@@ -869,7 +870,7 @@
        "corrections": [
         "do"
        ],
-       "rule": "*dentro* pide siempre *de* + artículo, nunca *em*.",
+       "rule": "*dentro* pide *de* (contraído si lleva artículo), nunca *em*.",
        "dims": {
         "kind": "lugar",
         "form": "contracao"
@@ -1149,7 +1150,7 @@
        "corrections": [
         "Na"
        ],
-       "rule": "Los días de la semana en portugués llevan *em* + artículo, nunca artículo solo.",
+       "rule": "Para situar un evento en un día puntual se usa *em* + artículo, no el artículo solo.",
        "dims": {
         "kind": "tempo",
         "form": "dia"
@@ -1224,7 +1225,11 @@
         "No sábado vamos ao parque de manhã.",
         "No sábado nós vamos ao parque de manhã.",
         "No sábado vamos para o parque de manhã.",
-        "No sábado nós vamos para o parque de manhã."
+        "No sábado nós vamos para o parque de manhã.",
+        "No sábado vamos ao parque pela manhã.",
+        "No sábado nós vamos ao parque pela manhã.",
+        "No sábado vamos para o parque pela manhã.",
+        "No sábado nós vamos para o parque pela manhã."
        ],
        "dims": {
         "kind": "tempo",
@@ -1233,11 +1238,11 @@
        "errors": [
         {
          "answer": "O sábado vamos ao parque de manhã.",
-         "rule": "Los días de la semana requieren *em* + artículo."
+         "rule": "Para situar un evento en un día puntual hace falta *em* + artículo."
         },
         {
          "answer": "No sábado vamos ao parque por a manhã.",
-         "rule": "Para la parte del día matutina se usa *de*, nunca *por a*."
+         "rule": "Sin contraer *por + a* no va: se usa *de manhã* o la contracción *pela manhã*."
         }
        ],
        "reviewed": true,
@@ -1264,7 +1269,7 @@
        "corrections": [
         "da"
        ],
-       "rule": "*atrás* pide siempre *de* + artículo, nunca *em*.",
+       "rule": "*atrás* pide *de* (contraído si lleva artículo), nunca *em*.",
        "dims": {
         "kind": "lugar",
         "form": "contracao"
@@ -1318,7 +1323,7 @@
        "corrections": [
         "às"
        ],
-       "rule": "Delante de las horas exactas va el acento grave de crase.",
+       "rule": "Con la preposición *a* delante de una hora femenina exacta va el acento grave de crase.",
        "dims": {
         "kind": "tempo",
         "form": "hora"
@@ -1373,7 +1378,7 @@
        "corrections": [
         "da"
        ],
-       "rule": "*fora* se combina con *de* + artículo, nunca con *em*.",
+       "rule": "*fora* se combina con *de* (contraído si lleva artículo), nunca con *em*.",
        "dims": {
         "kind": "lugar",
         "form": "contracao"
@@ -1463,7 +1468,7 @@
          "errors": [
           {
            "answer": "as sete",
-           "rule": "Delante de las horas exactas hace falta el acento grave de crase."
+           "rule": "Con la preposición *a* delante de una hora femenina exacta hace falta el acento grave de crase."
           }
          ]
         }
@@ -1610,7 +1615,7 @@
          "errors": [
           {
            "answer": "a quarta",
-           "rule": "Los días de la semana llevan siempre *em* + artículo."
+           "rule": "Para situar un evento en un día puntual se usa *em* + artículo."
           }
          ]
         },
@@ -1875,11 +1880,11 @@
         "Entre 4 y 6 oraciones."
        ],
        "tips": [
-        "Nunca dejes los días de la semana sin *na* o *no*.",
+        "Para situar un evento en un día puntual, usá *na* o *no* (en intervalos como *de segunda a sexta* va sin contracción).",
         "Usá *desde*, *até* o *durante* para dar más precisión."
        ],
        "checklist": [
-        "Todos los días llevan *na* o *no*.",
+        "Los días puntuales llevan *na* o *no*.",
         "Usaste *de manhã* / *à tarde* / *à noite* correctamente.",
         "Las horas exactas llevan crase (*às*)."
        ],
@@ -1922,7 +1927,7 @@
      "A diferencia del español (*dos casas*, invariable), en portugués el **1** y el **2** concuerdan en género con el sustantivo: *um quarto / uma cama*, *dois ônibus / duas malas*, *vinte e duas horas*.",
      "Cuidá la ortografía de los números: *dezesseis*, *dezessete* (con *z* y doble *s*), *dezoito*, *dezenove*, *vinte e um* (separados con *e*), *cem* (100 exacto) vs. *cento e dez* (101–199), y *duzentos/duzentas*.",
      "Para decir la hora: **É** en singular (*É uma hora*, *É meio-dia*, *É meia-noite*) y **São** en plural (*São duas horas*, *São três e meia*, *São dez para as cinco*), **sin** el artículo *as*. Para 'a las 2', usá crase: *às duas horas*.",
-     "En las fechas, el día 1 usa el ordinal (*dia primeiro de maio*); los demás usan cardinal (*dia quinze de março*). Los meses (*janeiro*..*dezembro*) y días (*segunda-feira*..*domingo*) van siempre en minúscula."
+     "En las fechas en Brasil, el uso estándar para el día 1 es el ordinal (*dia primeiro de maio*); los demás usan cardinal (*dia quinze de março*). Los meses (*janeiro*..*dezembro*) y días (*segunda-feira*..*domingo*) se escriben en minúscula (salvo al inicio de oración)."
     ],
     "table": {
      "head": [
@@ -2131,7 +2136,8 @@
         {
          "text": "Já ___ da tarde na pousada. (15:30)",
          "answers": [
-          "são três e meia"
+          "são três e meia",
+          "são quinze e trinta"
          ],
          "dims": {
           "kind": "hora"
@@ -2199,11 +2205,11 @@
         },
         {
          "text": "Ele chega no dia um de maio.",
-         "rule": "Para el día 1 de cualquier mes, el portugués usa el número ordinal, no el cardinal."
+         "rule": "Tip de uso: en Brasil, el uso estándar para el día 1 es el número ordinal, no el cardinal (que es propio de Portugal o del habla coloquial)."
         },
         {
          "text": "Ele chega no dia primeiro de Maio.",
-         "rule": "En portugués los meses del año se escriben siempre con minúscula."
+         "rule": "En portugués los meses del año se escriben en minúscula."
         }
        ],
        "dims": {
@@ -3446,7 +3452,7 @@
          "errors": [
           {
            "answer": "dia um de maio",
-           "rule": "El día 1 de cualquier mes usa el número ordinal."
+           "rule": "En el uso estándar brasileño, el día 1 del mes se dice con ordinal."
           }
          ]
         },
@@ -3454,17 +3460,13 @@
          "tag": "a1.numeros",
          "answers": [
           "meia-zero-quatro",
-          "meia zero quatro"
+          "meia zero quatro",
+          "seis-zero-quatro",
+          "seis zero quatro"
          ],
          "dims": {
           "kind": "numero"
-         },
-         "errors": [
-          {
-           "answer": "seis-zero-quatro",
-           "rule": "En Brasil, al dictar dígitos sueltos, el 6 suele decirse con la forma corta de media docena."
-          }
-         ]
+         }
         }
        ],
        "reviewed": true,
@@ -3543,7 +3545,9 @@
          "tag": "a1.numeros",
          "answers": [
           "são dez para as cinco",
-          "são dez pras cinco"
+          "são dez pras cinco",
+          "são quatro e cinquenta",
+          "são dezesseis e cinquenta"
          ],
          "dims": {
           "kind": "hora"
@@ -3729,7 +3733,7 @@
        ],
        "tips": [
         "Los meses y días van en minúscula: *sábado*, *quarta-feira*, *abril*, *maio*.",
-        "Para el día 1 de cualquier mes, siempre *dia primeiro*."
+        "En el uso estándar brasileño, para el día 1 del mes se usa *dia primeiro*."
        ],
        "checklist": [
         "Escribiste meses y días de la semana en minúscula.",

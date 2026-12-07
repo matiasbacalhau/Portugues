@@ -2,7 +2,7 @@
 # Escena: encerramento da temporada de trabalho e convivência na Pousada Maré, no Rio de Janeiro (Ana, Leo, Lea, Tom, Rafa, Martín).
 # dims.familia: dar | fazer | corpo | tempo; dims.registro: coloquial | neutro.
 # Trampas para hispanohablantes:
-# - *fazer sentido* (nunca *ter sentido*, calco del español "tener sentido").
+# - *fazer sentido* es la colocación preferida en el Brasil actual (*ter sentido* también es válido y tradicional).
 # - *ficar à vontade* lleva crase (*à*) y *levar a sério* va con *a* (no *em sério*).
 # - *em cima da hora* (no *em cima do tempo*) y *dar certo / dar errado* (adverbial invariable, no *deu errada*).
 # - *dar conta de* y *abrir mão de* rigen siempre la preposición *de*.
@@ -14,7 +14,7 @@ hides: []
 ficha:
   short:
     - "El verbo *dar* arma varias de las expresiones más frecuentes del Brasil cotidiano: *dar um jeito* ('encontrar una solución'), *dar certo / dar errado* ('salir bien / mal'), *dar conta de* ('poder con / abarcar') y *dar bola* ('prestar atención / hacer caso')."
-    - "Cuidado con los calcos del español: en portugués algo **faz sentido** (nunca ~~tem sentido~~), alguien o algo **faz falta** ('hace falta / se extraña'), una experiencia **vale a pena** y uno **leva a sério** un compromiso."
+    - "**Tip de uso:** En el portugués brasileño actual suele preferirse **fazer sentido** (aunque *ter sentido* también es válido y tradicional en la lengua). Cuidá además las colocaciones y regencias fijas: alguien o algo **faz falta** ('hace falta / se extraña'), una experiencia **vale a pena** y uno **leva a sério** un compromiso."
     - "Muchas expresiones usan metáforas corporales o cotidianas con preposición fija: *abrir mão de* ('renunciar a'), *pôr a mão na massa* ('ponerse manos a la obra'), *pisar na bola* ('meter la pata / fallar'), *quebrar um galho* ('sacar de un apuro') y *tirar de letra* ('hacerlo sin esfuerzo')."
     - "Para situarse en el tiempo, el trato o la información se usan *em cima da hora* ('sobre la hora / a último momento'), *ficar à vontade* ('sentirse cómodo', con crase) y *estar por dentro / por fora* ('estar al tanto / desactualizado')."
   table:
@@ -22,7 +22,7 @@ ficha:
     rows:
       - ["dar um jeito", "encontrar una solución", "verbo *dar* conjugado", "A gente vai dar um jeito antes do jantar."]
       - ["dar conta de", "poder con / dar abasto", "sempre com *de*", "O Leo não deu conta de responder a tudo."]
-      - ["fazer sentido", "tener sentido", "nunca *ter sentido*", "Essa proposta faz muito sentido."]
+      - ["fazer sentido", "tener sentido", "**Tip de uso:** preferido en Brasil (aunque *ter sentido* también existe)", "Essa proposta faz muito sentido."]
       - ["abrir mão de", "renunciar a", "sempre com *de*", "Ela não abre mão do descanso."]
       - ["ficar à vontade", "ponerse cómodo", "com crase (*à*)", "Entrem e fiquem à vontade na sala."]
       - ["tirar de letra", "hacerlo con facilidad", "sempre com *de*", "A Ana tirou a apresentação de letra."]
@@ -70,8 +70,8 @@ steps:
           - {pt: "Podem entrar e ficar à vontade na sala.", highlight: "ficar à vontade"}
           - {pt: "A Ana leva a sério cada detalhe do projeto.", highlight: "leva a sério"}
         rules:
-          - {text: "En portugués se usa *fazer* (no *ter*) con *sentido*, crase en *à vontade* y la preposición *a* antes de *sério*.", correct: true}
-          - {text: "Igual que en español, se dice *ter sentido* y *levar em sério*."}
+          - {text: "En portugués actual suele usarse *fazer* con *sentido* y *falta*, crase en *à vontade* y la preposición *a* antes de *sério*.", correct: true}
+          - {text: "En portugués se dice *levar em sério* y *dar falta* igual que en español."}
           - {text: "En *ficar à vontade* nunca se usa acento grave porque *vontade* es masculino."}
         apply:
           - {text: "O argumento dela ___ sentido para todos nós. (fazer, presente)", answers: ["faz"], dims: {familia: fazer, registro: neutro}}
@@ -86,7 +86,7 @@ steps:
         prompt_es: "El Leo coincide con la idea de la Lea. ¿Qué frase es natural y correcta en portugués?"
         options:
           - {text: "O que você propôs faz todo sentido.", correct: true}
-          - {text: "O que você propôs tem todo sentido.", rule: "Es un calco del español: en portugués esa expresión se construye con el verbo *fazer*."}
+          - {text: "O que você propôs vale todo sentido.", rule: "*valer* se combina con *a pena*, no con *sentido*."}
           - {text: "O que você propôs dá todo sentido.", rule: "Con *sentido* en esta acepción se emplea *fazer*, no *dar*."}
           - {text: "O que você propôs leva todo sentido.", rule: "*levar* se combina con *a sério*, no con *sentido*."}
         dims: {familia: fazer, registro: neutro}
@@ -250,11 +250,11 @@ steps:
         tag: c1.expressoes
         prompt: "Comentário do Martín durante a reunião. Há um erro."
         prompt_es: "Comentario del Martín durante la reunión. Hay un error."
-        tokens: ["Essa", "proposta", "tem", "muito", "sentido", "para", "o", "grupo."]
-        wrong: 2
-        corrections: ["faz"]
-        rule: "Calco del español: con *sentido* se usa el verbo *fazer* en tercera persona del singular."
-        dims: {familia: fazer, registro: neutro}
+        tokens: ["Não", "vou", "abrir", "mão", "em", "participar", "do", "projeto."]
+        wrong: 4
+        corrections: ["de"]
+        rule: "La locución *abrir mão* exige la preposición fija de origen/separación antes de su complemento."
+        dims: {familia: corpo, registro: neutro}
         reviewed: true
 
       - id: c1t5-2-ord-pisar-bola
@@ -379,29 +379,29 @@ steps:
             prompt: "O que a Lea quer dizer quando afirma que o grupo conseguiu terminar sem abrir mão da qualidade?"
             options:
               - {text: "Que o grupo entregou o projeto sem renunciar ao nível de exigência.", correct: true}
-              - {text: "Que o grupo decidiu entregar o trabalho com menos revisão.", rule: "*não abrir mão de* significa justamente manter algo, sem renunciar a ello.", content: true}
-              - {text: "Que o grupo adiou a apresentação para o mês seguinte.", rule: "Eles terminaram antes de voltar.", content: true}
+              - {text: "Que o grupo decidiu entregar o trabalho com menos revisão.", rule: "*não abrir mão de* significa justamente mantener algo, sin renunciar a ello.", content: true}
+              - {text: "Que o grupo adiou a apresentação para o mês seguinte.", rule: "Terminaron antes de volver.", content: true}
             dims: {familia: corpo, registro: neutro}
           - tag: c1.expressoes
             prompt: "Como o Tom ajudou a Lea ontem?"
             options:
               - {text: "Ele a tirou de um apuro revisando as tabelas de última hora.", correct: true}
-              - {text: "Ele apresentou os slides no lugar dela hoje de manhã.", rule: "Quem lidou com as perguntas difíceis hoje de manhã foi a Ana.", content: true}
-              - {text: "Ele ignorou o esquecimento dela porque já era tarde.", rule: "*quebrar um galho* significa ajudar a resolver um problema.", content: true}
+              - {text: "Ele apresentou os slides no lugar dela hoje de manhã.", rule: "Quien respondió a las preguntas difíciles hoy por la mañana fue la Ana.", content: true}
+              - {text: "Ele ignorou o esquecimento dela porque já era tarde.", rule: "*quebrar um galho* significa ayudar a resolver un problema.", content: true}
             dims: {familia: corpo, registro: coloquial}
           - tag: c1.expressoes
             prompt: "Por que a Ana tirou as perguntas difíceis de letra?"
             options:
               - {text: "Porque ela acompanhou os dados de perto e respondeu sem dificuldade.", correct: true}
-              - {text: "Porque ela evitou responder às perguntas mais técnicas.", rule: "*tirar de letra* significa resolver algo com facilidade, não evitar.", content: true}
-              - {text: "Porque ela decorou o discurso em cima da hora.", rule: "O texto explica que ela está sempre atualizada sobre os dados.", content: true}
+              - {text: "Porque ela evitou responder às perguntas mais técnicas.", rule: "*tirar de letra* significa resolver algo con facilidad, no evitarlo.", content: true}
+              - {text: "Porque ela decorou o discurso em cima da hora.", rule: "El texto explica que ella siempre está actualizada sobre los datos.", content: true}
             dims: {familia: corpo, registro: coloquial}
           - tag: c1.expressoes
             prompt: "Qual é o tom geral da mensagem da Lea ao encerrar o mês?"
             options:
               - {text: "De gratidão e saudade, destacando que o esforço compensou.", correct: true}
-              - {text: "De frustração, porque o primeiro cronograma não funcionou.", rule: "Ela diz que superaram o imprevisto e que a experiência compensou muito.", content: true}
-              - {text: "De indiferença em relação à volta para casa.", rule: "Ela encerra dizendo que as conversas vão deixar muita saudade.", content: true}
+              - {text: "De frustração, porque o primeiro cronograma não funcionou.", rule: "Dice que superaron el imprevisto y que la experiencia compensó mucho.", content: true}
+              - {text: "De indiferença em relação à volta para casa.", rule: "Cierra diciendo que las charlas se van a extrañar mucho.", content: true}
             dims: {familia: fazer, registro: neutro}
         reviewed: true
 
@@ -434,11 +434,8 @@ steps:
         tag: c1.expressoes
         from: es
         source: "Tu explicación tiene mucho sentido para el equipo."
-        answers: ["Sua explicação faz muito sentido para a equipe.", "A sua explicação faz muito sentido para a equipe."]
+        answers: ["Sua explicação faz muito sentido para a equipe.", "A sua explicação faz muito sentido para a equipe.", "Sua explicação tem muito sentido para a equipe.", "A sua explicação tem muito sentido para a equipe."]
         dims: {familia: fazer, registro: neutro}
-        errors:
-          - {answer: "Sua explicação tem muito sentido para a equipe.", rule: "Evitá el calco del español: en portugués se usa *fazer* con *sentido*."}
-          - {answer: "A sua explicação tem muito sentido para a equipe.", rule: "Evitá el calco del español: en portugués se usa *fazer* con *sentido*."}
         reviewed: true
 
       - id: c1t5-3-se-cima-hora
@@ -584,7 +581,7 @@ steps:
             errors:
               - {answer: "pisou a bola", rule: "Esta expresión exige la contracción *na* (*em + a*)."}
           - tag: c1.expressoes
-            answers: ["quebrou um galho", "me quebrou um galho"]
+            answers: ["quebrou um galho", "me quebrou um galho", "quebrou o galho", "nos quebrou um galho"]
             dims: {familia: corpo, registro: coloquial}
             errors:
               - {answer: "rompeu um galho", rule: "En portugués el verbo fijo es *quebrar*."}
@@ -733,7 +730,7 @@ steps:
           - "Integrá cada expresión de forma natural en la anécdota, sin amontonarlas en la misma oración."
         checklist:
           - "Incluiste al menos cuatro expresiones idiomáticas bien conjugadas."
-          - "Evitaste calcos del español como *ter sentido* o *levar em sério*."
+          - "Evitaste calcos del español como *levar em sério* o *em cima do tempo*."
           - "El tono suena natural para un grupo de amigos y colegas en Brasil."
         model: "Pessoal, já estou fechando a mala aqui na Pousada Maré e queria dizer que esse mês no Rio valeu muito a pena. Mesmo quando o cronograma apertou e parecia que nada ia dar certo, todo mundo pôs a mão na massa e demos um jeito juntos. Obrigado especial ao Tom, que me quebrou um galho enorme na revisão final, e à Ana, que tirou a apresentação de letra. Quando vocês passarem pela minha cidade, fiquem à vontade para avisar. Essas conversas na varanda vão fazer muita falta!"
         reviewed: true

@@ -14,7 +14,7 @@
     "short": [
      "A diferencia del español (*mi*, *tu*, *su* invariables), los posesivos en portugués cambian según el género y el número de la cosa poseída: *meu quarto* / *minha mala*, *meus tênis* / *minhas roupas*.",
      "En Brasil, *seu / sua / seus / suas* se refiere casi siempre a *você* ('tu / tuyo'): *Sua camisa está aqui* ('Tu camisa está acá').",
-     "Para hablar de una tercera persona ('de él', 'de ella', 'de ellos/as') sin ambigüedad, se pone *dele / dela / deles / delas* **después** del sustantivo: *o casaco dele*, *a jaqueta dela*, *os livros deles*.",
+     "Tip de uso: para hablar de una tercera persona ('de él', 'de ella', 'de ellos/as') sin ambigüedad con *você*, en Brasil suele ponerse *dele / dela / deles / delas* **después** del sustantivo (*o casaco dele*, *a jaqueta dela*); en textos escritos también existe *seu/sua* para tercera persona.",
      "Con *nós* se usa *nosso / nossa / nossos / nossas*; en el habla cotidiana con *a gente*, también es muy común *da gente* después del sustantivo (*a casa da gente*)."
     ],
     "table": {
@@ -42,15 +42,15 @@
       ],
       [
        "ele",
-       "… dele",
-       "… dele",
+       "… dele (o seu)",
+       "… dele (o sua)",
        "… dele",
        "o quarto dele · a blusa dele"
       ],
       [
        "ela",
-       "… dela",
-       "… dela",
+       "… dela (o seu)",
+       "… dela (o sua)",
        "… dela",
        "o sapato dela · a foto dela"
       ],
@@ -63,8 +63,8 @@
       ],
       [
        "eles / elas",
-       "… deles / delas",
-       "… deles / delas",
+       "… deles / delas (o seu)",
+       "… deles / delas (o sua)",
        "… deles / delas",
        "os cadernos deles · as chaves delas"
       ]
@@ -205,7 +205,7 @@
        ],
        "rules": [
         {
-         "text": "Para tercera persona se pone *dele / dela / deles / delas* después del sustantivo, y esa forma concuerda con el poseedor (no con la cosa).",
+         "text": "Tip de uso: para evitar ambigüedad en tercera persona suele usarse *dele / dela / deles / delas* después del sustantivo, y esa forma concuerda con el poseedor (no con la cosa).",
          "correct": true
         },
         {
@@ -2020,7 +2020,7 @@
     "short": [
      "En portugués hay tres series de demostrativos: *este / esta / isto* (cerca de quien habla, muy usado por escrito), *esse / essa / isso* (en el Brasil hablado cubre tanto cerca como media distancia) y *aquele / aquela / aquilo* (lejos).",
      "Las formas neutras (*isto*, *isso*, *aquilo*) son invariables y **nunca** van delante de un sustantivo: *O que é isso?* (¿Qué es eso?), *Aquilo é caro* (Aquello es caro).",
-     "Con *em* y *de*, los demostrativos se contraen siempre en una sola palabra: *em + esse → nesse*, *em + aquela → naquela*, *de + isso → disso*, *de + aquele → daquele*. Nunca se escriben separados.",
+     "Con *em* y *de* en un complemento, los demostrativos se contraen en una sola palabra: *em + esse → nesse*, *em + aquela → naquela*, *de + isso → disso*, *de + aquele → daquele*. Solo quedan separados cuando el demostrativo encabeza el sujeto de un infinitivo (*antes de esse trem sair*).",
      "Ojo con la tilde: *esta* (sin tilde) es el demostrativo femenino; *está* (con tilde) es el verbo *estar*."
     ],
     "table": {
@@ -2059,7 +2059,7 @@
      "En el portugués hablado de Brasil, la gran mayoría de los hablantes usa *esse / essa / isso* incluso para lo que tiene en la mano (*Esse café está quente*). *este / esta / isto* sigue siendo común en avisos, libros y escritura formal.",
      "Las formas neutras no tienen género ni plural: sirven para señalar algo sin nombrarlo (*O que é aquilo ali?*) o para retomar una idea entera (*Eu gosto disso!*).",
      "También existe la contracción *a + aquele/aquela → àquele/àquela* (con acento grave), usada en el registro cuidado (*Vou àquele bar*).",
-     "Diferencia con el español: en español *en ese* y *de aquel* van separados; en portugués la contracción (*nesse*, *daquele*) es obligatoria en todos los registros."
+     "Diferencia con el español: en español *en ese* y *de aquel* van separados; en portugués se contraen (*nesse*, *daquele*) cuando introducen un complemento, y solo quedan separados si el demostrativo es sujeto de un infinitivo (*apesar de isso ser verdade*)."
     ]
    },
    "steps": [
@@ -2186,7 +2186,7 @@
        ],
        "rules": [
         {
-         "text": "Con *em* y *de*, todos los demostrativos (variables y neutros) se contraen en una sola palabra: *n-* para *em* y *d-* para *de*.",
+         "text": "En complementos con *em* y *de*, los demostrativos (variables y neutros) se contraen en una sola palabra: *n-* para *em* y *d-* para *de*.",
          "correct": true
         },
         {
@@ -2288,7 +2288,7 @@
         },
         {
          "text": "Em essa loja tem café ótimo.",
-         "rule": "*em* + demostrativo siempre se contraen en una sola palabra."
+         "rule": "Con *em* en un complemento, el demostrativo se contrae en una sola palabra."
         },
         {
          "text": "Nesse loja tem café ótimo.",
@@ -2576,7 +2576,7 @@
         },
         {
          "text": "Eu gosto muito de isso!",
-         "rule": "*de* + demostrativo neutro siempre se contrae en una sola palabra."
+         "rule": "Con *de* en un complemento, el demostrativo neutro se contrae en una sola palabra."
         },
         {
          "text": "Eu gosto muito desse!",
@@ -3277,7 +3277,7 @@
        "errors": [
         {
          "answer": "Eu gosto de aquele restaurante.",
-         "rule": "*de* + demostrativo siempre se contrae en una sola palabra."
+         "rule": "Con *de* en un complemento, el demostrativo se contrae en una sola palabra."
         },
         {
          "answer": "Eu gosto daquela restaurante.",
@@ -3530,7 +3530,7 @@
          "errors": [
           {
            "answer": "de isso",
-           "rule": "*de* + demostrativo neutro siempre se contrae en una sola palabra."
+           "rule": "Con *de* en un complemento, el demostrativo neutro se contrae en una sola palabra."
           }
          ]
         },
@@ -3748,7 +3748,7 @@
          "errors": [
           {
            "answer": "de essa",
-           "rule": "*de* + demostrativo siempre se contrae en una sola palabra."
+           "rule": "Con *de* en un complemento, el demostrativo se contrae en una sola palabra."
           },
           {
            "answer": "desse",
@@ -3818,7 +3818,7 @@
        "errors": [
         {
          "answer": "de aquela",
-         "rule": "*de* + demostrativo siempre se contrae en una sola palabra."
+         "rule": "Con *de* en un complemento, el demostrativo se contrae en una sola palabra."
         },
         {
          "answer": "daquele",
@@ -3945,7 +3945,7 @@
         "Entre 4 y 6 oraciones."
        ],
        "tips": [
-        "Nunca escribas *em esse* ni *de aquele*: siempre *nesse* y *daquele*."
+        "En complementos, no escribas *em esse* ni *de aquele*: contraé en *nesse* y *daquele*."
        ],
        "checklist": [
         "Combinaste distancia cercana (*esse/essa*) y lejana (*aquele/aquela*).",

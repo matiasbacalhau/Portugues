@@ -16,7 +16,7 @@ ficha:
     - "Para hablar de hábitos del pasado, recuerdos de infancia, descripciones antiguas y pedidos amables (*Eu queria um café*), el portugués usa el **pretérito imperfeito**."
     - "Regulares en **-ar**: llevan siempre **v** (nunca *b*): *-ava, -ava, -ávamos, -avam* (*morava, falávamos, brincavam*)."
     - "Regulares en **-er** e **-ir**: comparten *-ia, -ia, -íamos, -iam* (*comia, dormíamos, viviam*). Atención: **ir** es 100% regular (*ia, ia, íamos, iam*, nunca ~~iba~~)."
-    - "Solo hay **4 verbos irregulares** en todo el imperfecto portugués: **ser** (*era*), **ter** (*tinha*), **vir** (*vinha*) y **pôr** (*punha*). Además, *nós* siempre lleva tilde (*falávamos, comíamos, éramos, tínhamos*)."
+    - "Solo hay **4 verbos irregulares** (y sus derivados, como *manter, propor, convir*) en todo el imperfecto portugués: **ser** (*era*), **ter** (*tinha*), **vir** (*vinha*) y **pôr** (*punha*). Además, *nós* siempre lleva tilde (*falávamos, comíamos, éramos, tínhamos*)."
   table:
     head: ["Verbo / Tipo", "eu / ele / você", "nós", "eles / vocês"]
     rows:
@@ -29,7 +29,7 @@ ficha:
       - ["vir (irregular)", "vinha", "vínhamos", "vinham"]
       - ["pôr (irregular)", "punha", "púnhamos", "punham"]
   more:
-    - "Dos trampas ortográficas del español: el singular *-ia* no lleva tilde (*comia*, *queria*, nunca ~~comía~~), y *eles/vocês* termina en **-m** (*falavam*, *tinham*, nunca ~~falavan~~)."
+    - "Dos trampas ortográficas del español: tras consonante, *-ia / -iam* no lleva tilde (*comia*, *queria*, nunca ~~comía~~), pero SÍ lleva acento agudo si forma hiato con otra vocal (*saía*, *caía*, *doía*, *construía*); y *eles/vocês* termina en **-m** (*falavam*, *tinham*, nunca ~~falavan~~)."
     - "Uso de cortesía: igual que en español, *queria* y *podia* suavizan pedidos en cafés y tiendas (*Eu queria um pão de queijo, por favor*)."
     - "Marcadores típicos del imperfecto: *antigamente*, *quando eu era criança*, *sempre*, *todo domingo*, *naquela época*, *todos os dias*."
     - "No confundas *ir*, *ver* y *vir* en el imperfecto: *eu ia* (iba), *eu via* (veía) y *eu vinha* (venía)."
@@ -70,7 +70,7 @@ steps:
           - {pt: "A minha avó punha flores frescas na mesa.", highlight: "punha"}
           - {pt: "Todo sábado eu ia à feira com a minha mãe.", highlight: "ia"}
         rules:
-          - {text: "Solo cuatro verbos son irregulares en el imperfecto (*ser*, *ter*, *vir*, *pôr*); el verbo *ir* es completamente regular y nunca lleva *b*.", correct: true}
+          - {text: "Solo cuatro verbos (y sus derivados, como *manter, propor, convir*) son irregulares en el imperfecto (*ser*, *ter*, *vir*, *pôr*); el verbo *ir* es completamente regular y nunca lleva *b*.", correct: true}
           - {text: "El verbo *ir* es irregular y se conjuga con *b*, igual que en español."}
           - {text: "Todos los verbos terminados en *-er* e *-ir* son irregulares en el imperfecto."}
         apply:
@@ -87,7 +87,7 @@ steps:
         options:
           - {text: "Eu estudava numa escola pequena perto da praça.", correct: true}
           - {text: "Eu estudiaba numa escola pequena perto da praça.", rule: "En portugués los verbos en *-ar* llevan *v* (nunca *b*) en el imperfecto."}
-          - {text: "Eu estudei todo dia naquela escola pequena.", rule: "Para hábitos repetidos en el pasado se usa el imperfecto, no el pretérito perfecto."}
+          - {text: "Eu estudei todo dia naquela escola pequena.", rule: "Tip de uso: para hábitos continuos o recuerdos abiertos de la infancia se usa el imperfecto (más natural que el pretérito perfecto)."}
           - {text: "Eu estudavam numa escola pequena perto da praça.", rule: "La terminación *-m* corresponde al plural (*eles/vocês*), no a la primera persona singular."}
         dims: {person: eu, conj: ar}
         reviewed: true
@@ -195,7 +195,7 @@ steps:
         dims: {person: eles, conj: ir}
         errors:
           - {answer: "iban", rule: "*ir* es regular en portugués (sin *b*) y el plural termina en *-m*."}
-          - {answer: "ian", rule: "En portugués la tercera persona plural termina en *-m*, nunca en *-n*."}
+          - {answer: "ian", rule: "En el imperfecto, la tercera persona plural termina en *-m*, nunca en *-n*."}
         reviewed: true
 
       - id: a2t2-2-gap-ela-ter
@@ -310,7 +310,7 @@ steps:
         tokens: ["Os", "vizinhos", "conversavan", "na", "calçada", "toda", "noite."]
         wrong: 2
         corrections: ["conversavam"]
-        rule: "La tercera persona plural en portugués termina siempre en *-m*, nunca en *-n*."
+        rule: "En el imperfecto la tercera persona plural termina siempre en *-m*, nunca en *-n*."
         dims: {person: eles, conj: ar}
         reviewed: true
 
@@ -388,7 +388,7 @@ steps:
             prompt: "Na frase «Ele sempre ia de bonde, punha o chapéu no cabide», qual verbo é irregular no imperfeito?"
             options:
               - {text: "Apenas «punha» (do verbo *pôr*); «ia» é regular.", correct: true}
-              - {text: "Os dois verbos são irregulares em português.", rule: "Solo *ser*, *ter*, *vir* y *pôr* son irregulares en el imperfecto; *ir* es regular.", content: true}
+              - {text: "Os dois verbos são irregulares em português.", rule: "Solo *ser*, *ter*, *vir*, *pôr* (y sus derivados) son irregulares en el imperfecto; *ir* es regular.", content: true}
               - {text: "Apenas «ia» (do verbo *ir*); «punha» é regular.", rule: "Es al revés: *ir* sigue la regla regular sin *b*, y *pôr* es irregular.", content: true}
             dims: {person: ele, conj: irreg}
         reviewed: true
@@ -470,7 +470,7 @@ steps:
         dims: {person: eles, conj: irreg}
         errors:
           - {answer: "Antigamente eles teniam uma casa pequena.", rule: "*ter* es irregular en el imperfecto portugués y lleva *nh*."}
-          - {answer: "Antigamente eles tinhan uma casa pequena.", rule: "La tercera persona plural termina siempre en *-m*, nunca en *-n*."}
+          - {answer: "Antigamente eles tinhan uma casa pequena.", rule: "En el imperfecto la tercera persona plural termina en *-m*, nunca en *-n*."}
         reviewed: true
 
       - id: a2t2-3-se-estudabamos
@@ -507,7 +507,7 @@ steps:
         tokens: ["Meus", "avós", "vivian", "numa", "cidade", "pequena."]
         wrong: 2
         corrections: ["viviam"]
-        rule: "En portugués la tercera persona plural termina en *-m*, nunca en *-n*."
+        rule: "En el imperfecto, la tercera persona plural termina en *-m*, nunca en *-n*."
         dims: {person: eles, conj: ir}
         reviewed: true
 
@@ -617,7 +617,7 @@ steps:
         answers: ["ouviam"]
         dims: {person: eles, conj: ir}
         errors:
-          - {answer: "ouvian", rule: "La tercera persona plural termina siempre en *-m*, nunca en *-n*."}
+          - {answer: "ouvian", rule: "En el imperfecto la tercera persona plural termina en *-m*, nunca en *-n*."}
         reviewed: true
 
       - id: a2t2-4-sit-ferias
@@ -636,7 +636,7 @@ steps:
             answers: ["eram"]
             dims: {person: eles, conj: irreg}
             errors:
-              - {answer: "eran", rule: "La tercera persona plural termina en *-m*, nunca en *-n*."}
+              - {answer: "eran", rule: "En el imperfecto la tercera persona plural termina en *-m*, nunca en *-n*."}
         reviewed: true
 
       - id: a2t2-4-gap-nos-sair

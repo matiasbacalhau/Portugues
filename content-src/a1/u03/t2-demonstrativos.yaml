@@ -14,7 +14,7 @@ ficha:
   short:
     - "En portugués hay tres series de demostrativos: *este / esta / isto* (cerca de quien habla, muy usado por escrito), *esse / essa / isso* (en el Brasil hablado cubre tanto cerca como media distancia) y *aquele / aquela / aquilo* (lejos)."
     - "Las formas neutras (*isto*, *isso*, *aquilo*) son invariables y **nunca** van delante de un sustantivo: *O que é isso?* (¿Qué es eso?), *Aquilo é caro* (Aquello es caro)."
-    - "Con *em* y *de*, los demostrativos se contraen siempre en una sola palabra: *em + esse → nesse*, *em + aquela → naquela*, *de + isso → disso*, *de + aquele → daquele*. Nunca se escriben separados."
+    - "Con *em* y *de* en un complemento, los demostrativos se contraen en una sola palabra: *em + esse → nesse*, *em + aquela → naquela*, *de + isso → disso*, *de + aquele → daquele*. Solo quedan separados cuando el demostrativo encabeza el sujeto de un infinitivo (*antes de esse trem sair*)."
     - "Ojo con la tilde: *esta* (sin tilde) es el demostrativo femenino; *está* (con tilde) es el verbo *estar*."
   table:
     head: ["", "Variable (m / f)", "Neutro", "em + …", "de + …"]
@@ -26,7 +26,7 @@ ficha:
     - "En el portugués hablado de Brasil, la gran mayoría de los hablantes usa *esse / essa / isso* incluso para lo que tiene en la mano (*Esse café está quente*). *este / esta / isto* sigue siendo común en avisos, libros y escritura formal."
     - "Las formas neutras no tienen género ni plural: sirven para señalar algo sin nombrarlo (*O que é aquilo ali?*) o para retomar una idea entera (*Eu gosto disso!*)."
     - "También existe la contracción *a + aquele/aquela → àquele/àquela* (con acento grave), usada en el registro cuidado (*Vou àquele bar*)."
-    - "Diferencia con el español: en español *en ese* y *de aquel* van separados; en portugués la contracción (*nesse*, *daquele*) es obligatoria en todos los registros."
+    - "Diferencia con el español: en español *en ese* y *de aquel* van separados; en portugués se contraen (*nesse*, *daquele*) cuando introducen un complemento, y solo quedan separados si el demostrativo es sujeto de un infinitivo (*apesar de isso ser verdade*)."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -64,7 +64,7 @@ steps:
           - {pt: "O preço desse suco está bom.", highlight: "desse"}
           - {pt: "Eu não sabia disso!", highlight: "disso"}
         rules:
-          - {text: "Con *em* y *de*, todos los demostrativos (variables y neutros) se contraen en una sola palabra: *n-* para *em* y *d-* para *de*.", correct: true}
+          - {text: "En complementos con *em* y *de*, los demostrativos (variables y neutros) se contraen en una sola palabra: *n-* para *em* y *d-* para *de*.", correct: true}
           - {text: "En portugués *em* y *de* se escriben separados delante de los demostrativos, como en español."}
           - {text: "Solo los demostrativos femeninos se contraen con *em* y *de*."}
         apply:
@@ -93,7 +93,7 @@ steps:
         prompt_es: "El Rafa recomienda un negocio justo enfrente de ustedes. ¿Qué frase está bien?"
         options:
           - {text: "Nessa loja tem café ótimo.", correct: true}
-          - {text: "Em essa loja tem café ótimo.", rule: "*em* + demostrativo siempre se contraen en una sola palabra."}
+          - {text: "Em essa loja tem café ótimo.", rule: "Con *em* en un complemento, el demostrativo se contrae en una sola palabra."}
           - {text: "Nesse loja tem café ótimo.", rule: "*loja* es femenino: la contracción tiene que ir en femenino."}
         dims: {dist: perto, prep: em}
         reviewed: true
@@ -198,7 +198,7 @@ steps:
         prompt_es: "La Ana prepara pão de queijo calentito. Comentás que te encanta eso."
         options:
           - {text: "Eu gosto muito disso!", correct: true}
-          - {text: "Eu gosto muito de isso!", rule: "*de* + demostrativo neutro siempre se contrae en una sola palabra."}
+          - {text: "Eu gosto muito de isso!", rule: "Con *de* en un complemento, el demostrativo neutro se contrae en una sola palabra."}
           - {text: "Eu gosto muito desse!", rule: "Cuando te referís a una idea sin sustantivo, se usa la forma neutra contraída con *de*."}
         dims: {dist: perto, prep: de}
         reviewed: true
@@ -465,7 +465,7 @@ steps:
         answers: ["Eu gosto daquele restaurante.", "Gosto daquele restaurante."]
         dims: {dist: longe, prep: de}
         errors:
-          - {answer: "Eu gosto de aquele restaurante.", rule: "*de* + demostrativo siempre se contrae en una sola palabra."}
+          - {answer: "Eu gosto de aquele restaurante.", rule: "Con *de* en un complemento, el demostrativo se contrae en una sola palabra."}
           - {answer: "Eu gosto daquela restaurante.", rule: "*restaurante* es masculino."}
         reviewed: true
 
@@ -566,7 +566,7 @@ steps:
             answers: ["disso", "disto"]
             dims: {dist: perto, prep: de}
             errors:
-              - {answer: "de isso", rule: "*de* + demostrativo neutro siempre se contrae en una sola palabra."}
+              - {answer: "de isso", rule: "Con *de* en un complemento, el demostrativo neutro se contrae en una sola palabra."}
           - tag: a1.demonstrativos
             answers: ["esse", "este"]
             dims: {dist: perto, gender: m}
@@ -642,7 +642,7 @@ steps:
             answers: ["dessa", "desta"]
             dims: {dist: perto, prep: de}
             errors:
-              - {answer: "de essa", rule: "*de* + demostrativo siempre se contrae en una sola palabra."}
+              - {answer: "de essa", rule: "Con *de* en un complemento, el demostrativo se contrae en una sola palabra."}
               - {answer: "desse", rule: "*xícara* es femenino."}
           - tag: a1.demonstrativos
             answers: ["aquele"]
@@ -670,7 +670,7 @@ steps:
         answers: ["daquela"]
         dims: {dist: longe, prep: de}
         errors:
-          - {answer: "de aquela", rule: "*de* + demostrativo siempre se contrae en una sola palabra."}
+          - {answer: "de aquela", rule: "Con *de* en un complemento, el demostrativo se contrae en una sola palabra."}
           - {answer: "daquele", rule: "*padaria* es femenino."}
         reviewed: true
 
@@ -726,7 +726,7 @@ steps:
           - "Usá al menos dos demostrativos variables (*esse/essa*, *aquele/aquela*) y dos contracciones (*nesse/nessa*, *desse/dessa*, *naquele/naquela* o *daquele/daquela*)."
           - "Entre 4 y 6 oraciones."
         tips:
-          - "Nunca escribas *em esse* ni *de aquele*: siempre *nesse* y *daquele*."
+          - "En complementos, no escribas *em esse* ni *de aquele*: contraé en *nesse* y *daquele*."
         checklist:
           - "Combinaste distancia cercana (*esse/essa*) y lejana (*aquele/aquela*)."
           - "Usaste al menos dos contracciones correctas con *em* o *de*."

@@ -13,7 +13,7 @@ hides: []
 ficha:
   short:
     - "Como en español, el portugués tiene dos verbos: *ser* para lo que algo es (origen, profesión, cómo es) y *estar* para cómo está ahora o dónde está. Casi siempre reparten igual que en español."
-    - "En Brasil se habla con *você*, que conjuga como *ele* (tercera persona), igual que *usted*. El *tu* existe, pero en buena parte del país casi no se oye, y con *você* nunca te equivocás."
+    - "Tip de uso: en gran parte de Brasil se habla con *você*, que conjuga como *ele* (tercera persona), igual que *usted*. El *tu* se oye mucho en regiones como el Sur, Norte o Río, pero con *você* te entienden en todo el país (en trato formal con mayores va *o senhor / a senhora*)."
     - "*a gente* quiere decir *nosotros* en la charla de todos los días, pero conjuga en singular, como *ele*: *a gente está cansado*. *nós* también se usa, sobre todo al escribir."
     - "El sujeto se puede omitir como en español (*Sou da Argentina*), pero con *você* conviene decirlo: *é* sirve para *você*, *ele*, *ela* y *a gente*, y sin pronombre no se sabe de quién hablás."
     - "Tres diferencias con el español: el hambre, el sueño, el frío y el apuro se dicen con *estar com* (*estou com fome*: tengo hambre); dónde queda un lugar fijo se dice sobre todo con *ficar* (*Onde fica o banheiro?*); y para tratar de usted a alguien mayor se usa *o senhor* / *a senhora*, que conjuga como *ele*."
@@ -32,7 +32,7 @@ ficha:
     - "La tilde no es decoración. *é* (es) y *e* (y) son palabras distintas; *está* (está) y *esta* (esta) también. Por eso en estos casos la app no te perdona la tilde."
     - "*estar com*: *estou com fome* (tengo hambre), *com sede* (sed), *com sono* (sueño), *com frio* (frío), *com calor*, *com pressa* (apuro), *com medo* (miedo). *Tenho fome* también existe, pero en Brasil suena a libro."
     - "*ficar* para ubicar lugares: *A praia fica perto* (la playa queda cerca). *Onde é o banheiro?* y *Onde está o banheiro?* también se dicen y se entienden; *fica* es lo más natural para algo que no se mueve."
-    - "La edad se *tiene*, como en español: *Tenho 30 anos*. Y el estado civil se dice con *ser*: *Sou casado*, *sou solteiro* (en español rioplatense se suele decir *estoy casado*)."
+    - "La edad se *tiene*, como en español: *Tenho 30 anos*. Tip de uso: el estado civil suele decirse con *ser* (*Sou casado*, *sou solteiro*), aunque *estar casado/solteiro* también existe (en español rioplatense predomina *estoy casado*)."
     - "*o senhor* / *a senhora*: así se trata de usted a alguien mayor o en un contexto muy formal. Conjuga como *ele*: *A senhora está no quarto 3*. Entre gente joven, en una pousada, todo el mundo es *você*."
 
 steps:
@@ -104,7 +104,7 @@ steps:
         options:
           - {text: "Estou com muita fome.", correct: true}
           - {text: "Sou com muita fome.", rule: "El hambre es un estado de ahora, no algo que sos: va con el otro verbo."}
-          - {text: "Estou muita fome.", rule: "En portugués el hambre no se *tiene* ni se *es*: se *está con* ella. Falta la preposición."}
+          - {text: "Estou muita fome.", rule: "Con *estar* para hambre, sueño o frío hace falta la preposición *com* (que es la forma más habitual en Brasil)."}
           - {text: "Sou muita fome.", rule: "El hambre es un estado de ahora, no algo que sos, y además se dice con una preposición."}
         dims: {use: com}
         curiosities: ["En Brasil se *está con* hambre, sed, sueño, frío o apuro: *estou com sono* es 'tengo sueño'."]
@@ -431,7 +431,7 @@ steps:
         tag: a1.pron.sujeito
         prompt: "Avaliação de um hóspede no site da pousada. Tem um erro."
         prompt_es: "Reseña de un huésped en la web de la pousada. Tiene un error."
-        tokens: ["A", "gente", "somos", "de", "Rosario", "e", "amamos", "a", "pousada!"]
+        tokens: ["A", "gente", "somos", "de", "Rosario", "e", "ama", "a", "pousada!"]
         wrong: 2
         corrections: ["é"]
         rule: "*a gente* significa *nosotros*, pero el verbo va en singular, como con *ele*."
@@ -770,7 +770,7 @@ steps:
         tag: a1.pron.sujeito
         reserve: true
         context: "A Ana aponta para duas meninas que entram no quarto ao lado, cada uma com uma mala."
-        context_es: "La Ana te señala a dos chicas que entran al cuarto de al lado con una mala cada una."
+        context_es: "La Ana te señala a dos chicas que entran al cuarto de al lado con una valija cada una."
         text: "Essas são a Júlia e a Bia. ___ são de Minas Gerais."
         answers: ["Elas", "As duas"]
         dims: {person: eles}

@@ -17,16 +17,16 @@ ficha:
     - "Para hábitos repetidos en el pasado se usa **imperfeito** (*Todos os dias eu pegava o metrô*); para un hecho único y cerrado, **perfeito** (*Ontem eu peguei um táxi*)."
     - "En el portugués oral de Brasil, un plan del pasado que no se cumplió se expresa con **ia + infinitivo** (sin *a*): *Eu ia sair, mas começou a chover*."
   table:
-    head: ["Uso na narrativa", "Tempo verbal", "Marcador típico", "Exemplo"]
+    head: ["Uso en la narrativa", "Tiempo verbal", "Marcador típico", "Ejemplo"]
     rows:
-      - ["Cenário, clima, hora, estado", "Imperfeito", "enquanto, naquela noite", "Chovia forte e fazia frio."]
-      - ["Evento pontual ou interrupção", "Perfeito", "quando, de repente, ontem", "O ônibus quebrou na avenida."]
-      - ["Hábito repetido no passado", "Imperfeito", "sempre, todos os dias", "Todo sábado nós íamos à praia."]
-      - ["Plano frustrado no passado", "ia + infinitivo", "mas, só que", "Eu ia nadar, mas o mar ficou agitado."]
+      - ["Escenario, clima, hora, estado", "Imperfeito", "enquanto, naquela noite", "Chovia forte e fazia frio."]
+      - ["Evento puntual o interrupción", "Perfeito", "quando, de repente, ontem", "O ônibus quebrou na avenida."]
+      - ["Hábito repetido en el pasado", "Imperfeito", "sempre, todos os dias", "Todo sábado nós íamos à praia."]
+      - ["Plan frustrado en el pasado", "ia + infinitivo", "mas, só que", "Eu ia nadar, mas o mar ficou agitado."]
   more:
     - "La pareja *estava + gerúndio* + *quando* + *perfeito* es muy frecuente para interrupciones: *Eu estava cozinhando quando a luz acabou*."
-    - "Para decir la hora o la edad en el pasado se usa siempre *imperfeito*: *Eram nove horas*, *Ela tinha vinte anos*."
-    - "Con *ia + infinitivo*, nunca pongas *a* en el medio: *Nós íamos visitar o museu* (nunca ~~íamos a visitar~~)."
+    - "Para decir la hora o la edad como escenario o marco de un relato en el pasado se usa *imperfeito*: *Eram nove horas*, *Ela tinha vinte anos*."
+    - "Con *ia + infinitivo* en Brasil, no va *a* entre *ir* y el infinitivo: *Nós íamos visitar o museu* (nunca ~~íamos a visitar~~)."
     - "Recordá que en portugués los verbos en *-ar* llevan *-ava* en imperfecto (*pegava*, *morava*, *caminhava*), nunca *-aba*."
 
 steps:
@@ -52,7 +52,7 @@ steps:
           - {text: "___ muito quando nós saímos do museu. (chover)", answers: ["Chovia"], dims: {role: cenario, tense: imperfeito}}
           - {text: "Eu estava lendo quando o telefone ___. (tocar)", answers: ["tocou"], dims: {role: evento, tense: perfeito}}
           - {text: "___ nove horas quando a Ana chegou ao café. (ser)", answers: ["Eram"], dims: {role: cenario, tense: imperfeito}}
-        curiosities: ["Para clima, hora y estado en el pasado, el portugués usa siempre imperfecto, igual que el español."]
+        curiosities: ["Para clima, hora y estado como escenario de un relato en el pasado, el portugués usa imperfecto, igual que el español (para hechos puntuales cerrados existe el perfecto: *Ontem choveu muito*)."]
         reviewed: true
 
       - id: a2t3-1-det-habito-plano
@@ -94,7 +94,7 @@ steps:
         prompt_es: "La Ana tenía un plan para el domingo a la mañana, pero el tiempo cambió. ¿Qué frase suena natural en Brasil?"
         options:
           - {text: "Eu ia subir o morro, mas ficou muito nublado.", correct: true}
-          - {text: "Eu ia a subir o morro, mas ficou muito nublado.", rule: "En portugués no se escribe *a* entre el verbo auxiliar y el infinitivo."}
+          - {text: "Eu ia a subir o morro, mas ficou muito nublado.", rule: "En la perífrasis de futuro en pasado (*ia + infinitivo*) no se escribe *a* entre el verbo auxiliar y el infinitivo."}
           - {text: "Eu fui subir o morro, mas ficava muito nublado.", rule: "Para un plan que no se concretó se usa el imperfecto de *ir* + infinitivo, y el hecho que lo frenó va en perfecto."}
         dims: {role: plano, tense: ia_inf}
         reviewed: true
@@ -169,7 +169,7 @@ steps:
         answers: ["Eram"]
         dims: {role: cenario, tense: imperfeito}
         errors:
-          - {answer: "Foram", rule: "Para decir la hora en el pasado se usa siempre el imperfecto."}
+          - {answer: "Foram", rule: "Para indicar la hora como escenario de un relato pasado se usa el imperfecto."}
         reviewed: true
 
       - id: a2t3-2-gap-habito
@@ -207,7 +207,7 @@ steps:
         answers: ["íamos visitar"]
         dims: {role: plano, tense: ia_inf}
         errors:
-          - {answer: "íamos a visitar", rule: "En portugués nunca va *a* entre el auxiliar y el infinitivo."}
+          - {answer: "íamos a visitar", rule: "En la perífrasis de futuro en pasado no va *a* entre *ir* y el infinitivo."}
           - {answer: "fomos visitar", rule: "Para un plan del pasado que se canceló se usa el imperfecto de *ir* + infinitivo."}
         reviewed: true
 
@@ -333,10 +333,10 @@ steps:
         reserve: true
         prompt: "Recado da Ana sobre o plano cancelado. Há um erro."
         prompt_es: "Nota de la Ana sobre el plan cancelado. Hay un error."
-        tokens: ["Nós", "fomos", "almoçar", "fora,", "mas", "o", "restaurante", "estava", "fechado."]
+        tokens: ["Nós", "vamos", "almoçar", "fora", "ontem,", "mas", "o", "restaurante", "estava", "fechado."]
         wrong: 1
         corrections: ["íamos"]
-        rule: "Si el plan no se cumplió, se usa el imperfecto de *ir* + infinitivo."
+        rule: "Para un plan del pasado que no se cumplió (*ontem... estava fechado*), se usa el imperfecto de *ir* + infinitivo."
         dims: {role: plano, tense: ia_inf}
         reviewed: true
 
@@ -450,7 +450,7 @@ steps:
         answers: ["Eram oito horas quando o ônibus quebrou.", "Eram oito quando o ônibus quebrou."]
         dims: {role: cenario, tense: imperfeito}
         errors:
-          - {answer: "Foram oito horas quando o ônibus quebrou.", rule: "La hora en el pasado va siempre en imperfecto."}
+          - {answer: "Foram oito horas quando o ônibus quebrou.", rule: "La hora como escenario de un relato pasado va en imperfecto."}
         reviewed: true
 
       - id: a2t3-3-se-fez-calor
@@ -498,7 +498,7 @@ steps:
         answers: ["Nós íamos jantar fora, mas o restaurante fechou.", "Íamos jantar fora, mas o restaurante fechou."]
         dims: {role: plano, tense: ia_inf}
         errors:
-          - {answer: "Nós íamos a jantar fora, mas o restaurante fechou.", rule: "Sin *a* antes del infinitivo en portugués."}
+          - {answer: "Nós íamos a jantar fora, mas o restaurante fechou.", rule: "En *ir + infinitivo* no va *a* antes del infinitivo en portugués."}
         reviewed: true
 
       - id: a2t3-3-se-teve-idade
@@ -510,7 +510,7 @@ steps:
         tokens: ["Eu", "tive", "dezoito", "anos", "quando", "visitei", "o", "Rio."]
         wrong: 1
         corrections: ["tinha"]
-        rule: "La edad en el pasado se expresa siempre en imperfecto."
+        rule: "La edad como marco de una historia pasada se expresa en imperfecto."
         dims: {role: cenario, tense: imperfeito}
         reviewed: true
 
@@ -571,7 +571,7 @@ steps:
             answers: ["íamos visitar"]
             dims: {role: plano, tense: ia_inf}
             errors:
-              - {answer: "íamos a visitar", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+              - {answer: "íamos a visitar", rule: "En *ia + infinitivo* no va *a* entre el verbo auxiliar y el infinitivo."}
               - {answer: "fomos visitar", rule: "Para un plan que no se realizó se usa el imperfecto de *ir* + infinitivo."}
           - tag: a2.perfeito.imperfeito
             answers: ["estava"]
@@ -630,7 +630,7 @@ steps:
         answers: ["tinha"]
         dims: {role: cenario, tense: imperfeito}
         errors:
-          - {answer: "teve", rule: "La edad como marco de una historia pasada va siempre en imperfecto."}
+          - {answer: "teve", rule: "La edad como marco de una historia pasada suele ir en imperfecto."}
         reviewed: true
 
       - id: a2t3-4-sit-jantar
@@ -644,7 +644,7 @@ steps:
             answers: ["eram"]
             dims: {role: cenario, tense: imperfeito}
             errors:
-              - {answer: "foram", rule: "La hora en el pasado va siempre en imperfecto."}
+              - {answer: "foram", rule: "La hora como escenario en el pasado va en imperfecto."}
           - tag: a2.perfeito.imperfeito
             answers: ["decidimos"]
             dims: {role: evento, tense: perfeito}
@@ -661,7 +661,7 @@ steps:
         answers: ["ia correr"]
         dims: {role: plano, tense: ia_inf}
         errors:
-          - {answer: "ia a correr", rule: "Sin *a* entre el verbo auxiliar y el infinitivo."}
+          - {answer: "ia a correr", rule: "En *ia + infinitivo* no va *a* entre el verbo auxiliar y el infinitivo."}
           - {answer: "foi correr", rule: "Como no llegó a hacerlo, se usa el imperfecto de *ir* + infinitivo."}
         reviewed: true
 

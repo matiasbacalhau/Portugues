@@ -12,9 +12,9 @@ ficha:
   short:
     - "El presente regular se arma como en español: raíz + terminación. *falar → fal- + o, a, amos, am*; *comer → com- + o, e, emos, em*; *abrir → abr- + o, e, imos, em*."
     - "En Brasil hay cuatro formas para aprender: *eu*, la de *você/ele/ela/a gente*, *nós* y la de *vocês/eles/elas*."
-    - "La tercera del plural termina en *-m*, nunca en *-n*: *eles falam*, *vocês comem*. Al oído casi no se nota: la *-m* final no se pronuncia como consonante, vuelve nasal la vocal."
+    - "En el presente regular, la tercera del plural termina en *-m*, nunca en *-n*: *eles falam*, *vocês comem* (solo unos pocos irregulares y el futuro usan *-ão*: *são, estão, vão, dão, falarão*). Al oído casi no se nota: la *-m* final no se pronuncia como consonante, vuelve nasal la vocal."
     - "El portugués tiene vocales nasales (*ã*, *õ*, y la vocal antes de *m* o *n* en la misma sílaba): el aire sale también por la nariz. *pão* (pan) y *pau* (palo) son palabras distintas."
-    - "Y tiene una *e* y una *o* abiertas (*é*, *ó*) además de las cerradas (*ê*, *ô*): *avó* es abuela y *avô* es abuelo. La tilde te dice cuál es."
+    - "Y tiene una *e* y una *o* abiertas (*é*, *ó*) además de las cerradas (*ê*, *ô*): *avó* es abuela y *avô* es abuelo. Muchas palabras no llevan acento gráfico aunque cambie el timbre (*bola/bolo*, *ela/ele*); cuando la palabra sí lleva acento por las reglas generales, `´` indica abierta y `^` indica cerrada."
   table:
     head: ["", "falar", "comer", "abrir"]
     rows:
@@ -28,7 +28,7 @@ ficha:
     - "*cansado* (cansado) y *casado* (casado) solo se diferencian por la nasal. Decir *estou casado* cuando querías decir *estou cansado* es un clásico de los hispanohablantes en Brasil."
     - "Vocales abiertas: la *é* de *café* y la *ó* de *avó* suenan con la boca más abierta que en español; la *ê* de *você* y la *ô* de *avô*, más cerradas. El español tiene una sola *e* y una sola *o*, en el medio."
     - "*gostar de*: en portugués no *te gusta* algo, *gostás de* algo. *Eu gosto de café* (me gusta el café). La *de* se contrae con el artículo: *Eu gosto do Rio*."
-    - "*morar* y *viver*: *Eu moro no Rio* (vivo en Rio, mi casa está ahí). *viver* es 'vivir' en sentido amplio: *viver bem*, *viver muitos anos*. *Vivo no Rio* se entiende, pero suena a portuñol."
+    - "Tip de uso para *morar* y *viver*: en Brasil, para decir dónde está tu casa se prefiere *morar* (*Eu moro no Rio*). *Viver em* también es gramatical y se usa (*Eu vivo no Rio*), pero suele emplearse con un sentido más general o formal (*viver bem*, *viver muitos anos*)."
     - "*você* conjuga como *ele*: *você fala*, nunca *você falas*. Es la trampa más común del hispanohablante, que oye *você* y piensa en *vos*."
 
 steps:
@@ -55,7 +55,7 @@ steps:
           - {text: "Eu ___ (morar) em Rosario.", answers: ["moro"], dims: {person: eu}}
           - {text: "A Mia ___ (trabalhar) num hotel.", answers: ["trabalha"], dims: {person: ele}}
           - {text: "Vocês ___ (estudar) muito.", answers: ["estudam"], dims: {person: eles}}
-        curiosities: ["*falam* se escribe con *-m*, como todas las terceras del plural del portugués."]
+        curiosities: ["*falam* se escribe con *-m*, como la gran mayoría de las terceras del plural del portugués (fuera de *são, estão, vão, dão* y el futuro en *-ão*)."]
         reviewed: true
 
       - id: t3-1-det-er-ir
@@ -102,7 +102,7 @@ steps:
         prompt_es: "El Rafa le pregunta a la Lea si habla inglés. ¿Qué le dice?"
         options:
           - {text: "Você fala inglês?", correct: true}
-          - {text: "Você falas inglês?", rule: "*você* conjuga en tercera persona, como *usted*: la *-s* del *vos* no va."}
+          - {text: "Você falas inglês?", rule: "*você* conjuga en tercera persona, como *usted*: la *-s* de segunda persona (*tu* / español *tú*) no va."}
           - {text: "Você falamos inglês?", rule: "Esa terminación es la de *nós*; el Rafa le habla a una sola persona."}
           - {text: "Você falam inglês?", rule: "Esa terminación es la del plural; el Rafa le habla a una sola persona."}
         dims: {person: ele}
@@ -114,8 +114,8 @@ steps:
         tag: a1.som.nasal
         reserve: true
         pair: [{pt: "lã", es: "lana"}, {pt: "lá", es: "allá"}]
-        rule: "La tilde *~* vuelve nasal la vocal; el acento *´* solo marca dónde cae el acento. Escuchá si la *a* suena nasal."
-        rule_pt: "O til torna a vogal nasal; o acento agudo só marca a sílaba tônica."
+        rule: "El til (*~*) vuelve nasal la vocal; el acento agudo (*´*) marca vocal oral abierta y sílaba tónica. Escuchá si la *a* suena nasal."
+        rule_pt: "O til (*~*) torna a vogal nasal; o acento agudo (*´*) indica vogal oral aberta e sílaba tônica."
         reviewed: true
 
       - id: t3-1-det-eles
@@ -158,7 +158,7 @@ steps:
         tokens: ["A", "Ana", "e", "o", "Rafa", "falan", "muito", "rápido!"]
         wrong: 5
         corrections: ["falam"]
-        rule: "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español."
+        rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español."
         dims: {person: eles}
         reviewed: true
 
@@ -180,7 +180,7 @@ steps:
         tokens: ["E", "você?", "Você", "moras", "aqui", "no", "Rio?"]
         wrong: 3
         corrections: ["mora"]
-        rule: "*você* conjuga en tercera persona, como *usted*: la *-s* del *vos* no va."
+        rule: "*você* conjuga en tercera persona, como *usted*: la *-s* de segunda persona (*tu* / español *tú*) no va."
         dims: {person: ele}
         reviewed: true
 
@@ -239,12 +239,11 @@ steps:
         tag: a1.presente.regular
         prompt: "A sua apresentação na aula do Rafa. Tem um erro."
         prompt_es: "Tu presentación en la clase del Rafa. Tiene un error."
-        tokens: ["Eu", "sou", "o", "Leo", "e", "vivo", "em", "Rosario."]
+        tokens: ["Eu", "sou", "o", "Leo", "e", "mora", "em", "Rosario."]
         wrong: 5
         corrections: ["moro"]
-        rule: "Para decir en qué ciudad está tu casa, el portugués usa otro verbo: *viver* es 'vivir' en sentido amplio."
+        rule: "Con *eu*, el verbo regular en *-ar* lleva la terminación de primera persona singular."
         dims: {person: eu}
-        curiosities: ["*Vivo em Rosario* se entiende, pero un brasileño diría siempre *moro*."]
         reviewed: true
 
       - id: t3-2-ch-gostar
@@ -268,7 +267,7 @@ steps:
         tokens: ["O", "Tom", "e", "o", "Martín", "comen", "muito", "tarde."]
         wrong: 5
         corrections: ["comem"]
-        rule: "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español."
+        rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español."
         dims: {person: eles}
         reviewed: true
 
@@ -311,7 +310,7 @@ steps:
         tokens: ["Vocês", "trabalhan", "no", "domingo?"]
         wrong: 1
         corrections: ["trabalham"]
-        rule: "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español."
+        rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español."
         dims: {person: eles}
         reviewed: true
 
@@ -351,7 +350,7 @@ steps:
             prompt: "Quantas línguas o Tom e a Lea falam?"
             options:
               - {text: "Eles falam três línguas.", correct: true}
-              - {text: "Eles falan três línguas.", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+              - {text: "Eles falan três línguas.", rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."}
               - {text: "Eles fala três línguas.", rule: "El sujeto es plural (el Tom y la Lea): el verbo va en plural."}
             dims: {person: eles}
           - tag: a1.presente.regular
@@ -391,7 +390,7 @@ steps:
         tokens: ["Minhas", "filhas", "também", "estudan", "português!"]
         wrong: 3
         corrections: ["estudam"]
-        rule: "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español."
+        rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español."
         dims: {person: eles}
         reviewed: true
 
@@ -400,11 +399,10 @@ steps:
         tag: a1.presente.regular
         from: es
         source: "¿Trabajás acá?"
-        answers: ["Você trabalha aqui?", "Trabalha aqui?", "Você trabalha aqui", "Tu trabalha aqui?", "Cê trabalha aqui?"]
+        answers: ["Você trabalha aqui?", "Trabalha aqui?", "Você trabalha aqui", "Tu trabalha aqui?", "Cê trabalha aqui?", "Trabalhas aqui?"]
         dims: {person: ele}
         errors:
           - {answer: "Você trabalhas aqui?", rule: "*você* conjuga en tercera persona, como *usted*."}
-          - {answer: "Trabalhas aqui?", rule: "En Brasil se trata de *você*, que conjuga en tercera persona."}
         reviewed: true
 
       - id: t3-3-se-nos-abremos
@@ -424,10 +422,9 @@ steps:
         tag: a1.presente.regular
         from: es
         source: "Vivimos cerca de la playa."
-        answers: ["Moramos perto da praia.", "Nós moramos perto da praia.", "A gente mora perto da praia."]
+        answers: ["Moramos perto da praia.", "Nós moramos perto da praia.", "A gente mora perto da praia.", "Vivemos perto da praia.", "Nós vivemos perto da praia."]
         dims: {person: nos}
         errors:
-          - {answer: "Vivemos perto da praia.", rule: "Para decir dónde está tu casa, el portugués usa otro verbo."}
           - {answer: "A gente moramos perto da praia.", rule: "*a gente* conjuga en singular, como *ele*."}
           - {answer: "Moramos perto de a praia.", rule: "*de* + artículo se contrae en una sola palabra."}
         reviewed: true
@@ -440,7 +437,7 @@ steps:
         tokens: ["Você", "comes", "carne?", "Hoje", "tem", "churrasco!"]
         wrong: 1
         corrections: ["come"]
-        rule: "*você* conjuga en tercera persona, como *usted*: la *-s* del *vos* no va."
+        rule: "*você* conjuga en tercera persona, como *usted*: la *-s* de segunda persona (*tu* / español *tú*) no va."
         dims: {person: ele}
         reviewed: true
 
@@ -454,7 +451,7 @@ steps:
         answers: ["Eles falam muito rápido.", "Eles falam muito depressa.", "Falam muito rápido."]
         dims: {person: eles}
         errors:
-          - {answer: "Eles falan muito rápido.", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+          - {answer: "Eles falan muito rápido.", rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."}
           - {answer: "Eles falam muy rápido.", rule: "*muy* es del español: en portugués es otra palabra."}
         reviewed: true
 
@@ -527,7 +524,7 @@ steps:
             answers: ["comem", "jantam"]
             dims: {person: eles}
             errors:
-              - {answer: "comen", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+              - {answer: "comen", rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."}
               - {answer: "comemos", rule: "Esa es la forma de *nós*; acá le preguntás a ellos (*vocês*)."}
         reviewed: true
 
@@ -564,7 +561,7 @@ steps:
             answers: ["tomam", "servem"]
             dims: {person: eles}
             errors:
-              - {answer: "toman", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+              - {answer: "toman", rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."}
               - {answer: "toma", rule: "*vocês* es plural: el verbo va en la forma de plural."}
           - tag: a1.presente.regular
             answers: ["toma", "come", "acorda", "serve"]
@@ -637,7 +634,7 @@ steps:
         answers: ["vendem", "têm", "fazem"]
         dims: {person: eles}
         errors:
-          - {answer: "venden", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+          - {answer: "venden", rule: "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."}
           - {answer: "vende", rule: "*as senhoras* es plural: el verbo va en plural."}
         reviewed: true
 
@@ -674,8 +671,8 @@ steps:
           - "Una persona con *ele* o *ela* y dos personas juntas con *eles* o *elas*."
           - "Al menos 3 verbos distintos en presente."
         tips:
-          - "La tercera del plural termina en *-m*: *eles falam*, *elas comem*."
-          - "*morar em* para dónde vive alguien."
+          - "En el presente regular, la tercera del plural termina en *-m*: *eles falam*, *elas comem*."
+          - "Tip de uso: *morar em* es el verbo preferido en Brasil para decir dónde vive alguien."
         checklist:
           - "Hablaste de una persona y de dos personas juntas."
           - "Las formas del plural terminan en *-m*."

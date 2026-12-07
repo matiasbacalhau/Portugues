@@ -12,9 +12,9 @@ arbitrary: false
 hides: []
 ficha:
   short:
-    - "Los tres tiempos compuestos del subjuntivo en portugués se arman siempre con el auxiliar **ter** (nunca *haver*, a diferencia del español *haber*) + **particípio invariable**: *Espero que você **tenha terminado***, *Se nós **tivéssemos revisado***, *Quando eles **tiverem enviado***."
-    - "**Pretérito perfeito composto** (*tenha, tenhamos, tenham* + particípio): expresa un hecho concluido evaluado desde el presente, con duda, deseo o concesión (*Duvido que ela tenha recebido o e-mail*; *Embora tenhamos trabalhado muito*)."
-    - "**Mais-que-perfeito composto** (*tivesse, tivéssemos, tivessem* + particípio): expresa hipótesis irreales en el pasado o deseos no realizados (*Se tivéssemos reservado a sala antes, ninguém teria ficado de fora*)."
+    - "**Tip de uso:** En el portugués brasileño moderno, los tres tiempos compuestos del subjuntivo usan casi siempre el auxiliar **ter** (*haver* también es gramatical en registros formales o literarios) + **particípio invariable**: *Espero que você **tenha terminado***, *Se nós **tivéssemos revisado***, *Quando eles **tiverem enviado***."
+    - "**Pretérito perfeito composto** (*tenha, tenhamos, tenham* + particípio): expresa un hecho concluido (pasado o futuro cercano) evaluado desde el presente, con duda, deseo o concesión (*Duvido que ela tenha recebido o e-mail*; *Embora tenhamos trabalhado muito*)."
+    - "**Mais-que-perfeito composto** (*tivesse, tivéssemos, tivessem* + particípio): expresa hipótesis irreales en el pasado, concesiones o dudas pasadas y deseos no realizados (*Se tivéssemos reservado a sala antes, ninguém teria ficado de fora*)."
     - "**Futuro composto** (*tiver, tivermos, tiverem* + particípio): principal trampa para hispanohablantes. Donde el español usa *cuando hayas terminado*, el portugués exige futuro composto: *Quando você **tiver terminado***."
   table:
     head: ["Tiempo compuesto", "Auxiliar *ter* (eu / ele / nós / eles)", "Uso principal", "Ejemplo"]
@@ -22,7 +22,7 @@ ficha:
       - ["Pretérito perfeito composto", "tenha / tenha / tenhamos / tenham", "Hecho concluido con duda, deseo o concesión en el presente", "Espero que a Ana tenha enviado o relatório."]
       - ["Mais-que-perfeito composto", "tivesse / tivesse / tivéssemos / tivessem", "Condición irreal en el pasado (con *se*) o lamento", "Se tivéssemos revisado os dados, evitaríamos o erro."]
       - ["Futuro composto", "tiver / tiver / tivermos / tiverem", "Acción futura anterior a otra (con *quando, assim que, se*)", "Assim que eles tiverem fechado o orçamento, avisaremos o grupo."]
-      - ["Trampa del español", "nunca *haya / hubiera* ni *tenha* tras *quando*", "Se usa *ter* (no *haver*) y *tiver* para anterioridad futura", "Quando você tiver lido (no ~~haya lido~~ ni ~~tenha lido~~)."]
+      - ["Trampa del español", "evitá *haya / hubiera* y *tenha* tras *quando*", "**Tip de uso:** En Brasil predomina *ter* (y *tiver* para anterioridad futura)", "Quando você tiver lido (no ~~haya lido~~ ni ~~tenha lido~~)."]
   more:
     - "Con el auxiliar *ter*, el participio es siempre **invariable** (masculino singular), sin importar el sujeto ni el complemento: *Espero que **elas** tenham **terminado** as tarefas* (nunca ~~terminadas~~)."
     - "Los participios irregulares más frecuentes se combinan igual con *ter*: *feito* (*fazer*), *visto* (*ver*), *dito* (*dizer*), *escrito* (*escrever*), *aberto* (*abrir*), *posto* (*pôr*), *vindo* (*vir*)."
@@ -45,7 +45,7 @@ steps:
           - {pt: "Se nós tivéssemos reservado o salão maior, todos teriam entrado.", highlight: "tivéssemos reservado"}
           - {pt: "Tomara que o Leo tivesse avisado antes da mudança.", highlight: "tivesse avisado"}
         rules:
-          - {text: "Los tiempos compuestos del subjuntivo usan el auxiliar *ter* (no *haver*) + participio invariable: *tenha/tenhamos/tenham* para hechos evaluados desde el presente y *tivesse/tivéssemos/tivessem* para hipótesis irreales en el pasado.", correct: true}
+          - {text: "En portugués brasileño cotidiano, los tiempos compuestos del subjuntivo suelen usar el auxiliar *ter* + participio invariable: *tenha/tenhamos/tenham* para hechos concluidos (pasado o futuro cercano) y *tivesse/tivéssemos/tivessem* para hipótesis, concesiones o dudas en el pasado.", correct: true}
           - {text: "En portugués brasileño, el auxiliar obligatorio del subjuntivo compuesto es *haver*, igual que en español."}
           - {text: "El participio concuerda en género y número con el sujeto de la oración."}
         apply:
@@ -81,7 +81,7 @@ steps:
         prompt_es: "La Ana quiere expresar que espera que el Leo haya recibido la planilla final del encuentro. ¿Qué frase suena natural y correcta en portugués brasileño?"
         options:
           - {text: "Espero que o Leo tenha recebido a planilha final.", correct: true}
-          - {text: "Espero que o Leo haja recebido a planilha final.", rule: "En portugués brasileño moderno, el auxiliar de los tiempos compuestos del subjuntivo es *ter*, no *haver*."}
+          - {text: "Espero que o Leo haya recebido a planilha final.", rule: "*haya* es del español; en portugués de Brasil se usa el subjuntivo de *ter* (o de *haver* en estilo formal)."}
           - {text: "Espero que o Leo tenha recebida a planilha final.", rule: "Con el auxiliar *ter*, el participio es siempre invariable en género y número."}
           - {text: "Espero que o Leo tiver recebido a planilha final.", rule: "Después de *espero que* se usa el pretérito perfeito composto, no el futuro composto."}
         dims: {tense: perfeito, person: ele}
@@ -105,7 +105,7 @@ steps:
         tag: b2.subj.compostos
         reserve: true
         sentences:
-          - {pt: "Ainda bem que a Ana tenha feito a lista de convidados.", highlight: "tenha feito"}
+          - {pt: "Fico feliz que a Ana tenha feito a lista de convidados.", highlight: "tenha feito"}
           - {pt: "Se elas tivessem visto o aviso, não teriam atrasado.", highlight: "tivessem visto"}
           - {pt: "Quando vocês tiverem escrito o resumo, enviem por e-mail.", highlight: "tiverem escrito"}
           - {pt: "Espero que o Martín tenha aberto a pasta compartilhada.", highlight: "tenha aberto"}
@@ -114,7 +114,7 @@ steps:
           - {text: "Los participios irregulares cambian al femenino cuando el sujeto es femenino."}
           - {text: "Con *ter*, no se pueden usar participios irregulares como *feito* o *visto*."}
         apply:
-          - {text: "Ainda bem que o Tom tenha ___ o relatório ontem. (fazer)", answers: ["feito"], dims: {tense: perfeito, person: ele}}
+          - {text: "Fico feliz que o Tom tenha ___ o relatório ontem. (fazer)", answers: ["feito"], dims: {tense: perfeito, person: ele}}
           - {text: "Quando a Lea tiver ___ todas as mensagens, ela responde. (ler)", answers: ["lido"], dims: {tense: futuro, person: ele}}
         reviewed: true
 
@@ -145,7 +145,7 @@ steps:
         answers: ["tenha enviado"]
         dims: {tense: perfeito, person: eu}
         errors:
-          - {answer: "haja enviado", rule: "En portugués brasileño se usa el auxiliar *ter*, no *haver*."}
+          - {answer: "haja enviado", rule: "**Tip de uso:** Aunque *haver* es gramatical en registro formal, la consigna pide el auxiliar cotidiano *ter*."}
           - {answer: "tiver enviado", rule: "Después de *duvido que* corresponde el pretérito perfeito composto, no el futuro composto."}
         reviewed: true
 
@@ -159,7 +159,7 @@ steps:
         dims: {tense: perfeito, person: nos}
         errors:
           - {answer: "tivéssemos decidido", rule: "Después de *que bom que* evaluando un hecho real del pasado, se usa el pretérito perfeito composto."}
-          - {answer: "hajamos decidido", rule: "El auxiliar habitual en portugués brasileño es *ter*."}
+          - {answer: "hajamos decidido", rule: "**Tip de uso:** Aunque *haver* es válido en estilo formal, la consigna pide el auxiliar *ter*."}
         reviewed: true
 
       - id: b2t2-2-gap-perf-eles-fazer
@@ -185,7 +185,7 @@ steps:
         dims: {tense: mqp, person: ele}
         errors:
           - {answer: "tenha avisado", rule: "En una condición irreal del pasado con *se*, hace falta el mais-que-perfeito composto."}
-          - {answer: "houvesse avisado", rule: "En portugués brasileño actual se prefiere el auxiliar *ter*."}
+          - {answer: "houvesse avisado", rule: "**Tip de uso:** Aunque *haver* es gramatical en registro formal, la consigna pide el auxiliar *ter*."}
         reviewed: true
 
       - id: b2t2-2-gap-mqp-nos-revisar
@@ -242,10 +242,10 @@ steps:
         tag: b2.subj.compostos
         prompt: "Mensagem do Martín sobre a sala do encontro. Há um erro de auxiliar."
         prompt_es: "Mensaje del Martín sobre la sala del encuentro. Hay un error de auxiliar."
-        tokens: ["Espero", "que", "o", "Rafa", "haja", "confirmado", "a", "reserva", "da", "sala."]
+        tokens: ["Espero", "que", "o", "Rafa", "haya", "confirmado", "a", "reserva", "da", "sala."]
         wrong: 4
-        corrections: ["tenha"]
-        rule: "En portugués brasileño, los tiempos compostos del subjuntivo usan el auxiliar *ter* (no *haver*)."
+        corrections: ["tenha", "haja"]
+        rule: "*haya* es del español; en portugués brasileño el subjuntivo compuesto usa normalmente el auxiliar *ter* (o *haver* en estilo formal)."
         dims: {tense: perfeito, person: ele}
         reviewed: true
 
@@ -404,10 +404,9 @@ steps:
         tag: b2.subj.compostos
         from: es
         source: "Espero que Ana haya enviado el informe."
-        answers: ["Espero que a Ana tenha enviado o relatório.", "Espero que Ana tenha enviado o relatório."]
+        answers: ["Espero que a Ana tenha enviado o relatório.", "Espero que Ana tenha enviado o relatório.", "Espero que a Ana haja enviado o relatório.", "Espero que Ana haja enviado o relatório."]
         dims: {tense: perfeito, person: ele}
         errors:
-          - {answer: "Espero que a Ana haja enviado o relatório.", rule: "En portugués brasileño se usa el auxiliar *ter*, no *haver*."}
           - {answer: "Espero que a Ana tiver enviado o relatório.", rule: "Después de *espero que* corresponde el pretérito perfeito composto."}
         reviewed: true
 
@@ -416,10 +415,10 @@ steps:
         tag: b2.subj.compostos
         prompt: "Comentário da Lea sobre a reunião. Há um erro de auxiliar."
         prompt_es: "Comentario de la Lea sobre la reunión. Hay un error de auxiliar."
-        tokens: ["Não", "acredito", "que", "o", "Tom", "haja", "dito", "isso", "na", "reunião."]
+        tokens: ["Não", "acredito", "que", "o", "Tom", "haya", "dito", "isso", "na", "reunião."]
         wrong: 5
-        corrections: ["tenha"]
-        rule: "En portugués brasileño moderno, el auxiliar del subjuntivo compuesto es *ter*, no *haver*."
+        corrections: ["tenha", "haja"]
+        rule: "*haya* es del español; en portugués brasileño el subjuntivo compuesto usa normalmente el auxiliar *ter* (o *haver* en estilo formal)."
         dims: {tense: perfeito, person: ele}
         reviewed: true
 
@@ -428,10 +427,8 @@ steps:
         tag: b2.subj.compostos
         from: es
         source: "Si hubiéramos revisado el contrato, habríamos evitado el error."
-        answers: ["Se tivéssemos revisado o contrato, teríamos evitado o erro.", "Se nós tivéssemos revisado o contrato, teríamos evitado o erro."]
+        answers: ["Se tivéssemos revisado o contrato, teríamos evitado o erro.", "Se nós tivéssemos revisado o contrato, teríamos evitado o erro.", "Se houvéssemos revisado o contrato, teríamos evitado o erro.", "Se nós houvéssemos revisado o contrato, teríamos evitado o erro.", "Se tivéssemos revisado o contrato, haveríamos evitado o erro.", "Se houvéssemos revisado o contrato, haveríamos evitado o erro."]
         dims: {tense: mqp, person: nos}
-        errors:
-          - {answer: "Se houvéssemos revisado o contrato, teríamos evitado o erro.", rule: "En portugués brasileño habitual se emplea el auxiliar *ter*."}
         reviewed: true
 
       - id: b2t2-3-se-se-tenham-chegado
@@ -474,10 +471,9 @@ steps:
         tag: b2.subj.compostos
         from: es
         source: "Dudo que ellos hayan visto el mensaje."
-        answers: ["Duvido que eles tenham visto a mensagem.", "Duvido de que eles tenham visto a mensagem."]
+        answers: ["Duvido que eles tenham visto a mensagem.", "Duvido de que eles tenham visto a mensagem.", "Duvido que eles hajam visto a mensagem.", "Duvido de que eles hajam visto a mensagem."]
         dims: {tense: perfeito, person: eles}
         errors:
-          - {answer: "Duvido que eles hajam visto a mensagem.", rule: "En portugués brasileño el auxiliar es *ter*, no *haver*."}
           - {answer: "Duvido que eles tenham vista a mensagem.", rule: "El participio con *ter* es siempre invariable."}
         reviewed: true
 
@@ -548,7 +544,7 @@ steps:
             answers: ["tenham enviado"]
             dims: {tense: perfeito, person: eles}
             errors:
-              - {answer: "hajam enviado", rule: "En portugués brasileño se usa el auxiliar *ter*, no *haver*."}
+              - {answer: "hajam enviado", rule: "**Tip de uso:** Aunque *haver* es gramatical en estilo formal, la consigna pide el auxiliar *ter*."}
           - tag: b2.subj.compostos
             answers: ["tiver revisado"]
             dims: {tense: futuro, person: eu}
@@ -620,7 +616,7 @@ steps:
         tag: b2.subj.compostos
         source: "Você termina a leitura do artigo e depois escreve o resumo."
         instruction: "Una as duas ações iniciando com *Quando você...* (use o futuro composto do subjuntivo)."
-        answers: ["Quando você tiver terminado a leitura do artigo, escreva o resumo.", "Quando você tiver terminado a leitura do artigo, escreve o resumo.", "Quando você tiver terminado a leitura do artigo, você escreve o resumo."]
+        answers: ["Quando você tiver terminado a leitura do artigo, escreva o resumo.", "Quando você tiver terminado a leitura do artigo, escreve o resumo.", "Quando você tiver terminado a leitura do artigo, você escreve o resumo.", "Quando você tiver terminado a leitura do artigo, escreverá o resumo.", "Quando você tiver terminado a leitura do artigo, vai escrever o resumo."]
         dims: {tense: futuro, person: ele}
         reviewed: true
 
@@ -641,7 +637,7 @@ steps:
         scene: {title: "A tradução do programa", context: "14:35 · o Tom pergunta sobre o arquivo do Martín", context_es: "14:35 · el Tom pregunta por el archivo del Martín"}
         bubbles:
           - {who: them, text: "O Martín conseguiu entregar a tradução do programa antes da palestra?"}
-          - {who: me, text: "Conseguiu, sim! Ainda bem que ele ___ (ter + fazer) uma cópia de segurança, porque o computador travou. Se ele não ___ (ter + guardar) o arquivo na nuvem, teríamos perdido tudo."}
+          - {who: me, text: "Conseguiu, sim! Fico feliz que ele ___ (ter + fazer) uma cópia de segurança, porque o computador travou. Se ele não ___ (ter + guardar) o arquivo na nuvem, teríamos perdido tudo."}
         gaps:
           - tag: b2.subj.compostos
             answers: ["tenha feito"]
@@ -722,7 +718,7 @@ steps:
           - "Usá al menos un *futuro composto do subjuntivo* (*quando tivermos...* o *assim que você tiver...*)."
           - "Entre 5 y 7 oraciones."
         tips:
-          - "Recordá usar siempre *ter* como auxiliar (nunca *haver*) y mantener el participio invariable."
+          - "**Tip de uso:** En Brasil predomina *ter* como auxiliar (*haver* también es válido en estilo formal/literario) y el participio va siempre invariable."
           - "Poné tilde aguda en *tivéssemos*."
         checklist:
           - "Incluiste los tres tiempos compostos del subjuntivo."
@@ -760,7 +756,7 @@ steps:
           - "Revisá que no se cuele ningún *haya* o *hubiera* del español ni concordancias indebidas en el participio."
         checklist:
           - "Usaste el auxiliar *ter* en todas las formas compuestas."
-          - "Distinguiste bien *tenha* (presente/pasado reciente), *tivesse* (hipótesis irreal) y *tiver* (futuro anterior)."
+          - "Distinguiste bien *tenha* (hecho concluido en presente, pasado o futuro cercano), *tivesse* (hipótesis, concesión o deseo en pasado) y *tiver* (futuro anterior)."
           - "El registro es natural para nivel B2 en portugués brasileño."
         model: "Chegar ao final deste trimestre no Rio foi um marco importante para o nosso grupo. Embora tenhamos começado o projeto com recursos limitados, espero que todos tenham percebido o quanto evoluímos desde o primeiro encontro. Olhando para trás, percebo que várias escolhas pequenas fizeram diferença: se não tivéssemos escutado as críticas dos participantes na primeira oficina, talvez tivéssemos repetido os mesmos erros de organização. Também duvido que a divulgação tenha alcançado tanta gente apenas por acaso, pois a equipe trabalhou com muita constância. Agora estamos na fase de documentar cada aprendizado. Assim que tivermos publicado o relatório completo, vamos celebrar juntos e planejar os desafios do próximo semestre."
         reviewed: true

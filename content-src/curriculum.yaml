@@ -76,8 +76,8 @@ tags:
     title: "estar en presente"
     requires: [a1.pron.sujeito]
     orthographic: false
-    rule: "*estar* tiene una forma para cada persona del presente; la de *você/ele* y la de *vocês/eles* llevan tilde en la última sílaba."
-    rule_pt: "*estar* tem uma forma para cada pessoa do presente; as de *você/ele* e de *vocês/eles* têm acento na última sílaba."
+    rule: "*estar* es irregular en presente: tiene una forma para *eu*, una para *você/ele/ela/a gente* (con acento agudo en la última sílaba), una para *nós* y una para *vocês/eles/elas* (con til nasal *~*)."
+    rule_pt: "*estar* apresenta formas irregulares no presente: uma para *eu*, uma para *você/ele/ela/a gente* (com acento agudo na última sílaba), uma para *nós* e uma para *vocês/eles/elas* (com til *~*)."
     examples:
       - {pt: "Eu estou cansado.", es: "Estoy cansado.", dims: {"person": "eu"}}
       - {pt: "A Mia está na cozinha.", es: "Mia está en la cocina.", dims: {"person": "ele"}}
@@ -95,7 +95,7 @@ tags:
       - {pt: "Estou com fome.", es: "Tengo hambre.", dims: {"use": "com"}}
       - {pt: "Onde fica o banheiro?", es: "¿Dónde queda el baño?", dims: {"use": "ficar"}}
     curiosities:
-      - "En Brasil el hambre, el sueño, el frío y el apuro no se *tienen*: se *está con* ellos. *Estou com sono* es 'tengo sueño'."
+      - "Tip de uso: en Brasil lo más habitual para el hambre, el sueño, el frío y el apuro es *estar com* (*Estou com sono* = 'tengo sueño'); *ter fome/sono* también es gramatical, pero menos común en el habla diaria."
       - "*ficar* tiene dos caras: 'quedar' (*Onde fica a praia?*) y 'ponerse' (*Fiquei feliz*: me puse contento)."
 
   # ─────────────── A1 · Unidade 1 · Tema 2 ───────────────
@@ -116,21 +116,21 @@ tags:
     title: "Género: femenino"
     requires: []
     orthographic: false
-    rule: "El artículo sigue el género del sustantivo en portugués: las palabras en *-agem* son femeninas, aunque en español terminen en *-aje* y sean masculinas."
-    rule_pt: "O artigo segue o gênero do substantivo em português: as palavras em *-agem* são femininas."
+    rule: "El artículo sigue el género del sustantivo en portugués, que no siempre coincide con el español (la gran mayoría de los sustantivos en *-agem* son femeninos)."
+    rule_pt: "O artigo segue o gênero do substantivo em português, que nem sempre coincide com o espanhol (a grande maioria dos substantivos em *-agem* é feminina)."
     examples:
       - {pt: "A viagem foi longa.", es: "El viaje fue largo.", dims: {"gender": "f"}}
       - {pt: "A cor do quarto é bonita.", es: "El color del cuarto es lindo.", dims: {"gender": "f"}}
       - {pt: "O leite está na geladeira.", es: "La leche está en la heladera.", dims: {"gender": "m"}}
       - {pt: "O sal está ali.", es: "La sal está ahí.", dims: {"gender": "m"}}
     curiosities:
-      - "*-agem* = *-aje*, pero cambia de género: *a viagem* (el viaje), *a mensagem* (el mensaje), *a garagem* (el garaje), *a bagagem* (el equipaje)."
+      - "Tip de uso: casi todas las palabras en *-agem* (= *-aje*) son femeninas (*a viagem*, *a mensagem*, *a garagem*, *a bagagem*); hay excepciones raras como *o/a personagem*."
   a1.contr.em:
     title: "Contracción: em + artículo"
     requires: [a1.genero.masc, a1.genero.fem]
     orthographic: false
-    rule: "La preposición de lugar se junta con el artículo en una sola palabra, que sigue el género y el número del sustantivo; nunca se escriben separados."
-    rule_pt: "A preposição de lugar se junta ao artigo numa palavra só, que segue o gênero e o número do substantivo; nunca se escrevem separados."
+    rule: "La preposición de lugar se junta con el artículo definido en una sola palabra, que sigue el género y el número del sustantivo; delante de sustantivo nunca se escriben separados."
+    rule_pt: "A preposição de lugar se junta ao artigo definido numa palavra só, que segue o gênero e o número do substantivo; diante de substantivo não se escrevem separados."
     examples:
       - {pt: "O Tom está no quarto.", es: "Tom está en el cuarto.", dims: {"gender": "m"}}
       - {pt: "A toalha está na mochila.", es: "La toalla está en la mochila.", dims: {"gender": "f"}}
@@ -139,14 +139,14 @@ tags:
     title: "Contracción: de + artículo"
     requires: [a1.genero.masc, a1.genero.fem]
     orthographic: false
-    rule: "La preposición de origen y pertenencia se junta con el artículo en una sola palabra; los países llevan artículo y se juntan con ella, salvo unos pocos sin artículo (*Portugal*, *Cuba*), que no tienen con qué juntarse."
-    rule_pt: "A preposição de origem e posse se junta ao artigo numa palavra só; os países têm artigo e se juntam a ela, menos alguns sem artigo (*Portugal*, *Cuba*), que não têm com que se juntar."
+    rule: "La preposición de origen y pertenencia se junta con el artículo definido en una sola palabra; la mayoría de los países llevan artículo y se juntan con ella, salvo los países sin artículo (*Portugal*, *Cuba*), que no tienen con qué juntarse."
+    rule_pt: "A preposição de origem e posse se junta ao artigo definido numa palavra só; a maioria dos países tem artigo e se junta a ela, salvo os países sem artigo (*Portugal*, *Cuba*), que não têm com que se juntar."
     examples:
       - {pt: "A Mia é do Chile.", es: "Mia es de Chile.", dims: {"gender": "m"}}
       - {pt: "Eu sou da Argentina.", es: "Soy de Argentina.", dims: {"gender": "f"}}
       - {pt: "A chave do quarto está aqui.", es: "La llave del cuarto está acá.", dims: {"gender": "m"}}
     curiosities:
-      - "En portugués casi todos los países llevan artículo: *o Brasil*, *a Argentina*, *o Chile*, *a Espanha*. Por eso *do Brasil*, *da Argentina*. Las excepciones más conocidas: *Portugal*, *Cuba*, *Moçambique*, *Angola*."
+      - "En portugués la mayoría de los países llevan artículo: *o Brasil*, *a Argentina*, *o Chile*, *a Espanha*. Por eso *do Brasil*, *da Argentina*. Muchos otros van sin artículo: *Portugal*, *Cuba*, *Moçambique*, *Angola*, *Cabo Verde*, *Israel*."
 
   # ─────────────── A1 · Unidade 1 · Tema 3 ───────────────
   a1.presente.regular:
@@ -161,7 +161,7 @@ tags:
       - {pt: "Nós comemos às oito.", es: "Comemos a las ocho.", dims: {"person": "nos"}}
       - {pt: "Eles abrem a loja cedo.", es: "Ellos abren el negocio temprano.", dims: {"person": "eles"}}
     curiosities:
-      - "*morar* es 'vivir en un lugar' (*Eu moro no Rio*); *viver* es 'vivir' en general (*viver bem*). Un hispanohablante dice *vivo em…* y se entiende, pero suena a portuñol."
+      - "Tip de uso: en Brasil, para decir dónde está tu casa se prefiere *morar* (*Eu moro no Rio*); *viver em* también es gramatical y se usa, pero suele tener un sentido más general o formal (*viver bem*, *viver no exterior*)."
   a1.presente.irregular:
     title: "Presente irregular"
     requires: [a1.presente.regular]
@@ -175,7 +175,7 @@ tags:
       - {pt: "Eles podem vir às oito.", es: "Ellos pueden venir a las ocho.", dims: {"person": "eles"}}
       - {pt: "Vocês querem café?", es: "¿Ustedes quieren café?", dims: {"person": "eles"}}
     curiosities:
-      - "En portugués *poder* y *querer* nunca diptongan: *posso/pode* y *quero/quer*, sin la *ue/ie* del español."
+      - "En portugués, en el presente de indicativo *poder* y *querer* no diptongan en *ue/ie* como en español: *posso/pode* y *quero/quer* (en subjuntivo sí existe *queira*)."
       - "En Brasil, *ter* también reemplaza a *haber*: *Tem café na cozinha* ('Hay café en la cocina')."
       - "*tem* (singular) y *têm* (plural) suenan casi igual: el acento circunflejo marca el plural en la escritura."
   a1.som.nasal:
@@ -193,8 +193,8 @@ tags:
     title: "Vocales abiertas y cerradas"
     requires: []
     orthographic: false
-    rule: "El portugués tiene una *e* y una *o* abiertas (*é*, *ó*) y otras cerradas (*ê*, *ô*): la diferencia cambia la palabra, y el acento escrito la marca."
-    rule_pt: "O português tem um *e* e um *o* abertos (*é*, *ó*) e outros fechados (*ê*, *ô*): a diferença muda a palavra, e o acento escrito a marca."
+    rule: "El portugués distingue una *e* y una *o* abiertas (*é*, *ó*) y otras cerradas (*ê*, *ô*); cuando la palabra lleva acento gráfico según las reglas generales, el acento agudo marca timbre abierto y el circunflejo marca timbre cerrado."
+    rule_pt: "O português distingue um *e* e um *o* abertos (*é*, *ó*) e outros fechados (*ê*, *ô*); quando a palavra leva acento gráfico pelas regras gerais, o acento agudo indica timbre aberto e o circunflexo indica timbre fechado."
     examples:
       - {pt: "avó", es: "abuela", dims: {"sound": "aberta"}}
       - {pt: "avô", es: "abuelo", dims: {"sound": "fechada"}}
@@ -223,8 +223,8 @@ tags:
     title: "Possessivos"
     requires: [a1.genero.masc, a1.genero.fem]
     orthographic: false
-    rule: "El posesivo concuerda en género y número con la cosa poseída (no con quien la tiene); en Brasil, para hablar de una tercera persona se usa la forma con *de* + pronombre detrás del sustantivo."
-    rule_pt: "O possessivo concorda em gênero e número com a coisa possuída (não com quem a tem); no Brasil, para falar de uma terceira pessoa usa-se a forma com *de* + pronome depois do substantivo."
+    rule: "El posesivo concuerda en género y número con la cosa poseída (no con quien la tiene); en Brasil, para hablar de una tercera persona suele usarse la forma con *de* + pronombre detrás del sustantivo."
+    rule_pt: "O possessivo concorda em gênero e número com a coisa possuída (não com quem a tem); no Brasil, para falar de uma terceira pessoa costuma-se usar a forma com *de* + pronome depois do substantivo."
     examples:
       - {pt: "Meu quarto é pequeno.", es: "Mi cuarto es chico.", dims: {"owner": "eu", "gender": "m"}}
       - {pt: "Minha mala está pronta.", es: "Mi valija está lista.", dims: {"owner": "eu", "gender": "f"}}
@@ -240,8 +240,8 @@ tags:
     title: "Demonstrativos"
     requires: [a1.contr.em, a1.contr.de]
     orthographic: false
-    rule: "El demostrativo concuerda en género y número con el sustantivo y se contrae siempre con *em* y *de*; las formas neutras invariables nunca acompañan a un sustantivo."
-    rule_pt: "O demonstrativo concorda em gênero e número com o substantivo e sempre se contrai com *em* e *de*; as formas neutras invariáveis nunca acompanham um substantivo."
+    rule: "El demostrativo concuerda en género y número con el sustantivo y se contrae con *em* y *de* cuando introduce un complemento; las formas neutras invariables nunca acompañan a un sustantivo."
+    rule_pt: "O demonstrativo concorda em gênero e número com o substantivo e contrai-se com *em* e *de* quando introduz um complemento; as formas neutras invariáveis nunca acompanham um substantivo."
     examples:
       - {pt: "Esse casaco é caro.", es: "Ese/este abrigo es caro.", dims: {"dist": "perto", "gender": "m"}}
       - {pt: "Essa loja abre cedo.", es: "Esa/esta tienda abre temprano.", dims: {"dist": "perto", "gender": "f"}}
@@ -252,7 +252,7 @@ tags:
       - {pt: "Gosto daquela música.", es: "Me gusta aquella música.", dims: {"dist": "longe", "prep": "de"}}
     curiosities:
       - "En el portugués hablado de Brasil, *esse/essa/isso* cubre tanto lo cercano como lo intermedio; *este/esta/isto* aparece más en textos escritos."
-      - "Igual que los artículos, los demostrativos se funden con *em* y *de*: nunca *em esse* ni *de aquele*, siempre *nesse* y *daquele*."
+      - "Igual que los artículos, en complementos de lugar u objeto los demostrativos se funden con *em* y *de*: *nesse* y *daquele* (solo quedan separados cuando el demostrativo encabeza el sujeto de un infinitivo: *antes de esse trem sair*)."
 
   # ─────────────── A1 · Unidade 4 · Tema 1 ───────────────
   a1.ir.infinitivo:
@@ -283,16 +283,16 @@ tags:
       - {pt: "Nós estamos esperando o barco.", es: "Estamos esperando el barco.", dims: {"person": "nos", "conj": "ar"}}
       - {pt: "Eles estão lendo na varanda.", es: "Ellos están leyendo en el balcón.", dims: {"person": "eles", "conj": "er"}}
     curiosities:
-      - "El gerundio en portugués es 100% regular: nunca existe *-iendo* como en español. Incluso los verbos más irregulares siguen la regla: *fazendo*, *dormindo*, *indo*, *vindo*, *lendo*."
-      - "En el portugués hablado de Brasil es muy común acortar el auxiliar (*tô estudando*, *tá chovendo*, *tão chegando*), pero en la escritura estándar se usa *estou / está / estão*."
+      - "El gerundio en portugués es regular: nunca existe *-iendo* como en español. Incluso los verbos irregulares siguen la formación: *fazendo*, *dormindo*, *indo*, *vindo*, *lendo* (solo *pôr* y sus derivados pierden el circunflejo: *pondo*)."
+      - "Tip de uso: en el portugués hablado de Brasil es muy común acortar el auxiliar (*tô estudando*, *tá chovendo*, *tão chegando*), pero en la escritura estándar se usa *estou / está / estão*."
 
   # ─────────────── A1 · Unidade 5 · Tema 1 ───────────────
   a1.preposicoes:
     title: "Preposições de lugar e de tempo"
     requires: [a1.contr.em, a1.contr.de]
     orthographic: false
-    rule: "Las preposiciones de lugar y tiempo siguen el uso propio del portugués y se contraen siempre que van delante de un artículo; las locuciones de ubicación llevan preposición de enlace."
-    rule_pt: "As preposições de lugar e de tempo seguem o uso próprio em português e se contraem sempre que vêm antes de um artigo; as locuções de localização levam preposição de ligação."
+    rule: "Las preposiciones de lugar y tiempo siguen el uso propio del portugués y se contraen cuando van delante de un sustantivo con artículo definido; las locuciones de ubicación llevan preposición de enlace."
+    rule_pt: "As preposições de lugar e de tempo seguem o uso próprio em português e contraem-se diante de substantivo com artigo definido; as locuções de localização levam preposição de ligação."
     examples:
       - {pt: "A farmácia fica perto da pousada.", es: "La farmacia queda cerca de la pousada.", dims: {"kind": "lugar"}}
       - {pt: "O livro está em cima da mesa.", es: "El libro está encima de la mesa.", dims: {"kind": "lugar"}}
@@ -300,15 +300,15 @@ tags:
       - {pt: "Eu estudo português de manhã.", es: "Estudio portugués a la mañana.", dims: {"kind": "tempo"}}
       - {pt: "Nós vamos sair no sábado.", es: "Vamos a salir el sábado.", dims: {"kind": "tempo"}}
     curiosities:
-      - "En portugués los días de la semana llevan contracción con *em* (*na segunda*, *no sábado*), no el artículo solo como en español ('el sábado')."
-      - "Las partes del día usan *de* (*de manhã*, *de tarde*, *de noite*) o *à* (*à tarde*, *à noite*), nunca *por la mañana*."
+      - "En portugués, para situar un evento en un día de la semana se usa contracción con *em* (*na segunda*, *no sábado*), no el artículo solo como en español ('el sábado')."
+      - "Las partes del día usan *de* (*de manhã*, *de tarde*, *de noite*), *pela* (*pela manhã*, *pela tarde*) o *à* (*à tarde*, *à noite*), nunca la forma sin contraer *por a manhã*."
   # ─────────────── A1 · Unidade 5 · Tema 2 ───────────────
   a1.numeros:
     title: "Números, horas e datas"
     requires: []
     orthographic: false
-    rule: "En portugués el número uno y el dos concuerdan en género con el sustantivo; la hora usa concordancia de singular o plural, y en las fechas el primer día del mes usa ordinal."
-    rule_pt: "Em português os números um e dois concordam em gênero com o substantivo; a hora segue concordância de singular ou plural, e nas datas o primeiro dia do mês usa ordinal."
+    rule: "En portugués el número uno y el dos concuerdan en género con el sustantivo; la hora usa concordancia de singular o plural, y en Brasil el primer día del mes usa ordinal en la lengua estándar."
+    rule_pt: "Em português os números um e dois concordam em gênero com o substantivo; a hora segue concordância de singular ou plural, e no Brasil o primeiro dia do mês usa ordinal na norma padrão."
     examples:
       - {pt: "Eu tenho duas malas.", es: "Tengo dos valijas.", dims: {"kind": "numero"}}
       - {pt: "Agora é uma e meia.", es: "Ahora es la una y media.", dims: {"kind": "hora"}}
@@ -346,7 +346,7 @@ tags:
       - {pt: "Eu quero aprender português.", es: "Quiero aprender portugués.", dims: {"verb": "querer"}}
     curiosities:
       - "Trampa clásica del español: con *gostar* el sujeto es quien siente el gusto (*Eu gosto de café*, no *Me gosta*)."
-      - "*precisar* lleva *de* antes de un sustantivo (*preciso de ajuda*), pero va sin *de* antes de un infinitivo (*preciso estudar*)."
+      - "Tip de uso: *precisar* lleva *de* antes de un sustantivo (*preciso de ajuda*); antes de un infinitivo admite ambas formas (*preciso estudar* y *preciso de estudar*), pero en Brasil se prefiere sin *de*."
 
   # ─────────────── A2 · Unidade 1 ───────────────
   a2.perfeito.irregular:
@@ -367,8 +367,8 @@ tags:
     title: "Pretérito imperfeito"
     requires: [a1.perfeito.regular]
     orthographic: false
-    rule: "En el pretérito imperfecto, la primera conjugación usa terminación con *v*, la segunda y la tercera comparten otra desinencia regular, y solo cuatro verbos tienen formas irregulares."
-    rule_pt: "No pretérito imperfeito, a primeira conjugação usa terminação com *v*, a segunda e a terceira compartilham outra desinência regular, e apenas quatro verbos têm formas irregulares."
+    rule: "En el pretérito imperfecto, la primera conjugación usa terminación con *v*, la segunda y la tercera comparten otra desinencia regular, y solo cuatro verbos base (y sus derivados) tienen formas irregulares."
+    rule_pt: "No pretérito imperfeito, a primeira conjugação usa terminação com *v*, a segunda e a terceira compartilham outra desinência regular, e apenas quatro verbos-base (e seus derivados) têm formas irregulares."
     examples:
       - {pt: "Quando eu morava lá, caminhava todo dia.", es: "Cuando vivía allá, caminaba todos los días.", dims: {"conj": "ar"}}
       - {pt: "Nós comíamos frutas na feira.", es: "Comíamos frutas en la feria.", dims: {"conj": "er"}}
@@ -376,7 +376,7 @@ tags:
       - {pt: "Eles tinham um cachorro pequeno.", es: "Ellos tenían un perro chico.", dims: {"conj": "irreg"}}
     curiosities:
       - "En portugués *-ar* usa *-ava* (no *-aba* como en español): *falava*, *morava*, *trabalhava*."
-      - "Solo cuatro verbos son irregulares en imperfecto: *ser* (*era*), *ter* (*tinha*), *vir* (*vinha*) y *pôr* (*punha*)."
+      - "Solo cuatro verbos (y sus derivados, como *manter, propor, convir*) son irregulares en imperfecto: *ser* (*era*), *ter* (*tinha*), *vir* (*vinha*) y *pôr* (*punha*)."
   # ─────────────── A2 · Unidade 2 ───────────────
   a2.perfeito.imperfeito:
     title: "Perfeito ou imperfeito"
@@ -403,8 +403,8 @@ tags:
       - {pt: "A Ana nos ajudou muito.", es: "Ana nos ayudó mucho.", dims: {"pron": "nos"}}
       - {pt: "Eu o vi na festa e gostei muito!", es: "Lo vi en la fiesta y me gustó mucho.", dims: {"pron": "o_lo"}}
     curiosities:
-      - "En el Brasil hablado es normal combinar *você* con *te* (*Eu te aviso*, *Posso te ajudar?*)."
-      - "Con *não*, *nunca*, *já*, *sempre* y pronombres interrogativos, el pronombre va siempre antes del verbo (*Não me lembro*)."
+      - "Tip de uso: en el Brasil hablado es normal combinar *você* con *te* (*Eu te aviso*, *Posso te ajudar?*)."
+      - "Con *não*, *nunca*, *já*, *sempre* y pronombres interrogativos (sin pausa o coma intermedia), el pronombre va delante del verbo (*Não me lembro*)."
   # ─────────────── A2 · Unidade 3 ───────────────
   a2.comparativos:
     title: "Comparativos e superlativos"
@@ -419,7 +419,7 @@ tags:
       - {pt: "Essa praia é a mais bonita da ilha.", es: "Esa playa es la más linda de la isla.", dims: {"grade": "super_rel"}}
     curiosities:
       - "Para comparar igualdad, en portugués se usa *tão ... quanto* (o *tão ... como*); para cantidad, *tanto ... quanto*."
-      - "Los cuatro irregulares clave: *melhor*, *pior*, *maior*, *menor* (nunca *mais bom* ni *mais grande*)."
+      - "Tip de uso: al comparar dos entidades en Brasil se usan *melhor*, *pior*, *maior*, *menor* (*mais pequeno* existe en Portugal y en las gramáticas; *mais bom/grande* se usa al comparar dos cualidades de un mismo ser)."
   a2.imperativo:
     title: "Imperativo"
     requires: [a1.presente.irregular]
@@ -460,7 +460,7 @@ tags:
       - {pt: "A gente se encontra na praça.", es: "Nos encontramos en la plaza.", dims: {"person": "ele"}}
       - {pt: "Eles se sentam na varanda.", es: "Ellos se sientan en el balcón.", dims: {"person": "eles"}}
     curiosities:
-      - "Atención a la asimetría con el español: en Brasil *acordar* ('despertarse') y *dormir* ('dormirse') no son reflexivos (*Eu acordo cedo*, nunca *Eu me acordo cedo*)."
+      - "Atención a la asimetría con el español: en el sentido de 'despertarse' y 'dormirse', en portugués *acordar* y *dormir* no llevan pronombre reflexivo (*Eu acordo cedo*)."
       - "Con *você* el reflexivo estándar es *se* (*Você se sente bem?*), igual que con *ele/ela/a gente/eles*."
 
   # ─────────────── B1 · Unidade 1 ───────────────
@@ -477,7 +477,7 @@ tags:
       - {pt: "É bom que nós tenhamos tempo.", es: "Es bueno que tengamos tiempo.", dims: {"trigger": "avaliacao"}}
     curiosities:
       - "Igual que en español, *talvez* delante del verbo exige subjuntivo (*Talvez chova*), pero detrás del verbo admite indicativo (*Chove, talvez*)."
-      - "Cuidá los seis irregulares: *seja*, *esteja*, *vá*, *dê*, *saiba*, *queira*."
+      - "Cuidá los siete irregulares clave: *seja*, *esteja*, *vá*, *dê*, *saiba*, *queira*, *haja*."
   b1.subj.futuro:
     title: "Futuro do subjuntivo"
     requires: [b1.subj.presente]
@@ -490,7 +490,7 @@ tags:
       - {pt: "Assim que eles puderem, ligam.", es: "Apenas puedan, llaman.", dims: {"reg": "irreg"}}
       - {pt: "Se você for ao centro, traga pão.", es: "Si vas al centro, traé pan.", dims: {"reg": "irreg"}}
     curiosities:
-      - "¡Gran trampa para hispanohablantes! En portugués *quando* + futuro y *se* + futuro NUNCA llevan presente de indicativo ni presente de subjuntivo: siempre futuro de subjuntivo (*Quando eu for*, *Se você fizer*)."
+      - "¡Gran trampa para hispanohablantes! En portugués, para hechos futuros o eventuales tras *quando* y *se* NUNCA va presente de indicativo ni presente de subjuntivo: siempre futuro de subjuntivo (*Quando eu for*, *Se você fizer*; en hechos habituales sí va indicativo: *Se chove, fico em casa*)."
       - "Truco infalible: agarrá la 3.ª persona plural del perfecto (*fizeram*, *tiveram*, *foram*) y sacale *-am* → *fizer*, *tiver*, *for*."
   # ─────────────── B1 · Unidade 2 ───────────────
   b1.subj.imperfeito:
@@ -517,7 +517,7 @@ tags:
       - {pt: "Eu trouxe o mapa para eles verem o caminho.", es: "Traje el mapa para que ellos vean el camino.", dims: {"person": "eles"}}
       - {pt: "Antes de vocês saírem, fechem a janela.", es: "Antes de que salgan, cierren la ventana.", dims: {"person": "eles"}}
     curiosities:
-      - "¡Rasgo único del portugués! Donde el español necesita *para que + subjuntivo* ('para que ellos vean'), el portugués suele usar *para + sujeto + infinitivo flexionado* (*para eles verem*)."
+      - "¡Rasgo distintivo del portugués frente al español (compartido con el gallego)! Donde el español necesita *para que + subjuntivo* ('para que ellos vean'), el portugués suele usar *para + sujeto + infinitivo flexionado* (*para eles verem*)."
   # ─────────────── B1 · Unidade 3 ───────────────
   b1.passiva:
     title: "Particípio e voz passiva"
@@ -567,7 +567,7 @@ tags:
       - {pt: "O ônibus atrasou; portanto, chegamos tarde.", es: "El colectivo se atrasó; por lo tanto, llegamos tarde.", dims: {"type": "consequencia"}}
       - {pt: "Além disso, o ingresso era barato.", es: "Además, la entrada era barata.", dims: {"type": "adicao"}}
     curiosities:
-      - "Cuidá falsos amigos entre conectores: *porém* y *contudo* significan 'pero / sin embargo', *portanto* es 'por lo tanto', y *embora* es 'aunque' (y SIEMPRE exige subjuntivo)."
+      - "Cuidá falsos amigos entre conectores: *porém* y *contudo* significan 'pero / sin embargo', *portanto* es 'por lo tanto', y *embora* es 'aunque' (y con verbo conjugado exige siempre subjuntivo)."
 
   # ─────────────── B2 · Unidade 1 ───────────────
   b2.subj.adverbial:
@@ -605,7 +605,7 @@ tags:
       - {pt: "O autor cujo livro li ontem vem ao Rio.", es: "El autor cuyo libro leí ayer viene a Rio.", dims: {"form": "cujo"}}
       - {pt: "O bairro onde ficamos era bem tranquilo.", es: "El barrio donde nos quedamos era muy tranquilo.", dims: {"form": "onde"}}
     curiosities:
-      - "Regla de oro de *cujo / cuja / cujos / cujas*: nunca lleva artículo después (*o filme cuja diretora...*, jamás *cuja a diretora*)."
+      - "Regla de sintaxis: *cujo / cuja / cujos / cujas* nunca lleva artículo después (*o filme cuja diretora...*, jamás *cuja a diretora*)."
   # ─────────────── B2 · Unidade 2 ───────────────
   b2.registro:
     title: "Registro formal e informal"
@@ -630,7 +630,7 @@ tags:
       - {pt: "A proposta foi aceita pela equipe.", es: "La propuesta fue aceptada por el equipo.", dims: {"form": "curto"}}
       - {pt: "A luz estava acesa na varanda.", es: "La luz estaba prendida en el balcón.", dims: {"form": "curto"}}
     curiosities:
-      - "Los pares más útiles: *aceitado / aceito*, *entregado / entregue*, *pagado / pago*, *acendido / aceso*, *imprimido / impresso*, *elegido / eleito*, *salvado / salvo*."
+      - "Los pares más útiles: *aceitado / aceito*, *entregado / entregue*, *acendido / aceso*, *imprimido / impresso*, *elegido / eleito*, *salvado / salvo* (y con *pagar, ganhar, gastar*, la norma culta brasileña actual usa *pago, ganho, gasto* incluso con *ter* y *haver*)."
 
   # ─────────────── C1 · Unidade 1 ───────────────
   c1.mesoclise:

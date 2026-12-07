@@ -15,9 +15,9 @@ function fold(s) {
   return strip(lower(s));
 }
 
-// Palabras que sin la tilde son OTRA palabra: ahí la tilde no se tolera nunca (*é* es "es"; *e* es "y").
+// Palabras donde omitir o cambiar la tilde forma OTRA palabra real (o confunde pares mínimos como avó/avô, mantém/mantêm).
 const CONTRASTIVE = new Set(['é', 'está', 'estás', 'nós', 'à', 'às', 'dá', 'dás', 'dê', 'têm', 'vêm', 'pôr', 'pôde', 'avó', 'avô',
-  'sé', 'pé', 'pás', 'nó', 'pôs',
+  'sé', 'nó',
   'país', 'chegará', 'análise', 'mantém', 'mantêm', 'contém', 'contêm', 'obtém', 'obtêm', 'más', 'saía', 'saíamos', 'dúvida', 'início', 'prática', 'público']);
 const words = (s) => s.match(/[\p{L}\p{M}]+/gu) ?? [];
 const count = (xs, x) => xs.filter((y) => y === x).length;

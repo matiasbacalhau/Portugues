@@ -18,7 +18,7 @@ const EVALUATED_OK_PT = 'O tema deste exercício está certo: o erro está na pa
 // Devolución de cada tipo de error que no es de gramática (classify.js). Nombran el tipo, nunca la respuesta (regla 3).
 export const TYPED = {
   spelling: {rule: 'Hay una palabra mal escrita: revisá lo subrayado.', rule_pt: 'Tem uma palavra escrita errado: confira a parte sublinhada.'},
-  accent: {rule: 'Con esa tilde (o sin ella) es otra palabra: revisá lo subrayado.', rule_pt: 'Com esse acento (ou sem ele) é outra palavra: confira a parte sublinhada.'},
+  accent: {rule: 'Hay un error de acento o diacrítico (o cambia la palabra): revisá lo subrayado.', rule_pt: 'Há um erro de acento ou sinal gráfico (ou muda a palavra): confira a parte sublinhada.'},
   content: {rule: 'La gramática está bien, pero lo subrayado no corresponde con lo que se pide.', rule_pt: 'A gramática está certa, mas a parte sublinhada não corresponde ao que se pede.'},
   reading: {rule: 'La gramática está bien, pero la respuesta no coincide con lo que dice el texto: volvé a leerlo.', rule_pt: 'A gramática está certa, mas a resposta não bate com o texto: releia.'},
   unknown: {rule: 'Tu respuesta no coincide con lo esperado: revisá lo subrayado.', rule_pt: 'A resposta não coincide com o esperado: confira a parte sublinhada.'},

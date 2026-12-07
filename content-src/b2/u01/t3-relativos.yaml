@@ -14,8 +14,8 @@ ficha:
   short:
     - "En portugués culto, *o qual / a qual / os quais / as quais* concuerda en género y número con el antecedente, evita ambigüedades y se contrae con preposiciones: *no qual*, *da qual*, *pelo qual*, *à qual*."
     - "*cujo / cuja / cujos / cujas* expresa posesión ('cuyo/a'), concuerda con el sustantivo que viene **después** y **nunca** lleva artículo detrás: *a autora cujo livro li*, nunca ~~cujo o livro~~."
-    - "*quem* se refiere solo a personas y, cuando tiene antecedente expreso, lleva siempre una preposición delante: *o editor com quem conversei*, *a pesquisadora de quem falamos*."
-    - "*onde* y *aonde* se usan únicamente para **lugares físicos** (*onde* = posición fija; *aonde* = movimiento con verbos que rigen *a*). Para textos, épocas o ideas, usá *em que* o *no qual / na qual*."
+    - "*quem* se refiere a personas (o entidades personificadas) y, cuando tiene antecedente expreso, lleva siempre una preposición delante: *o editor com quem conversei*, *a pesquisadora de quem falamos*."
+    - "*onde* y *aonde* se reservan para **lugares físicos** (*onde* = posición fija; *aonde* = movimiento con verbos que rigen *a*). **Tip de uso:** Para tiempos, ideas abstractas o publicaciones (como revistas o artículos en pruebas formales), usá *em que* o *no qual / na qual*."
   table:
     head: ["Relativo", "Uso principal", "Regla clave", "Ejemplo"]
     rows:
@@ -26,8 +26,8 @@ ficha:
   more:
     - "Contracciones de *o qual*: *em* → *no qual / na qual / nos quais / nas quais*; *de* → *do qual / da qual / dos quais / das quais*; *por* → *pelo qual / pela qual*; *a* → *ao qual / à qual* (con crase en femenino)."
     - "Si el verbo o el sustantivo pide preposición antes de *cujo*, esta va delante: *a pesquisadora de cujos dados partimos*, *o jornal em cujas páginas o texto saiu*."
-    - "Usar *onde* para cosas abstractas (~~o artigo onde ele explica~~) es un error frecuente en textos formales; reemplazalo siempre por *no qual / na qual* o *em que*."
-    - "Tras preposiciones más largas (*sobre, para, sem, contra, durante, segundo*), el portugués formal prefiere *o qual / a qual* antes que *que*: *o tema sobre o qual escrevi*."
+    - "**Tip de uso:** En la norma culta estricta de exámenes, evitá *onde* para épocas o conceptos abstractos (y para publicaciones impresas como ~~o artigo onde ele explica~~); reemplazalo por *no qual / na qual* o *em que*."
+    - "Tras preposiciones más largas (*sobre, para, sem, contra*), y obligatoriamente tras *durante, segundo, conforme, mediante*, el portugués formal emplea *o qual / a qual* antes que *que*: *o tema sobre o qual escrevi*."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -146,7 +146,7 @@ steps:
         dims: {form: qual, prep: contracao}
         errors:
           - {answer: "na qual", rule: "El antecedente es masculino singular."}
-          - {answer: "onde", rule: "Una publicación no es un lugar físico: usá la contracción de *em* con el relativo variable."}
+          - {answer: "onde", rule: "**Tip de uso:** En el registro culto estricto, una publicación se trata como medio y no como lugar físico: usá la contracción de *em* con el relativo variable."}
         reviewed: true
 
       - id: b2t3-2-gap-na-qual
@@ -159,7 +159,7 @@ steps:
         dims: {form: qual, prep: contracao}
         errors:
           - {answer: "no qual", rule: "El antecedente es femenino singular."}
-          - {answer: "onde", rule: "Una publicación no es un lugar físico."}
+          - {answer: "onde", rule: "**Tip de uso:** En textos formales de norma culta, reservá *onde* para lugares físicos y usá la contracción de *em* con el relativo variable."}
         reviewed: true
 
       - id: b2t3-2-gap-dos-quais
@@ -370,29 +370,29 @@ steps:
             prompt: "O que a autora da resenha encontrou na livraria do centro?"
             options:
               - {text: "O novo livro da jornalista Marina Lemos.", correct: true}
-              - {text: "Uma coleção de jornais antigos à venda.", rule: "Os jornais antigos são tema de um capítulo, não o que ela comprou.", content: true}
-              - {text: "Um ensaio escrito apenas pelo historiador.", rule: "O historiador dividiu o prefácio com Marina.", content: true}
+              - {text: "Uma coleção de jornais antigos à venda.", rule: "Los diarios antiguos son tema de un capítulo, no lo que ella compró.", content: true}
+              - {text: "Um ensaio escrito apenas pelo historiador.", rule: "El historiador compartió el prólogo con Marina.", content: true}
             dims: {form: cujo, prep: posse}
           - tag: b2.relativos
             prompt: "Qual é o foco do capítulo ao qual a resenhista dedicou mais atenção?"
             options:
               - {text: "Os antigos jornais cariocas e relatos inéditos de leitores.", correct: true}
-              - {text: "A rotina atual das livrarias independentes do Rio.", rule: "A livraria aparece apenas no início, como local da compra.", content: true}
-              - {text: "A infância de Marina Lemos na zona portuária.", rule: "O texto fala de reportagens sobre a zona portuária, não da infância dela.", content: true}
+              - {text: "A rotina atual das livrarias independentes do Rio.", rule: "La librería aparece solo al comienzo, como lugar de la compra.", content: true}
+              - {text: "A infância de Marina Lemos na zona portuária.", rule: "El texto habla de reportajes sobre la zona portuaria, no de su infancia.", content: true}
             dims: {form: qual, prep: contracao}
           - tag: b2.relativos
             prompt: "Com quem a resenhista conversou no lançamento?"
             options:
               - {text: "Com o historiador que dividiu o prefácio com Marina.", correct: true}
-              - {text: "Com o diretor da biblioteca do centro.", rule: "A biblioteca é citada pelo historiador como local de pesquisa.", content: true}
-              - {text: "Com um leitor citado nos microfilmes.", rule: "Os relatos são de leitores do século passado.", content: true}
+              - {text: "Com o diretor da biblioteca do centro.", rule: "La biblioteca es citada por el historiador como lugar de investigación.", content: true}
+              - {text: "Com um leitor citado nos microfilmes.", rule: "Los relatos son de lectores del siglo pasado.", content: true}
             dims: {form: quem, prep: simples}
           - tag: b2.relativos
             prompt: "Por que o texto usa *nos quais* para falar dos ensaios, mas *onde* para a biblioteca?"
             options:
               - {text: "Porque a biblioteca é um lugar físico e os ensaios são textos.", correct: true}
-              - {text: "Porque *onde* só se usa no singular.", rule: "A diferença não é de número, mas de natureza física ou abstrata.", content: true}
-              - {text: "Porque *nos quais* só se aplica a livros de história.", rule: "Esse relativo serve para qualquer antecedente masculino plural.", content: true}
+              - {text: "Porque *onde* só se usa no singular.", rule: "La diferencia no es de número, sino entre un lugar físico y un texto o idea.", content: true}
+              - {text: "Porque *nos quais* só se aplica a livros de história.", rule: "Ese relativo sirve para cualquier antecedente masculino plural.", content: true}
             dims: {form: onde, prep: lugar}
         reviewed: true
 
@@ -425,7 +425,7 @@ steps:
         tag: b2.relativos
         from: es
         source: "La periodista con quien hablé escribió la reseña."
-        answers: ["A jornalista com quem falei escreveu a resenha.", "A jornalista com quem conversei escreveu a resenha."]
+        answers: ["A jornalista com quem falei escreveu a resenha.", "A jornalista com quem conversei escreveu a resenha.", "A jornalista com a qual falei escreveu a resenha.", "A jornalista com a qual conversei escreveu a resenha."]
         dims: {form: quem, prep: simples}
         errors:
           - {answer: "A jornalista com que falei escreveu a resenha.", rule: "Con antecedente humano y preposición se usa el relativo específico de persona."}
@@ -451,7 +451,7 @@ steps:
         answers: ["O artigo no qual citei os dados saiu ontem."]
         dims: {form: qual, prep: contracao}
         errors:
-          - {answer: "O artigo onde citei os dados saiu ontem.", rule: "Para textos o ideas abstractas se usa la contracción de *em* con el relativo variable, nunca el espacial."}
+          - {answer: "O artigo onde citei os dados saiu ontem.", rule: "**Tip de uso:** En registro culto estricto, para publicaciones o ideas abstractas se usa la contracción de *em* con el relativo variable."}
           - {answer: "O artigo em o qual citei os dados saiu ontem.", rule: "La preposición *em* siempre se contrae con el artículo del relativo variable."}
         reviewed: true
 
@@ -553,7 +553,7 @@ steps:
             dims: {form: qual, prep: contracao}
             errors:
               - {answer: "no qual", rule: "El antecedente es femenino singular."}
-              - {answer: "onde", rule: "Una publicación no es un lugar físico."}
+              - {answer: "onde", rule: "**Tip de uso:** En registro culto se reserva *onde* para espacios físicos; aquí usá la contracción de *em* con el relativo variable."}
         reviewed: true
 
       - id: b2t3-4-tf-unir-sobre
@@ -603,7 +603,7 @@ steps:
         scene: {title: "Dicas de pesquisa", context: "19:40 · o Martín pergunta sobre os arquivos históricos do Rio", context_es: "19:40 · el Martín pregunta por los archivos históricos de Río"}
         bubbles:
           - {who: them, text: "Você recomenda algum lugar bom para consultar jornais antigos aqui no Rio?"}
-          - {who: me, text: "A biblioteca ___ (relativo de lugar) eu pesquiso fica no centro. Amanhã posso te mostrar o arquivo ___ (relativo de lugar) irei buscar as edições de 1950."}
+          - {who: me, text: "A biblioteca ___ (relativo de lugar) eu pesquiso fica no centro. Amanhã posso te mostrar o arquivo ___ (relativo de lugar) irei para consultar as edições de 1950."}
         gaps:
           - tag: b2.relativos
             answers: ["onde"]

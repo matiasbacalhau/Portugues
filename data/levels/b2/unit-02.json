@@ -13,8 +13,8 @@
    "ficha": {
     "short": [
      "En el portugués de Brasil la distancia entre el **habla cotidiana** y la **escritura formal** es mucho mayor que en español. Cambiar de un chat con amigos a un correo institucional exige ajustar pronombres, verbos, saludos y vocabulario de forma coherente.",
-     "En la lengua oral vas a escuchar todo el tiempo reducciones como ***pra*** (*para / para a*), ***pro*** (*para o*), ***tô*** (*estou*), ***tá*** (*está*), ***tamos*** (*estamos*) y ***tão*** (*estão*): *Tô indo pro trabalho*, *Tá tudo certo pra reunião*. Reconocelas al oír o leer mensajes relajados, pero **nunca** las lleves a textos formales: ahí siempre van *para a, para o, estou, está, estamos, estão*.",
-     "Cinco cambios gramaticales clave al pasar al registro formal: ***cadê*** → ***onde está / onde estão***, ***a gente*** → ***nós*** (con concordancia en 1.ª persona plural), ***tem*** existencial → ***há*** (siempre invariable), y ***ir + infinitivo*** (*vamos enviar*) → **futuro sintético** (*enviaremos*).",
+     "En la lengua oral vas a escuchar todo el tiempo reducciones como ***pra*** (*para / para a*), ***pro*** (*para o*), ***tô*** (*estou*), ***tá*** (*está*), ***tamos*** (*estamos*) y ***tão*** (*estão*): *Tô indo pro trabalho*, *Tá tudo certo pra reunião*. Reconocelas al oír o leer mensajes relajados, pero **nunca** las lleves a textos formales: ahí siempre van *para, para a, para o, estou, está, estamos, estão*.",
+     "Cuatro cambios gramaticales clave al pasar al registro formal: ***cadê*** → ***onde está / onde estão***, ***a gente*** → ***nós*** (con concordancia en 1.ª persona plural), ***tem*** existencial → ***há*** (siempre invariable), y ***ir + infinitivo*** (*vamos enviar*) → **futuro sintético** (*enviaremos*).",
      "El léxico y las fórmulas de cortesía también cambian de capa: ***oi / valeu / legal*** pasan a ***prezado(a) / agradeço / adequado(a)***, y verbos cotidianos como ***achar / pedir / falar*** pasan a ***considerar / solicitar / informar***."
     ],
     "table": {
@@ -711,9 +711,11 @@
        ],
        "wrong": 2,
        "corrections": [
-        "agradeço"
+        "agradeço",
+        "obrigado",
+        "obrigada"
        ],
-       "rule": "No mezcles un saludo institucional con una expresión coloquial: usá el verbo formal en primera persona.",
+       "rule": "No mezcles un saludo institucional con una expresión coloquial: usá el verbo formal en primera persona o una fórmula cortés de agradecimiento.",
        "dims": {
         "reg": "formal",
         "feature": "saudacao"
@@ -882,7 +884,10 @@
        ],
        "wrong": 5,
        "corrections": [
-        "adequado"
+        "adequado",
+        "apropriado",
+        "positivo",
+        "favorável"
        ],
        "rule": "En un documento institucional, reemplazá el adjetivo coloquial por uno de registro culto.",
        "dims": {
@@ -1145,7 +1150,10 @@
        ],
        "wrong": 5,
        "corrections": [
-        "adequado"
+        "adequado",
+        "apropriado",
+        "positivo",
+        "favorável"
        ],
        "rule": "Evitá adjetivos de charla informal en informes técnicos.",
        "dims": {
@@ -1200,7 +1208,8 @@
        ],
        "wrong": 0,
        "corrections": [
-        "Prezado"
+        "Prezado",
+        "Caro"
        ],
        "rule": "Para abrir un correo institucional, reemplazá el saludo de chat por una fórmula cortés.",
        "dims": {
@@ -1256,7 +1265,9 @@
        ],
        "wrong": 1,
        "corrections": [
-        "considero"
+        "considero",
+        "entendo",
+        "julgo"
        ],
        "rule": "En textos formales, sustituí *achar* por un verbo de opinión más preciso.",
        "dims": {
@@ -1311,7 +1322,8 @@
        ],
        "wrong": 2,
        "corrections": [
-        "informo"
+        "informo",
+        "comunico"
        ],
        "rule": "Con encabezado institucional, usá un verbo de comunicación formal en lugar de *falar*.",
        "dims": {
@@ -1895,9 +1907,9 @@
    "ficha": {
     "short": [
      "En portugués, muchos verbos (*verbos abundantes*) tienen **dos participios**: uno **regular** (*-ado / -ido*) y uno **corto o irregular** (*aceito, entregue, pago, aceso, impresso, eleito, salvo, gasto, ganho, solto, limpo, seco*).",
-     "Con los auxiliares ***ter*** y ***haver*** (voz activa), la norma culta usa el **participio regular**, siempre **invariable**: *O cliente tinha aceitado a proposta*, *A equipe havia entregado o relatório*.",
+     "Con los auxiliares ***ter*** y ***haver*** (voz activa), la regla general usa el **participio regular**, siempre **invariable**: *O cliente tinha aceitado a proposta*, *A equipe havia entregado o relatório*. **Excepciones consagradas en la norma culta:** *pagar, ganhar* y *gastar* usan hoy de forma estándar y preferida el participio corto (**pago, ganho, gasto**) incluso con *ter* y *haver* (*pagado* está en desuso).",
      "Con ***ser***, ***estar*** y ***ficar*** (voz pasiva o estado), se usa el **participio corto**, que **concuerda en género y número** con el sujeto: *A proposta foi aceita*, *As luzes estão acesas*, *A sala ficou limpa*.",
-     "Ojo con el uso oral en Brasil: en el habla diaria es muy común escuchar *tinha pago*, *tinha entregue* o *tinha ganho* con *ter*, pero en la escritura formal y exámenes la norma culta reserva el participio regular para *ter/haver* y el corto para *ser/estar/ficar*."
+     "**Tip de uso:** En el habla diaria en Brasil también se escucha *tinha entregue* o *tinha pego* con *ter*, pero en la escritura formal y exámenes se reserva el regular para *ter/haver* (salvo *pago, ganho, gasto*, estándar con todos los auxiliares). En cambio, *chegar* y *trazer* **no** son abundantes (*tinha chegado / trazido*, nunca ~~chego / trago~~)."
     ],
     "table": {
      "head": [
@@ -1921,9 +1933,9 @@
       ],
       [
        "pagar",
-       "tinha pagado",
+       "tinha pago (*pagado* en desuso)",
        "foi pago / paga",
-       "A fatura já foi paga."
+       "Ele tinha pago / A fatura foi paga."
       ],
       [
        "acender",
@@ -1951,13 +1963,13 @@
       ],
       [
        "gastar",
-       "tinha gastado",
+       "tinha gasto (o *gastado*)",
        "foi gasto / gasta",
        "Toda a verba foi gasta."
       ],
       [
        "ganhar",
-       "tinha ganhado",
+       "tinha ganho (o *ganhado*)",
        "foi ganho / ganha",
        "O prêmio foi ganho ontem."
       ],
@@ -1985,7 +1997,7 @@
      "El participio corto funciona como adjetivo y concuerda siempre con el sujeto: *o contrato foi impresso* / *as folhas foram impressas*; *o piso está seco* / *as toalhas estão secas*.",
      "El participio regular con *ter/haver* es siempre masculino singular e invariable, aunque el sujeto o el objeto sean femeninos o plurales: *Ela tinha limpado as janelas*.",
      "*entregue* tiene una sola forma para masculino y femenino (*o pacote foi entregue* / *a carta foi entregue*), pero varía en número (*os pacotes foram entregues*).",
-     "En Brasil, *aceito / aceita* es la forma corta estándar (*aceite* pertenece al portugués europeo). Y aunque en el habla cotidiana oirás *tinha pago / entregue / ganho*, en textos formales seguí la distinción *ter/haver* + regular vs. *ser/estar/ficar* + corto."
+     "En Brasil, *aceito / aceita* es la forma corta estándar (*aceite* pertenece al portugués europeo). Recordá la excepción de *pagar, ganhar* y *gastar* (*tinha pago / ganho / gasto* es estándar en la norma culta) y que *chegar* y *trazer* solo tienen participio regular (*chegado, trazido*)."
     ]
    },
    "steps": [
@@ -2012,8 +2024,8 @@
          "highlight": "foi aceito"
         },
         {
-         "pt": "O financeiro havia pagado o boleto no prazo.",
-         "highlight": "havia pagado"
+         "pt": "O financeiro havia imprimido o boleto no prazo.",
+         "highlight": "havia imprimido"
         },
         {
          "pt": "A fatura do aluguel foi paga ontem à tarde.",
@@ -2026,7 +2038,7 @@
        ],
        "rules": [
         {
-         "text": "Con *ter* y *haver* se usa el participio regular (invariable), mientras que con *ser* se usa la forma corta concordando con el sujeto.",
+         "text": "Con *ter* y *haver* la regla general usa el participio regular (invariable), mientras que con *ser* se usa la forma corta concordando con el sujeto.",
          "correct": true
         },
         {
@@ -2069,7 +2081,7 @@
         }
        ],
        "curiosities": [
-        "En el habla cotidiana de Brasil también se escucha *tinha pago* o *tinha entregue*, pero en la norma culta *ter/haver* pide la forma regular."
+        "Excepciones consagradas en la norma culta: *pagar, ganhar* y *gastar* ya usan su forma corta (*tinha pago / ganho / gasto*) incluso con *ter/haver*; *chegar* y *trazer* solo tienen participio regular."
        ],
        "reviewed": true,
        "words": [
@@ -2164,23 +2176,23 @@
        "id": "b2t5-1-ch-norma-ter",
        "type": "choice",
        "tag": "b2.participios.duplos",
-       "prompt": "O Leo escreve um relatório formal sobre a quitação do boleto. Qual frase segue a norma culta?",
-       "prompt_es": "El Leo escribe un informe formal sobre la cancelación de la boleta. ¿Qué frase sigue la norma culta?",
+       "prompt": "O Leo escreve um relatório formal sobre a preparação do boleto. Qual frase segue a norma culta?",
+       "prompt_es": "El Leo escribe un informe formal sobre la preparación de la boleta. ¿Qué frase sigue la norma culta?",
        "options": [
         {
-         "text": "O financeiro já tinha pagado o boleto ontem.",
+         "text": "O financeiro já tinha imprimido o boleto ontem.",
          "correct": true
         },
         {
-         "text": "O financeiro já tinha paga o boleto ontem.",
-         "rule": "La forma corta concuerda en pasiva, no se combina con *ter* en norma culta."
+         "text": "O financeiro já tinha impressa o boleto ontem.",
+         "rule": "La forma corta concuerda en pasiva, no se combina con *ter* en norma culta para *imprimir*."
         },
         {
-         "text": "O financeiro já foi pagado o boleto ontem.",
+         "text": "O financeiro já foi imprimido o boleto ontem.",
          "rule": "En voz activa con complemento directo corresponde *ter*, no *ser*."
         },
         {
-         "text": "O financeiro já estava pagado o boleto ontem.",
+         "text": "O financeiro já estava imprimido o boleto ontem.",
          "rule": "Con *estar* se expresa estado con la forma corta, no una acción activa."
         }
        ],
@@ -2498,22 +2510,17 @@
        "id": "b2t5-2-gap-tinha-ganhado",
        "type": "gap",
        "tag": "b2.participios.duplos",
-       "context": "Complete na norma culta com *ter* (ganhar).",
-       "context_es": "Completá en norma culta con *ter* (ganhar).",
+       "context": "Complete com o particípio de *ganhar* após *ter*.",
+       "context_es": "Completá con el participio de *ganhar* después de *ter*.",
        "text": "Nossa equipe tinha ___ dois prêmios no ano passado.",
        "answers": [
+        "ganho",
         "ganhado"
        ],
        "dims": {
         "aux": "ter",
-        "form": "regular"
+        "form": "curto"
        },
-       "errors": [
-        {
-         "answer": "ganho",
-         "rule": "Aunque es frecuente en el habla coloquial, en norma culta *ter* lleva el participio regular."
-        }
-       ],
        "reviewed": true,
        "words": [
         "ter",
@@ -2857,7 +2864,7 @@
        "id": "b2t5-3-read-assembleia",
        "type": "reading",
        "title": "Resumo da assembleia e da administração",
-       "text": "Oi, pessoal! Segue o balanço das pendências de ontem no prédio e no escritório.\nNa reunião da noite, os moradores tinham elegido o Rafa como novo síndico, e a proposta de reforma da portaria foi aceita por maioria. A Lea havia imprimido todas as atas antes da votação, e os exemplares já foram entregues na recepção hoje cedo.\nNa parte financeira, o Leo já tinha pagado a taxa de manutenção na sexta-feira, e os boletos atrasados de dois fornecedores finalmente foram pagos ontem. Quase toda a verba de reserva foi gasta na troca do elevador, mas a planilha do orçamento foi salva na pasta compartilhada.\nPor último, a equipe da limpeza tinha limpado o salão cedo, então o espaço ficou limpo para a assembleia. Só peço atenção à garagem: duas luzes ficaram acesas a noite inteira.\nAbraços, Ana\n",
+       "text": "Oi, pessoal! Segue o balanço das pendências de ontem no prédio e no escritório.\nNa reunião da noite, os moradores tinham elegido o Rafa como novo síndico, e a proposta de reforma da portaria foi aceita por maioria. A Lea havia imprimido todas as atas antes da votação, e os exemplares já foram entregues na recepção hoje cedo.\nNa parte financeira, o Leo já tinha pago a taxa de manutenção na sexta-feira, e os boletos atrasados de dois fornecedores finalmente foram pagos ontem. Quase toda a verba de reserva foi gasta na troca do elevador, mas a planilha do orçamento foi salva na pasta compartilhada.\nPor último, a equipe da limpeza tinha limpado o salão cedo, então o espaço ficou limpo para a assembleia. Só peço atenção à garagem: duas luzes ficaram acesas a noite inteira.\nAbraços, Ana\n",
        "questions": [
         {
          "tag": "b2.participios.duplos",
@@ -3003,29 +3010,32 @@
        "id": "b2t5-3-se-havia-pago",
        "type": "spot-error",
        "tag": "b2.participios.duplos",
-       "prompt": "Registro formal no sistema financeiro do escritório. Há um erro na norma culta.",
-       "prompt_es": "Registro formal en el sistema financiero de la oficina. Hay un error según la norma culta.",
+       "prompt": "Registro formal no sistema do escritório. Há um erro de particípio.",
+       "prompt_es": "Registro formal en el sistema de la oficina. Hay un error de participio.",
        "tokens": [
         "O",
         "Tom",
         "havia",
-        "pago",
-        "a",
-        "conta",
-        "na",
-        "segunda."
+        "chego",
+        "ao",
+        "escritório",
+        "antes",
+        "das",
+        "nove."
        ],
        "wrong": 3,
        "corrections": [
-        "pagado"
+        "chegado"
        ],
-       "rule": "En la norma culta, con el auxiliar *haver* se utiliza el participio regular.",
+       "rule": "El verbo *chegar* no tiene participio corto: siempre forma su participio regular en *-ado*.",
        "dims": {
         "aux": "ter",
         "form": "regular"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "escritório"
+       ]
       },
       {
        "id": "b2t5-3-tr-tinha-imprimido",
@@ -3389,18 +3399,13 @@
         {
          "tag": "b2.participios.duplos",
          "answers": [
+          "pago",
           "pagado"
          ],
          "dims": {
           "aux": "ter",
-          "form": "regular"
-         },
-         "errors": [
-          {
-           "answer": "pago",
-           "rule": "En la norma culta, el auxiliar *ter* pide el participio regular."
-          }
-         ]
+          "form": "curto"
+         }
         },
         {
          "tag": "b2.participios.duplos",
@@ -3511,7 +3516,7 @@
        "id": "b2t5-4-tf-passiva-pagar",
        "type": "transform",
        "tag": "b2.participios.duplos",
-       "source": "A equipe tinha pagado todas as faturas ontem.",
+       "source": "A equipe tinha pago todas as faturas ontem.",
        "instruction": "Passe para a voz passiva com *ser*, começando por *Todas as faturas*.",
        "answers": [
         "Todas as faturas foram pagas ontem.",
@@ -3746,7 +3751,7 @@
        "prompt": "Escreva um e-mail curto de fechamento de semana para a Ana resumindo o que a equipe já tinha feito e o que já ficou resolvido no escritório.",
        "prompt_es": "Escribí un correo corto de cierre de semana para la Ana resumiendo qué había hecho ya el equipo y qué quedó resuelto en la oficina.",
        "constraints": [
-        "Usá al menos dos participios regulares con *ter/haver* (por ejemplo, *tinha aceitado*, *havia imprimido*, *tinha pagado* o *havia salvado*).",
+        "Usá al menos dos participios regulares con *ter/haver* (por ejemplo, *tinha aceitado*, *havia imprimido*, *tinha entregado* o *havia salvado*).",
         "Usá al menos tres participios cortos con *ser/estar/ficar* con concordancia de género y número (*foi aceita*, *foram entregues*, *está limpa*).",
         "Entre 5 y 7 oraciones en registro formal de oficina."
        ],
@@ -3783,7 +3788,7 @@
         "Todas las formas cortas concuerdan en género y número con el sujeto.",
         "El texto suena como un comunicado real de edificio en Brasil."
        ],
-       "model": "Prezados moradores, informamos os resultados da assembleia desta semana. A maioria dos condôminos tinha elegido a chapa dois, portanto o Rafa foi eleito síndico para o próximo mandato. A administração já havia pagado o serviço de manutenção da fachada, e toda a verba prevista para o trimestre foi gasta na troca das lâmpadas do corredor. Agora as luzes externas estão acesas automaticamente ao anoitecer e o salão de festas já está limpo após a pintura. Contamos com a colaboração de todos para manter o prédio organizado.",
+       "model": "Prezados moradores, informamos os resultados da assembleia desta semana. A maioria dos condôminos tinha elegido a chapa dois, portanto o Rafa foi eleito síndico para o próximo mandato. A administração já havia pago o serviço de manutenção da fachada, e toda a verba prevista para o trimestre foi gasta na troca das lâmpadas do corredor. Agora as luzes externas estão acesas automaticamente ao anoitecer e o salão de festas já está limpo após a pintura. Contamos com a colaboração de todos para manter o prédio organizado.",
        "reviewed": true,
        "words": []
       },
@@ -3795,14 +3800,14 @@
        "prompt_es": "Contá en un texto corto cómo fue una semana agitada de mudanza o reforma en la oficina o en casa en Río, destacando qué había hecho ya cada persona y cómo quedaron los espacios al final.",
        "tips": [
         "Alterná acciones previas (*tinha entregado*, *havia limpado*, *tinha secado*, *tinha soltado*) con resultados (*foram entregues*, *ficou seco*, *está limpo*).",
-        "Recordá que en la norma culta los participios regulares nunca cambian de género ni de número."
+        "Recordá que los participios regulares nunca cambian de género ni de número (*tinha limpado*, aunque *pagar, ganhar* y *gastar* ya usen *pago / ganho / gasto*)."
        ],
        "checklist": [
         "Usaste al menos cuatro verbos abundantes diferentes.",
-        "Respetaste el reparto *ter/haver* + regular y *ser/estar/ficar* + corto.",
+        "Respetaste el reparto general *ter/haver* + regular y *ser/estar/ficar* + corto (más las excepciones *pago, ganho, gasto*).",
         "El relato tiene secuencia temporal clara y naturalidad en portugués brasileño."
        ],
-       "model": "Esta semana foi corrida por causa da mudança para o novo escritório no Centro do Rio. Na segunda-feira, o Leo já tinha pagado a transportadora e a Ana havia entregado as chaves antigas na imobiliária. Na terça, todas as caixas foram entregues pela manhã, mas um cabo da internet estava solto na recepção. O Tom tinha limpado as mesas antes da chegada dos equipamentos, e a tinta da sala principal já ficou seca na quinta. No fim da sexta-feira, os novos contratos estavam impressos, os arquivos foram salvos na rede e o espaço finalmente ficou pronto para a equipe.",
+       "model": "Esta semana foi corrida por causa da mudança para o novo escritório no Centro do Rio. Na segunda-feira, o Leo já tinha pago a transportadora e a Ana havia entregado as chaves antigas na imobiliária. Na terça, todas as caixas foram entregues pela manhã, mas um cabo da internet estava solto na recepção. O Tom tinha limpado as mesas antes da chegada dos equipamentos, e a tinta da sala principal já ficou seca na quinta. No fim da sexta-feira, os novos contratos estavam impressos, os arquivos foram salvos na rede e o espaço finalmente ficou pronto para a equipe.",
        "reviewed": true,
        "words": []
       }

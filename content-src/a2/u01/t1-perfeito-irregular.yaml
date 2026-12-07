@@ -35,7 +35,7 @@ ficha:
   more:
     - "*Você* y *a gente* conjugan siempre en tercera persona del singular: *Você fez o relatório?* · *A gente teve um problema no metrô.*"
     - "En cuatro verbos muy frecuentes, *eu* y *ele/ela/você* son idénticos: *quis / quis*, *disse / disse*, *trouxe / trouxe*, *soube / soube*."
-    - "*Pôr* (poner) cambia la raíz a *pus-* y lleva acento circunflejo en tercera persona del singular: *pus, pôs, pusemos, puseram*."
+    - "*Pôr* (poner) usa *pus-* en casi todo el paradigma, pero *pôs* en tercera persona del singular (con circunflejo por ser monosílabo tónico cerrado terminado en *-s*): *pus, pôs, pusemos, puseram*."
     - "No confundas *ver* y *vir* en pasado: *eu vi / ele viu / nós vimos / eles viram* (ver) vs. *eu vim / ele veio / nós viemos / eles vieram* (venir)."
 
 steps:
@@ -56,12 +56,12 @@ steps:
         rules:
           - {text: "Varios verbos muy frecuentes cambian de raíz en el pretérito perfecto, y *ser* e *ir* comparten exactamente las mismas formas.", correct: true}
           - {text: "Todos los verbos del pretérito perfecto mantienen la raíz del infinitivo sin cambios."}
-          - {text: "*Ser* e *ir* tienen conjugaciones completamente distintas en el pasado."}
+          - {text: "*Ser* e *ir* tienen conjugaciones completamente distintas en el pretérito perfecto."}
         apply:
           - {text: "No sábado nós ___ à praia de Ipanema. (ir)", answers: ["fomos"], dims: {person: nos, verb: ser_ir}}
           - {text: "Ontem a Ana ___ um bolo para o escritório. (fazer)", answers: ["fez"], dims: {person: ele, verb: fazer}}
           - {text: "Eu ___ muita sorte com o voo. (ter)", answers: ["tive"], dims: {person: eu, verb: ter}}
-        curiosities: ["*Ser* e *ir* comparten las mismas cuatro formas en el pretérito perfecto; el contexto define el sentido."]
+        curiosities: ["*Ser* e *ir* comparten todas sus formas en el pretérito perfecto (las cuatro usadas habitualmente en Brasil: *fui, foi, fomos, foram*); el contexto define el sentido."]
         reviewed: true
 
       - id: a2t1-1-det-vir-dizer-trazer-poder

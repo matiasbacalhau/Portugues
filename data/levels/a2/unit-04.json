@@ -13,9 +13,9 @@
    "ficha": {
     "short": [
      "Usá **por** para causa o motivo (*por causa da chuva*), trayecto (*passar pela ponte*), medio (*por telefone*, *por e-mail*), intercambio o precio (*vinte reais por pessoa*) y duración aproximada (*por duas horas*).",
-     "Delante de un artículo definido, **por** se contrae obligatoriamente: *por + o = **pelo***, *por + a = **pela***, *por + os = **pelos***, *por + as = **pelas***. Nunca se escribe ~~por o~~ ni ~~por a~~.",
+     "Delante de un sustantivo con artículo definido, **por** se contrae obligatoriamente: *por + o = **pelo***, *por + a = **pela***, *por + os = **pelos***, *por + as = **pelas*** (solo no se contrae cuando el artículo pertenece al sujeto de un infinitivo: *por o projeto ter dado certo*, o ante pronombre *por o ajudar*).",
      "Usá **para** para destino (*ir para a praia*, *voltar para casa*), finalidad (*para aprender português*), destinatario (*esse livro é para você*), plazo (*o projeto é para sexta-feira*) y opinión (*para mim*).",
-     "Trampa clave del español: en Brasil, llamar por teléfono a alguien es siempre *ligar **para*** (*Vou ligar para a Ana*), nunca ~~ligar a~~."
+     "**Tip de uso:** en Brasil, llamar por teléfono a alguien se dice casi siempre *ligar **para*** (*Vou ligar para a Ana*), aunque *ligar a* existe en el uso formal y en Portugal."
     ],
     "table": {
      "head": [
@@ -91,7 +91,7 @@
        ],
        "rules": [
         {
-         "text": "Cuando se indica causa, trayecto o medio y sigue un artículo definido, la preposición se contrae siempre en *pelo / pela / pelos / pelas*.",
+         "text": "Cuando se indica causa, trayecto o medio delante de un sustantivo con artículo definido, la preposición se contrae siempre en *pelo / pela / pelos / pelas*.",
          "correct": true
         },
         {
@@ -134,7 +134,7 @@
         }
        ],
        "curiosities": [
-        "En portugués nunca existe *por o* ni *por a*: siempre se contrae en *pelo / pela*."
+        "Delante de un sustantivo con artículo definido (fuera de sujeto de infinitivo), *por + o/a* se contrae en *pelo / pela*."
        ],
        "reviewed": true,
        "words": [
@@ -245,7 +245,7 @@
         },
         {
          "text": "Obrigado por a ajuda, Lea!",
-         "rule": "Nunca se escriben separadas esa preposición y el artículo definido femenino."
+         "rule": "Delante de un sustantivo con artículo definido femenino, esa preposición y el artículo se contraen en una sola palabra."
         },
         {
          "text": "Obrigado para a ajuda, Lea!",
@@ -275,12 +275,12 @@
          "correct": true
         },
         {
-         "text": "Vou ligar ao Rafa antes das cinco.",
-         "rule": "En Brasil, el verbo *ligar* (llamar) no se construye con *ao*."
+         "text": "Vou ligar pelo Rafa antes das cinco.",
+         "rule": "Con *ligar* para indicar destinatario de la llamada se usa *para* (o *a* en registro formal/Portugal), no contracción de causa o trayecto."
         },
         {
-         "text": "Vou ligar pelo Rafa antes das cinco.",
-         "rule": "Con *ligar* no se usa contracción de causa ni trayecto."
+         "text": "Vou ligar em o Rafa antes das cinco.",
+         "rule": "No se usa *em* (ni separado) para el destinatario de una llamada."
         }
        ],
        "dims": {
@@ -420,7 +420,7 @@
        "errors": [
         {
          "answer": "por o",
-         "rule": "En portugués nunca se escriben separadas esa preposición y el artículo masculino singular."
+         "rule": "Delante de un sustantivo con artículo masculino singular, esa preposición y el artículo se contraen."
         },
         {
          "answer": "pela",
@@ -533,7 +533,8 @@
        "context_es": "Indicá el medio de comunicación usado.",
        "text": "A Ana resolveu o pedido ___ telefone.",
        "answers": [
-        "por"
+        "por",
+        "pelo"
        ],
        "dims": {
         "prep": "por",
@@ -543,10 +544,6 @@
         {
          "answer": "para",
          "rule": "Con medios de comunicación se usa la preposición de medio, no *para*."
-        },
-        {
-         "answer": "pelo",
-         "rule": "Aquí no hay artículo delante de *telefone*, así que no se contrae."
         }
        ],
        "reviewed": true,
@@ -1133,7 +1130,9 @@
        "source": "Voy a llamar a la Ana.",
        "answers": [
         "Vou ligar para a Ana.",
-        "Eu vou ligar para a Ana."
+        "Eu vou ligar para a Ana.",
+        "Vou ligar à Ana.",
+        "Eu vou ligar à Ana."
        ],
        "dims": {
         "prep": "para",
@@ -1141,12 +1140,8 @@
        },
        "errors": [
         {
-         "answer": "Vou ligar à Ana.",
-         "rule": "En Brasil, *ligar* no se usa con *à* ni *a*."
-        },
-        {
-         "answer": "Vou ligar a Ana.",
-         "rule": "En Brasil, *ligar* lleva la preposición de destinatario."
+         "answer": "Vou ligar por a Ana.",
+         "rule": "El destinatario de una llamada se expresa con *para* (o *a*), no con *por*."
         }
        ],
        "reviewed": true,
@@ -1188,17 +1183,15 @@
        "source": "Quiero volver a casa temprano.",
        "answers": [
         "Quero voltar para casa cedo.",
-        "Eu quero voltar para casa cedo."
+        "Eu quero voltar para casa cedo.",
+        "Quero voltar a casa cedo.",
+        "Eu quero voltar a casa cedo."
        ],
        "dims": {
         "prep": "para",
         "uso": "destino"
        },
        "errors": [
-        {
-         "answer": "Quero voltar a casa cedo.",
-         "rule": "En Brasil, con *voltar* + *casa* se usa la preposición de destino."
-        },
         {
          "answer": "Quero voltar por casa cedo.",
          "rule": "Aquí *casa* es el destino final, no un lugar de paso."
@@ -1308,7 +1301,7 @@
        "errors": [
         {
          "answer": "Por mim, o café está ótimo.",
-         "rule": "Las opiniones personales se introducen con la preposición de perspectiva."
+         "rule": "Las opiniones personales ('en mi opinión') se introducen con la preposición de perspectiva (*Por mim* significa 'por mi parte / estoy de acuerdo')."
         }
        ],
        "reviewed": true,
@@ -1850,7 +1843,7 @@
         "Entre 4 y 6 oraciones."
        ],
        "tips": [
-        "Nunca escribas *por o* ni *por a*: siempre *pelo / pela*.",
+        "Delante de un sustantivo con artículo, contraé en *pelo / pela* (evitá *por o / por a*).",
         "Podés agradecer al cierre con *Obrigado/a pela ajuda*."
        ],
        "checklist": [
@@ -1874,7 +1867,7 @@
         "Entre 4 y 6 oraciones."
        ],
        "tips": [
-        "Recordá: en Brasil se dice *ligar para o Leo*, nunca *ligar ao Leo*.",
+        "Tip de uso: en Brasil lo más habitual es *ligar para o Leo* (aunque *ligar ao Leo* existe en uso formal o en Portugal).",
         "Podés sumar tu opinión con *Para mim,...*."
        ],
        "checklist": [
@@ -1882,7 +1875,7 @@
         "Diferenciaste destino (*para*) de trayecto o agradecimiento (*pelo / pela*).",
         "Tiene saludo y cierre natural."
        ],
-       "model": "Oi, Leo! Obrigado pelo café de ontem. Hoje à noite eu vou ligar para você para combinar o sábado. Para mim, podemos ir para a praia cedo e caminhar pelo calçadão depois do almoço. Me avisa por mensagem se esse plano funciona!",
+       "model": "Oi, Leo! Obrigado pelo café de ontem. Hoje à noite eu vou ligar para você para combinar o sábado. Para mim, podemos ir para a praia cedo e caminhar pelo calçadão depois do almoço. Avise-me por mensagem se esse plano funciona!",
        "reviewed": true,
        "words": []
       },
@@ -1921,13 +1914,13 @@
      "Los verbos reflexivos llevan un pronombre que concuerda con el sujeto: *eu me*, *você/ele/ela/a gente se*, *nós nos*, *vocês/eles/elas se*.",
      "Trampa clave para hispanohablantes: *acordar* («despertarse») y *dormir* («dormirse») **no llevan pronombre** en portugués (*Eu acordo às sete*, *Eu durmo cedo* — nunca ~~Eu me acordo~~).",
      "Con *você*, el pronombre reflexivo estándar es **se** (*Você se sente bem?*, *Não se preocupe!*), no *te*.",
-     "En Brasil el pronombre suele ir **antes del verbo**, pero al escribir colocá siempre el sujeto o una negación/adverbio delante (*Eu me levanto*, *Nós nos encontramos*, *Nunca me esqueço*)."
+     "Tip de uso: en Brasil el pronombre suele ir **antes del verbo**, y al escribir conviene poner un sujeto o negación/adverbio delante (*Eu me levanto*, *Nós nos encontramos*, *Nunca me esqueço*), aunque también es correcta la ênclise formal (*Levanto-me*, *Encontramo-nos*)."
     ],
     "table": {
      "head": [
-      "Sujeito",
-      "Pronome",
-      "Exemplo reflexivo",
+      "Sujeto",
+      "Pronombre",
+      "Ejemplo reflexivo",
       "Nota para hispanohablantes"
      ],
      "rows": [
@@ -1935,13 +1928,13 @@
        "eu",
        "me",
        "Eu me levanto às sete.",
-       "Con *acordar* y *dormir*: sin pronombre (*Eu acordo*)."
+       "Con *acordar* y *dormir* ('despertarse/dormirse'): sin pronombre (*Eu acordo*)."
       ],
       [
        "você / ele / ela",
        "se",
        "Você se sente bem hoje?",
-       "Con *você* va *se*, nunca *te*."
+       "Como reflexivo estándar con *você* se usa *se*."
       ],
       [
        "a gente",
@@ -1965,7 +1958,7 @@
     },
     "more": [
      "Verbos reflexivos muy frecuentes en la rutina y el trato diario: *levantar-se*, *sentar-se*, *vestir-se*, *sentir-se*, *chamar-se*, *lembrar-se de*, *esquecer-se de*, *encontrar-se*, *preocupar-se*, *divertir-se*.",
-     "En el portugués hablado de Brasil, verbos como *casar*, *mudar* y *deitar* se usan muchas veces sin pronombre (*Eles casaram*, *Eu mudei de casa*), mientras *sentir-se*, *preocupar-se*, *divertir-se* y *levantar-se* conservan el pronombre.",
+     "En el portugués hablado de Brasil, verbos como *casar*, *mudar*, *deitar*, *levantar* y *sentar* se usan muchas veces sin pronombre (*Eles casaram*, *Eu levanto às seis*), mientras *sentir-se*, *preocupar-se* y *divertir-se* suelen conservar el pronombre.",
      "Ojo con la preposición *de* en *lembrar-se de* y *esquecer-se de*: *Eu me lembro do nome*, *Ela se esquece da chave*.",
      "Cuidá la ortografía del presente en portugués (sin diptongación del español): *ele se sente* (no ~~siente~~), *eles se divertem* (no ~~divierten~~), *a gente se senta* (no ~~sienta~~)."
     ]
@@ -2171,11 +2164,11 @@
         },
         {
          "text": "Eu me acordo às sete da manhã.",
-         "rule": "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."
+         "rule": "A diferencia del español, *acordar* ('despertarse') no lleva pronombre reflexivo en portugués estándar."
         },
         {
          "text": "Eu se acordo às sete da manhã.",
-         "rule": "Además de que *acordar* no lleva pronombre, *se* no concuerda con *eu*."
+         "rule": "Además de que *acordar* ('despertarse') no lleva pronombre, *se* no concuerda con *eu*."
         }
        ],
        "dims": {
@@ -2342,7 +2335,7 @@
         },
         {
          "answer": "levanto",
-         "rule": "Este verbo lleva pronombre reflexivo antes de la forma conjugada."
+         "rule": "La consigna pide conjugar la forma pronominal (*levantar-se*)."
         }
        ],
        "reviewed": true,
@@ -2456,7 +2449,7 @@
        "errors": [
         {
          "answer": "me acordo",
-         "rule": "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."
+         "rule": "A diferencia del español, *acordar* ('despertarse') no lleva pronombre reflexivo en portugués estándar."
         }
        ],
        "reviewed": true,
@@ -2993,7 +2986,8 @@
        "from": "es",
        "source": "Me levanto a las siete todos los días.",
        "answers": [
-        "Eu me levanto às sete todos os dias."
+        "Eu me levanto às sete todos os dias.",
+        "Levanto-me às sete todos os dias."
        ],
        "dims": {
         "person": "eu",
@@ -3057,7 +3051,7 @@
        "errors": [
         {
          "answer": "Eu me acordo cedo todos os dias.",
-         "rule": "En portugués, *acordar* no lleva pronombre reflexivo."
+         "rule": "En portugués estándar, *acordar* ('despertarse') no lleva pronombre reflexivo."
         }
        ],
        "reviewed": true,
@@ -3123,11 +3117,11 @@
        "id": "a2t8-3-se-eu-te-lembro",
        "type": "spot-error",
        "tag": "a2.reflexivos",
-       "prompt": "Frase do Rafa na conversa. Há um erro.",
-       "prompt_es": "Frase del Rafa en la conversación. Hay un error.",
+       "prompt": "O Rafa conta uma lembrança própria na conversa. Há um erro.",
+       "prompt_es": "El Rafa cuenta un recuerdo propio en la conversación. Hay un error.",
        "tokens": [
         "Eu",
-        "te",
+        "se",
         "lembro",
         "muito",
         "bem",
@@ -3262,7 +3256,9 @@
        "from": "es",
        "source": "Nos encontramos en la plaza a las seis.",
        "answers": [
-        "Nós nos encontramos na praça às seis."
+        "Nós nos encontramos na praça às seis.",
+        "Encontramo-nos na praça às seis.",
+        "A gente se encontra na praça às seis."
        ],
        "dims": {
         "person": "nos",
@@ -3417,7 +3413,7 @@
          "errors": [
           {
            "answer": "me acordo",
-           "rule": "En portugués *acordar* no es reflexivo."
+           "rule": "En portugués estándar *acordar* ('despertarse') no es reflexivo."
           }
          ]
         }
@@ -3585,7 +3581,7 @@
          "errors": [
           {
            "answer": "se encontramos",
-           "rule": "*Eu e o Rafa* equivale a *nós*."
+           "rule": "El sujeto es *Nós*, que pide el pronombre reflexivo de primera persona plural."
           }
          ]
         },
@@ -3772,7 +3768,7 @@
         "Combinaste el encuentro con *nós nos...* o *a gente se...*.",
         "Incluiste *não se preocupe* en un contexto natural."
        ],
-       "model": "Oi, Leo! Você se sente melhor daquela gripe hoje? Não se preocupe com o trabalho, o mais importante é descansar. Se você estiver disposto no sábado, nós nos encontramos na praça às dez para tomar um café. A gente se senta na sombra e conversa com calma. Tenho certeza de que nós nos divertimos bastante!",
+       "model": "Oi, Leo! Você se sente melhor daquela gripe hoje? Não se preocupe com o trabalho, o mais importante é descansar. Se você estiver disposto no sábado, nós nos encontramos na praça às dez para tomar um café. A gente se senta na sombra e conversa com calma. Tenho certeza de que vamos nos divertir bastante!",
        "reviewed": true,
        "words": []
       },

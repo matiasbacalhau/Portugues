@@ -6,31 +6,31 @@
 # - A regra geral parte da 1ª pessoa do presente (*eu*): tira-se o *-o* e inverte-se a vogal temática (*-ar → -e*, *-er/-ir → -a*).
 # - Mudanças ortográficas para conservar o som: *pegar → pegue*, *ficar → fique*, *ligar → ligue*, *começar → comece*.
 # - Irregulares-chave: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira*.
-# - Plural *vocês*: basta acrescentar *-m* à forma de *você* (*falem, comam, abram, vão, sejam*).
+# - Plural *vocês*: na maioria dos verbos basta acrescentar *-m* à forma de *você* (*falem, comam, abram, sejam*), exceto *ir* (*vá → vão*) e *dar* (*dê → deem*).
 topic: a2.t6
 tags: [a2.imperativo]
 arbitrary: false
 hides: []
 ficha:
   short:
-    - "No português padrão com **você**, o imperativo afirmativo e o negativo usam a **mesma forma** — ao contrário do espanhol (*habla / no hables*): *Fale!* / *Não fale!*, *Venha!* / *Não venha!*."
-    - "Regra geral: parta da 1ª pessoa do presente (*eu*), tire o *-o* e **inverta a vogal**: verbos em **-ar → -e** (*falo → fale*, *viro → vire*, *fico → fique*), verbos em **-er/-ir → -a** (*como → coma*, *abro → abra*, *faço → faça*, *peço → peça*, *durmo → durma*)."
-    - "Guarde os **6 irregulares essenciais**: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira*."
-    - "Para o plural **vocês**, basta acrescentar **-m** à forma de *você*: *falem*, *comam*, *abram*, *façam*, *vão*, *sejam*."
+    - "En el portugués estándar con **você**, el imperativo afirmativo y el negativo usan exactamente la **misma forma** —a diferencia del español (*habla / no hables*)—: *Fale!* / *Não fale!*, *Venha!* / *Não venha!*."
+    - "Regla general: partí de la 1.ª persona del presente (*eu*), sacá la *-o* e **invertí la vocal temática**: verbos en **-ar → -e** (*falo → fale*, *viro → vire*, *fico → fique*); verbos en **-er/-ir → -a** (*como → coma*, *abro → abra*, *faço → faça*, *peço → peça*, *durmo → durma*)."
+    - "Guardá los **6 irregulares esenciales**: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira*."
+    - "Para el plural **vocês**, en casi todos los verbos se agrega **-m** a la forma de *você* (*falem, comam, abram, façam, sejam*), con dos excepciones clave: ***vá → vão*** y ***dê → deem*** (sin circunflejo)."
   table:
-    head: ["Infinitivo", "Presente (eu)", "Imperativo (você / vocês)", "Exemplo"]
+    head: ["Infinitivo", "Presente (eu)", "Imperativo (você / vocês)", "Ejemplo"]
     rows:
       - ["falar / virar (-ar)", "falo / viro", "fale / falem · vire / virem", "Vire à direita na próxima esquina."]
       - ["pegar / ficar (-gar/-car)", "pego / fico", "pegue / peguem · fique / fiquem", "Pegue o metrô e fique tranquilo."]
       - ["comer / abrir (-er/-ir)", "como / abro", "coma / comam · abra / abram", "Coma frutas e abra a janela."]
       - ["fazer / dizer / trazer", "faço / digo / trago", "faça / diga / traga (+ -m)", "Faça o chá e traga duas xícaras."]
       - ["vir / pôr / pedir / dormir", "venho / ponho / peço / durmo", "venha / ponha / peça / durma", "Venha cedo e durma bem hoje."]
-      - ["ser / estar / ir / dar", "irregulares", "seja / esteja / vá / dê (+ -m)", "Vá devagar e seja paciente."]
+      - ["ser / estar / ir / dar", "irregulares", "seja(m) / esteja(m) / vá · vão / dê · deem", "Vá devagar e seja paciente."]
   more:
-    - "No Brasil falado é muito comum misturar formas informais de *tu* mesmo usando *você* (*Olha!*, *Vem cá!*, *Espera um pouco!*). Em receitas, placas, instruções de rua e fala educada, usa-se o padrão de *você* (*Olhe*, *Venha*, *Espere*)."
-    - "Verbos terminados em *-car*, *-gar* e *-çar* ajustam a escrita antes de *-e* para manter o som, igual ao espanhol: *ficar → fique*, *pegar → pegue*, *ligar → ligue*, *começar → comece*."
-    - "Atenção aos falsos amigos de forma com o espanhol: *haga → faça*, *diga → diga*, *traiga → traga*, *venga → venha*, *ponga → ponha*, *salga → saia*, *vaya → vá*, *dé → dê*."
-    - "Para pedidos gentis, basta somar *por favor* ao imperativo padrão: *Fale mais devagar, por favor* ou *Abra a porta, por favor*."
+    - "Tip de uso: en el Brasil hablado es muy común mezclar formas informales de *tu* aun hablando con *você* (*Olha!*, *Vem cá!*, *Espera um pouco!*). En recetas, carteles, indicaciones en la calle y trato cuidado se usa el estándar de *você* (*Olhe*, *Venha*, *Espere*)."
+    - "Los verbos terminados en *-car*, *-gar* y *-çar* ajustan la ortografía antes de *-e* para conservar el sonido (como ocurre en español con *-car/-gar/-zar*): *ficar → fique*, *pegar → pegue*, *ligar → ligue*, *começar → comece*."
+    - "Ojo con las trampas respecto al español: *haga → faça*, *diga → diga*, *traiga → traga*, *venga → venha*, *ponga → ponha*, *salga → saia*, *vaya → vá*, *dé → dê*."
+    - "Para pedidos amables, sumá *por favor* al imperativo estándar: *Fale mais devagar, por favor* o *Abra a porta, por favor*."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -48,14 +48,14 @@ steps:
           - {pt: "Abra o forno só após trinta minutos.", highlight: "Abra"}
           - {pt: "Não coloque sal demais na massa.", highlight: "Não coloque"}
         rules:
-          - {text: "No imperativo de *você*, a vogal temática inverte (*-ar → -e*; *-er/-ir → -a*), e a forma negativa usa exatamente o mesmo verbo com *não* antes.", correct: true}
-          - {text: "No imperativo negativo de *você*, a terminação muda em relação ao afirmativo."}
-          - {text: "Todos os verbos no imperativo de *você* terminam sempre em *-a*."}
+          - {text: "En el imperativo estándar de *você*, se invierte la vocal temática (*-ar → -e*; *-er/-ir → -a*), y la forma negativa usa exactamente el mismo verbo con *não* delante.", correct: true}
+          - {text: "En el imperativo negativo de *você*, la terminación cambia respecto al afirmativo."}
+          - {text: "Todos los verbos en el imperativo de *você* terminan siempre en *-a*."}
         apply:
           - {text: "___ o açúcar com os ovos numa tigela. (misturar)", answers: ["Misture"], dims: {person: voce, conj: ar}}
           - {text: "___ uma fatia do bolo enquanto está morno. (comer)", answers: ["Coma"], dims: {person: voce, conj: er}}
           - {text: "___ o endereço da padaria no caderno. (escrever)", answers: ["Escreva"], dims: {person: voce, conj: er}}
-        curiosities: ["No português padrão de *você*, afirmativo e negativo têm a mesma forma: *Misture* / *Não misture*."]
+        curiosities: ["En el portugués estándar de *você*, afirmativo y negativo tienen la misma forma: *Misture* / *Não misture*."]
         reviewed: true
 
       - id: a2t6-1-det-base-eu-irreg
@@ -68,9 +68,9 @@ steps:
           - {pt: "Vá à feira comprar limão fresco.", highlight: "Vá"}
           - {pt: "Seja paciente com o tempo do forno.", highlight: "Seja"}
         rules:
-          - {text: "Muitos verbos seguem a raiz da 1ª pessoa do presente (*faço → faça*, *trago → traga*, *venho → venha*), enquanto *ir* e *ser* têm formas próprias.", correct: true}
-          - {text: "Os verbos irregulares no presente sempre usam o infinitivo no imperativo."}
-          - {text: "O imperativo de *fazer* e *trazer* termina em *-e* por ser irregular."}
+          - {text: "Muchos verbos siguen la raíz de la 1.ª persona del presente (*faço → faça*, *trago → traga*, *venho → venha*), mientras *ir* y *ser* tienen formas propias.", correct: true}
+          - {text: "Los verbos irregulares en el presente siempre usan el infinitivo en el imperativo."}
+          - {text: "El imperativo de *fazer* y *trazer* termina en *-e* por ser irregular."}
         apply:
           - {text: "___ a verdade para a Ana sobre o bolo. (dizer)", answers: ["Diga"], dims: {person: voce, conj: er}}
           - {text: "___ a panela no fogão baixo. (pôr)", answers: ["Ponha"], dims: {person: voce, conj: er}}
@@ -84,9 +84,9 @@ steps:
         prompt_es: "El horno todavía está frío y el Leo casi abre la puerta antes de tiempo. ¿Qué le dice la Ana?"
         options:
           - {text: "Não abra o forno agora!", correct: true}
-          - {text: "Não abre o forno agora!", rule: "No imperativo padrão de *você*, verbos em *-ir* invertem a vogal para *-a* tanto no afirmativo quanto no negativo."}
-          - {text: "Não abras o forno agora!", rule: "Com *você*, não se usa a terminação *-as* do espanhol nem da 2ª pessoa *tu*."}
-          - {text: "Não abrir o forno agora!", rule: "Para dar uma ordem direta a alguém, usa-se o imperativo conjugado, não o infinitivo."}
+          - {text: "Não abre o forno agora!", rule: "En el imperativo estándar de *você*, los verbos en *-ir* invierten la vocal a *-a* tanto en afirmativo como en negativo."}
+          - {text: "Não abras o forno agora!", rule: "Con *você*, no se usa la terminación *-as* del español ni de *tu*."}
+          - {text: "Não abrir o forno agora!", rule: "Para dar una orden directa a alguien se usa el imperativo conjugado, no el infinitivo."}
         dims: {person: voce, conj: ir}
         reviewed: true
 
@@ -97,8 +97,8 @@ steps:
         prompt_es: "La Ana llama al Leo y a la Lea a la mesa del almuerzo. ¿Qué frase está bien en plural?"
         options:
           - {text: "Venham almoçar enquanto está quente!", correct: true}
-          - {text: "Venha almoçar enquanto está quente!", rule: "A Ana fala com duas pessoas (*vocês*), então falta a marca de plural *-m*."}
-          - {text: "Vengan almoçar enquanto está quente!", rule: "*vengan* é do espanhol; em português a raiz vem de *eu venho*."}
+          - {text: "Venha almoçar enquanto está quente!", rule: "La Ana habla con dos personas (*vocês*), así que falta la marca de plural *-m*."}
+          - {text: "Vengan almoçar enquanto está quente!", rule: "*vengan* es del español; en portugués la raíz viene de *eu venho*."}
         dims: {person: voces, conj: ir}
         reviewed: true
 
@@ -113,9 +113,9 @@ steps:
           - {pt: "Ligue o forno dez minutos antes.", highlight: "Ligue"}
           - {pt: "Comece a cortar os legumes agora.", highlight: "Comece"}
         rules:
-          - {text: "Antes de *-e*, verbos em *-gar*, *-car* e *-çar* mudam para *-gue*, *-que* e *-ce* para conservar o som original.", correct: true}
-          - {text: "Verbos em *-gar* e *-car* viram *-ga* e *-ca* no imperativo."}
-          - {text: "A letra *ç* se mantém antes de *-e* em português."}
+          - {text: "Antes de *-e*, los verbos en *-gar*, *-car* y *-çar* cambian a *-gue*, *-que* y *-ce* para conservar el sonido original.", correct: true}
+          - {text: "Los verbos en *-gar* y *-car* pasan a *-ga* y *-ca* en el imperativo estándar de *você*."}
+          - {text: "La letra *ç* se mantiene antes de *-e* en portugués."}
         apply:
           - {text: "___ uma faca limpa na gaveta. (pegar)", answers: ["Pegue"], dims: {person: voce, conj: ar}}
           - {text: "___ aqui na cozinha comigo. (ficar)", answers: ["Fique"], dims: {person: voce, conj: ar}}
@@ -129,8 +129,8 @@ steps:
         prompt_es: "La Ana necesita limón y manda al Tom a la esquina. ¿Qué forma del verbo *ir* está bien?"
         options:
           - {text: "Vá à quitanda da esquina, por favor.", correct: true}
-          - {text: "Vaya à quitanda da esquina, por favor.", rule: "*vaya* é do espanhol; em português o imperativo de *ir* é uma forma curta com acento agudo."}
-          - {text: "Vaias à quitanda da esquina, por favor.", rule: "Essa forma não existe no imperativo de *ir* em português."}
+          - {text: "Vaya à quitanda da esquina, por favor.", rule: "*vaya* es del español; en portugués el imperativo estándar de *ir* es una forma corta con acento agudo."}
+          - {text: "Vaias à quitanda da esquina, por favor.", rule: "Esa forma no existe en el imperativo de *ir* en portugués."}
         dims: {person: voce, conj: irreg}
         reviewed: true
 
@@ -148,8 +148,8 @@ steps:
         answers: ["Vire"]
         dims: {person: voce, conj: ar}
         errors:
-          - {answer: "Vira", rule: "No imperativo padrão de *você*, verbos em *-ar* trocam a vogal para *-e*."}
-          - {answer: "Vires", rule: "Com *você*, não há *-s* no final."}
+          - {answer: "Vira", rule: "En el imperativo estándar de *você*, los verbos en *-ar* invierten la vocal a *-e*."}
+          - {answer: "Vires", rule: "Con *você*, no va *-s* al final."}
         reviewed: true
 
       - id: a2t6-2-gap-seguir
@@ -161,8 +161,8 @@ steps:
         answers: ["Siga"]
         dims: {person: voce, conj: ir}
         errors:
-          - {answer: "Segue", rule: "A forma padrão de *você* parte de *eu sigo* e termina em *-a*."}
-          - {answer: "Sige", rule: "Em português o presente é *sigo*, logo o imperativo troca *-o* por *-a*."}
+          - {answer: "Segue", rule: "La forma estándar de *você* parte de *eu sigo* y termina en *-a*."}
+          - {answer: "Sige", rule: "En portugués el presente es *sigo*, así que el imperativo cambia *-o* por *-a*."}
         reviewed: true
 
       - id: a2t6-2-gap-pegar
@@ -174,8 +174,8 @@ steps:
         answers: ["Pegue"]
         dims: {person: voce, conj: ar}
         errors:
-          - {answer: "Pege", rule: "Antes de *-e*, verbos em *-gar* precisam de *u* para manter o som duro do *g*."}
-          - {answer: "Pega", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+          - {answer: "Pege", rule: "Antes de *-e*, los verbos en *-gar* necesitan *u* para mantener el sonido duro de *g*."}
+          - {answer: "Pega", rule: "En el imperativo estándar de *você*, los verbos en *-ar* terminan en *-e*."}
         reviewed: true
 
       - id: a2t6-2-gap-sair
@@ -187,8 +187,8 @@ steps:
         answers: ["saia"]
         dims: {person: voce, conj: ir}
         errors:
-          - {answer: "salga", rule: "*salga* é do espanhol; em português parte de *eu saio*."}
-          - {answer: "sai", rule: "No imperativo padrão de *você*, parte-se de *eu saio* trocando *-o* por *-a*."}
+          - {answer: "salga", rule: "*salga* es del español; en portugués parte de *eu saio*."}
+          - {answer: "sai", rule: "En el imperativo estándar de *você*, se parte de *eu saio* cambiando *-o* por *-a*."}
         reviewed: true
 
       - id: a2t6-2-gap-estar
@@ -200,8 +200,8 @@ steps:
         answers: ["Esteja"]
         dims: {person: voce, conj: irreg}
         errors:
-          - {answer: "Esté", rule: "*esté* é do espanhol; em português *estar* tem uma forma irregular com *j*."}
-          - {answer: "Está", rule: "*está* é presente do indicativo; no imperativo *estar* é irregular."}
+          - {answer: "Esté", rule: "*esté* es del español; en portugués el imperativo estándar de *estar* es irregular y lleva *j*."}
+          - {answer: "Está", rule: "*está* es presente de indicativo (o imperativo informal de *tu*); en el imperativo estándar de *você*, *estar* es irregular."}
         reviewed: true
 
       - id: a2t6-2-gap-pedir
@@ -213,8 +213,8 @@ steps:
         answers: ["peça"]
         dims: {person: voce, conj: ir}
         errors:
-          - {answer: "pida", rule: "*pida* é do espanhol; em português parte de *eu peço*."}
-          - {answer: "pede", rule: "No imperativo padrão de *você*, parte-se de *eu peço* trocando *-o* por *-a*."}
+          - {answer: "pida", rule: "*pida* es del español; en portugués parte de *eu peço*."}
+          - {answer: "pede", rule: "En el imperativo estándar de *você*, se parte de *eu peço* cambiando *-o* por *-a*."}
         reviewed: true
 
       - id: a2t6-2-gap-dormir
@@ -226,8 +226,8 @@ steps:
         answers: ["durma"]
         dims: {person: voce, conj: ir}
         errors:
-          - {answer: "duerma", rule: "*duerma* é do espanhol; em português não há ditongo *ue*."}
-          - {answer: "dorma", rule: "Parte-se da 1ª pessoa do presente (*eu durmo*), mantendo o *u*."}
+          - {answer: "duerma", rule: "*duerma* es del español; en portugués no hay diptongo *ue*."}
+          - {answer: "dorma", rule: "Se parte de la 1.ª persona del presente (*eu durmo*), manteniendo la *u*."}
         reviewed: true
 
       - id: a2t6-2-gap-voces-ir
@@ -239,8 +239,8 @@ steps:
         answers: ["vão"]
         dims: {person: voces, conj: irreg}
         errors:
-          - {answer: "vayan", rule: "*vayan* é do espanhol; em português o plural de *ir* no imperativo é monossílabo nasal."}
-          - {answer: "vá", rule: "O sujeito é plural (*meninos / vocês*)."}
+          - {answer: "vayan", rule: "*vayan* es del español; en portugués el plural de *ir* en imperativo es un monosílabo nasal."}
+          - {answer: "vá", rule: "El sujeto es plural (*meninos / vocês*)."}
         reviewed: true
 
       - id: a2t6-2-se-haga
@@ -251,7 +251,7 @@ steps:
         tokens: ["Por", "favor,", "haga", "a", "reserva", "do", "museu", "hoje."]
         wrong: 2
         corrections: ["faça"]
-        rule: "*haga* é do espanhol; em português parte-se de *eu faço* e troca-se *-o* por *-a*."
+        rule: "*haga* es del español; en portugués se parte de *eu faço* cambiando *-o* por *-a*."
         dims: {person: voce, conj: er}
         reviewed: true
 
@@ -273,7 +273,7 @@ steps:
         tokens: ["Não", "fice", "preocupada,", "o", "metrô", "é", "muito", "rápido."]
         wrong: 1
         corrections: ["fique"]
-        rule: "Antes de *-e*, verbos terminados em *-car* trocam *c* por *qu* para manter o som."
+        rule: "Antes de *-e*, los verbos terminados en *-car* cambian *c* por *qu* para mantener el sonido."
         dims: {person: voce, conj: ar}
         reviewed: true
 
@@ -294,8 +294,8 @@ steps:
         prompt_es: "El Rafa les avisa al Leo y al Tom que lleven agua para la caminata. ¿Qué frase está bien?"
         options:
           - {text: "Tragam bastante água para a trilha!", correct: true}
-          - {text: "Traigan bastante água para a trilha!", rule: "*traigan* é do espanhol; em português parte-se de *eu trago*, sem *i*."}
-          - {text: "Traga bastante água para a trilha!", rule: "O aviso é para duas pessoas (*vocês*), então precisa do *-m* final."}
+          - {text: "Traigan bastante água para a trilha!", rule: "*traigan* es del español; en portugués se parte de *eu trago*, sin *i*."}
+          - {text: "Traga bastante água para a trilha!", rule: "El aviso es para dos personas (*vocês*), así que necesita la *-m* final."}
         dims: {person: voces, conj: er}
         reviewed: true
 
@@ -319,7 +319,7 @@ steps:
         tokens: ["Por", "favor,", "ponga", "os", "pratos", "em", "cima", "da", "mesa."]
         wrong: 2
         corrections: ["ponha"]
-        rule: "*ponga* é do espanhol; em português parte-se de *eu ponho* e troca-se *-o* por *-a*."
+        rule: "*ponga* es del español; en portugués se parte de *eu ponho* cambiando *-o* por *-a*."
         dims: {person: voce, conj: er}
         reviewed: true
 
@@ -343,7 +343,7 @@ steps:
         tokens: ["Respire", "fundo", "e", "sea", "sincero", "nas", "respostas."]
         wrong: 3
         corrections: ["seja"]
-        rule: "*sea* é do espanhol; em português o imperativo de *ser* é irregular com *j*."
+        rule: "*sea* es del español; en portugués el imperativo de *ser* es irregular con *j*."
         dims: {person: voce, conj: irreg}
         reviewed: true
 
@@ -378,29 +378,29 @@ steps:
             prompt: "Qual é o caminho que a Ana indica para chegar à praia?"
             options:
               - {text: "Sair pelo portão principal, virar à direita e seguir três quadras em frente.", correct: true}
-              - {text: "Virar à esquerda e pegar o metrô até a praça.", rule: "A Ana indica ir a pé virando à direita.", content: true}
-              - {text: "Passar primeiro pela padaria e depois voltar à recepção.", rule: "A padaria é uma dica para a volta.", content: true}
+              - {text: "Virar à esquerda e pegar o metrô até a praça.", rule: "La Ana indica ir a pie doblando a la derecha.", content: true}
+              - {text: "Passar primeiro pela padaria e depois voltar à recepção.", rule: "La panadería es un consejo para la vuelta.", content: true}
             dims: {person: voces, conj: ar}
           - tag: a2.imperativo
             prompt: "O que a Ana recomenda NÃO fazer durante o dia?"
             options:
               - {text: "Não atravessar fora da faixa nem ficar no sol entre meio-dia e duas da tarde.", correct: true}
-              - {text: "Não beber água na praia nem comer pão de queijo.", rule: "Ela recomenda exatamente o contrário: hidratar-se e provar o pão de queijo.", content: true}
-              - {text: "Não mandar mensagem para a recepção.", rule: "Ela convida os hóspedes a ligar ou mandar mensagem se precisarem.", content: true}
+              - {text: "Não beber água na praia nem comer pão de queijo.", rule: "Recomienda exactamente lo contrario: hidratarse y probar el pão de queijo.", content: true}
+              - {text: "Não mandar mensagem para a recepção.", rule: "Invita a los huéspedes a llamar o mandar mensaje si necesitan.", content: true}
             dims: {person: voces, conj: ar}
           - tag: a2.imperativo
             prompt: "Por que a Ana usa «saiam», «virem», «sigam» e «bebam» em todo o bilhete?"
             options:
               - {text: "Porque ela se dirige a mais de uma pessoa (*vocês*), acrescentando *-m* ao imperativo.", correct: true}
-              - {text: "Porque no Brasil todo imperativo termina em *-m* mesmo falando com uma pessoa.", rule: "O *-m* final marca apenas o plural (*vocês*).", content: true}
-              - {text: "Porque essas formas estão no pretérito imperfeito.", rule: "São formas do imperativo usadas para dar instruções e dicas.", content: true}
+              - {text: "Porque no Brasil todo imperativo termina em *-m* mesmo falando com uma pessoa.", rule: "La *-m* final marca únicamente el plural (*vocês*).", content: true}
+              - {text: "Porque essas formas estão no pretérito imperfeito.", rule: "Son formas del imperativo usadas para dar instrucciones y consejos.", content: true}
             dims: {person: voces, conj: er}
           - tag: a2.imperativo
             prompt: "De qual forma do presente vem o imperativo «peçam»?"
             options:
               - {text: "Da 1ª pessoa do presente do verbo *pedir* (*eu peço*), com vogal invertida e *-m* de plural.", correct: true}
-              - {text: "Do verbo *pesar* na 3ª pessoa.", rule: "No texto refere-se a pedir pão de queijo na padaria.", content: true}
-              - {text: "De uma exceção que não existe no singular.", rule: "Existe no singular (*peça*) e vem regularmente da raiz de *eu peço*.", content: true}
+              - {text: "Do verbo *pesar* na 3ª pessoa.", rule: "En el texto se refiere a pedir pão de queijo en la panadería.", content: true}
+              - {text: "De uma exceção que não existe no singular.", rule: "Existe en singular (*peça*) y viene regularmente de la raíz de *eu peço*.", content: true}
             dims: {person: voces, conj: ir}
         reviewed: true
 
@@ -412,8 +412,8 @@ steps:
         answers: ["Fale mais devagar, por favor."]
         dims: {person: voce, conj: ar}
         errors:
-          - {answer: "Fala mais devagar, por favor.", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
-          - {answer: "Hable mais devagar, por favor.", rule: "Em português o verbo é *falar*."}
+          - {answer: "Fala mais devagar, por favor.", rule: "En el imperativo estándar de *você*, los verbos en *-ar* terminan en *-e*."}
+          - {answer: "Hable mais devagar, por favor.", rule: "En portugués el verbo es *falar*."}
         reviewed: true
 
       - id: a2t6-3-se-no-vayas
@@ -424,7 +424,7 @@ steps:
         tokens: ["Não", "vayas", "à", "praia", "agora,", "vai", "chover", "forte."]
         wrong: 1
         corrections: ["vá"]
-        rule: "*vayas* é do espanhol; em português o imperativo de *ir* para *você* é igual no afirmativo e no negativo."
+        rule: "*vayas* es del español; en portugués el imperativo de *ir* para *você* es igual en afirmativo y en negativo."
         dims: {person: voce, conj: irreg}
         reviewed: true
 
@@ -436,7 +436,7 @@ steps:
         answers: ["Abra a janela da sala, por favor."]
         dims: {person: voce, conj: ir}
         errors:
-          - {answer: "Abre a janela da sala, por favor.", rule: "No imperativo padrão de *você*, verbos em *-ir* terminam em *-a*."}
+          - {answer: "Abre a janela da sala, por favor.", rule: "En el imperativo estándar de *você*, los verbos en *-ir* terminan en *-a*."}
         reviewed: true
 
       - id: a2t6-3-se-ligue
@@ -447,7 +447,7 @@ steps:
         tokens: ["Se", "precisar", "de", "táxi,", "lige", "para", "este", "número."]
         wrong: 4
         corrections: ["ligue"]
-        rule: "Antes de *-e*, verbos em *-gar* precisam de *u* para conservar o som do *g*."
+        rule: "Antes de *-e*, los verbos en *-gar* necesitan *u* para conservar el sonido de la *g*."
         dims: {person: voce, conj: ar}
         reviewed: true
 
@@ -459,7 +459,7 @@ steps:
         answers: ["Não coma tão rápido.", "Não coma tão depressa."]
         dims: {person: voce, conj: er}
         errors:
-          - {answer: "Não come tão rápido.", rule: "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."}
+          - {answer: "Não come tão rápido.", rule: "En el imperativo estándar de *você*, los verbos en *-er* terminan en *-a*."}
         reviewed: true
 
       - id: a2t6-3-se-salga
@@ -470,7 +470,7 @@ steps:
         tokens: ["Não", "salga", "sem", "levar", "o", "documento", "na", "mochila."]
         wrong: 1
         corrections: ["saia"]
-        rule: "*salga* é do espanhol; em português o imperativo de *sair* parte de *eu saio*."
+        rule: "*salga* es del español; en portugués el imperativo de *sair* parte de *eu saio*."
         dims: {person: voce, conj: ir}
         reviewed: true
 
@@ -482,8 +482,8 @@ steps:
         answers: ["Venham jantar no sábado.", "Venham para jantar no sábado."]
         dims: {person: voces, conj: ir}
         errors:
-          - {answer: "Vengan jantar no sábado.", rule: "*vengan* é do espanhol; em português parte-se de *eu venho*."}
-          - {answer: "Venha jantar no sábado.", rule: "A frase está no plural (*vocês*), então precisa do *-m* final."}
+          - {answer: "Vengan jantar no sábado.", rule: "*vengan* es del español; en portugués se parte de *eu venho*."}
+          - {answer: "Venha jantar no sábado.", rule: "La frase está en plural (*vocês*), así que necesita la *-m* final."}
         reviewed: true
 
       - id: a2t6-3-se-duerma
@@ -494,7 +494,7 @@ steps:
         tokens: ["Descanse", "um", "pouco", "e", "duerma", "cedo", "hoje."]
         wrong: 4
         corrections: ["durma"]
-        rule: "*duerma* é do espanhol; em português parte-se de *eu durmo*, sem ditongo *ue*."
+        rule: "*duerma* es del español; en portugués se parte de *eu durmo*, sin diptongo *ue*."
         dims: {person: voce, conj: ir}
         reviewed: true
 
@@ -508,7 +508,7 @@ steps:
         answers: ["Faça um chá quente com mel."]
         dims: {person: voce, conj: er}
         errors:
-          - {answer: "Haga um chá quente com mel.", rule: "*haga* é do espanhol; em português parte-se de *eu faço*."}
+          - {answer: "Haga um chá quente com mel.", rule: "*haga* es del español; en portugués se parte de *eu faço*."}
         reviewed: true
 
       - id: a2t6-3-se-traiga
@@ -520,7 +520,7 @@ steps:
         tokens: ["Por", "favor,", "traiga", "o", "violão", "para", "a", "festa."]
         wrong: 2
         corrections: ["traga"]
-        rule: "*traiga* é do espanhol; em português parte-se de *eu trago*, sem *i*."
+        rule: "*traiga* es del español; en portugués se parte de *eu trago*, sin *i*."
         dims: {person: voce, conj: er}
         reviewed: true
 
@@ -533,7 +533,7 @@ steps:
         answers: ["Estejam prontos às oito.", "Estejam prontos às 8 horas."]
         dims: {person: voces, conj: irreg}
         errors:
-          - {answer: "Estén prontos às oito.", rule: "*estén* é do espanhol; em português o imperativo de *estar* tem *j* e termina em *-m* no plural."}
+          - {answer: "Estén prontos às oito.", rule: "*estén* es del español; en portugués el imperativo de *estar* lleva *j* y termina en *-m* en plural."}
         reviewed: true
 
   # ───────────────────────────── Etapa 4 ─────────────────────────────
@@ -553,12 +553,12 @@ steps:
             answers: ["Tome"]
             dims: {person: voce, conj: ar}
             errors:
-              - {answer: "Toma", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+              - {answer: "Toma", rule: "En el imperativo estándar de *você*, los verbos en *-ar* terminan en *-e*."}
           - tag: a2.imperativo
             answers: ["beba"]
             dims: {person: voce, conj: er}
             errors:
-              - {answer: "bebe", rule: "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."}
+              - {answer: "bebe", rule: "En el imperativo estándar de *você*, los verbos en *-er* terminan en *-a*."}
         reviewed: true
 
       - id: a2t6-4-tf-negativo-sair
@@ -581,13 +581,13 @@ steps:
             answers: ["Fique"]
             dims: {person: voce, conj: ar}
             errors:
-              - {answer: "Fice", rule: "Antes de *-e*, verbos em *-car* trocam *c* por *qu*."}
-              - {answer: "Fica", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+              - {answer: "Fice", rule: "Antes de *-e*, los verbos en *-car* cambian *c* por *qu*."}
+              - {answer: "Fica", rule: "En el imperativo estándar de *você*, los verbos en *-ar* terminan en *-e*."}
           - tag: a2.imperativo
             answers: ["descanse"]
             dims: {person: voce, conj: ar}
             errors:
-              - {answer: "descansa", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+              - {answer: "descansa", rule: "En el imperativo estándar de *você*, los verbos en *-ar* terminan en *-e*."}
         reviewed: true
 
       - id: a2t6-4-gap-saber
@@ -599,13 +599,13 @@ steps:
         answers: ["Saiba"]
         dims: {person: voce, conj: irreg}
         errors:
-          - {answer: "Sepa", rule: "*sepa* é do espanhol; em português o imperativo de *saber* é irregular e leva *i* depois do *a*."}
-          - {answer: "Sabe", rule: "*sabe* é presente do indicativo; no imperativo *saber* é irregular."}
+          - {answer: "Sepa", rule: "*sepa* es del español; en portugués el imperativo de *saber* es irregular y lleva *i* después de la *a*."}
+          - {answer: "Sabe", rule: "*sabe* es presente de indicativo (o imperativo de *tu*); en el imperativo estándar de *você*, *saber* es irregular."}
         reviewed: true
 
       - id: a2t6-4-sit-cozinha-cha
         type: situation
-        scene: {title: "Chá na pousada", context: "12:30 · a Ana ajuda o Leo e a Lea a preparar uma sopa leve", context_es: "12:30 · la Ana ayuda al Leo y a la Lea a preparar una sopa liviana"}
+        scene: {title: "Chá na pousada", context: "12:30 · a Ana ajuda o Leo e a Lea a preparar um chá de gengibre", context_es: "12:30 · la Ana ayuda al Leo y a la Lea a preparar un té de jengibre"}
         bubbles:
           - {who: them, text: "Ana, como a gente faz aquele chá de gengibre que você comentou?"}
           - {who: me, text: "É fácil: ___ (cortar) duas fatias de gengibre e ___ (pôr) água fervente na xícara."}
@@ -614,12 +614,12 @@ steps:
             answers: ["corte"]
             dims: {person: voce, conj: ar}
             errors:
-              - {answer: "corta", rule: "No imperativo padrão de *você*, verbos em *-ar* terminam em *-e*."}
+              - {answer: "corta", rule: "En el imperativo estándar de *você*, los verbos en *-ar* terminan en *-e*."}
           - tag: a2.imperativo
             answers: ["ponha"]
             dims: {person: voce, conj: er}
             errors:
-              - {answer: "ponga", rule: "*ponga* é do espanhol; em português parte-se de *eu ponho*."}
+              - {answer: "ponga", rule: "*ponga* es del español; en portugués parte de *eu ponho*."}
         reviewed: true
 
       - id: a2t6-4-tf-plural-dicas
@@ -640,8 +640,8 @@ steps:
         answers: ["Dê"]
         dims: {person: voce, conj: irreg}
         errors:
-          - {answer: "Dé", rule: "Em português o acento em *dar* no imperativo é circunflexo, não agudo."}
-          - {answer: "Dá", rule: "*dá* é presente do indicativo; no imperativo leva acento circunflexo."}
+          - {answer: "Dé", rule: "En portugués el acento de *dar* en el imperativo de *você* es circunflejo, no agudo."}
+          - {answer: "Dá", rule: "*dá* es presente de indicativo (o imperativo de *tu*); en el imperativo de *você* lleva acento circunflejo."}
         reviewed: true
 
       - id: a2t6-4-sit-farmacia
@@ -655,14 +655,14 @@ steps:
             answers: ["Vão"]
             dims: {person: voces, conj: irreg}
             errors:
-              - {answer: "Vá", rule: "A Ana fala com duas pessoas (*vocês*)."}
-              - {answer: "Vayan", rule: "*vayan* é do espanhol."}
+              - {answer: "Vá", rule: "La Ana habla con dos personas (*vocês*)."}
+              - {answer: "Vayan", rule: "*vayan* es del español."}
           - tag: a2.imperativo
             answers: ["peçam"]
             dims: {person: voces, conj: ir}
             errors:
-              - {answer: "peça", rule: "No plural (*vocês*), acrescenta-se *-m*."}
-              - {answer: "pidam", rule: "Em português parte-se de *eu peço*, não de *pido*."}
+              - {answer: "peça", rule: "En plural (*vocês*), se agrega *-m*."}
+              - {answer: "pidam", rule: "En portugués se parte de *eu peço*, no de *pido*."}
         reviewed: true
 
       - id: a2t6-4-gap-evitar
@@ -674,7 +674,7 @@ steps:
         answers: ["beba"]
         dims: {person: voce, conj: er}
         errors:
-          - {answer: "bebe", rule: "No imperativo padrão de *você*, verbos em *-er* terminam em *-a*."}
+          - {answer: "bebe", rule: "En el imperativo estándar de *você*, los verbos en *-er* terminan en *-a*."}
         reviewed: true
 
       - id: a2t6-4-dict-saude
@@ -705,7 +705,7 @@ steps:
         answers: ["queira"]
         dims: {person: voce, conj: irreg}
         errors:
-          - {answer: "quiera", rule: "*quiera* é do espanhol; em português *querer* não tem ditongo *ie*."}
+          - {answer: "quiera", rule: "*quiera* es del español; en portugués *querer* no lleva diptongo *ie*."}
         reviewed: true
 
       - id: a2t6-4-dict-direcao
@@ -746,11 +746,11 @@ steps:
         prompt: "Dois amigos vão visitar o seu bairro pela primeira vez. Escreva uma mensagem explicando como chegar à sua casa ou a um lugar famoso dali, usando o imperativo de *vocês*."
         prompt_es: "Dos amigos van a visitar tu barrio por primera vez. Escribí un mensaje explicando cómo llegar a tu casa o a un lugar famoso de ahí, usando el imperativo de *vocês*."
         constraints:
-          - "Usá o imperativo no plural (*vocês*) em toda a mensagem."
-          - "Incluí ao menos um verbo irregular (*vão, sejam, estejam*) ou com ajuste ortográfico (*peguem, fiquem, liguem*)."
+          - "Usá el imperativo en plural (*vocês*) en todo el mensaje."
+          - "Incluí al menos un verbo irregular (*vão, sejam, estejam*) o con ajuste ortográfico (*peguem, fiquem, liguem*)."
           - "Entre 4 y 6 oraciones."
         tips:
-          - "Para *vocês*, sumá *-m* a la forma de *você*: *saiam, virem, sigam, peguem, vão*."
+          - "Para *vocês*, en la mayoría de los verbos sumá *-m* a la forma de *você* (*saiam, virem, sigam, peguem*); recordá *vá → vão* y *dê → deem*."
         checklist:
           - "Todas las órdenes están en plural (*vocês*)."
           - "Cuidaste la ortografía en verbos como *peguem* o *liguem*."

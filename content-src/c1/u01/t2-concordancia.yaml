@@ -12,22 +12,22 @@ arbitrary: false
 hides: []
 ficha:
   short:
-    - "Verbos impersonales: **haver** existencial (*Houve muitos debates*, *Havia poucas vagas*, *Deve haver soluções*) y **fazer** de tiempo transcurrido (*Faz três anos*) van **siempre en singular**, incluso con auxiliar. En cambio, **existir** concorda normalmente (*Existem muitas soluções*)."
-    - "Partícula **se**: sin preposición detrás del verbo es **pasiva** y el verbo concuerda con el sustantivo (*Vendem-se livros*, *Analisam-se os dados*). Con preposición (*de*, *em*, *a*), indetermina el sujeto y el verbo queda **siempre en singular** (*Precisa-se de voluntários*, *Trata-se de temas urgentes*)."
-    - "Porcentajes y partitivos: con *a maioria de* + plural se admite singular o plural (*A maioria dos alunos concorda / concordam*). Con porcentajes, el verbo concuerda con el determinante o con el número (*30% da população apoia*, *20% dos leitores preferem*)."
-    - "Trampas nominales: **anexo / anexa** concuerda con el sustantivo (*Seguem anexas as planilhas*); **meio** adverbio es invariable (*meio cansada*), pero como numeral varía (*meia hora*); **obrigado / obrigada** concuerda con quien habla; **é proibido** solo concuerda en femenino si hay artículo (*É proibido entrada* vs. *É proibida a entrada*)."
+    - "Verbos impersonales: **haver** existencial (*Houve muitos debates*, *Havia poucas vagas*, *Deve haver soluções*) y **fazer** de tiempo transcurrido (*Faz três anos*) van **siempre en singular**, incluso con auxiliar. En cambio, **existir** concuerda normalmente (*Existem muitas soluções*)."
+    - "Partícula **se**: con verbo transitivo directo o bitransitivo (sin preposición en el paciente) es **apassivadora** y el verbo concuerda con el sujeto (*Vendem-se livros*, *Entregam-se diplomas aos alunos*). Con verbo intransitivo, de enlace o transitivo indirecto (con preposición como *de, em, a*), indetermina el sujeto y el verbo queda **siempre en singular** (*Precisa-se de voluntários*, *Vive-se bem*, *É-se feliz*)."
+    - "Porcentajes y partitivos: con *a maioria de* + plural se admite singular o plural (*A maioria dos alunos concorda / concordam*). Con porcentajes + especificador singular o plural, el verbo puede concordar con el determinante o con el número (*30% da população apoia / apoiam*, *20% dos leitores preferem*)."
+    - "Trampas nominales: **anexo / anexa** concuerda con el sustantivo (*Seguem anexas as planilhas*); **meio** adverbio es invariable (*meio cansada*), pero como numeral varía (*meia hora*); **obrigado / obrigada** concuerda con quien habla; **é proibido** solo concuerda en femenino cuando hay determinante —artículo, demostrativo o posesivo— (*É proibido entrada* vs. *É proibida a entrada*)."
   table:
     head: ["Caso", "Forma culta (PT)", "Trampa habitual", "Ejemplo"]
     rows:
       - ["*haver* / *fazer* impessoal", "sempre no singular", "pluralizar (*houveram*, *fazem*, *devem haver*)", "Houve muitos debates; faz três anos."]
-      - ["*se* apassivador (VTD)", "concorda com o sujeito", "deixar no singular (*Vende-se livros*)", "Vendem-se livros; analisam-se os dados."]
-      - ["*se* indeterminado (VTI)", "sempre no singular", "pluralizar (*Precisam-se de...*, *Tratam-se de...*)", "Precisa-se de voluntários; trata-se de temas urgentes."]
-      - ["Porcentagens / partitivos", "concorda com o especificador", "misturar singular e plural sem critério", "30% da população apoia; 20% dos leitores preferem."]
+      - ["*se* apassivador (VTD/VTDI)", "concorda com o sujeito paciente", "deixar no singular (*Vende-se livros*)", "Vendem-se livros; entregam-se diplomas aos alunos."]
+      - ["*se* indeterminado (VTI/VI/VL)", "sempre no singular", "pluralizar (*Precisam-se de...*, *Vivem-se bem*)", "Precisa-se de voluntários; vive-se bem aqui."]
+      - ["Porcentagens / partitivos", "concorda com o determinante ou o numeral", "erro de número fora da regra", "30% da população apoia / apoiam; 20% dos leitores preferem."]
       - ["Nominal (*anexo*, *meio*, *proibido*)", "adjetivo varia; advérbio não", "usar *meia cansada*, *seguem anexo*, *é proibido a entrada*", "Ela está meio cansada; é proibida a entrada."]
   more:
     - "En locuciones verbales con *haver* existencial, la impersonalidad sube al verbo auxiliar: *Deve haver soluções* (nunca ~~Devem haver~~), *Pode haver atrasos* (nunca ~~Podem haver~~)."
     - "*Bastante* es adverbio invariable delante de adjetivos o verbos (*Estavam bastante satisfeitos*), pero es adjetivo variable cuando significa 'muchos' delante de sustantivo plural (*Havia bastantes argumentos*)."
-    - "Con *é bom*, *é necessário* y *é proibido*, el determinante decide: sin artículo quedan en masculino neutro (*É proibido entrada*); con artículo concuerdan (*É proibida a entrada*)."
+    - "Con *é bom*, *é necessário* y *é proibido*, el determinante (artículo, demostrativo o posesivo) decide: sin determinante quedan en masculino neutro (*É proibido entrada*); con determinante concuerdan (*É proibida a entrada*, *É proibida essa entrada*)."
     - "En agradecimientos formales e informales, *obrigado / obrigada* concuerda con el género de quien habla, no de quien escucha: una mujer siempre dice *obrigada*."
 
 steps:
@@ -53,7 +53,7 @@ steps:
           - {text: "Ontem ___ dois seminários sobre clima no auditório. (haver)", answers: ["houve"], dims: {case: haver}}
           - {text: "___ quatro meses que a revista não publica uma edição especial. (fazer)", answers: ["Faz"], dims: {case: fazer}}
           - {text: "Ainda ___ muitas dúvidas sobre o novo regulamento. (existir)", answers: ["existem"], dims: {case: haver}}
-        curiosities: ["En español también es norma culta *Hubo muchos debates* y *Hace tres años*, pero en portugués la impersonalidad también alcanza al auxiliar (*Deve haver soluções*)."]
+        curiosities: ["En español también se usa singular con *haber* (*Hubo muchos debates*, *Debe haber soluciones*); en portugués el plural coloquial (*houveram*, *devem haver*) es frecuente al hablar, pero se evita en la norma culta."]
         reviewed: true
 
       - id: c1t2-1-det-particula-se
@@ -66,7 +66,7 @@ steps:
           - {pt: "Trata-se de temas urgentes para o conselho.", highlight: "Trata-se"}
           - {pt: "Confia-se nos resultados da nova auditoria.", highlight: "Confia-se"}
         rules:
-          - {text: "Sin preposición después del verbo (*se* pasivo), el verbo concuerda con el sustantivo; con preposición (*de*, *em*, *a*), el verbo queda siempre en singular.", correct: true}
+          - {text: "Con verbo transitivo directo (*se* apassivador), el verbo concuerda con el sujeto paciente; con verbo transitivo indirecto (con preposición) o intransitivo, el sujeto es indeterminado y el verbo queda siempre en singular.", correct: true}
           - {text: "Con la partícula *se*, el verbo queda siempre en singular sin importar si hay preposición o no."}
           - {text: "Cuando hay preposición después de *se*, el verbo va obligatoriamente en plural."}
         apply:
@@ -112,7 +112,7 @@ steps:
           - {pt: "É proibido entrada sem identificação.", highlight: "proibido"}
           - {pt: "É proibida a entrada sem identificação.", highlight: "proibida"}
         rules:
-          - {text: "*Meio* es invariable como adverbio ('un poco') y variable como numeral ('mitad'); *é proibido* solo concuerda en femenino cuando hay artículo delante del sustantivo.", correct: true}
+          - {text: "*Meio* es invariable como adverbio ('un poco') y variable como numeral ('mitad'); *é proibido* solo concuerda en femenino cuando hay determinante (artículo, demostrativo o posesivo) delante del sustantivo.", correct: true}
           - {text: "*Meio* y *proibido* concuerdan siempre en femenino cuando hay un sustantivo femenino cerca."}
           - {text: "*Meio* y *proibido* son siempre invariables en portugués culto."}
         apply:
@@ -127,9 +127,9 @@ steps:
         prompt: "A Ana agradece ao Rafa pela revisão do boletim. Qual fala segue a concordância nominal padrão?"
         prompt_es: "La Ana le agradece al Rafa por la revisión del boletín. ¿Qué frase sigue la concordancia nominal estándar?"
         options:
-          - {text: "Muito obrigada pela revisão cuidadosa, Ana.", correct: true}
-          - {text: "Muito obrigado pela revisão cuidadosa, Rafa.", rule: "Quien agradece es mujer, así que el adjetivo de agradecimiento concuerda en femenino."}
-          - {text: "Fiquei bastantes satisfeita com a revisão, Rafa.", rule: "Cuando modifica a un adjetivo, el intensificador funciona como adverbio invariable."}
+          - {text: "Rafa, muito obrigada pela revisão cuidadosa.", correct: true}
+          - {text: "Rafa, muito obrigado pela revisão cuidadosa.", rule: "Quien agradece es mujer, así que el adjetivo de agradecimiento concuerda en femenino."}
+          - {text: "Rafa, fiquei bastantes satisfeita com a revisão.", rule: "Cuando modifica a un adjetivo, el intensificador funciona como adverbio invariable."}
         dims: {case: nominal}
         reviewed: true
 
@@ -334,7 +334,7 @@ steps:
         tokens: ["É", "proibida", "entrada", "de", "animais", "no", "auditório."]
         wrong: 1
         corrections: ["proibido"]
-        rule: "Sin artículo delante del sustantivo, la expresión se mantiene en masculino neutro."
+        rule: "Sin determinante delante del sustantivo, la expresión se mantiene en masculino neutro."
         dims: {case: nominal}
         reviewed: true
 
@@ -604,10 +604,8 @@ steps:
           - {who: me, text: "Escreva assim: 30% da população ___ (apoiar) a mudança, e a maioria dos alunos ___ (concordar) com o novo calendário."}
         gaps:
           - tag: c1.concordancia
-            answers: ["apoia"]
+            answers: ["apoia", "apoiam"]
             dims: {case: porcentagem}
-            errors:
-              - {answer: "apoiam", rule: "Con porcentaje seguido de determinante singular (*da população*), el verbo queda en singular."}
           - tag: c1.concordancia
             answers: ["concorda", "concordam"]
             dims: {case: porcentagem}
@@ -721,7 +719,7 @@ steps:
           - "Cerrá usando *anexo / anexa* concordando correctamente con el documento adjunto."
           - "Entre 5 y 7 oraciones."
         tips:
-          - "Chequeá si el verbo con *se* lleva preposición (*precisa-se de*, *trata-se de* siempre en singular; *analisam-se os dados* en plural)."
+          - "Chequeá si el verbo con *se* lleva preposición rígida (VTI *precisa-se de*, *trata-se de* siempre en singular) o paciente directo (*analisam-se os dados* en plural)."
           - "Recordá que *anexo* varía en género y número igual que cualquier adjetivo."
         checklist:
           - "Usaste verbos impersonales siempre en singular."
@@ -741,11 +739,11 @@ steps:
           - "Incluí *meio* o *bastante / bastantes* en un contexto natural."
           - "Entre 5 y 7 oraciones."
         tips:
-          - "Con *é proibido*, ponelo en femenino solo si el sustantivo lleva artículo (*é proibida a entrada*)."
+          - "Con *é proibido*, ponelo en femenino solo si el sustantivo lleva determinante (*é proibida a entrada*)."
           - "*Meio* con sentido de 'un poco' es siempre invariable (*meio sobrecarregada*)."
         checklist:
-          - "Concordaste los porcentajes con su determinante."
-          - "Aplicaste bien la regla de artículo en *é proibido / proibida*."
+          - "Concordaste los porcentajes con su determinante o numeral."
+          - "Aplicaste bien la regla de determinante en *é proibido / proibida*."
           - "Usaste *meio* o *bastante(s)* sin errores de flexión."
         model: "A Universidade divulga hoje os dados da consulta sobre o novo laboratório de mídia. Segundo o levantamento, 40% da comunidade apoia o funcionamento aos sábados, e 25% dos estudantes preferem agendar horários à noite. Existem bastantes demandas por equipamentos atualizados, e deve haver um novo edital ainda neste semestre. A equipe esteve meio sobrecarregada durante a apuração, mas entregou o relatório no prazo. Com a reforma elétrica em andamento, é proibida a entrada de pessoas sem crachá na sala de servidores. Os resultados detalhados ficam disponíveis no portal institucional."
         reviewed: true

@@ -12,10 +12,10 @@ arbitrary: false
 hides: []
 ficha:
   short:
-    - "Para decir qué está pasando justo ahora, Brasil usa siempre **estar** (en presente) + **gerundio**: *Eu estou estudando*, *Está chovendo*, *Eles estão cozinhando*."
-    - "La mejor noticia para hispanohablantes: el gerundio portugués es **100% regular**. Sacás la *-r* final del infinitivo y agregás *-ndo*: *falar → falando*, *comer → comendo*, *dormir → dormindo*."
+    - "Tip de uso: para decir qué está pasando justo ahora, en Brasil se usa habitualmente **estar** (en presente) + **gerundio**: *Eu estou estudando*, *Está chovendo*, *Eles estão cozinhando*."
+    - "El gerundio portugués es regular: sacás la *-r* final del infinitivo y agregás *-ndo*: *falar → falando*, *comer → comendo*, *dormir → dormindo* (y en *pôr* y sus derivados cae el circunflejo: *pondo*)."
     - "Nunca existe *-iendo* como en español: *comendo* (no ~~comiendo~~), *escrevendo* (no ~~escribiendo~~), *dormindo* (no ~~durmiendo~~), *indo* (no ~~yendo~~), *lendo* (no ~~leyendo~~)."
-    - "Cuidá el acento del auxiliar: *está* y *estão* llevan tilde (*esta* sin tilde es demostrativo)."
+    - "Cuidá los signos de *está* (acento agudo *´*, frente al demostrativo *esta*) y *estão* (til nasal *~*)."
   table:
     head: ["Infinitivo", "Gerundio (PT)", "Trampa del español", "Ejemplo"]
     rows:
@@ -46,7 +46,7 @@ steps:
           - {pt: "Nós estamos esperando a chuva passar.", highlight: "esperando"}
           - {pt: "Eles estão escrevendo um e-mail.", highlight: "escrevendo"}
         rules:
-          - {text: "El gerundio se forma quitando la *-r* final del infinitivo y agregando *-ndo* en las tres conjugaciones (*-ando*, *-endo*, *-indo*), sin *-iendo*.", correct: true}
+          - {text: "El gerundio se forma quitando la *-r* final del infinitivo y agregando *-ndo* (*-ando*, *-endo*, *-indo*; y *-ondo* en *pôr → pondo*), sin *-iendo*.", correct: true}
           - {text: "Los verbos en *-er* y *-ir* llevan *-iendo*, igual que en español."}
           - {text: "El gerundio cambia según la persona del sujeto."}
         apply:
@@ -722,10 +722,10 @@ steps:
           - "Entre 4 y 6 oraciones."
         tips:
           - "Acordate: nunca *-iendo* (*comendo*, *chovendo*, *dormindo*, *lendo*)."
-          - "Cuidá la tilde de *está* y *estão*."
+          - "Cuidá los signos de *está* (*´*) y *estão* (*~*)."
         checklist:
           - "Usaste gerundios regulares en *-ndo* sin *-iendo*."
-          - "Pusiste tilde en *está* y *estão*."
+          - "Escribiste bien *está* (*´*) y *estão* (*~*)."
           - "Cerraste preguntando qué está haciendo tu amigo."
         model: "Oi! Agora eu estou sentado na varanda e estou estudando português. Lá fora está chovendo um pouco, mas a tarde está tranquila. Na cozinha, a Ana está preparando café e o Leo está comendo pão com queijo. A Lea está dormindo no quarto. E você, o que está fazendo agora?"
         reviewed: true
@@ -742,7 +742,7 @@ steps:
           - "Podés usar *estar + gerúndio* para procesos de esta semana: *Estou lendo um livro*, *Estamos aprendendo muito*."
         checklist:
           - "Incluiste *estou*, *estamos* y una negación."
-          - "Todos los gerundios siguen *-r → -ndo*."
+          - "Todos los gerundios siguen *-r → -ndo* (*pôr → pondo*)."
           - "El texto se lee natural y claro."
         model: "Oi, Rafa! Nesta semana eu estou aprendendo muitas palavras novas na aula. Também estou lendo um livro brasileiro muito bom antes de dormir. Eu não estou saindo muito porque está chovendo quase todo dia. Mas eu e o Tom estamos cozinhando juntos na pousada todos os dias."
         reviewed: true

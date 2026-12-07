@@ -14,15 +14,15 @@ ficha:
   short:
     - "Para superioridad e inferioridad se usa *mais ... (do) que* y *menos ... (do) que*: *Este apartamento é mais claro do que o outro*; *Botafogo é menos caro que Ipanema*."
     - "Para igualdad, usá *tão ... quanto* (o *como*) con adjetivos y adverbios (*O Leme é tão bonito quanto Ipanema*) y *tanto/tanta/tantos/tantas ... quanto* con sustantivos o verbos (*Botafogo tem tantos bares quanto a Lapa*). Nunca *tan*."
-    - "Cuatro adjetivos tienen comparativo irregular obligatorio: *bom → melhor*, *mau/ruim → pior*, *grande → maior*, *pequeno → menor*. Nunca digas ~~mais bom~~, ~~mais grande~~ ni ~~mais pequeno~~."
-    - "El superlativo relativo usa *o/a mais ... de* o *o melhor de* (*o restaurante mais antigo do bairro*); el superlativo absoluto agrega *-íssimo/a* (*caríssimo*, *bonitíssimo*) o *-ílimo* (*fácil → facílimo*)."
+    - "Cuatro adjetivos tienen comparativo sintético irregular al comparar dos entidades: *bom → melhor*, *mau/ruim → pior*, *grande → maior*, *pequeno → menor*. (**Tip de uso:** en Brasil se evita *mais bom* / *mais grande* y se prefiere *menor* antes que *mais pequeno*, que es estándar en Portugal; al comparar dos cualidades de un mismo ser sí va *mais bom / mais grande*: *Ele é mais bom do que esperto*)."
+    - "El superlativo relativo usa *o/a mais ... de* o *o melhor de* (*o restaurante mais antigo do bairro*); el superlativo absoluto agrega *-íssimo/a* (*caríssimo*, *bonitíssimo*) o formas cultas como *fácil → facílimo / facilíssimo*."
   table:
-    head: ["Grau / Tipo", "Estrutura", "Exemplo"]
+    head: ["Grado / Tipo", "Estructura", "Ejemplo"]
     rows:
-      - ["Superioridade", "mais + adj./adv. + (do) que", "Este apartamento é mais claro do que o outro."]
-      - ["Inferioridade", "menos + adj./adv. + (do) que", "A rua de trás é menos barulhenta que a avenida."]
-      - ["Igualdade (adj./adv.)", "tão + adj./adv. + quanto (como)", "A praia do Leme é tão bonita quanto Ipanema."]
-      - ["Igualdade (subst./verbo)", "tanto(a)(s) + ... + quanto", "Botafogo tem tantos bares quanto a Lapa."]
+      - ["Superioridad", "mais + adj./adv. + (do) que", "Este apartamento é mais claro do que o outro."]
+      - ["Inferioridad", "menos + adj./adv. + (do) que", "A rua de trás é menos barulhenta que a avenida."]
+      - ["Igualdad (adj./adv.)", "tão + adj./adv. + quanto (como)", "A praia do Leme é tão bonita quanto Ipanema."]
+      - ["Igualdad (sust./verbo)", "tanto(a)(s) + ... + quanto", "Botafogo tem tantos bares quanto a Lapa."]
       - ["Irregulares", "melhor · pior · maior · menor", "O café daqui é melhor do que o da esquina."]
       - ["Superlativo relativo", "o/a mais ... de · o melhor de", "Este é o restaurante mais antigo do bairro."]
       - ["Superlativo absoluto", "adjetivo + -íssimo/a (-ílimo)", "O aluguel na zona sul é caríssimo."]
@@ -30,7 +30,7 @@ ficha:
     - "*do que* y *que* son ambos correctos en Brasil (*mais alto do que* / *mais alto que*), aunque *do que* es la opción más habitual al hablar y escribir."
     - "Antes de un sustantivo, *tanto* concuerda en género y número (*tanta sombra quanto*, *tantos quartos quanto*); después de un verbo queda invariable (*O Leo caminha tanto quanto a Ana*)."
     - "Los cuatro comparativos irregulares no cambian de género (*o quarto maior*, *a sala maior*), pero sí tienen plural (*melhores*, *piores*, *maiores*, *menores*)."
-    - "Al formar *-íssimo/a*, el adjetivo pierde la vocal final (*caro → caríssimo*, *bonito → bonitíssimo*) y el acento pasa a la *í* (*rápido → rapidíssimo*); *fácil* y *difícil* hacen *facílimo* y *dificílimo*."
+    - "Al formar *-íssimo/a*, los terminados en vocal la pierden (*caro → caríssimo*) y los terminados en consonante la conservan (*normal → normalíssimo*), con ajustes como *-co → -quíssimo* (*rico → riquíssimo*) y *-z → -císsimo* (*feliz → felicíssimo*); *fácil* y *difícil* admiten tanto *facílimo / dificílimo* como *facilíssimo / dificilíssimo*."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -84,9 +84,9 @@ steps:
         prompt_es: "El Leo compara dos departamentos en Botafogo. ¿Qué frase está bien?"
         options:
           - {text: "A sala deste prédio é maior do que a do outro.", correct: true}
-          - {text: "A sala deste prédio é mais grande do que a do outro.", rule: "El adjetivo *grande* tiene una forma comparativa irregular propia y nunca lleva *mais*."}
-          - {text: "A sala deste prédio é mais pequena do que a do outro.", rule: "En portugués no se usa *mais* delante de *pequeno*: existe una forma sintética irregular."}
-          - {text: "A sala deste prédio é mais boa do que a do outro.", rule: "El adjetivo *bom* tiene una forma comparativa irregular y nunca se combina con *mais*."}
+          - {text: "A sala deste prédio é mais grande do que a do outro.", rule: "Al comparar dos cosas, el adjetivo *grande* usa su forma comparativa irregular sintética."}
+          - {text: "A sala deste prédio é mais menor do que a do outro.", rule: "No se combina *mais* con un comparativo sintético que ya expresa comparación."}
+          - {text: "A sala deste prédio é mais boa do que a do outro.", rule: "Al comparar dos cosas, el adjetivo *bom* usa su forma comparativa irregular sintética."}
         dims: {grade: irreg}
         reviewed: true
 
@@ -130,7 +130,7 @@ steps:
         options:
           - {text: "Este é o restaurante mais famoso do bairro.", correct: true}
           - {text: "Este é o restaurante mais famoso que o bairro.", rule: "El superlativo relativo introduce el grupo con la preposición *de* (y sus contracciones), no con *que*."}
-          - {text: "Este é o mais bom restaurante do bairro.", rule: "Con *bom* se usa la forma irregular del superlativo, nunca *mais bom*."}
+          - {text: "Este é o mais bom restaurante do bairro.", rule: "Con *bom* en superlativo relativo de dos o más cosas se usa la forma irregular sintética."}
         dims: {grade: super_rel}
         reviewed: true
 
@@ -149,7 +149,7 @@ steps:
         dims: {grade: sup}
         errors:
           - {answer: "caro mais que", rule: "El adverbio de superioridad va siempre delante del adjetivo."}
-          - {answer: "mais caro de que", rule: "En portugués se contrae la preposición con el artículo masculino o se usa directamente *que*."}
+          - {answer: "mais caro de que", rule: "En portugués se usa *do que* (*de* + demostrativo *o*) o directamente *que*."}
         reviewed: true
 
       - id: a2t5-2-gap-menos-que
@@ -199,8 +199,8 @@ steps:
         answers: ["melhor"]
         dims: {grade: irreg}
         errors:
-          - {answer: "mais boa", rule: "Con *bom/boa* nunca se usa *mais*: tiene una forma comparativa sintética propia."}
-          - {answer: "mais bom", rule: "Con *bom* nunca se usa *mais*: tiene una forma comparativa sintética propia."}
+          - {answer: "mais boa", rule: "Al comparar dos entidades, *bom/boa* usa su forma comparativa sintética propia."}
+          - {answer: "mais bom", rule: "Al comparar dos entidades, *bom* usa su forma comparativa sintética propia."}
         reviewed: true
 
       - id: a2t5-2-gap-pior
@@ -225,8 +225,8 @@ steps:
         answers: ["menor"]
         dims: {grade: irreg}
         errors:
-          - {answer: "mais pequena", rule: "Con *pequeno/pequena* nunca se usa *mais*: lleva forma irregular sintética."}
-          - {answer: "mais pequeno", rule: "Con *pequeno* nunca se usa *mais*: lleva forma irregular sintética."}
+          - {answer: "mais pequena", rule: "La consigna pide la forma comparativa irregular sintética (preferida en Brasil sobre *mais pequena*)."}
+          - {answer: "mais pequeno", rule: "La consigna pide la forma comparativa irregular sintética (preferida en Brasil sobre *mais pequeno*)."}
         reviewed: true
 
       - id: a2t5-2-gap-facilimo
@@ -235,10 +235,9 @@ steps:
         context: "Forme o superlativo absoluto sintético de *fácil*."
         context_es: "Formá el superlativo absoluto sintético de *fácil*."
         text: "Chegar à praia de metrô é ___."
-        answers: ["facílimo"]
+        answers: ["facílimo", "facilíssimo"]
         dims: {grade: super_abs}
-        errors:
-          - {answer: "facilíssimo", rule: "*fácil* tiene un superlativo absoluto irregular en *-ílimo*."}
+        lt_ignore: "falso positivo: *facilíssimo* consta no VOLP como superlativo de *fácil*, mas falta no dicionário do LanguageTool."
         reviewed: true
 
       - id: a2t5-2-se-tan
@@ -456,7 +455,7 @@ steps:
         answers: ["O café daqui é melhor do que o da esquina.", "O café daqui é melhor que o da esquina.", "O café de aqui é melhor do que o da esquina.", "O café de aqui é melhor que o da esquina."]
         dims: {grade: irreg}
         errors:
-          - {answer: "O café daqui é mais bom do que o da esquina.", rule: "Con *bom* nunca se usa *mais*: lleva forma comparativa irregular."}
+          - {answer: "O café daqui é mais bom do que o da esquina.", rule: "Al comparar dos cosas, *bom* usa la forma comparativa irregular sintética."}
         reviewed: true
 
       - id: a2t5-3-se-tao-subst
@@ -485,13 +484,13 @@ steps:
       - id: a2t5-3-se-facilissimo
         type: spot-error
         tag: a2.comparativos
-        prompt: "Recado do Rafa sobre o caminho até a praia. Há um erro."
-        prompt_es: "Recado del Rafa sobre el camino hasta la playa. Hay un error."
-        tokens: ["É", "facilíssimo", "chegar", "ao", "Leme", "de", "metrô."]
-        wrong: 1
-        corrections: ["facílimo"]
-        rule: "El superlativo absoluto de *fácil* es irregular y termina en *-ílimo*."
-        dims: {grade: super_abs}
+        prompt: "Recado do Rafa sobre o apartamento. Há um erro."
+        prompt_es: "Recado del Rafa sobre el departamento. Hay un error."
+        tokens: ["Este", "quarto", "é", "tanto", "claro", "quanto", "o", "outro."]
+        wrong: 3
+        corrections: ["tão"]
+        rule: "Delante de un adjetivo en comparación de igualdad se usa la forma corta e invariable de grado, no *tanto*."
+        dims: {grade: igual}
         reviewed: true
 
       # Reserva
@@ -549,7 +548,7 @@ steps:
             answers: ["maior"]
             dims: {grade: irreg}
             errors:
-              - {answer: "mais grande", rule: "El comparativo de *grande* es irregular y nunca lleva *mais*."}
+              - {answer: "mais grande", rule: "Al comparar dos cosas, el comparativo de *grande* usa la forma irregular sintética."}
           - tag: a2.comparativos
             answers: ["mais silenciosa"]
             dims: {grade: sup}
@@ -664,7 +663,7 @@ steps:
         answers: ["menor"]
         dims: {grade: irreg}
         errors:
-          - {answer: "mais pequeno", rule: "Con *pequeno* nunca se usa *mais*: lleva forma comparativa irregular."}
+          - {answer: "mais pequeno", rule: "La consigna pide la forma comparativa irregular sintética (preferida en Brasil sobre *mais pequeno*)."}
         reviewed: true
 
       - id: a2t5-4-dict-bairros
@@ -681,8 +680,9 @@ steps:
         reserve: true
         source: "Ir de metrô ao centro é muito fácil."
         instruction: "Reescreva a frase substituindo *muito fácil* pelo superlativo absoluto sintético."
-        answers: ["Ir de metrô ao centro é facílimo."]
+        answers: ["Ir de metrô ao centro é facílimo.", "Ir de metrô ao centro é facilíssimo."]
         dims: {grade: super_abs}
+        lt_ignore: "falso positivo: *facilíssimo* consta no VOLP como superlativo de *fácil*, mas falta no dicionário do LanguageTool."
         reviewed: true
 
       - id: a2t5-4-gap-belissima
@@ -723,7 +723,7 @@ steps:
           - "Entre 4 y 6 oraciones."
         tips:
           - "Recordá que delante de adjetivos va *tão ... quanto* y delante de sustantivos *tanto(a)(s) ... quanto*."
-          - "Nunca uses *mais bom*, *mais grande* ni *mais pequeno*."
+          - "Tip de uso: al comparar dos entidades en Brasil evitá *mais bom* y *mais grande*, y preferí *menor* sobre *mais pequeno*."
         checklist:
           - "Usaste *mais/menos ... (do) que* sin errores."
           - "Incluiste una comparación de igualdad con *tão* o *tanto(a)(s)*."

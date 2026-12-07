@@ -14,7 +14,7 @@
     "short": [
      "El **imperfeito do subjuntivo** en portugués usa **solo la terminación *-sse*** (nunca el *-ra* del español): se parte de la 3.ª persona del plural del pretérito perfecto, se quita *-ram* y se agrega *-sse / -ssemos / -ssem* (*falaram → falasse*, *tiveram → tivesse*, *foram → fosse*, *puderam → pudesse*).",
      "En **nós**, el imperfeito do subjuntivo lleva siempre acento gráfico en la vocal anterior a *-ssemos*: *falássemos*, *tivéssemos*, *pudéssemos*, *fôssemos*, *abríssemos*.",
-     "El **condicional** (*futuro do pretérito*) se forma con el infinitivo + *-ia, -ia, -íamos, -iam* (*viajaria, gostaria, iria*). Solo hay **3 verbos irregulares**: *fazer → faria*, *dizer → diria*, *trazer → traria*. Todos los demás —incluidos *ter, poder, saber, querer, vir*— son regulares (*teria, poderia, saberia, quereria, viria*).",
+     "El **condicional** (*futuro do pretérito*) se forma con el infinitivo + *-ia, -ia, -íamos, -iam* (*viajaria, gostaria, iria*). Solo hay **3 verbos irregulares** (y sus derivados, como *refazer, contradizer*): *fazer → faria*, *dizer → diria*, *trazer → traria* (*pôr → poria* pierde el acento). Todos los demás —incluidos *ter, poder, saber, querer, vir*— son regulares (*teria, poderia, saberia, quereria, viria*).",
      "Se combinan para expresar hipótesis (*Se eu tivesse tempo, viajaria mais*), pedidos o deseos corteses (*Eu gostaria de um café*, *Você poderia ajudar?*) y comparaciones irreales con *como se* (*Ele fala como se morasse aqui*)."
     ],
     "table": {
@@ -82,8 +82,8 @@
      ]
     },
     "more": [
-     "Después de *como se* va siempre el imperfeito do subjuntivo, incluso al hablar del presente: *Ela conhece o bairro como se morasse aqui há dez anos.*",
-     "Para pedir algo con cortesía, evitá calcar el español *quisiera*: en portugués se dice *Eu gostaria de...*, *Você poderia...?* o *Eu queria...* (*quisesse* solo aparece en cláusulas con *se*, *como se* o *tomara que*).",
+     "La locución comparativa hipotética *como se* exige el imperfeito do subjuntivo (simple o compuesto con *tivesse*), incluso al hablar del presente: *Ela conhece o bairro como se morasse aqui há dez anos.*",
+     "Para pedir algo con cortesía, evitá calcar el español *quisiera*: en portugués se dice *Eu gostaria de...*, *Você poderia...?* o *Eu queria...* (*quisesse* es subjuntivo —para hipótesis, deseos o subordinadas en pasado: *se eu quisesse*, *esperava que ele quisesse*, *embora quisesse*—, no cortesía directa).",
      "En el portugués hablado de Brasil es muy común reemplazar el condicional por el imperfecto del indicativo en la consecuencia (*Se eu tivesse dinheiro, comprava uma casa*), pero el condicional (*compraria*) sigue siendo la forma estándar en textos y pedidos formales.",
      "Otros irregulares frecuentes del imperfeito do subjuntivo que salen directo del pretérito perfecto: *estivesse* (*estiveram*), *viesse* (*vieram*), *soubesse* (*souberam*), *desse* (*deram*), *pusesse* (*puseram*), *quisesse* (*quiseram*)."
     ]
@@ -169,7 +169,7 @@
         }
        ],
        "curiosities": [
-        "A diferencia del español (*tuviera/tuviese*), el portugués nunca usa *-ra* para el imperfecto del subjuntivo."
+        "A diferencia del español (*tuviera/tuviese*), el portugués nunca usa *-ra* en el paradigma productivo del imperfecto del subjuntivo (sobreviven fósiles como *Tomara que...* y *Quem me dera*)."
        ],
        "reviewed": true,
        "words": [
@@ -215,7 +215,7 @@
        ],
        "rules": [
         {
-         "text": "El condicional se forma con el infinitivo más *-ia, -íamos, -iam*; *ter* y *poder* son regulares y solo *fazer, dizer, trazer* acortan la raíz.",
+         "text": "El condicional se forma con el infinitivo más *-ia, -íamos, -iam*; *ter* y *poder* son regulares y solo *fazer, dizer, trazer* (y sus derivados) acortan la raíz (*pôr → poria* sin acento).",
          "correct": true
         },
         {
@@ -258,7 +258,7 @@
         }
        ],
        "curiosities": [
-        "Recordá los únicos tres irregulares del condicional en portugués: *fazer → faria*, *dizer → diria*, *trazer → traria*."
+        "Recordá los tres irregulares del condicional (y sus derivados): *fazer → faria*, *dizer → diria*, *trazer → traria* (y *pôr → poria* sin acento)."
        ],
        "reviewed": true,
        "words": [
@@ -318,15 +318,15 @@
         },
         {
          "text": "Ele fala português como se mora no Brasil há anos.",
-         "rule": "Después de *como se* se usa siempre el imperfecto del subjuntivo, no el presente del indicativo."
+         "rule": "En la locución comparativa hipotética *como se* se usa el imperfecto del subjuntivo (simple o compuesto con *tivesse*), no el presente del indicativo."
         },
         {
          "text": "Ele fala português como se moraria no Brasil há anos.",
-         "rule": "Después de *como se* va el imperfecto del subjuntivo, nunca el condicional."
+         "rule": "En la locución comparativa hipotética *como se* va el imperfecto del subjuntivo, nunca el condicional."
         },
         {
          "text": "Ele fala português como se morará no Brasil há anos.",
-         "rule": "Después de *como se* se usa el imperfecto del subjuntivo, no el futuro."
+         "rule": "En la locución comparativa hipotética *como se* se usa el imperfecto del subjuntivo, no el futuro."
         }
        ],
        "dims": {
@@ -364,7 +364,7 @@
        ],
        "rules": [
         {
-         "text": "La locución *como se* exige siempre imperfecto del subjuntivo, incluso cuando la oración principal está en presente.",
+         "text": "La locución comparativa hipotética *como se* exige siempre imperfecto del subjuntivo (simple o compuesto con *tivesse*), incluso cuando la oración principal está en presente.",
          "correct": true
         },
         {
@@ -637,7 +637,7 @@
        "errors": [
         {
          "answer": "dizeria",
-         "rule": "*dizer* es uno de los tres verbos irregulares en condicional y pierde la sílaba *-ze-*."
+         "rule": "*dizer* es uno de los tres verbos irregulares en condicional (junto a *fazer*, *trazer* y sus derivados) y pierde la sílaba *-ze-*."
         }
        ],
        "reviewed": true,
@@ -867,9 +867,11 @@
        ],
        "wrong": 1,
        "corrections": [
-        "queria"
+        "queria",
+        "quereria",
+        "quero"
        ],
-       "rule": "En portugués no se usa el imperfecto del subjuntivo para pedidos corteses: usá el imperfecto del indicativo o *gostaria de*.",
+       "rule": "En portugués no se usa el imperfecto del subjuntivo para pedidos corteses: usá el imperfecto o condicional de indicativo o *gostaria de*.",
        "dims": {
         "person": "eu",
         "form": "cortesia"
@@ -934,7 +936,7 @@
        "corrections": [
         "fosse"
        ],
-       "rule": "Después de *como se* va siempre el imperfecto del subjuntivo en *-sse*, nunca el indicativo.",
+       "rule": "En la locución comparativa hipotética *como se* va el imperfecto del subjuntivo en *-sse*, nunca el indicativo.",
        "dims": {
         "person": "ele",
         "form": "como_se"
@@ -1238,7 +1240,8 @@
        "source": "¿Podría decirme dónde queda la biblioteca? (con você)",
        "answers": [
         "Você poderia me dizer onde fica a biblioteca?",
-        "Você poderia dizer onde fica a biblioteca?"
+        "Você poderia dizer onde fica a biblioteca?",
+        "Você poderia dizer-me onde fica a biblioteca?"
        ],
        "dims": {
         "person": "ele",
@@ -1589,7 +1592,7 @@
         },
         {
          "answer": "saberia",
-         "rule": "Después de *como se* va siempre el imperfecto del subjuntivo."
+         "rule": "En la locución comparativa hipotética *como se* va el imperfecto del subjuntivo."
         }
        ],
        "reviewed": true,
@@ -1898,7 +1901,7 @@
         "Entre 5 y 7 oraciones."
        ],
        "tips": [
-        "Recordá usar siempre *-sse* tras *se* (*se eu pudesse*, *se eu morasse*, *se tivesse*).",
+        "Recordá usar *-sse* tras *se* en hipótesis irreales (*se eu pudesse*, *se eu morasse*, *se tivesse*).",
         "Aprovechá los condicionales regulares (*teria*, *poderia*, *viajaria*) y alguno irregular (*faria*, *diria*)."
        ],
        "checklist": [
@@ -1966,10 +1969,10 @@
    "hides": [],
    "ficha": {
     "short": [
-     "¡Rasgo único del portugués que no existe en español! El **infinitivo pessoal** se flexiona en persona y número cuando el infinitivo tiene un sujeto explícito o distinto del verbo principal: *para nós irmos*, *antes de vocês saírem*, *É importante estudarmos*.",
-     "La formación es **100% regular para todos los verbos** (incluso *ser*, *ir*, *fazer*, *ter*, *ver*, *vir*): con *eu / você / ele / ela / a gente* queda igual al infinitivo; con *nós* se suma **-mos**; con *vocês / eles / elas* se suma **-em**.",
+     "¡Rasgo distintivo del portugués (compartido con el gallego) que no existe en español! El **infinitivo pessoal** se flexiona en persona y número cuando el infinitivo tiene un sujeto explícito o distinto del verbo principal: *para nós irmos*, *antes de vocês saírem*, *É importante estudarmos*.",
+     "La formación es **100% regular para todos los verbos** (incluso *ser*, *ir*, *fazer*, *ter*, *ver*, *vir*, *pôr*): con *eu / você / ele / ela / a gente* queda igual al infinitivo (*pôr* sin embargo pasa a *pormos / porem* sin circunflejo, y verbos en *-air / -uir* llevan tilde de hiato: *saírem, caírem*); con *nós* se suma **-mos**; con *vocês / eles / elas* se suma **-em**.",
      "Donde el español necesita *para que / antes de que / sin que + subjuntivo* (*para que ellos vean*, *sin que sepan*), el portugués prefiere *preposição + sujeito + infinitivo pessoal*: *para eles verem*, *sem eles saberem*.",
-     "Cuidá el contraste con el **infinitivo impessoal** (si el sujeto es el mismo o genérico, no se flexiona: *Nós queremos viajar*, *É bom descansar*) y con el **futuro do subjuntivo** en irregulares: *para eles fazerem* (infinitivo pessoal) vs *quando eles fizerem* (futuro do subjuntivo)."
+     "Cuidá el contraste con el **infinitivo impessoal** (en locuciones verbales con el mismo sujeto como *Nós queremos viajar* o frases genéricas como *É bom descansar*, no se flexiona; tras preposiciones como *após, por, para, antes de*, la flexión con el mismo sujeto es opcional: *Após chegarmos / Após chegar*) y con el **futuro do subjuntivo** en irregulares: *para eles fazerem* (infinitivo pessoal) vs *quando eles fizerem* (futuro do subjuntivo)."
     ],
     "table": {
      "head": [
@@ -2015,7 +2018,7 @@
      "Con expresiones impersonales (*É importante*, *É melhor*, *É bom*, *É necessário*, *Convém*), si querés señalar quién hace la acción, flexionás el infinitivo: *É importante chegarmos na hora* ('Es importante que lleguemos a tiempo'), *É melhor vocês esperarem aqui*.",
      "Después de preposiciones (*para*, *antes de*, *depois de*, *sem*, *por*, *apesar de*, *ao*), el infinitivo pessoal evita el subjuntivo del español: *por estarmos cansados* ('por estar / porque estábamos cansados'), *depois de eles terminarem* ('después de que terminen').",
      "Nunca uses la raíz irregular del futuro do subjuntivo después de preposiciones: se dice *para eles fazerem* (no ~~para eles fizerem~~), *antes de nós irmos* (no ~~antes de nós formos~~), *sem vocês terem* (no ~~sem vocês tiverem~~).",
-     "Si el verbo principal ya comparte exactamente el mismo sujeto y va pegado al infinitivo (*Nós precisamos estudar*, *Eles decidiram ficar*), dejá el infinitivo sin flexión."
+     "En locuciones verbales donde el verbo principal va pegado al infinitivo y comparte exactamente el mismo sujeto (*Nós precisamos estudar*, *Eles decidiram ficar*), dejá el infinitivo sin flexión."
     ]
    },
    "steps": [
@@ -2184,7 +2187,7 @@
         }
        ],
        "curiosities": [
-        "Recordá la regla de oro: el infinitivo pessoal es 100% regular en TODO el idioma portugués (*fazerem*, *irmos*, *terem*, *virem* de *vir*, *porem* de *pôr*)."
+        "Recordá la regla: el infinitivo pessoal es 100% regular en todo el idioma portugués (*fazerem*, *irmos*, *terem*, *virem* de *vir*; *pormos / porem* de *pôr* pierde el circunflejo y *saírem / caírem* llevan tilde de hiato)."
        ],
        "reviewed": true,
        "words": [
@@ -2234,28 +2237,30 @@
        "id": "b1t4-1-ch-impessoal",
        "type": "choice",
        "tag": "b1.infinitivo.pessoal",
-       "prompt": "A Ana fala sobre uma regra geral de convivência na casa, sem apontar um sujeito específico. Qual frase está mais natural?",
-       "prompt_es": "La Ana habla sobre una regla general de convivencia en la casa, sin señalar un sujeto específico. ¿Qué frase es más natural?",
+       "prompt": "A Ana fala sobre o plano de viagem do grupo (*nós*) para amanhã. Qual frase está certa?",
+       "prompt_es": "La Ana habla sobre el plan de viaje del grupo (*nós*) para mañana. ¿Qué frase está bien?",
        "options": [
         {
-         "text": "É importante respeitar o silêncio depois das dez.",
+         "text": "Nós queremos viajar cedo amanhã.",
          "correct": true
         },
         {
-         "text": "É importante respeitarem o silêncio depois das dez, sem sujeito nenhum.",
-         "rule": "Cuando la afirmación es general y no apunta a un grupo concreto, se usa el infinitivo sin flexión."
+         "text": "Nós queremos viajarmos cedo amanhã.",
+         "rule": "En una locución verbal con el mismo sujeto (*nós queremos*), el infinitivo no se flexiona."
         },
         {
-         "text": "É importante respeitamos o silêncio depois das dez.",
-         "rule": "Después de *É importante* sin *que*, el verbo va en infinitivo, no en presente."
+         "text": "Nós queremos viajamos cedo amanhã.",
+         "rule": "Después de *queremos*, el segundo verbo va en infinitivo, no conjugado en presente."
         }
        ],
        "dims": {
-        "person": "sg",
+        "person": "nos",
         "use": "contraste"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "viajar"
+       ]
       },
       {
        "id": "b1t4-1-det-contraste",
@@ -3044,7 +3049,7 @@
        "type": "translate",
        "tag": "b1.infinitivo.pessoal",
        "from": "es",
-       "source": "Es importante que estudiemos juntos hoy.",
+       "source": "Es importante que estudiemos juntos hoy. (con infinitivo pessoal)",
        "answers": [
         "É importante estudarmos juntos hoje.",
         "É importante nós estudarmos juntos hoje."
@@ -3056,7 +3061,7 @@
        "errors": [
         {
          "answer": "É importante que estudamos juntos hoje.",
-         "rule": "Sin *que*, el portugués prefiere el infinitivo pessoal en *-mos*."
+         "rule": "Con *que*, *É importante* exigiría subjuntivo (*estudemos*), no indicativo; aquí usamos infinitivo pessoal sin *que*."
         },
         {
          "answer": "É importante estudamos juntos hoje.",
@@ -3103,7 +3108,7 @@
        "type": "translate",
        "tag": "b1.infinitivo.pessoal",
        "from": "es",
-       "source": "Antes de que salgan, cierren la puerta.",
+       "source": "Antes de que salgan, cierren la puerta. (con infinitivo pessoal)",
        "answers": [
         "Antes de vocês saírem, fechem a porta.",
         "Antes de saírem, fechem a porta."
@@ -3115,7 +3120,7 @@
        "errors": [
         {
          "answer": "Antes de que vocês saiam, fechem a porta.",
-         "rule": "En portugués es mucho más natural usar *Antes de + infinitivo pessoal*."
+         "rule": "Aunque *antes de que* existe, la consigna pide la construcción más habitual en portugués: *Antes de + infinitivo pessoal*."
         }
        ],
        "reviewed": true,
@@ -3155,7 +3160,7 @@
        "type": "translate",
        "tag": "b1.infinitivo.pessoal",
        "from": "es",
-       "source": "Traje los planos para que ellos vean el proyecto.",
+       "source": "Traje los planos para que ellos vean el proyecto. (con infinitivo pessoal)",
        "answers": [
         "Trouxe as plantas para eles verem o projeto.",
         "Eu trouxe as plantas para eles verem o projeto.",
@@ -3266,7 +3271,7 @@
        "tag": "b1.infinitivo.pessoal",
        "reserve": true,
        "from": "es",
-       "source": "Es mejor que ustedes esperen aquí.",
+       "source": "Es mejor que ustedes esperen aquí. (con infinitivo pessoal)",
        "answers": [
         "É melhor vocês esperarem aqui."
        ],
@@ -3319,7 +3324,7 @@
        "tag": "b1.infinitivo.pessoal",
        "reserve": true,
        "from": "es",
-       "source": "Salimos sin que ellos supieran.",
+       "source": "Salimos sin que ellos supieran. (con infinitivo pessoal)",
        "answers": [
         "Saímos sem eles saberem.",
         "Nós saímos sem eles saberem."
@@ -3795,7 +3800,7 @@
        "checklist": [
         "Usaste *-mos* con *nós* y *-em* con *vocês / eles*.",
         "Ningún infinitivo pessoal tomó raíz del futuro do subjuntivo.",
-        "Mantuviste el infinitivo sin flexión cuando el sujeto coincidía con el verbo principal."
+        "Mantuviste el infinitivo sin flexión en locuciones verbales con el mismo sujeto (*precisamos*, *queremos*)."
        ],
        "model": "Oi, pessoal! Reservei a sala do centro cultural para nós fazermos o ensaio geral no sábado de manhã. É importante chegarmos às nove para organizar o projetor sem pressa. Também enviei o roteiro atualizado para vocês verem a ordem das falas antes do encontro. Antes de vocês saírem de casa, confiram se os arquivos estão na pasta compartilhada. Após terminarmos o ensaio, podemos almoçar perto da praça.",
        "reviewed": true,

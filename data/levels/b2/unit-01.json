@@ -12,10 +12,10 @@
    "hides": [],
    "ficha": {
     "short": [
-     "En portugués, las conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) exigen **siempre subjuntivo**, incluso para hechos reales: *Embora o prazo seja curto, entregaremos a proposta*.",
-     "Las condicionales *caso*, *contanto que*, *desde que*, *a menos que* y *sem que* rigen presente o imperfeito do subjuntivo. Ojo con *caso*: **nunca** lleva futuro do subjuntivo (*Caso haja atraso*, nunca ~~Caso houver atraso~~), a diferencia de *se* (*Se houver atraso*).",
-     "*antes que* y *a fim de que* exigen siempre subjuntivo; *até que* lleva subjuntivo cuando el límite temporal todavía no ocurrió o es incierto (*Ficaremos aqui até que o voo chegue*).",
-     "Concordancia de tiempos: si la oración principal está en presente, futuro o imperativo, la subordinada va en **presente do subjuntivo**; si está en pasado o futuro do pretérito (condicional), va en **imperfeito do subjuntivo**."
+     "En portugués, estas conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) seguidas de verbo conjugado exigen **subjuntivo**, incluso para hechos reales: *Embora o prazo seja curto, entregaremos a proposta* (mientras que *se bem que* y *apesar de que* admiten indicativo).",
+     "Las condicionales *caso*, *contanto que*, *desde que*, *a menos que* y *sem que* (modal o condicional negativa) rigen presente o imperfeito do subjuntivo. Ojo con *caso*: **nunca** lleva futuro do subjuntivo (*Caso haja atraso*, nunca ~~Caso houver atraso~~), a diferencia de *se* (*Se houver atraso*).",
+     "*antes que* y *a fim de que* exigen modo subjuntivo; *até que* lleva subjuntivo cuando el límite temporal todavía no ocurrió o es incierto (*Ficaremos aqui até que o voo chegue*).",
+     "Concordancia de tiempos: si la oración principal está en presente, futuro o imperativo, la subordinada suele ir en **presente do subjuntivo**; si está en pasado o futuro do pretérito (condicional), suele ir en **imperfeito do subjuntivo** (con principal en pasado, el presente do subjuntivo es posible si la situación sigue abierta o futura)."
     ],
     "table": {
      "head": [
@@ -26,7 +26,7 @@
      ],
      "rows": [
       [
-       "Condição",
+       "Condição / Modo",
        "caso, contanto que, desde que, a menos que, sem que",
        "Presente / Imperfeito",
        "Caso haja atraso, avisaremos o grupo."
@@ -96,7 +96,7 @@
        ],
        "rules": [
         {
-         "text": "Las conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) exigen siempre modo subjuntivo en portugués, incluso para hechos reales.",
+         "text": "Estas conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) seguidas de verbo conjugado exigen modo subjuntivo en portugués, incluso para hechos reales.",
          "correct": true
         },
         {
@@ -185,7 +185,7 @@
        ],
        "rules": [
         {
-         "text": "*caso*, *contanto que*, *desde que*, *a menos que* y *sem que* exigen subjuntivo; a diferencia de *se*, *caso* nunca usa futuro do subjuntivo.",
+         "text": "*caso*, *contanto que*, *desde que* (condicional), *a menos que* y *sem que* exigen subjuntivo; a diferencia de *se*, *caso* nunca usa futuro do subjuntivo.",
          "correct": true
         },
         {
@@ -284,7 +284,7 @@
         },
         {
          "text": "Embora a obra custa caro, ela beneficia milhares de passageiros.",
-         "rule": "En portugués, *embora* exige siempre modo subjuntivo, incluso al hablar de hechos reales."
+         "rule": "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo, incluso al hablar de hechos reales."
         },
         {
          "text": "Embora a obra custar caro, ela beneficia milhares de passageiros.",
@@ -325,7 +325,7 @@
        ],
        "rules": [
         {
-         "text": "*antes que*, *até que* (prospectivo) y *a fim de que* piden presente do subjuntivo si la principal está en presente o futuro, e imperfeito do subjuntivo si está en pasado.",
+         "text": "*antes que*, *até que* (prospectivo) y *a fim de que* piden presente do subjuntivo si la principal está en presente o futuro, e imperfeito do subjuntivo si la acción queda en un marco pasado cerrado.",
          "correct": true
         },
         {
@@ -377,15 +377,15 @@
        "prompt_es": "Lea relata una negociación de la semana pasada. ¿Qué opción respeta la concordancia verbal?",
        "options": [
         {
-         "text": "Aceitamos o acordo, contanto que eles mantivessem o prazo original.",
+         "text": "Naquele contrato de janeiro, aceitamos o acordo, contanto que eles mantivessem o prazo original.",
          "correct": true
         },
         {
-         "text": "Aceitamos o acordo, contanto que eles mantenham o prazo original.",
-         "rule": "Si la acción principal ocurrió en pasado, la subordinada exige imperfeito do subjuntivo."
+         "text": "Naquele contrato de janeiro, aceitamos o acordo, contanto que eles mantêm o prazo original.",
+         "rule": "*contanto que* rige modo subjuntivo, no presente de indicativo."
         },
         {
-         "text": "Aceitamos o acordo, contanto que eles mantiveram o prazo original.",
+         "text": "Naquele contrato de janeiro, aceitamos o acordo, contanto que eles mantiveram o prazo original.",
          "rule": "*contanto que* rige modo subjuntivo, no pretérito perfeito do indicativo."
         }
        ],
@@ -457,7 +457,7 @@
        "errors": [
         {
          "answer": "tem",
-         "rule": "En portugués, *embora* exige siempre subjuntivo, incluso con hechos reales."
+         "rule": "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo, incluso con hechos reales."
         },
         {
          "answer": "tiver",
@@ -517,7 +517,7 @@
        "errors": [
         {
          "answer": "fecha",
-         "rule": "*antes que* exige siempre modo subjuntivo."
+         "rule": "*antes que* exige modo subjuntivo."
         },
         {
          "answer": "fechar",
@@ -577,7 +577,7 @@
        "errors": [
         {
          "answer": "podem",
-         "rule": "*a fim de que* rige siempre modo subjuntivo."
+         "rule": "*a fim de que* rige modo subjuntivo."
         },
         {
          "answer": "puderem",
@@ -614,7 +614,7 @@
         },
         {
          "answer": "era",
-         "rule": "*mesmo que* exige siempre modo subjuntivo."
+         "rule": "*mesmo que* seguido de verbo conjugado exige modo subjuntivo."
         }
        ],
        "reviewed": true,
@@ -733,7 +733,7 @@
        "corrections": [
         "funcione"
        ],
-       "rule": "En portugués, *embora* exige siempre modo subjuntivo, nunca indicativo.",
+       "rule": "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo, nunca indicativo.",
        "dims": {
         "clause": "conc",
         "tense": "pres"
@@ -785,7 +785,7 @@
         },
         {
          "text": "Saímos às oito, a menos que chove forte pela manhã.",
-         "rule": "*a menos que* exige siempre modo subjuntivo, no indicativo."
+         "rule": "*a menos que* exige modo subjuntivo, no indicativo."
         },
         {
          "text": "Saímos às oito, a menos que chover forte pela manhã.",
@@ -915,7 +915,7 @@
        "corrections": [
         "fique"
        ],
-       "rule": "*ainda que* exige siempre modo subjuntivo, nunca indicativo.",
+       "rule": "*ainda que* seguido de verbo conjugado exige modo subjuntivo, nunca indicativo.",
        "dims": {
         "clause": "conc",
         "tense": "pres"
@@ -1103,7 +1103,7 @@
        "errors": [
         {
          "answer": "Embora o orçamento é curto, entregaremos o relatório.",
-         "rule": "En portugués, *embora* exige siempre presente do subjuntivo, nunca indicativo."
+         "rule": "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo (presente aquí por el marco temporal), nunca indicativo."
         }
        ],
        "reviewed": true,
@@ -1134,7 +1134,7 @@
        "corrections": [
         "entregue"
        ],
-       "rule": "*desde que* condicional rige presente do subjuntivo, nunca futuro do subjuntivo.",
+       "rule": "*desde que* condicional rige modo subjuntivo (presente aquí por el marco temporal), nunca futuro do subjuntivo.",
        "dims": {
         "clause": "cond",
         "tense": "pres"
@@ -1187,7 +1187,7 @@
        "corrections": [
         "subam"
        ],
-       "rule": "*antes que* exige siempre modo subjuntivo, nunca indicativo.",
+       "rule": "*antes que* exige modo subjuntivo, nunca indicativo.",
        "dims": {
         "clause": "temp",
         "tense": "pres"
@@ -1271,7 +1271,7 @@
        "errors": [
         {
          "answer": "Publicamos os dados a fim de que todos participam.",
-         "rule": "*a fim de que* rige siempre modo subjuntivo."
+         "rule": "*a fim de que* rige modo subjuntivo."
         }
        ],
        "reviewed": true,
@@ -1302,7 +1302,7 @@
        "corrections": [
         "enviem"
        ],
-       "rule": "*contanto que* introduce una condición y exige siempre modo subjuntivo.",
+       "rule": "*contanto que* introduce una condición y exige modo subjuntivo.",
        "dims": {
         "clause": "cond",
         "tense": "pres"
@@ -1359,7 +1359,7 @@
        "corrections": [
         "tentemos"
        ],
-       "rule": "*por mais que* rige siempre modo subjuntivo, nunca indicativo.",
+       "rule": "*por mais que* rige modo subjuntivo, nunca indicativo.",
        "dims": {
         "clause": "conc",
         "tense": "pres"
@@ -1387,7 +1387,7 @@
        "errors": [
         {
          "answer": "O voo sai às nove, a menos que há neblina.",
-         "rule": "*a menos que* exige siempre presente do subjuntivo."
+         "rule": "*a menos que* exige modo subjuntivo (presente aquí por el marco temporal)."
         }
        ],
        "reviewed": true,
@@ -1513,7 +1513,7 @@
          "errors": [
           {
            "answer": "parece",
-           "rule": "*embora* exige siempre modo subjuntivo."
+           "rule": "*embora* seguido de verbo conjugado exige modo subjuntivo."
           }
          ]
         },
@@ -1634,7 +1634,7 @@
        "type": "transform",
        "tag": "b2.subj.adverbial",
        "source": "Aceitamos o prazo, desde que eles reduzam os custos.",
-       "instruction": "Passe a frase para o passado trocando *Aceitamos* por *Aceitaríamos*.",
+       "instruction": "Passe a frase para o condicional (futuro do pretérito) trocando *Aceitamos* por *Aceitaríamos*.",
        "answers": [
         "Aceitaríamos o prazo, desde que eles reduzissem os custos."
        ],
@@ -1668,7 +1668,7 @@
         },
         {
          "answer": "havia",
-         "rule": "*ainda que* rige siempre modo subjuntivo."
+         "rule": "*ainda que* seguido de verbo conjugado rige modo subjuntivo."
         }
        ],
        "reviewed": true,
@@ -1737,8 +1737,8 @@
        "id": "b2t1-4-gap-por-mais-que-tentar",
        "type": "gap",
        "tag": "b2.subj.adverbial",
-       "context": "Complete no presente do subjuntivo (tentar).",
-       "context_es": "Completá en presente del subjuntivo (tentar).",
+       "context": "Complete no presente do subjuntivo (nós, tentar).",
+       "context_es": "Completá en presente del subjuntivo (nós, tentar).",
        "text": "Por mais que ___ antecipar o embarque, o voo só abre às seis.",
        "answers": [
         "tentemos"
@@ -1750,7 +1750,7 @@
        "errors": [
         {
          "answer": "tentamos",
-         "rule": "*por mais que* exige siempre modo subjuntivo."
+         "rule": "*por mais que* exige modo subjuntivo."
         }
        ],
        "reviewed": true,
@@ -1781,7 +1781,9 @@
        "source": "O transporte é caro, mas a equipe visita todos os bairros.",
        "instruction": "Reescreva usando uma oração concessiva no início.",
        "answers": [
-        "Embora o transporte seja caro, a equipe visita todos os bairros."
+        "Embora o transporte seja caro, a equipe visita todos os bairros.",
+        "Ainda que o transporte seja caro, a equipe visita todos os bairros.",
+        "Mesmo que o transporte seja caro, a equipe visita todos os bairros."
        ],
        "dims": {
         "clause": "conc",
@@ -1861,7 +1863,7 @@
         "Con *embora*, el verbo va siempre en subjuntivo incluso al describir un hecho real."
        ],
        "checklist": [
-        "Todas las conjunciones adverbiales rigen subjuntivo.",
+        "Usaste modo subjuntivo con las conjunciones concesivas, condicionales y finales de este tema.",
         "La concordancia temporal entre oración principal y subordinada es coherente.",
         "El tono es profesional y propone condiciones concretas."
        ],
@@ -1926,9 +1928,9 @@
    "hides": [],
    "ficha": {
     "short": [
-     "Los tres tiempos compuestos del subjuntivo en portugués se arman siempre con el auxiliar **ter** (nunca *haver*, a diferencia del español *haber*) + **particípio invariable**: *Espero que você **tenha terminado***, *Se nós **tivéssemos revisado***, *Quando eles **tiverem enviado***.",
-     "**Pretérito perfeito composto** (*tenha, tenhamos, tenham* + particípio): expresa un hecho concluido evaluado desde el presente, con duda, deseo o concesión (*Duvido que ela tenha recebido o e-mail*; *Embora tenhamos trabalhado muito*).",
-     "**Mais-que-perfeito composto** (*tivesse, tivéssemos, tivessem* + particípio): expresa hipótesis irreales en el pasado o deseos no realizados (*Se tivéssemos reservado a sala antes, ninguém teria ficado de fora*).",
+     "**Tip de uso:** En el portugués brasileño moderno, los tres tiempos compuestos del subjuntivo usan casi siempre el auxiliar **ter** (*haver* también es gramatical en registros formales o literarios) + **particípio invariable**: *Espero que você **tenha terminado***, *Se nós **tivéssemos revisado***, *Quando eles **tiverem enviado***.",
+     "**Pretérito perfeito composto** (*tenha, tenhamos, tenham* + particípio): expresa un hecho concluido (pasado o futuro cercano) evaluado desde el presente, con duda, deseo o concesión (*Duvido que ela tenha recebido o e-mail*; *Embora tenhamos trabalhado muito*).",
+     "**Mais-que-perfeito composto** (*tivesse, tivéssemos, tivessem* + particípio): expresa hipótesis irreales en el pasado, concesiones o dudas pasadas y deseos no realizados (*Se tivéssemos reservado a sala antes, ninguém teria ficado de fora*).",
      "**Futuro composto** (*tiver, tivermos, tiverem* + particípio): principal trampa para hispanohablantes. Donde el español usa *cuando hayas terminado*, el portugués exige futuro composto: *Quando você **tiver terminado***."
     ],
     "table": {
@@ -1959,8 +1961,8 @@
       ],
       [
        "Trampa del español",
-       "nunca *haya / hubiera* ni *tenha* tras *quando*",
-       "Se usa *ter* (no *haver*) y *tiver* para anterioridad futura",
+       "evitá *haya / hubiera* y *tenha* tras *quando*",
+       "**Tip de uso:** En Brasil predomina *ter* (y *tiver* para anterioridad futura)",
        "Quando você tiver lido (no ~~haya lido~~ ni ~~tenha lido~~)."
       ]
      ]
@@ -2010,7 +2012,7 @@
        ],
        "rules": [
         {
-         "text": "Los tiempos compuestos del subjuntivo usan el auxiliar *ter* (no *haver*) + participio invariable: *tenha/tenhamos/tenham* para hechos evaluados desde el presente y *tivesse/tivéssemos/tivessem* para hipótesis irreales en el pasado.",
+         "text": "En portugués brasileño cotidiano, los tiempos compuestos del subjuntivo suelen usar el auxiliar *ter* + participio invariable: *tenha/tenhamos/tenham* para hechos concluidos (pasado o futuro cercano) y *tivesse/tivéssemos/tivessem* para hipótesis, concesiones o dudas en el pasado.",
          "correct": true
         },
         {
@@ -2158,8 +2160,8 @@
          "correct": true
         },
         {
-         "text": "Espero que o Leo haja recebido a planilha final.",
-         "rule": "En portugués brasileño moderno, el auxiliar de los tiempos compuestos del subjuntivo es *ter*, no *haver*."
+         "text": "Espero que o Leo haya recebido a planilha final.",
+         "rule": "*haya* es del español; en portugués de Brasil se usa el subjuntivo de *ter* (o de *haver* en estilo formal)."
         },
         {
          "text": "Espero que o Leo tenha recebida a planilha final.",
@@ -2211,7 +2213,7 @@
        "reserve": true,
        "sentences": [
         {
-         "pt": "Ainda bem que a Ana tenha feito a lista de convidados.",
+         "pt": "Fico feliz que a Ana tenha feito a lista de convidados.",
          "highlight": "tenha feito"
         },
         {
@@ -2241,7 +2243,7 @@
        ],
        "apply": [
         {
-         "text": "Ainda bem que o Tom tenha ___ o relatório ontem. (fazer)",
+         "text": "Fico feliz que o Tom tenha ___ o relatório ontem. (fazer)",
          "answers": [
           "feito"
          ],
@@ -2328,7 +2330,7 @@
        "errors": [
         {
          "answer": "haja enviado",
-         "rule": "En portugués brasileño se usa el auxiliar *ter*, no *haver*."
+         "rule": "**Tip de uso:** Aunque *haver* es gramatical en registro formal, la consigna pide el auxiliar cotidiano *ter*."
         },
         {
          "answer": "tiver enviado",
@@ -2361,7 +2363,7 @@
         },
         {
          "answer": "hajamos decidido",
-         "rule": "El auxiliar habitual en portugués brasileño es *ter*."
+         "rule": "**Tip de uso:** Aunque *haver* es válido en estilo formal, la consigna pide el auxiliar *ter*."
         }
        ],
        "reviewed": true,
@@ -2424,7 +2426,7 @@
         },
         {
          "answer": "houvesse avisado",
-         "rule": "En portugués brasileño actual se prefiere el auxiliar *ter*."
+         "rule": "**Tip de uso:** Aunque *haver* es gramatical en registro formal, la consigna pide el auxiliar *ter*."
         }
        ],
        "reviewed": true,
@@ -2551,7 +2553,7 @@
         "que",
         "o",
         "Rafa",
-        "haja",
+        "haya",
         "confirmado",
         "a",
         "reserva",
@@ -2560,9 +2562,10 @@
        ],
        "wrong": 4,
        "corrections": [
-        "tenha"
+        "tenha",
+        "haja"
        ],
-       "rule": "En portugués brasileño, los tiempos compostos del subjuntivo usan el auxiliar *ter* (no *haver*).",
+       "rule": "*haya* es del español; en portugués brasileño el subjuntivo compuesto usa normalmente el auxiliar *ter* (o *haver* en estilo formal).",
        "dims": {
         "tense": "perfeito",
         "person": "ele"
@@ -2992,17 +2995,15 @@
        "source": "Espero que Ana haya enviado el informe.",
        "answers": [
         "Espero que a Ana tenha enviado o relatório.",
-        "Espero que Ana tenha enviado o relatório."
+        "Espero que Ana tenha enviado o relatório.",
+        "Espero que a Ana haja enviado o relatório.",
+        "Espero que Ana haja enviado o relatório."
        ],
        "dims": {
         "tense": "perfeito",
         "person": "ele"
        },
        "errors": [
-        {
-         "answer": "Espero que a Ana haja enviado o relatório.",
-         "rule": "En portugués brasileño se usa el auxiliar *ter*, no *haver*."
-        },
         {
          "answer": "Espero que a Ana tiver enviado o relatório.",
          "rule": "Después de *espero que* corresponde el pretérito perfeito composto."
@@ -3025,7 +3026,7 @@
         "que",
         "o",
         "Tom",
-        "haja",
+        "haya",
         "dito",
         "isso",
         "na",
@@ -3033,9 +3034,10 @@
        ],
        "wrong": 5,
        "corrections": [
-        "tenha"
+        "tenha",
+        "haja"
        ],
-       "rule": "En portugués brasileño moderno, el auxiliar del subjuntivo compuesto es *ter*, no *haver*.",
+       "rule": "*haya* es del español; en portugués brasileño el subjuntivo compuesto usa normalmente el auxiliar *ter* (o *haver* en estilo formal).",
        "dims": {
         "tense": "perfeito",
         "person": "ele"
@@ -3053,18 +3055,16 @@
        "source": "Si hubiéramos revisado el contrato, habríamos evitado el error.",
        "answers": [
         "Se tivéssemos revisado o contrato, teríamos evitado o erro.",
-        "Se nós tivéssemos revisado o contrato, teríamos evitado o erro."
+        "Se nós tivéssemos revisado o contrato, teríamos evitado o erro.",
+        "Se houvéssemos revisado o contrato, teríamos evitado o erro.",
+        "Se nós houvéssemos revisado o contrato, teríamos evitado o erro.",
+        "Se tivéssemos revisado o contrato, haveríamos evitado o erro.",
+        "Se houvéssemos revisado o contrato, haveríamos evitado o erro."
        ],
        "dims": {
         "tense": "mqp",
         "person": "nos"
        },
-       "errors": [
-        {
-         "answer": "Se houvéssemos revisado o contrato, teríamos evitado o erro.",
-         "rule": "En portugués brasileño habitual se emplea el auxiliar *ter*."
-        }
-       ],
        "reviewed": true,
        "words": []
       },
@@ -3163,17 +3163,15 @@
        "source": "Dudo que ellos hayan visto el mensaje.",
        "answers": [
         "Duvido que eles tenham visto a mensagem.",
-        "Duvido de que eles tenham visto a mensagem."
+        "Duvido de que eles tenham visto a mensagem.",
+        "Duvido que eles hajam visto a mensagem.",
+        "Duvido de que eles hajam visto a mensagem."
        ],
        "dims": {
         "tense": "perfeito",
         "person": "eles"
        },
        "errors": [
-        {
-         "answer": "Duvido que eles hajam visto a mensagem.",
-         "rule": "En portugués brasileño el auxiliar es *ter*, no *haver*."
-        },
         {
          "answer": "Duvido que eles tenham vista a mensagem.",
          "rule": "El participio con *ter* es siempre invariable."
@@ -3340,7 +3338,7 @@
          "errors": [
           {
            "answer": "hajam enviado",
-           "rule": "En portugués brasileño se usa el auxiliar *ter*, no *haver*."
+           "rule": "**Tip de uso:** Aunque *haver* es gramatical en estilo formal, la consigna pide el auxiliar *ter*."
           }
          ]
         },
@@ -3542,7 +3540,9 @@
        "answers": [
         "Quando você tiver terminado a leitura do artigo, escreva o resumo.",
         "Quando você tiver terminado a leitura do artigo, escreve o resumo.",
-        "Quando você tiver terminado a leitura do artigo, você escreve o resumo."
+        "Quando você tiver terminado a leitura do artigo, você escreve o resumo.",
+        "Quando você tiver terminado a leitura do artigo, escreverá o resumo.",
+        "Quando você tiver terminado a leitura do artigo, vai escrever o resumo."
        ],
        "dims": {
         "tense": "futuro",
@@ -3550,6 +3550,7 @@
        },
        "reviewed": true,
        "words": [
+        "escrever",
         "artigo"
        ]
       },
@@ -3594,7 +3595,7 @@
         },
         {
          "who": "me",
-         "text": "Conseguiu, sim! Ainda bem que ele ___ (ter + fazer) uma cópia de segurança, porque o computador travou. Se ele não ___ (ter + guardar) o arquivo na nuvem, teríamos perdido tudo."
+         "text": "Conseguiu, sim! Fico feliz que ele ___ (ter + fazer) uma cópia de segurança, porque o computador travou. Se ele não ___ (ter + guardar) o arquivo na nuvem, teríamos perdido tudo."
         }
        ],
        "gaps": [
@@ -3765,7 +3766,7 @@
         "Entre 5 y 7 oraciones."
        ],
        "tips": [
-        "Recordá usar siempre *ter* como auxiliar (nunca *haver*) y mantener el participio invariable.",
+        "**Tip de uso:** En Brasil predomina *ter* como auxiliar (*haver* también es válido en estilo formal/literario) y el participio va siempre invariable.",
         "Poné tilde aguda en *tivéssemos*."
        ],
        "checklist": [
@@ -3813,7 +3814,7 @@
        ],
        "checklist": [
         "Usaste el auxiliar *ter* en todas las formas compuestas.",
-        "Distinguiste bien *tenha* (presente/pasado reciente), *tivesse* (hipótesis irreal) y *tiver* (futuro anterior).",
+        "Distinguiste bien *tenha* (hecho concluido en presente, pasado o futuro cercano), *tivesse* (hipótesis, concesión o deseo en pasado) y *tiver* (futuro anterior).",
         "El registro es natural para nivel B2 en portugués brasileño."
        ],
        "model": "Chegar ao final deste trimestre no Rio foi um marco importante para o nosso grupo. Embora tenhamos começado o projeto com recursos limitados, espero que todos tenham percebido o quanto evoluímos desde o primeiro encontro. Olhando para trás, percebo que várias escolhas pequenas fizeram diferença: se não tivéssemos escutado as críticas dos participantes na primeira oficina, talvez tivéssemos repetido os mesmos erros de organização. Também duvido que a divulgação tenha alcançado tanta gente apenas por acaso, pois a equipe trabalhou com muita constância. Agora estamos na fase de documentar cada aprendizado. Assim que tivermos publicado o relatório completo, vamos celebrar juntos e planejar os desafios do próximo semestre.",
@@ -3835,8 +3836,8 @@
     "short": [
      "En portugués culto, *o qual / a qual / os quais / as quais* concuerda en género y número con el antecedente, evita ambigüedades y se contrae con preposiciones: *no qual*, *da qual*, *pelo qual*, *à qual*.",
      "*cujo / cuja / cujos / cujas* expresa posesión ('cuyo/a'), concuerda con el sustantivo que viene **después** y **nunca** lleva artículo detrás: *a autora cujo livro li*, nunca ~~cujo o livro~~.",
-     "*quem* se refiere solo a personas y, cuando tiene antecedente expreso, lleva siempre una preposición delante: *o editor com quem conversei*, *a pesquisadora de quem falamos*.",
-     "*onde* y *aonde* se usan únicamente para **lugares físicos** (*onde* = posición fija; *aonde* = movimiento con verbos que rigen *a*). Para textos, épocas o ideas, usá *em que* o *no qual / na qual*."
+     "*quem* se refiere a personas (o entidades personificadas) y, cuando tiene antecedente expreso, lleva siempre una preposición delante: *o editor com quem conversei*, *a pesquisadora de quem falamos*.",
+     "*onde* y *aonde* se reservan para **lugares físicos** (*onde* = posición fija; *aonde* = movimiento con verbos que rigen *a*). **Tip de uso:** Para tiempos, ideas abstractas o publicaciones (como revistas o artículos en pruebas formales), usá *em que* o *no qual / na qual*."
     ],
     "table": {
      "head": [
@@ -3875,8 +3876,8 @@
     "more": [
      "Contracciones de *o qual*: *em* → *no qual / na qual / nos quais / nas quais*; *de* → *do qual / da qual / dos quais / das quais*; *por* → *pelo qual / pela qual*; *a* → *ao qual / à qual* (con crase en femenino).",
      "Si el verbo o el sustantivo pide preposición antes de *cujo*, esta va delante: *a pesquisadora de cujos dados partimos*, *o jornal em cujas páginas o texto saiu*.",
-     "Usar *onde* para cosas abstractas (~~o artigo onde ele explica~~) es un error frecuente en textos formales; reemplazalo siempre por *no qual / na qual* o *em que*.",
-     "Tras preposiciones más largas (*sobre, para, sem, contra, durante, segundo*), el portugués formal prefiere *o qual / a qual* antes que *que*: *o tema sobre o qual escrevi*."
+     "**Tip de uso:** En la norma culta estricta de exámenes, evitá *onde* para épocas o conceptos abstractos (y para publicaciones impresas como ~~o artigo onde ele explica~~); reemplazalo por *no qual / na qual* o *em que*.",
+     "Tras preposiciones más largas (*sobre, para, sem, contra*), y obligatoriamente tras *durante, segundo, conforme, mediante*, el portugués formal emplea *o qual / a qual* antes que *que*: *o tema sobre o qual escrevi*."
     ]
    },
    "steps": [
@@ -4244,7 +4245,7 @@
         },
         {
          "answer": "onde",
-         "rule": "Una publicación no es un lugar físico: usá la contracción de *em* con el relativo variable."
+         "rule": "**Tip de uso:** En el registro culto estricto, una publicación se trata como medio y no como lugar físico: usá la contracción de *em* con el relativo variable."
         }
        ],
        "reviewed": true,
@@ -4273,7 +4274,7 @@
         },
         {
          "answer": "onde",
-         "rule": "Una publicación no es un lugar físico."
+         "rule": "**Tip de uso:** En textos formales de norma culta, reservá *onde* para lugares físicos y usá la contracción de *em* con el relativo variable."
         }
        ],
        "reviewed": true,
@@ -4758,12 +4759,12 @@
           },
           {
            "text": "Uma coleção de jornais antigos à venda.",
-           "rule": "Os jornais antigos são tema de um capítulo, não o que ela comprou.",
+           "rule": "Los diarios antiguos son tema de un capítulo, no lo que ella compró.",
            "content": true
           },
           {
            "text": "Um ensaio escrito apenas pelo historiador.",
-           "rule": "O historiador dividiu o prefácio com Marina.",
+           "rule": "El historiador compartió el prólogo con Marina.",
            "content": true
           }
          ],
@@ -4782,12 +4783,12 @@
           },
           {
            "text": "A rotina atual das livrarias independentes do Rio.",
-           "rule": "A livraria aparece apenas no início, como local da compra.",
+           "rule": "La librería aparece solo al comienzo, como lugar de la compra.",
            "content": true
           },
           {
            "text": "A infância de Marina Lemos na zona portuária.",
-           "rule": "O texto fala de reportagens sobre a zona portuária, não da infância dela.",
+           "rule": "El texto habla de reportajes sobre la zona portuaria, no de su infancia.",
            "content": true
           }
          ],
@@ -4806,12 +4807,12 @@
           },
           {
            "text": "Com o diretor da biblioteca do centro.",
-           "rule": "A biblioteca é citada pelo historiador como local de pesquisa.",
+           "rule": "La biblioteca es citada por el historiador como lugar de investigación.",
            "content": true
           },
           {
            "text": "Com um leitor citado nos microfilmes.",
-           "rule": "Os relatos são de leitores do século passado.",
+           "rule": "Los relatos son de lectores del siglo pasado.",
            "content": true
           }
          ],
@@ -4830,12 +4831,12 @@
           },
           {
            "text": "Porque *onde* só se usa no singular.",
-           "rule": "A diferença não é de número, mas de natureza física ou abstrata.",
+           "rule": "La diferencia no es de número, sino entre un lugar físico y un texto o idea.",
            "content": true
           },
           {
            "text": "Porque *nos quais* só se aplica a livros de história.",
-           "rule": "Esse relativo serve para qualquer antecedente masculino plural.",
+           "rule": "Ese relativo sirve para cualquier antecedente masculino plural.",
            "content": true
           }
          ],
@@ -4930,7 +4931,9 @@
        "source": "La periodista con quien hablé escribió la reseña.",
        "answers": [
         "A jornalista com quem falei escreveu a resenha.",
-        "A jornalista com quem conversei escreveu a resenha."
+        "A jornalista com quem conversei escreveu a resenha.",
+        "A jornalista com a qual falei escreveu a resenha.",
+        "A jornalista com a qual conversei escreveu a resenha."
        ],
        "dims": {
         "form": "quem",
@@ -4993,7 +4996,7 @@
        "errors": [
         {
          "answer": "O artigo onde citei os dados saiu ontem.",
-         "rule": "Para textos o ideas abstractas se usa la contracción de *em* con el relativo variable, nunca el espacial."
+         "rule": "**Tip de uso:** En registro culto estricto, para publicaciones o ideas abstractas se usa la contracción de *em* con el relativo variable."
         },
         {
          "answer": "O artigo em o qual citei os dados saiu ontem.",
@@ -5243,7 +5246,7 @@
           },
           {
            "answer": "onde",
-           "rule": "Una publicación no es un lugar físico."
+           "rule": "**Tip de uso:** En registro culto se reserva *onde* para espacios físicos; aquí usá la contracción de *em* con el relativo variable."
           }
          ]
         }
@@ -5378,7 +5381,7 @@
         },
         {
          "who": "me",
-         "text": "A biblioteca ___ (relativo de lugar) eu pesquiso fica no centro. Amanhã posso te mostrar o arquivo ___ (relativo de lugar) irei buscar as edições de 1950."
+         "text": "A biblioteca ___ (relativo de lugar) eu pesquiso fica no centro. Amanhã posso te mostrar o arquivo ___ (relativo de lugar) irei para consultar as edições de 1950."
         }
        ],
        "gaps": [

@@ -12,23 +12,23 @@ arbitrary: false
 hides: []
 ficha:
   short:
-    - "**Gostar de** funciona al revés del español *gustar*: el sujeto es la persona que siente el gusto y la preposición *de* es obligatoria (*Eu gosto de café*, *Nós gostamos de viajar* — nunca ~~Me gosta~~)."
+    - "**Gostar de** funciona al revés del español *gustar*: el sujeto es la persona que siente el gusto y la preposición *de* es obligatoria ante sustantivos, pronombres e infinitivos (*Eu gosto de café*, *Nós gostamos de viajar* — nunca ~~Me gosta~~)."
     - "Cuando *gostar de* va seguido de un sustantivo con artículo, *de* se contrae: *gosto do Rio* (*de + o*), *gosta da praia* (*de + a*), *gostam dos pratos* (*de + os*), *gosta das frutas* (*de + as*)."
-    - "**Precisar de** lleva *de* antes de un sustantivo (*Preciso de ajuda*, *Precisamos do mapa*, *Ela precisa de um casaco*), pero antes de un infinitivo en Brasil va sin preposición (*Preciso estudar*, *Você precisa descansar*)."
+    - "**Precisar de** lleva *de* antes de un sustantivo (*Preciso de ajuda*, *Precisamos do mapa*, *Ela precisa de um casaco*). **Tip de uso:** antes de un infinitivo, en Brasil suele omitirse (*Preciso estudar*), aunque *precisar de + infinitivo* también es gramatical en la norma tradicional y en Portugal."
     - "**Querer** nunca lleva *de*, ni con sustantivo ni con infinitivo: *Quero um café*, *Queremos conhecer a cidade*. En *eu* es *quero* (sin diptongo *ie*) y en *ele/ela/você* es *quer*."
   table:
     head: ["Verbo", "Con sustantivo", "Con infinitivo", "Trampa del español"]
     rows:
       - ["gostar de", "Eu gosto de café / do Rio.", "Nós gostamos de viajar.", "Sujeto = quien gusta (nunca Me gosta)"]
-      - ["precisar (de)", "Preciso de ajuda / do mapa.", "Preciso estudar hoje.", "Sin de ante infinitivo en Brasil"]
+      - ["precisar (de)", "Preciso de ajuda / do mapa.", "Preciso estudar hoje. (o de estudar)", "En Brasil suele omitirse de ante infinitivo"]
       - ["querer", "Quero um suco de manga.", "Queremos conhecer a praia.", "Nunca lleva de; quero (no quiero)"]
-      - ["gostar (ele / eles)", "A Ana gosta da praia.", "Eles gostam de samba.", "Preposición de obligatoria siempre"]
+      - ["gostar (ele / eles)", "A Ana gosta da praia.", "Eles gostam de samba.", "Preposición de obligatoria (salvo ante que)"]
       - ["precisar (ele / eles)", "Ela precisa de um casaco.", "Eles precisam descansar.", "En español necesitar no lleva de"]
   more:
     - "Para un gusto general sin artículo, usá solo *de*: *Eu gosto de música*, *Ela gosta de pão de queijo*. Para algo específico o que lleva artículo en portugués, contraé: *Eu gosto do Brasil*, *Nós gostamos da comida baiana*."
-    - "Con *gostar de*, nunca pongas *me*, *te* o *lhe* como sujeto ni *à* antes del nombre: *A Ana gosta de café* (no ~~À Ana gosta~~ ni ~~Me gosta~~)."
+    - "Con *gostar de*, nunca pongas *me*, *te* o *lhe* como sujeto ni *à* antes del nombre: *A Ana gosta de café* (no ~~À Ana gosta~~ ni ~~Me gosta~~). Ante una oración con *que*, *de* es opcional (*Gosto que você venha*)."
     - "Conjugación de *querer* en presente: *eu quero*, *você/ele/ela quer* (sin *-e* final), *nós queremos*, *vocês/eles/elas querem*."
-    - "En el portugués hablado de Brasil, *precisar* ante infinitivo a veces aparece con *de*, pero la forma más natural y recomendada es *precisar de + sustantivo* y *precisar + infinitivo*."
+    - "Registro de *precisar*: en la norma tradicional y en Portugal es habitual *precisar de + infinitivo* (*Preciso de estudar*); en el portugués brasileño contemporáneo predomina *precisar + infinitivo* sin *de* (*Preciso estudar*), ambas formas válidas."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -46,7 +46,7 @@ steps:
           - {pt: "Nós gostamos de ouvir samba na varanda.", highlight: "gostamos de"}
           - {pt: "Eles gostam das frutas tropicais do Rio.", highlight: "gostam das"}
         rules:
-          - {text: "Con *gostar*, el sujeto es quien siente el gusto y la preposición *de* es obligatoria (y se contrae con el artículo en *do / da / dos / das*).", correct: true}
+          - {text: "Con *gostar* (ante sustantivo o infinitivo), el sujeto es quien siente el gusto y la preposición *de* es obligatoria (y se contrae con el artículo en *do / da / dos / das*).", correct: true}
           - {text: "Con *gostar*, se usa *me / te / lhe* igual que en español y sin preposición."}
           - {text: "La preposición *de* solo se usa cuando sigue un verbo en infinitivo."}
         apply:
@@ -66,7 +66,7 @@ steps:
           - {pt: "O Tom quer um café sem açúcar.", highlight: "quer um"}
           - {pt: "Eles querem ficar mais um mês no Rio.", highlight: "querem ficar"}
         rules:
-          - {text: "*Precisar* lleva *de* (o contracción) ante sustantivos, pero va sin preposición ante infinitivos; *querer* nunca lleva *de*.", correct: true}
+          - {text: "*Precisar* lleva *de* (o contracción) ante sustantivos, mientras en Brasil suele ir sin *de* ante infinitivos; *querer* nunca lleva *de*.", correct: true}
           - {text: "Tanto *precisar* como *querer* exigen siempre la preposición *de*."}
           - {text: "*Precisar* nunca lleva preposición, ni ante sustantivos ni ante verbos."}
         apply:
@@ -127,7 +127,7 @@ steps:
         prompt_es: "El Leo está cansado después de la caminata y le avisa a la Ana. ¿Qué frase suena más natural en Brasil?"
         options:
           - {text: "Preciso descansar um pouco agora.", correct: true}
-          - {text: "Preciso de um descansar agora.", rule: "Ante un verbo en infinitivo no hace falta artículo ni preposición."}
+          - {text: "Preciso de um descansar agora.", rule: "Después de *precisar* ante un infinitivo no va artículo (ni hace falta *de* en Brasil)."}
           - {text: "Precisa descansar um pouco agora.", rule: "Con sujeto *eu* se usa la primera persona del singular."}
         dims: {verb: precisar, person: eu}
         reviewed: true
@@ -504,7 +504,7 @@ steps:
         answers: ["Você precisa descansar um pouco.", "Precisa descansar um pouco."]
         dims: {verb: precisar, person: ele}
         errors:
-          - {answer: "Você precisa de um descansar um pouco.", rule: "Ante infinitivo no se usa artículo ni preposición."}
+          - {answer: "Você precisa de um descansar um pouco.", rule: "Después de *precisar* ante infinitivo no va artículo (y en Brasil suele omitirse *de*)."}
         reviewed: true
 
       - id: u6t2-3-se-ele-preciso
@@ -579,10 +579,8 @@ steps:
             errors:
               - {answer: "precisamos", rule: "Antes de un sustantivo, *precisar* exige preposición."}
           - tag: a1.gostar.de
-            answers: ["precisamos"]
+            answers: ["precisamos", "precisamos de"]
             dims: {verb: precisar, person: nos}
-            errors:
-              - {answer: "precisamos de", rule: "Antes de un infinitivo en Brasil no hace falta *de*."}
         reviewed: true
 
       - id: u6t2-4-gap-leo-gostar-suco
@@ -725,7 +723,7 @@ steps:
           - "Acordate: el sujeto es quien siente el gusto (*Eu gosto de...*, nunca *Me gosta*)."
           - "Con artículo definido, contraé: *gosto da praia*, *gosto do café brasileiro*."
         checklist:
-          - "Usaste *gostar* siempre con la preposición *de* (o contracción)."
+          - "Usaste *gostar* con la preposición *de* (o contracción) antes de sustantivos e infinitivos."
           - "Incluiste al menos una contracción (*do / da / dos / das*) y una negación."
           - "No usaste *me gosta*."
         model: "Oi! Que bom te conhecer! Eu gosto muito de café forte e de pão de queijo no café da manhã. Também gosto da música brasileira, principalmente de samba e bossa nova. Nos fins de semana, gosto de caminhar perto da praia. Só não gosto de lugares muito barulhentos à noite. E você, do que gosta?"
@@ -737,14 +735,14 @@ steps:
         prompt: "Escreva uma mensagem para a Ana contando o que você quer fazer no próximo mês no Rio e do que precisa para se organizar."
         prompt_es: "Escribí un mensaje para la Ana contando qué querés hacer el próximo mes en Río y qué necesitás para organizarte."
         constraints:
-          - "Usá *precisar de* + sustantivo y *precisar* + infinitivo (sin *de*)."
+          - "Usá *precisar de* + sustantivo y *precisar* + infinitivo (sin *de*, como es habitual en Brasil)."
           - "Usá *querer* al menos dos veces (sin *de*)."
           - "Entre 4 y 6 oraciones."
         tips:
-          - "Contrastá *preciso de um mapa* (sustantivo) con *preciso estudar* (infinitivo)."
+          - "Contrastá *preciso de um mapa* (sustantivo) con *preciso estudar* (infinitivo; aunque *precisar de + infinitivo* también existe en la norma tradicional)."
           - "*Querer* nunca lleva *de*: *Quero ficar mais um mês*, *Quero um quarto tranquilo*."
         checklist:
-          - "Usaste *precisar de* ante sustantivo y *precisar* sin preposición ante infinitivo."
+          - "Usaste *precisar de* ante sustantivo y practicaste *precisar* sin *de* ante infinitivo."
           - "Usaste *querer* sin *de* y sin diptongo *ie*."
           - "El mensaje suena natural y claro."
         model: "Oi, Ana! Eu quero ficar mais um mês aqui na Pousada Maré porque estou adorando a cidade. Para o mês que vem, preciso de um quarto com uma mesa boa para estudar. Também preciso organizar meus horários de aula e descansar um pouco nos fins de semana. Além disso, quero conhecer o Jardim Botânico e experimentar novos restaurantes do bairro."

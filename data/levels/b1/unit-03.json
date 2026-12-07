@@ -399,7 +399,7 @@
         },
         {
          "text": "A obra foi feita da artista.",
-         "rule": "El agente de la pasiva se introduce con *por* y sus contracciones, no con *de*."
+         "rule": "El agente de la pasiva de acción se introduce con *por* y sus contracciones, no con *de* (*de* aparece con algunos participios de estado como *coberto de*, *cercado de*)."
         }
        ],
        "dims": {
@@ -1692,7 +1692,8 @@
         {
          "tag": "b1.passiva",
          "answers": [
-          "vende-se"
+          "vende-se",
+          "se vende"
          ],
          "dims": {
           "kind": "sintetica_se",
@@ -1708,7 +1709,8 @@
         {
          "tag": "b1.passiva",
          "answers": [
-          "alugam-se"
+          "alugam-se",
+          "se alugam"
          ],
          "dims": {
           "kind": "sintetica_se",
@@ -1801,7 +1803,8 @@
        "context_es": "Completá en voz pasiva sintética con *falar*.",
        "text": "Aqui ___ português e espanhol no atendimento.",
        "answers": [
-        "se fala"
+        "se fala",
+        "se falam"
        ],
        "dims": {
         "kind": "sintetica_se",
@@ -1883,14 +1886,14 @@
        ],
        "tips": [
         "Para avisos en la entrada, usá *Vendem-se...*, *Alugam-se...* o *Aqui se fala...*",
-        "No empieces ninguna oración con *Se* delante del verbo."
+        "No empieces ninguna oración con el pronombre átono *se* delante del verbo."
        ],
        "checklist": [
         "Contrastaste bien *ser + particípio* (acción) y *estar + particípio* (estado).",
         "La pasiva sintética concuerda en número con el sustantivo.",
         "El mensaje tiene saludo y cierre natural para la Ana."
        ],
-       "model": "Oi, Ana! Ontem visitei a nova exposição no centro e adorei. O catálogo foi escrito por historiadores do Rio e o pátio interno foi coberto de vidro. Todas as salas já estão abertas e bem iluminadas. Na entrada, vendem-se livros ilustrados e aqui também se fala espanhol no atendimento. Vale muito a visita!",
+       "model": "Oi, Ana! Ontem visitei a nova exposição no centro e adorei. O catálogo foi escrito por historiadores do Rio e o pátio interno foi coberto de vidro. Todas as salas já estão abertas e bem iluminadas. Na entrada, vendem-se livros ilustrados e lá também se fala espanhol no atendimento. Vale muito a visita!",
        "reviewed": true,
        "words": []
       },
@@ -1927,8 +1930,8 @@
    "ficha": {
     "short": [
      "Para hablar de una acción que ocurrió **antes de otra acción pasada** (el equivalente al español *había hecho*), Brasil usa **ter en imperfecto** (*tinha, tinha, tínhamos, tinham*) + **participio**: *Quando cheguei ao porto, o barco já tinha saído.*",
-     "Primera trampa para hispanohablantes: en portugués cotidiano se usa **ter** (*eu tinha visto*, *nós tínhamos comprado*), **no** *había* (*havia + particípio* queda reservado a textos formales).",
-     "El participio con *ter* es **siempre invariable** (masculino singular): nunca concuerda con el sujeto ni con el objeto (*A Ana tinha chegado*, *Elas tinham comprado as passagens*).",
+     "**Tip de uso:** En el portugués brasileño cotidiano se usa **ter** (*eu tinha visto*, *nós tínhamos comprado*); *havia + particípio* también es gramatical y habitual en la narración y la escritura cuidada.",
+     "El participio con el **auxiliar** *ter* (o *haver*) es **siempre invariable** (masculino singular): nunca concuerda con el sujeto ni con el objeto (*A Ana tinha chegado*, *Elas tinham comprado as passagens*).",
      "Siete participios irregulares muy frecuentes que van con *tinha*: **feito** (*fazer*), **dito** (*dizer*), **visto** (*ver*), **posto** (*pôr*), **aberto** (*abrir*), **escrito** (*escrever*) y **vindo** (*vir*)."
     ],
     "table": {
@@ -1969,7 +1972,7 @@
      "Participios regulares: verbos en *-ar* forman *-ado* (*chegar → chegado*, *comprar → comprado*); verbos en *-er* e *-ir* forman *-ido* (*comer → comido*, *sair → saído*, *perder → perdido*).",
      "Cuidá la tilde de **tínhamos** (esdrújula, siempre en la *i*) y de **saído** / **caído** (hiato con *i* tónica).",
      "Contraste de línea temporal: el **mais-que-perfeito** marca el hecho anterior (*o trem já tinha partido*) y el **pretérito perfeito** marca el hecho posterior (*quando chegamos à estação*).",
-     "En literatura, prensa o textos jurídicos existen dos formas cultas equivalentes: *havia + particípio* (*o barco havia saído*) y el *mais-que-perfeito simples* (*o barco saíra*). En conversación y escritura normal, usá siempre *tinha + particípio*."
+     "**Tip de uso:** En escritura cuidada, prensa o narración existen dos formas equivalentes: *havia + particípio* (*o barco havia saído*) y el *mais-que-perfeito simples* literario (*o barco saíra*). En la conversación diaria en Brasil predomina *tinha + particípio*."
     ]
    },
    "steps": [
@@ -3018,7 +3021,9 @@
        "source": "Yo ya había hecho la reserva.",
        "answers": [
         "Eu já tinha feito a reserva.",
-        "Já tinha feito a reserva."
+        "Já tinha feito a reserva.",
+        "Eu já havia feito a reserva.",
+        "Já havia feito a reserva."
        ],
        "dims": {
         "person": "eu",
@@ -3079,7 +3084,9 @@
        "source": "Nosotros nunca habíamos visto el mar.",
        "answers": [
         "Nós nunca tínhamos visto o mar.",
-        "Nunca tínhamos visto o mar."
+        "Nunca tínhamos visto o mar.",
+        "Nós nunca havíamos visto o mar.",
+        "Nunca havíamos visto o mar."
        ],
        "dims": {
         "person": "nos",
@@ -3135,7 +3142,8 @@
        "from": "es",
        "source": "Cuando llegamos, el barco ya había salido.",
        "answers": [
-        "Quando chegamos, o barco já tinha saído."
+        "Quando chegamos, o barco já tinha saído.",
+        "Quando chegamos, o barco já havia saído."
        ],
        "dims": {
         "person": "ele",
@@ -3191,7 +3199,8 @@
        "from": "es",
        "source": "Ellos ya habían escrito el mensaje.",
        "answers": [
-        "Eles já tinham escrito a mensagem."
+        "Eles já tinham escrito a mensagem.",
+        "Eles já haviam escrito a mensagem."
        ],
        "dims": {
         "person": "eles",
@@ -3252,7 +3261,8 @@
        "from": "es",
        "source": "La tienda todavía no había abierto.",
        "answers": [
-        "A loja ainda não tinha aberto."
+        "A loja ainda não tinha aberto.",
+        "A loja ainda não havia aberto."
        ],
        "dims": {
         "person": "ele",
@@ -3309,7 +3319,9 @@
        "source": "Antes de este año, yo nunca había venido a Río.",
        "answers": [
         "Antes deste ano, eu nunca tinha vindo ao Rio.",
-        "Antes deste ano, nunca tinha vindo ao Rio."
+        "Antes deste ano, nunca tinha vindo ao Rio.",
+        "Antes deste ano, eu nunca havia vindo ao Rio.",
+        "Antes deste ano, nunca havia vindo ao Rio."
        ],
        "dims": {
         "person": "eu",
@@ -3396,7 +3408,8 @@
        "source": "O ônibus saiu às sete horas.",
        "instruction": "Reescreva a frase no mais-que-perfeito composto para indicar um fato anterior no passado.",
        "answers": [
-        "O ônibus tinha saído às sete horas."
+        "O ônibus tinha saído às sete horas.",
+        "O ônibus havia saído às sete horas."
        ],
        "dims": {
         "person": "ele",
@@ -3565,7 +3578,8 @@
        "source": "Eles abriram a loja antes das nove.",
        "instruction": "Reescreva a frase no mais-que-perfeito composto.",
        "answers": [
-        "Eles tinham aberto a loja antes das nove."
+        "Eles tinham aberto a loja antes das nove.",
+        "Eles haviam aberto a loja antes das nove."
        ],
        "dims": {
         "person": "eles",
@@ -3712,7 +3726,8 @@
        "source": "Nós fizemos todas as compras de manhã.",
        "instruction": "Reescreva a frase no mais-que-perfeito composto.",
        "answers": [
-        "Nós tínhamos feito todas as compras de manhã."
+        "Nós tínhamos feito todas as compras de manhã.",
+        "Nós havíamos feito todas as compras de manhã."
        ],
        "dims": {
         "person": "nos",
@@ -3793,10 +3808,10 @@
        ],
        "tips": [
         "Combiná el *pretérito perfeito* (el momento en que te diste cuenta) con *tinha + particípio* (lo que había ocurrido antes).",
-        "Acordate: el participio es siempre masculino singular (*tinha esquecido*, *tinham saído*)."
+        "Acordate: el participio con el auxiliar *ter* (o *haver*) es siempre masculino singular (*tinha esquecido*, *tinham saído*)."
        ],
        "checklist": [
-        "Usaste *ter* en imperfecto (y nunca *había*).",
+        "Usaste *ter* (o *haver*) en imperfecto (y nunca *había*).",
         "Incluiste al menos un participio irregular correcto.",
         "La secuencia temporal entre los dos pasados quedó clara."
        ],
@@ -3839,7 +3854,7 @@
         "Probá combinar participios regulares (*chegado*, *saído*, *comprado*) con irregulares (*feito*, *dito*, *visto*, *posto*, *aberto*, *escrito*, *vindo*)."
        ],
        "checklist": [
-        "Usaste *tinha / tínhamos / tinham* + participio invariable en todo el relato.",
+        "Usaste *tinha / tínhamos / tinham* (o *havia / havíamos / haviam*) + participio invariable en todo el relato.",
         "No aparecieron formas del español (*había*, *dicho*, *abierto*, *puesto*, *venido*).",
         "La historia tiene inicio, desarrollo y cierre claros."
        ],

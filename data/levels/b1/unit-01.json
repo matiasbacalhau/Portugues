@@ -13,7 +13,7 @@
    "ficha": {
     "short": [
      "El presente del subjuntivo expresa deseos (*espero que*, *quero que*), dudas (*talvez*, *duvido que*, *não acho que*), valoraciones (*é importante que*, *é bom que*) y relaciones con *embora*, *para que* y *antes que*.",
-     "Regla de formación: tomá la forma de *eu* del presente del indicativo, sacá la *-o* y cambiá la vocal: verbos en **-ar → -e / -emos / -em** (*falo → fale*, *chego → chegue*); verbos en **-er / -ir → -a / -amos / -am** (*como → coma*, *faço → faça*, *tenho → tenha*).",
+     "Regla de formación: tomá la forma de *eu* del presente del indicativo, sacá la *-o* y cambiá la vocal: verbos en **-ar → -e / -emos / -em** (*falo → fale*, *chego → chegue*); verbos en **-er / -ir / -or → -a / -amos / -am** (*como → coma*, *faço → faça*, *tenho → tenha*, *pôr / ponho → ponha*).",
      "Conservá los cambios de raíz de *eu* y ajustá la ortografía antes de *-e*: *ficar → fique*, *começar → comece*, *poder → possa*, *dormir → durma*, *pedir → peça*, *ouvir → ouça*, *trazer → traga*, *pôr → ponha*.",
      "Memorizá los irregulares propios: *ser → seja*, *estar → esteja*, *ir → vá*, *dar → dê*, *saber → saiba*, *querer → queira* y *haver → haja*."
     ],
@@ -78,7 +78,7 @@
     "more": [
      "Trampas frecuentes desde el español: *faça* (nunca *haga*), *possa* (nunca *pueda*), *traga* (nunca *traiga*), *ponha* (nunca *ponga*), *seja* (nunca *sea*), *esteja* (nunca *esté*) y *vá* (nunca *vaya*).",
      "*Talvez* delante del verbo exige subjuntivo en portugués (*Talvez o Leo venha hoje*), a diferencia del español donde admite indicativo.",
-     "*Embora* ('aunque') va siempre con subjuntivo en portugués, incluso para hechos reales: *Embora esteja cansada, a Ana ajuda na montagem.*",
+     "*Embora* ('aunque') seguido de verbo conjugado va con modo subjuntivo en portugués, incluso para hechos reales: *Embora esteja cansada, a Ana ajuda na montagem.*",
      "*Não acho que* y *duvido que* disparan subjuntivo (*Não acho que dê tempo*), mientras que *acho que* afirmativo usa indicativo (*Acho que dá tempo*)."
     ]
    },
@@ -273,7 +273,7 @@
         },
         {
          "text": "Talvez o fotógrafo vem para a abertura.",
-         "rule": "Cuando *talvez* va antes del verbo, en portugués exige presente del subjuntivo."
+         "rule": "Cuando *talvez* va antes del verbo, en portugués exige modo subjuntivo."
         },
         {
          "text": "Talvez o fotógrafo vêm para a abertura.",
@@ -281,7 +281,7 @@
         },
         {
          "text": "Talvez o fotógrafo vir para a abertura.",
-         "rule": "Después de *talvez* el verbo debe ir conjugado en subjuntivo, nunca en infinitivo."
+         "rule": "Después de *talvez* el verbo va conjugado en subjuntivo, no en infinitivo como verbo principal de la oración."
         }
        ],
        "dims": {
@@ -306,7 +306,7 @@
         },
         {
          "text": "Embora está cansada, a Ana ajuda na montagem.",
-         "rule": "En portugués, *embora* exige siempre subjuntivo, incluso para hechos reales."
+         "rule": "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo, incluso para hechos reales."
         },
         {
          "text": "Embora ser cansada, a Ana ajuda na montagem.",
@@ -347,7 +347,7 @@
        ],
        "rules": [
         {
-         "text": "Cuando un verbo cambia de raíz en la primera persona del presente del indicativo, conserva esa misma raíz en todo el presente del subjuntivo.",
+         "text": "Cuando un verbo cambia de raíz en la primera persona del presente del indicativo, conserva esa misma raíz en casi todo el presente del subjuntivo (salvo algunos verbos como *-ear / -iar* en *nós*: *passeio → passeemos*, *odeio → odiemos*).",
          "correct": true
         },
         {
@@ -405,7 +405,7 @@
         },
         {
          "text": "Não acho que a sala tem espaço para cem pessoas.",
-         "rule": "En forma negativa, *não acho que* expresa duda y exige presente del subjuntivo."
+         "rule": "En forma negativa, *não acho que* expresa duda y suele regir modo subjuntivo (presente aquí por el marco temporal)."
         },
         {
          "text": "Não acho que a sala ter espaço para cem pessoas.",
@@ -514,7 +514,7 @@
         },
         {
          "answer": "começa",
-         "rule": "La valoración *é importante que* exige presente del subjuntivo."
+         "rule": "La valoración *é importante que* exige modo subjuntivo (presente aquí por el marco temporal)."
         }
        ],
        "reviewed": true,
@@ -634,7 +634,7 @@
        "errors": [
         {
          "answer": "sabe",
-         "rule": "La valoración *é bom que* exige presente del subjuntivo."
+         "rule": "La valoración *é bom que* exige modo subjuntivo (presente aquí por el marco temporal)."
         },
         {
          "answer": "sepa",
@@ -664,7 +664,7 @@
        "errors": [
         {
          "answer": "quer",
-         "rule": "*embora* exige siempre presente del subjuntivo."
+         "rule": "*embora* seguido de verbo conjugado exige modo subjuntivo (presente aquí por el marco temporal)."
         },
         {
          "answer": "quiera",
@@ -759,7 +759,7 @@
        "corrections": [
         "seja"
        ],
-       "rule": "La valoración *é pena que* exige el verbo *ser* en presente del subjuntivo.",
+       "rule": "La valoración *é pena que* exige el verbo *ser* en modo subjuntivo (presente aquí por el marco temporal).",
        "dims": {
         "verb": "irreg",
         "trigger": "avaliacao"
@@ -809,7 +809,7 @@
         },
         {
          "text": "Não acho que dá tempo de testar o projetor.",
-         "rule": "En forma negativa, *não acho que* exige presente del subjuntivo."
+         "rule": "En forma negativa, *não acho que* suele regir modo subjuntivo para expresar duda (presente aquí por el marco temporal)."
         },
         {
          "text": "Não acho que de tempo de testar o projetor.",
@@ -1163,7 +1163,7 @@
        "errors": [
         {
          "answer": "É importante que vocês fazem silêncio.",
-         "rule": "La valoración *é importante que* exige presente del subjuntivo."
+         "rule": "La valoración *é importante que* exige modo subjuntivo (presente aquí por el marco temporal)."
         }
        ],
        "reviewed": true,
@@ -1223,7 +1223,7 @@
        "type": "spot-error",
        "tag": "b1.subj.presente",
        "prompt": "Convite do Rafa para a abertura. Há um erro.",
-       "prompt_es": "Invitación del Rafa para la abertura. Hay un error.",
+       "prompt_es": "Invitación del Rafa para la inauguración. Hay un error.",
        "tokens": [
         "Quero",
         "que",
@@ -1266,7 +1266,7 @@
        "errors": [
         {
          "answer": "Embora chove, vamos sair.",
-         "rule": "*embora* exige siempre el verbo en presente del subjuntivo."
+         "rule": "*embora* seguido de verbo conjugado exige modo subjuntivo (presente aquí por el marco temporal)."
         }
        ],
        "reviewed": true,
@@ -1550,7 +1550,7 @@
        "errors": [
         {
          "answer": "está",
-         "rule": "*embora* exige siempre presente del subjuntivo."
+         "rule": "*embora* seguido de verbo conjugado exige modo subjuntivo (presente aquí por el marco temporal)."
         }
        ],
        "reviewed": true,
@@ -1609,7 +1609,7 @@
          "errors": [
           {
            "answer": "fala",
-           "rule": "La valoración *é importante que* exige presente del subjuntivo."
+           "rule": "La valoración *é importante que* exige modo subjuntivo (presente aquí por el marco temporal)."
           }
          ]
         }
@@ -1746,7 +1746,7 @@
        "errors": [
         {
          "answer": "vai",
-         "rule": "En forma negativa, *não acho que* exige presente del subjuntivo."
+         "rule": "En forma negativa, *não acho que* suele regir modo subjuntivo para expresar duda (presente aquí por el marco temporal)."
         }
        ],
        "reviewed": true,
@@ -1852,7 +1852,7 @@
        "type": "writing-guided",
        "topic": "b1.t1",
        "prompt": "Você está ajudando a organizar uma mostra de música e fotografia no centro cultural. Escreva uma mensagem para o grupo com pedidos, desejos e cuidados importantes antes da abertura.",
-       "prompt_es": "Estás ayudando a organizar una muestra de música y fotografía en el centro cultural. Escribí un mensaje al grupo con pedidos, deseos y cuidados importantes antes de la abertura.",
+       "prompt_es": "Estás ayudando a organizar una muestra de música y fotografía en el centro cultural. Escribí un mensaje al grupo con pedidos, deseos y cuidados importantes antes de la inauguración.",
        "constraints": [
         "Usá al menos cuatro disparadores distintos de subjuntivo (*espero que*, *quero que*, *é importante que*, *antes que*, *para que* o *embora*).",
         "Incluí al menos dos verbos irregulares (*seja*, *esteja*, *vá*, *dê*, *saiba*, *queira* o *haja*).",
@@ -1910,7 +1910,7 @@
         "Combinaste verbos regulares e irregulares con buena ortografía.",
         "El texto fluye con naturalidad en portugués brasileño."
        ],
-       "model": "Para os próximos meses, espero que eu tenha mais tempo livre para estudar português e ler livros novos. Embora a rotina no trabalho esteja corrida, quero que meus fins de semana sejam mais tranquilos. Talvez eu vá visitar alguns amigos no Rio e faça um curso de fotografia. Não acho que dê para viajar para longe agora, mas é bom que a gente aproveite os passeios perto de casa. Tomara que tudo saia como planejei!",
+       "model": "Para os próximos meses, tomara que eu tenha mais tempo livre para estudar português e ler livros novos. Embora a rotina no trabalho esteja corrida, quero que meus fins de semana sejam mais tranquilos. Talvez eu vá visitar alguns amigos no Rio e faça um curso de fotografia. Não acho que dê para viajar para longe agora, mas é bom que a gente aproveite os passeios perto de casa. Tomara que tudo saia como planejei!",
        "reviewed": true,
        "words": []
       }
@@ -1927,9 +1927,9 @@
    "hides": [],
    "ficha": {
     "short": [
-     "El **futuro do subjuntivo** es la gran firma del portugués brasileño. Se usa siempre después de *quando*, *se*, *assim que*, *logo que*, *enquanto* y *sempre que* al hablar de hechos futuros o condicionales.",
-     "Donde el español usa presente de indicativo (*Si vas...*) o presente de subjuntivo (*Cuando llegues...*), el portugués exige futuro do subjuntivo: *Se você **for**...*, *Quando você **chegar**...*.",
-     "Regla de oro para formarlo: tomá la **3ª persona del plural del pretérito perfeito** y sacá *-am*: *falaram → falar*, *foram → for*, *tiveram → tiver*, *fizeram → fizer*, *puderam → puder*, *quiseram → quiser*.",
+     "El **futuro do subjuntivo** es un rasgo característico del portugués. Se usa después de *quando*, *se*, *assim que*, *logo que*, *enquanto* y *sempre que* al hablar de **hechos futuros o eventuales** (para condiciones presentes o habituales va indicativo: *Se chove, fico em casa*; *Se você está cansado, descanse*).",
+     "Donde el español usa presente de indicativo (*Si vas mañana...*) o presente de subjuntivo (*Cuando llegues...*), el portugués exige futuro do subjuntivo para hechos futuros o eventuales: *Se você **for**...*, *Quando você **chegar**...*.",
+     "Regla de formación: tomá la **3ª persona del plural del pretérito perfeito** y sacá *-am*: *falaram → falar*, *foram → for*, *tiveram → tiver*, *fizeram → fizer*, *puderam → puder*, *quiseram → quiser* (en verbos en *-air / -uir* como *saíram*, cae la tilde: *sair / sairmos / saírem*).",
      "Las terminaciones son iguales para regulares e irregulares: *eu/você/ele* = raíz base; *nós* = **+-mos** (*falarmos*, *formos*); *eles/vocês* = **+-em** (*falarem*, *forem*)."
     ],
     "table": {
@@ -1988,7 +1988,7 @@
      "Cuidado con el par trampa **vir vs. ver**: como *vir* hace *vieram* en pretérito, su futuro do subjuntivo es *vier* (*Quando o Tom vier ao Rio*); como *ver* hace *viram*, su futuro do subjuntivo es *vir* (*Se você vir a Ana*).",
      "Los verbos regulares coinciden con el infinitivo en *eu / você / ele / ela / a gente* (*quando eu falar*, *se ela comer*, *assim que ele sair*), pero en *nós* y *eles/vocês* siempre llevan marca personal: *falarmos*, *falarem*.",
      "En la cláusula principal (el resultado), el portugués brasileño usa presente de indicativo (*aviso*), *ir + infinitivo* (*vou avisar*), futuro (*avisarei*) o imperativo (*avise*): *Quando você chegar, me avise* / *eu aviso*.",
-     "Nunca uses *se* + presente de indicativo para una condición futura puntual: *Se você ~~vai~~ amanhã* → *Se você **for** amanhã*; *Se você ~~tem~~ dúvida* → *Se você **tiver** dúvida*."
+     "No uses *se* + presente de indicativo para una condición **futura puntual**: *Se você ~~vai~~ amanhã* → *Se você **for** amanhã*; *Se você ~~tem~~ tempo amanhã* → *Se você **tiver** tempo amanhã*."
     ]
    },
    "steps": [
@@ -2195,7 +2195,7 @@
         },
         {
          "text": "Quando você chegará ao aeroporto, avise no grupo.",
-         "rule": "Después de *quando* no se usa el futuro del indicativo."
+         "rule": "En oraciones subordinadas temporales con *quando*, no se usa el futuro del indicativo."
         }
        ],
        "dims": {
@@ -2228,7 +2228,7 @@
         },
         {
          "text": "Se você irá ao cais amanhã, confirme o horário.",
-         "rule": "Después de *se* condicional no se usa el futuro del indicativo."
+         "rule": "En oraciones subordinadas condicionales con *se*, no se usa el futuro del indicativo."
         }
        ],
        "dims": {
@@ -2326,16 +2326,16 @@
          "correct": true
         },
         {
-         "text": "Se você tem alguma dúvida, escreva para a Ana.",
-         "rule": "Con *se* condicional de valor futuro, el portugués usa futuro do subjuntivo y no presente de indicativo."
+         "text": "Se você ter alguma dúvida, escreva para a Ana.",
+         "rule": "*ter* es irregular en futuro do subjuntivo porque cambia la raíz a partir del pretérito perfeito."
         },
         {
          "text": "Se você tenha alguma dúvida, escreva para a Ana.",
-         "rule": "Esa forma es del presente de subjuntivo; con *se* hace falta la raíz del pretérito sin *-am*."
+         "rule": "Esa forma es del presente de subjuntivo; con *se* condicional para hechos eventuales va el futuro do subjuntivo."
         },
         {
          "text": "Se você terá alguma dúvida, escreva para a Ana.",
-         "rule": "No se usa el futuro del indicativo después de *se*."
+         "rule": "En oraciones subordinadas condicionales con *se*, no se usa el futuro del indicativo."
         }
        ],
        "dims": {
@@ -2343,7 +2343,9 @@
         "reg": "irreg"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "ter"
+       ]
       }
      ]
     },
@@ -2373,7 +2375,7 @@
        "errors": [
         {
          "answer": "vai",
-         "rule": "En portugués *se* condicional exige futuro do subjuntivo, con raíz irregular del pretérito perfecto."
+         "rule": "En portugués *se* condicional para hechos futuros o eventuales exige futuro do subjuntivo, con raíz irregular del pretérito perfecto."
         },
         {
          "answer": "vá",
@@ -2411,7 +2413,7 @@
         },
         {
          "answer": "teremos",
-         "rule": "No se usa futuro del indicativo después de *quando*."
+         "rule": "En oraciones subordinadas temporales con *quando*, no se usa futuro del indicativo."
         }
        ],
        "reviewed": true,
@@ -2517,7 +2519,7 @@
        "tag": "b1.subj.futuro",
        "context": "Complete no futuro do subjuntivo (querer).",
        "context_es": "Completá en futuro do subjuntivo (querer).",
-       "text": "Se vocês ___ mudar o voo, avisem a agência.",
+       "text": "Se vocês ___ mudar o voo na semana que vem, avisem a agência.",
        "answers": [
         "quiserem"
        ],
@@ -2528,7 +2530,7 @@
        "errors": [
         {
          "answer": "querem",
-         "rule": "Con *se* condicional va el futuro do subjuntivo concordado en plural, con raíz irregular del pretérito."
+         "rule": "Con *se* condicional para hechos futuros o eventuales va el futuro do subjuntivo concordado en plural, con raíz irregular del pretérito."
         },
         {
          "answer": "queiram",
@@ -2541,7 +2543,8 @@
        ],
        "reviewed": true,
        "words": [
-        "querer"
+        "querer",
+        "semana"
        ]
       },
       {
@@ -2624,7 +2627,7 @@
        "corrections": [
         "for"
        ],
-       "rule": "A diferencia del español (*Si vas*), en portugués *se* condicional exige futuro do subjuntivo con raíz irregular del pretérito.",
+       "rule": "A diferencia del español (*Si vas mañana*), en portugués *se* condicional para hechos futuros o eventuales exige futuro do subjuntivo con raíz irregular del pretérito.",
        "dims": {
         "person": "ele",
         "reg": "irreg"
@@ -2934,7 +2937,7 @@
           },
           {
            "text": "Ir direto ao escritório do Rafa.",
-           "rule": "El Rafa es quien viene del escritório por la tarde.",
+           "rule": "El Rafa es quien viene de la oficina por la tarde.",
            "content": true
           },
           {
@@ -3128,7 +3131,7 @@
        "errors": [
         {
          "answer": "Se você vai ao centro hoje, compre água.",
-         "rule": "En portugués *se* condicional exige futuro do subjuntivo con raíz irregular del pretérito."
+         "rule": "En portugués *se* condicional para hechos futuros o eventuales exige futuro do subjuntivo con raíz irregular del pretérito."
         },
         {
          "answer": "Se você vá ao centro hoje, compre água.",
@@ -3148,21 +3151,23 @@
        "prompt": "Aviso do Rafa no grupo da equipe. Há um erro.",
        "prompt_es": "Aviso del Rafa en el grupo del equipo. Hay un error.",
        "tokens": [
-        "Se",
+        "Quando",
         "eles",
         "querem",
         "mudar",
         "o",
-        "horário,",
-        "precisam",
+        "horário",
+        "amanhã,",
+        "terão",
+        "de",
         "avisar",
-        "hoje."
+        "antes."
        ],
        "wrong": 2,
        "corrections": [
         "quiserem"
        ],
-       "rule": "Con *se* condicional referido al futuro se usa futuro do subjuntivo concordado en plural, con raíz irregular del pretérito.",
+       "rule": "Con *quando* orientado al futuro (*amanhã*, *terão de*), el portugués exige futuro do subjuntivo con raíz irregular, no presente de indicativo.",
        "dims": {
         "person": "eles",
         "reg": "irreg"
@@ -3415,7 +3420,7 @@
          "errors": [
           {
            "answer": "faz",
-           "rule": "Con *se* condicional de valor futuro va el futuro do subjuntivo con raíz irregular."
+           "rule": "Con *se* condicional para hechos futuros o eventuales va el futuro do subjuntivo con raíz irregular."
           },
           {
            "answer": "faça",

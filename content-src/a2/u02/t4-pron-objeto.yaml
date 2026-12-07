@@ -15,7 +15,7 @@ ficha:
   short:
     - "Los pronombres objeto más usados en Brasil son **me**, **te** (se combina libremente con *você* en el uso cotidiano: *Eu te aviso*, *Posso te ajudar?*), **nos** y **para ele / ela / eles** en lugar de *lhe*."
     - "En portugués brasileño la posición preferida es **antes del verbo (próclise)** cuando hay sujeto o palabra atractora: *Eu te ligo*, *Você me ajuda?*, *A Ana já nos avisou*."
-    - "Hay palabras que **exigen** el pronombre antes del verbo: negaciones (*não me disse*, *nunca te vi*), adverbios (*já nos mandou*, *sempre me ajuda*), interrogativos (*quem te falou?*) y *que* (*o livro que me emprestou*)."
+    - "Hay palabras que **exigen** el pronombre antes del verbo cuando van unidas a él (sin coma ni pausa intermedia): negaciones (*não me disse*, *nunca te vi*), adverbios (*já nos mandou*, *sempre me ajuda*), interrogativos (*quem te falou?*) y *que* (*o livro que me emprestou*)."
     - "En escritura estándar se evita empezar la frase con un pronombre átono (*Avise-me* o *Você pode me avisar* en lugar de *Me avise*), y tras infinitivos en *-r*, *o / a / os / as* pasan a **-lo / -la / -los / -las** (*encontrá-lo*, *vê-la*)."
   table:
     head: ["Persona / función", "Pronombre (PT-BR)", "Uso típico en Brasil", "Ejemplo"]
@@ -27,7 +27,7 @@ ficha:
       - ["3.ª objeto indirecto", "para ele/ela (o lhe)", "*para ele/ela* es lo natural; *lhe* es formal", "Eu enviei a mensagem para ela."]
   more:
     - "En la charla diaria en Brasil vas a escuchar *Me passa o sal?* o *Te ligo depois*, empezando con pronombre. Al escribir en registros neutros o formales, poné un sujeto delante (*Você me passa o sal?*, *Eu te ligo depois*) o usá ênclise (*Passe-me o sal*)."
-    - "Con infinitivos terminados en *-r* (*comprar*, *fazer*, *ver*, *ouvir*), el pronombre *o / a / os / as* elimina la *-r* final y toma *-l-*: *comprá-lo*, *fazê-la*, *vê-los*, *ouvi-la*. Notá el acento en *-á-* y *-ê-*."
+    - "Con verbos terminados en *-r* (o *-s/-z*) seguidos del pronombre directo *o / a / os / as*, cae la consonante final y el pronombre toma *-l-*: *comprá-lo*, *fazê-la*, *vê-los*, *pô-lo*, *ouvi-la*, *atraí-lo* (siguen la regla general de acentuación sobre la forma verbal truncada: llevan acento las terminadas en *-a, -e, -o* tónicas y el hiato en *-í-*; tras consonante *-i-* no lleva acento). Tras sonido nasal (*-m, -ão, -õe*), toma *-n-* (*compram-no*)."
     - "En español decís *te lo mando* o *me la prestó*. En portugués brasileño **no se juntan dos pronombres átonos** (*~~mo~~*, *~~to~~* están en desuso): se dice *Eu te mando isso*, *Ela me emprestou o livro* o *Eu mandei o arquivo para você*."
     - "En correos formales de trabajo podés encontrar *lhe / lhes* (*Envio-lhe o relatório*) y ênclise al inicio de oración (*Agradeço-lhe a atenção*, *Envie-me os dados*). Con colegas, *Eu envio o relatório para você* suena más natural."
 
@@ -67,7 +67,7 @@ steps:
           - {pt: "Quem te falou sobre a mudança de horário?", highlight: "Quem te"}
           - {pt: "Esse é o caderno que você me emprestou ontem.", highlight: "que você me"}
         rules:
-          - {text: "Las palabras negativas, los adverbios de tiempo o frecuencia, los interrogativos y el relativo *que* atraen el pronombre átono hacia adelante del verbo (próclise obligatoria).", correct: true}
+          - {text: "Las palabras negativas, los adverbios de tiempo o frecuencia (sin pausa intermedia), los interrogativos y el relativo *que* atraen el pronombre átono hacia adelante del verbo (con negación + infinitivo también es válida la ênclise).", correct: true}
           - {text: "Después de una negación o un adverbio, el pronombre átono debe ir detrás del verbo con guion."}
           - {text: "Solo las preguntas llevan el pronombre antes del verbo."}
         apply:
@@ -111,7 +111,7 @@ steps:
           - {pt: "Nós vamos entregá-los na recepção hoje.", highlight: "entregá-los"}
           - {pt: "O Martín vai ouvi-la com atenção.", highlight: "ouvi-la"}
         rules:
-          - {text: "Cuando un infinitivo termina en *-r* y se une a un pronombre de tercera persona, cae la *-r* y el pronombre toma *-l-*, con acento en *-á-* y *-ê-*.", correct: true}
+          - {text: "Cuando un infinitivo termina en *-r* y se une a los pronombres directos *o / a / os / as*, cae la *-r* y el pronombre toma *-l-* (con acento según la regla general en *-á-*, *-ê-*, *-ô-* e hiatos *-í-*).", correct: true}
           - {text: "La *-r* del infinitivo se conserva siempre delante del pronombre objeto."}
           - {text: "Las formas con guion solo se usan en tiempo pasado."}
         apply:
@@ -143,10 +143,9 @@ steps:
         context: "Complete com pronome (referente a você) + presente de *avisar*."
         context_es: "Completá con pronombre (referido a você) + presente de *avisar*."
         text: "Fica tranquilo: eu ___ assim que sair da aula."
-        answers: ["te aviso"]
+        answers: ["te aviso", "aviso-te"]
         dims: {pron: te, pos: proclise}
         errors:
-          - {answer: "aviso-te", rule: "Con sujeto explícito delante, en Brasil el pronombre va antes del verbo."}
           - {answer: "se aviso", rule: "Para dirigirse a *você* se usa el pronombre objeto de segunda persona."}
         reviewed: true
 
@@ -204,10 +203,8 @@ steps:
         context: "Complete com preposição de destino + pronome tônico (3.ª masc. sing.)."
         context_es: "Completá con preposición de destino + pronombre tónico (3.ª masc. sing.)."
         text: "O Leo esqueceu o caderno aqui; eu vou levar o caderno ___ amanhã."
-        answers: ["para ele"]
+        answers: ["para ele", "a ele"]
         dims: {pron: para, pos: prep}
-        errors:
-          - {answer: "a ele", rule: "En el uso brasileño cotidiano se prefiere la preposición de destino antes del pronombre tónico."}
         reviewed: true
 
       - id: a2t4-2-gap-encontra-lo
@@ -369,29 +366,29 @@ steps:
             prompt: "Quem enviou a versão final dos slides para o grupo?"
             options:
               - {text: "O Tom.", correct: true}
-              - {text: "A Lea.", rule: "Ela recebeu uma cópia, mas ainda não respondeu.", content: true}
-              - {text: "O Rafa.", rule: "O Rafa vai receber a chave da sala.", content: true}
+              - {text: "A Lea.", rule: "Ella recibió una copia, pero todavía no respondió.", content: true}
+              - {text: "O Rafa.", rule: "El Rafa va a recibir la llave de la sala.", content: true}
             dims: {pron: nos, pos: proclise}
           - tag: a2.pron.objeto
             prompt: "O que o Leo vai fazer com o livro que a Ana emprestou?"
             options:
               - {text: "Vai levá-lo amanhã para a aula.", correct: true}
-              - {text: "Vai entregá-lo ao Tom hoje.", rule: "O texto diz que ele leva o livro amanhã para a aula.", content: true}
-              - {text: "Vai deixá-lo na casa do Rafa.", rule: "Para o Rafa, o Leo precisa entregar a chave da sala.", content: true}
+              - {text: "Vai entregá-lo ao Tom hoje.", rule: "El texto dice que lleva el libro mañana para la clase.", content: true}
+              - {text: "Vai deixá-lo na casa do Rafa.", rule: "Al Rafa, el Leo necesita entregarle la llave de la sala.", content: true}
             dims: {pron: o_lo, pos: enclise}
           - tag: a2.pron.objeto
             prompt: "Por que o Leo quer saber se o Rafa passa pelo escritório hoje?"
             options:
               - {text: "Porque precisa entregar a chave da sala para ele.", correct: true}
-              - {text: "Porque quer pedir os slides da apresentação.", rule: "Os slides já foram enviados pelo Tom.", content: true}
-              - {text: "Porque quer devolver um carregador.", rule: "O texto menciona a chave da sala, não um carregador.", content: true}
+              - {text: "Porque quer pedir os slides da apresentação.", rule: "Las diapositivas ya fueron enviadas por el Tom.", content: true}
+              - {text: "Porque quer devolver um carregador.", rule: "El texto menciona la llave de la sala, no un cargador.", content: true}
             dims: {pron: para, pos: prep}
           - tag: a2.pron.objeto
             prompt: "Por que o pronome *me* vem antes do verbo em «não me respondeu»?"
             options:
               - {text: "Porque a negação exige o pronome antes do verbo.", correct: true}
-              - {text: "Porque o verbo está no presente simples.", rule: "O verbo está no passado; o motivo é a palavra negativa.", content: true}
-              - {text: "Porque se trata de uma frase muito formal.", rule: "A próclise após negação vale em todos os registros.", content: true}
+              - {text: "Porque o verbo está no presente simples.", rule: "El verbo está en pasado; el motivo es la palabra negativa.", content: true}
+              - {text: "Porque se trata de uma frase muito formal.", rule: "La próclise tras negación rige en todos los registros.", content: true}
             dims: {pron: me, pos: proclise}
         reviewed: true
 
@@ -539,15 +536,12 @@ steps:
           - {who: me, text: "A bateria acabou! Você pode ___ (pronome 1.ª sing. + emprestar) o seu carregador? Eu ___ (pronome para você + devolver) antes das seis."}
         gaps:
           - tag: a2.pron.objeto
-            answers: ["me emprestar"]
+            answers: ["me emprestar", "emprestar-me"]
             dims: {pron: me, pos: proclise}
-            errors:
-              - {answer: "emprestar-me", rule: "En Brasil, con auxiliar *poder* + infinitivo, el pronombre va delante del infinitivo."}
           - tag: a2.pron.objeto
-            answers: ["te devolvo"]
+            answers: ["te devolvo", "devolvo-te"]
             dims: {pron: te, pos: proclise}
-            errors:
-              - {answer: "devolvo-te", rule: "Con sujeto *eu* delante, el uso brasileño coloca el pronombre antes del verbo."}
+        lt_ignore: "falso positivo: *emprestar-me* em ênclise dispara falso erro de concordância em LanguageTool."
         reviewed: true
 
       - id: a2t4-4-tf-negacao
@@ -736,7 +730,7 @@ steps:
           - "Incluí una negación con próclise (*ninguém me...* o *não nos...*)."
           - "Entre 4 y 6 oraciones."
         tips:
-          - "Al caer la *-r* de verbos en *-ar* o *-er*, acordate de la tilde: *revisá-lo*, *fazê-lo*."
+          - "Al caer la *-r* de formas terminadas en *-a*, *-e* o *-o* tónicas (o *-i-* en hiato), se acentúa la vocal final: *revisá-lo*, *fazê-lo*, *pô-lo*."
           - "Para cerrar de forma formal podés usar *Agradeço-lhe desde já*."
         checklist:
           - "Usaste ênclise correcta al empezar la oración formal."
@@ -755,7 +749,7 @@ steps:
           - "Usá atractores de próclise (*não*, *já*, *sempre*, *que*) para que el texto fluya natural."
         checklist:
           - "Alternaste pronombres átonos y formas con *para*."
-          - "Todas las negaciones y adverbios llevan el pronombre antes del verbo."
+          - "Las negaciones y adverbios sin pausa intermedia llevan el pronombre antes del verbo."
           - "El texto evita empezar oraciones con pronombres átonos."
         model: "Hoje o dia no escritório foi bem corrido, mas todo mundo nos ajudou bastante. Logo cedo, o Rafa me ligou para confirmar a entrega dos documentos e eu já enviei a versão final para ele. No almoço, a Lea trouxe o caderno que eu lhe emprestei na terça-feira e eu nem me lembrava mais dele. À tarde, o Tom precisou do meu carregador e eu te garanto que ele devolveu tudo antes das cinco. Agora só falta terminar um texto curto, mas vou deixá-lo para amanhã de manhã."
         reviewed: true

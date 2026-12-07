@@ -15,7 +15,7 @@
      "En portugués, el futuro más usado todos los días se forma con *ir* en presente + el **infinitivo directo**, **sin *a*** en el medio: *Eu vou estudar*, *Ela vai cozinhar*, *Nós vamos viajar*.",
      "Nunca pongas *a* como en español: ~~vou a sair~~ es incorrecto; siempre *vou sair*.",
      "El segundo verbo nunca se conjuga: queda siempre en infinitivo (*Vocês vão comer*, *A gente vai nadar*).",
-     "Si ya hablás de desplazarte a un lugar, evitá repetir *ir*: en vez de ~~vou ir à praia~~, en Brasil se dice directo *Vou à praia* o *Vou para a praia*."
+     "Tip de uso: si ya hablás de desplazarte a un lugar, suele evitarse repetir *ir* en el uso cuidado de Brasil: en vez de *vou ir à praia*, se dice directo *Vou à praia* o *Vou para a praia*."
     ],
     "table": {
      "head": [
@@ -139,7 +139,7 @@
         }
        ],
        "curiosities": [
-        "Diferencia clave con el español: en portugués nunca va *a* antes del infinitivo."
+        "Diferencia clave con el español: en el futuro próximo no va *a* entre el auxiliar y el infinitivo."
        ],
        "reviewed": true,
        "words": [
@@ -193,7 +193,7 @@
          "correct": true
         },
         {
-         "text": "En la negación, *não* se coloca entre el verbo auxiliar y el infinitivo."
+         "text": "En la negación, *não* se coloca entre el auxiliar y el infinitivo en esta perífrasis de futuro."
         },
         {
          "text": "En las preguntas el verbo auxiliar se conjuga igual para *você* y *vocês*."
@@ -263,7 +263,7 @@
         },
         {
          "text": "Amanhã eu vou a estudar na varanda.",
-         "rule": "En portugués no se pone *a* entre el verbo auxiliar y el infinitivo."
+         "rule": "En portugués no se pone *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."
         },
         {
          "text": "Amanhã eu vou estudo na varanda.",
@@ -406,7 +406,7 @@
         },
         {
          "text": "No domingo a gente vai a descansar aqui.",
-         "rule": "En portugués no se agrega *a* antes del infinitivo."
+         "rule": "En portugués no se agrega *a* antes del infinitivo en esta perífrasis de futuro."
         }
        ],
        "dims": {
@@ -477,7 +477,7 @@
        "errors": [
         {
          "answer": "vai a cozinhar",
-         "rule": "Sin *a* entre el verbo auxiliar y el infinitivo."
+         "rule": "Sin *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."
         },
         {
          "answer": "va cozinhar",
@@ -512,7 +512,7 @@
        "errors": [
         {
          "answer": "vamos a visitar",
-         "rule": "En portugués nunca se pone *a* antes del infinitivo."
+         "rule": "En el futuro próximo nunca se pone *a* entre los dos verbos."
         }
        ],
        "reviewed": true,
@@ -577,7 +577,7 @@
         },
         {
          "answer": "vai a fazer",
-         "rule": "Sin *a* antes del infinitivo."
+         "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
         }
        ],
        "reviewed": true,
@@ -609,7 +609,7 @@
         },
         {
          "answer": "não vou a trabalhar",
-         "rule": "En portugués no se usa *a* antes del infinitivo."
+         "rule": "En el futuro próximo no va *a* entre los dos verbos."
         }
        ],
        "reviewed": true,
@@ -636,7 +636,7 @@
        "errors": [
         {
          "answer": "vai a comprar",
-         "rule": "Sin *a* entre el verbo auxiliar y el infinitivo."
+         "rule": "Sin *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."
         },
         {
          "answer": "vas comprar",
@@ -817,7 +817,7 @@
         },
         {
          "text": "Hoje vai a fazer muito sol!",
-         "rule": "En portugués no se usa *a* antes del infinitivo."
+         "rule": "En el futuro próximo no va *a* entre los dos verbos."
         },
         {
          "text": "Hoje vai faz muito sol!",
@@ -1147,11 +1147,11 @@
        "errors": [
         {
          "answer": "Amanhã eu vou a estudar português.",
-         "rule": "En portugués nunca va *a* entre el verbo auxiliar y el infinitivo."
+         "rule": "En portugués nunca va *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."
         },
         {
          "answer": "Amanhã vou a estudar português.",
-         "rule": "En portugués nunca va *a* entre el verbo auxiliar y el infinitivo."
+         "rule": "En portugués nunca va *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."
         }
        ],
        "reviewed": true,
@@ -1207,7 +1207,7 @@
        "errors": [
         {
          "answer": "Nós vamos a visitar a ilha.",
-         "rule": "Sin *a* antes del infinitivo en portugués."
+         "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro en portugués."
         }
        ],
        "reviewed": true,
@@ -1380,7 +1380,7 @@
         },
         {
          "answer": "Hoje a gente vai a descansar na praia.",
-         "rule": "Sin *a* antes del infinitivo."
+         "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
         }
        ],
        "reviewed": true,
@@ -1436,7 +1436,7 @@
        "errors": [
         {
          "answer": "Amanhã não vai a chover.",
-         "rule": "En portugués nunca va *a* antes del infinitivo."
+         "rule": "En portugués nunca va *a* antes del infinitivo en esta perífrasis de futuro."
         }
        ],
        "reviewed": true,
@@ -1487,7 +1487,7 @@
          "errors": [
           {
            "answer": "vou a comprar",
-           "rule": "Sin *a* entre el verbo auxiliar y el infinitivo."
+           "rule": "Sin *a* entre el auxiliar y el infinitivo en esta perífrasis de futuro."
           }
          ]
         },
@@ -1503,7 +1503,7 @@
          "errors": [
           {
            "answer": "vão a esperar",
-           "rule": "Sin *a* antes del infinitivo."
+           "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
           },
           {
            "answer": "vai esperar",
@@ -1588,7 +1588,7 @@
          "errors": [
           {
            "answer": "vamos a subir",
-           "rule": "Sin *a* antes del infinitivo."
+           "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
           }
          ]
         }
@@ -1623,7 +1623,7 @@
         },
         {
          "answer": "vai a nadar",
-         "rule": "Sin *a* antes del infinitivo."
+         "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
         }
        ],
        "reviewed": true,
@@ -1665,7 +1665,7 @@
          "errors": [
           {
            "answer": "vou a pedir",
-           "rule": "Sin *a* antes del infinitivo."
+           "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
           }
          ]
         },
@@ -1681,7 +1681,7 @@
          "errors": [
           {
            "answer": "vai a comer",
-           "rule": "Sin *a* antes del infinitivo."
+           "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
           }
          ]
         }
@@ -1735,7 +1735,7 @@
        "errors": [
         {
          "answer": "vai a ligar",
-         "rule": "En portugués no se usa *a* antes del infinitivo."
+         "rule": "En el futuro próximo no va *a* entre los dos verbos."
         }
        ],
        "reviewed": true,
@@ -1775,7 +1775,7 @@
          "errors": [
           {
            "answer": "não vou a sair",
-           "rule": "Sin *a* antes del infinitivo."
+           "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
           }
          ]
         },
@@ -1791,7 +1791,7 @@
          "errors": [
           {
            "answer": "vão a assistir",
-           "rule": "Sin *a* antes del infinitivo."
+           "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
           }
          ]
         }
@@ -1824,7 +1824,7 @@
        "errors": [
         {
          "answer": "vamos a voltar",
-         "rule": "Sin *a* antes del infinitivo."
+         "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
         }
        ],
        "reviewed": true,
@@ -1890,7 +1890,7 @@
        "errors": [
         {
          "answer": "vão a ler",
-         "rule": "Sin *a* antes del infinitivo."
+         "rule": "Sin *a* antes del infinitivo en esta perífrasis de futuro."
         }
        ],
        "reviewed": true,
@@ -1971,7 +1971,7 @@
        ],
        "checklist": [
         "Conjugaste bien *ir* según cada persona.",
-        "No pusiste *a* antes del infinitivo ni repetiste *vou ir*.",
+        "No pusiste *a* antes del infinitivo en esta perífrasis de futuro ni repetiste *vou ir*.",
         "Tiene saludo y cierre natural."
        ],
        "model": "Oi, Ana! No próximo feriado eu vou viajar para a montanha com a minha irmã. Nós vamos fazer uma trilha e visitar uma cachoeira. Ela vai tirar muitas fotos e eu vou cozinhar à noite na casa. Quando a gente voltar, vamos jantar juntos na pousada!",
@@ -2010,10 +2010,10 @@
    "hides": [],
    "ficha": {
     "short": [
-     "Para decir qué está pasando justo ahora, Brasil usa siempre **estar** (en presente) + **gerundio**: *Eu estou estudando*, *Está chovendo*, *Eles estão cozinhando*.",
-     "La mejor noticia para hispanohablantes: el gerundio portugués es **100% regular**. Sacás la *-r* final del infinitivo y agregás *-ndo*: *falar → falando*, *comer → comendo*, *dormir → dormindo*.",
+     "Tip de uso: para decir qué está pasando justo ahora, en Brasil se usa habitualmente **estar** (en presente) + **gerundio**: *Eu estou estudando*, *Está chovendo*, *Eles estão cozinhando*.",
+     "El gerundio portugués es regular: sacás la *-r* final del infinitivo y agregás *-ndo*: *falar → falando*, *comer → comendo*, *dormir → dormindo* (y en *pôr* y sus derivados cae el circunflejo: *pondo*).",
      "Nunca existe *-iendo* como en español: *comendo* (no ~~comiendo~~), *escrevendo* (no ~~escribiendo~~), *dormindo* (no ~~durmiendo~~), *indo* (no ~~yendo~~), *lendo* (no ~~leyendo~~).",
-     "Cuidá el acento del auxiliar: *está* y *estão* llevan tilde (*esta* sin tilde es demostrativo)."
+     "Cuidá los signos de *está* (acento agudo *´*, frente al demostrativo *esta*) y *estão* (til nasal *~*)."
     ],
     "table": {
      "head": [
@@ -2100,7 +2100,7 @@
        ],
        "rules": [
         {
-         "text": "El gerundio se forma quitando la *-r* final del infinitivo y agregando *-ndo* en las tres conjugaciones (*-ando*, *-endo*, *-indo*), sin *-iendo*.",
+         "text": "El gerundio se forma quitando la *-r* final del infinitivo y agregando *-ndo* (*-ando*, *-endo*, *-indo*; y *-ondo* en *pôr → pondo*), sin *-iendo*.",
          "correct": true
         },
         {
@@ -3848,11 +3848,11 @@
        ],
        "tips": [
         "Acordate: nunca *-iendo* (*comendo*, *chovendo*, *dormindo*, *lendo*).",
-        "Cuidá la tilde de *está* y *estão*."
+        "Cuidá los signos de *está* (*´*) y *estão* (*~*)."
        ],
        "checklist": [
         "Usaste gerundios regulares en *-ndo* sin *-iendo*.",
-        "Pusiste tilde en *está* y *estão*.",
+        "Escribiste bien *está* (*´*) y *estão* (*~*).",
         "Cerraste preguntando qué está haciendo tu amigo."
        ],
        "model": "Oi! Agora eu estou sentado na varanda e estou estudando português. Lá fora está chovendo um pouco, mas a tarde está tranquila. Na cozinha, a Ana está preparando café e o Leo está comendo pão com queijo. A Lea está dormindo no quarto. E você, o que está fazendo agora?",
@@ -3874,7 +3874,7 @@
        ],
        "checklist": [
         "Incluiste *estou*, *estamos* y una negación.",
-        "Todos los gerundios siguen *-r → -ndo*.",
+        "Todos los gerundios siguen *-r → -ndo* (*pôr → pondo*).",
         "El texto se lee natural y claro."
        ],
        "model": "Oi, Rafa! Nesta semana eu estou aprendendo muitas palavras novas na aula. Também estou lendo um livro brasileiro muito bom antes de dormir. Eu não estou saindo muito porque está chovendo quase todo dia. Mas eu e o Tom estamos cozinhando juntos na pousada todos os dias.",

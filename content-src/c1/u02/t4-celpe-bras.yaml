@@ -13,9 +13,9 @@ hides: []
 ficha:
   short:
     - "El examen Celpe-Bras evalúa la **adecuación al género textual**, al interlocutor y al propósito comunicativo, integrando información de las fuentes con voz propia y sin copiar fragmentos."
-    - "Los cuatro géneros escritos centrales son la **Carta do leitor** (*Prezada redação*, reacción a una publicación), el **Ofício / Requerimento** (*Prezado diretor*, *Diante do exposto*), la **Resenha crítica** (análisis de obra cultural) y el **Comunicado / Folheto informativo** (orientación al público)."
+    - "Cuatro géneros escritos muy frecuentes en el Celpe-Bras son la **Carta do leitor** (*Prezada redação*, reacción a una publicación), el **Ofício / Requerimento** (*Prezado diretor*, *Diante do exposto*), la **Resenha crítica** (análisis de obra cultural) y el **Comunicado / Folheto informativo** (orientación al público)."
     - "Para citar fuentes y tomar postura en portugués brasileño usá marcadores fijos: *Segundo a matéria*, *De acordo com o levantamento*, *A meu ver*, *Cabe ressaltar que* y *É imprescindível que* (+ presente del subjuntivo)."
-    - "Cuidá los calcos del español: en prensa brasileña se dice *matéria* o *reportagem* (no *artigo* informativo), el saludo formal es *Prezado(a)* (no *Estimado*) y *ressaltar* lleva doble *s*."
+    - "Cuidá los calcos del español: en prensa brasileña se dice *matéria* o *reportagem* (no *artigo* informativo) y *ressaltar* lleva doble *s*. **Tip de uso:** En la correspondencia institucional brasileña se prefiere *Prezado(a)* frente a *Estimado(a)* (aunque ambos son válidos en portugués)."
   table:
     head: ["Gênero / Movimento", "Fórmula típica (PT-BR)", "Registro e interlocutor", "Função na tarefa"]
     rows:
@@ -27,7 +27,7 @@ ficha:
   more:
     - "En Brasil, *matéria* y *reportagem* designan una pieza periodística informativa, mientras que *levantamento* o *pesquisa* equivalen a un relevamiento o estudio de datos."
     - "El tratamiento *Prezado(a)* concuerda en género y número con el destinatario: *Prezada redação*, *Prezado diretor*, *Prezados moradores*."
-    - "Las fórmulas de necesidad y recomendación con *que* rigen siempre presente del subjuntivo: *É imprescindível que a prefeitura amplie o horário* (no ~~amplia~~)."
+    - "Las fórmulas de necesidad y recomendación con *que* rigen modo subjuntivo (presente o imperfecto según el marco temporal): *É imprescindível que a prefeitura amplie o horário* (no ~~amplia~~)."
     - "En el cierre del texto, evitá exclamaciones forzadas y despedidas demasiado coloquiales en géneros formales; una oración completa como *Agradeço pela atenção.* cierra con naturalidad."
 
 steps:
@@ -112,7 +112,7 @@ steps:
           - {pt: "Sugerimos que a direção amplie o horário de atendimento.", highlight: "amplie"}
           - {pt: "Convém que o comunicado chegue a todas as famílias.", highlight: "chegue"}
         rules:
-          - {text: "Las construcciones de necesidad, conveniencia o recomendación con *que* rigen presente del subjuntivo en la subordinada.", correct: true}
+          - {text: "Las construcciones de necesidad, conveniencia o recomendación con *que* rigen modo subjuntivo (presente aquí por el marco temporal) en la subordinada.", correct: true}
           - {text: "Las recomendaciones institucionales llevan siempre el verbo en infinitivo después de *que*."}
           - {text: "Solo las cartas informales emplean el presente del subjuntivo en portugués."}
         apply:
@@ -144,10 +144,9 @@ steps:
         context: "Complete a saudação formal de uma carta do leitor (feminino)."
         context_es: "Completá el saludo formal de una carta de lector (femenino)."
         text: "___ redação, acompanho o jornal há anos e gostaria de comentar a reportagem de ontem."
-        answers: ["Prezada"]
+        answers: ["Prezada", "Estimada", "Cara"]
         dims: {genre: carta}
         errors:
-          - {answer: "Estimada", rule: "En el portugués brasileño formal se emplea el tratamiento habitual con *p-*, no el calco del español."}
           - {answer: "Prezado", rule: "El sustantivo *redação* es femenino y exige concordancia."}
         reviewed: true
 
@@ -243,12 +242,12 @@ steps:
       - id: c1t4-2-se-estimada
         type: spot-error
         tag: c1.celpe.bras
-        prompt: "Início da carta do leitor escrita pelo Martín. Há um erro de adequação."
-        prompt_es: "Inicio de la carta de lector escrita por el Martín. Hay un error de adecuación."
-        tokens: ["Estimada", "redação,", "escrevo", "sobre", "a", "matéria", "publicada", "ontem."]
+        prompt: "Início da carta do leitor escrita pelo Martín. Há um erro de concordância."
+        prompt_es: "Inicio de la carta de lector escrita por el Martín. Hay un error de concordancia."
+        tokens: ["Estimado", "redação,", "escrevo", "sobre", "a", "matéria", "publicada", "ontem."]
         wrong: 0
-        corrections: ["Prezada"]
-        rule: "En cartas formales en Brasil se emplea el tratamiento habitual con *p-* en lugar del calco del español."
+        corrections: ["Prezada", "Cara", "Estimada"]
+        rule: "El vocativo formal debe concordar en género con el sustantivo femenino *redação*."
         dims: {genre: carta}
         reviewed: true
 
@@ -411,7 +410,7 @@ steps:
         tag: c1.celpe.bras
         from: es
         source: "Según la nota, el museo ampliará su horario en julio."
-        answers: ["Segundo a matéria, o museu ampliará seu horário em julho.", "Segundo a matéria, o museu ampliará o horário em julho.", "De acordo com a matéria, o museu ampliará seu horário em julho.", "De acordo com a matéria, o museu ampliará o horário em julho."]
+        answers: ["Segundo a matéria, o museu ampliará seu horário em julho.", "Segundo a matéria, o museu ampliará o horário em julho.", "De acordo com a matéria, o museu ampliará seu horário em julho.", "De acordo com a matéria, o museu ampliará o horário em julho.", "Segundo a reportagem, o museu ampliará seu horário em julho.", "Segundo a reportagem, o museu ampliará o horário em julho.", "De acordo com a reportagem, o museu ampliará seu horário em julho.", "De acordo com a reportagem, o museu ampliará o horário em julho."]
         dims: {genre: carta}
         errors:
           - {answer: "Segundo o artigo, o museu ampliará seu horário em julho.", rule: "En prensa brasileña, una nota informativa se denomina con un sustantivo femenino, no *artigo*."}
@@ -494,7 +493,7 @@ steps:
         tokens: ["A", "exposição", "aborda", "temas", "atuais,", "embora", "deixa", "algumas", "lacunas."]
         wrong: 6
         corrections: ["deixe"]
-        rule: "La conjunción concesiva *embora* exige siempre presente del subjuntivo."
+        rule: "La conjunción concesiva *embora* seguida de verbo conjugado exige modo subjuntivo (presente aquí por el marco temporal)."
         dims: {genre: resenha}
         reviewed: true
 
@@ -530,10 +529,8 @@ steps:
         reserve: true
         from: es
         source: "Ante lo expuesto, solicitamos la reforma de la biblioteca."
-        answers: ["Diante do exposto, solicitamos a reforma da biblioteca."]
+        answers: ["Diante do exposto, solicitamos a reforma da biblioteca.", "Ante o exposto, solicitamos a reforma da biblioteca."]
         dims: {genre: oficio}
-        errors:
-          - {answer: "Ante o exposto, solicitamos a reforma da biblioteca.", rule: "En oficios brasileños la fórmula estándar comienza con *Diante...*."}
         reviewed: true
 
   # ───────────────────────────── Etapa 4 ─────────────────────────────
@@ -550,10 +547,8 @@ steps:
           - {who: me, text: "Sim! Vou escrever: ___ (saudação formal feminina) redação, ___ (conector de citação) a matéria de domingo, o número de ciclistas dobrou no último ano."}
         gaps:
           - tag: c1.celpe.bras
-            answers: ["Prezada"]
+            answers: ["Prezada", "Estimada", "Cara"]
             dims: {genre: carta}
-            errors:
-              - {answer: "Estimada", rule: "En Brasil se usa la fórmula formal habitual con *p-*."}
           - tag: c1.celpe.bras
             answers: ["segundo", "conforme"]
             dims: {genre: carta}
@@ -635,10 +630,8 @@ steps:
         context: "Complete o conector que introduz um ponto relevante no comunicado."
         context_es: "Completá el conector que introduce un punto relevante en el comunicado."
         text: "___ ressaltar que as inscrições se encerram na sexta-feira."
-        answers: ["Cabe"]
+        answers: ["Cabe", "Vale", "Convém", "Cumpre"]
         dims: {genre: comunicado}
-        errors:
-          - {answer: "Vale", rule: "La colocación formal con *ressaltar que* usa el verbo *caber* en tercera persona singular."}
         reviewed: true
 
       - id: c1t4-4-sit-comunicado
@@ -747,7 +740,7 @@ steps:
           - "Cerrá el pedido con *Diante do exposto* y un verbo en subjuntivo o solicitud formal."
           - "Entre 6 y 8 oraciones."
         tips:
-          - "Evitá *Estimado* y *expuesto*: usá *Prezado* y *exposto*."
+          - "**Tip de uso:** Evitá el calco *expuesto* (en portugués es *exposto*) y preferí *Prezado* como fórmula institucional estándar en Brasil."
           - "Cerrá con una oración formal completa en lugar de una exclamación."
         checklist:
           - "El registro es formal institucional de principio a fin."

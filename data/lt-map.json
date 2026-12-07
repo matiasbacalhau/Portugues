@@ -69,7 +69,7 @@
   },
   "ART_FEM": {
    "tag": "a1.genero.fem",
-   "es": "El artículo no corresponde al género de esta palabra en portugués: las palabras en *-agem* son femeninas aunque en español terminen en *-aje*.",
+   "es": "El artículo no corresponde al género de esta palabra en portugués: la gran mayoría de las palabras en *-agem* son femeninas aunque en español terminen en *-aje* (con raras excepciones como *o/a personagem*).",
    "hint": "The article (or the article inside a contraction) of a feminine noun is masculine (for example 'o viagem', 'no mensagem', 'um cor'). Many of these nouns are masculine in Spanish."
   },
   "CONTR_MISSING": {

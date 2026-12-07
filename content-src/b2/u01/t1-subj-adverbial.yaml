@@ -12,14 +12,14 @@ arbitrary: false
 hides: []
 ficha:
   short:
-    - "En portugués, las conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) exigen **siempre subjuntivo**, incluso para hechos reales: *Embora o prazo seja curto, entregaremos a proposta*."
-    - "Las condicionales *caso*, *contanto que*, *desde que*, *a menos que* y *sem que* rigen presente o imperfeito do subjuntivo. Ojo con *caso*: **nunca** lleva futuro do subjuntivo (*Caso haja atraso*, nunca ~~Caso houver atraso~~), a diferencia de *se* (*Se houver atraso*)."
-    - "*antes que* y *a fim de que* exigen siempre subjuntivo; *até que* lleva subjuntivo cuando el límite temporal todavía no ocurrió o es incierto (*Ficaremos aqui até que o voo chegue*)."
-    - "Concordancia de tiempos: si la oración principal está en presente, futuro o imperativo, la subordinada va en **presente do subjuntivo**; si está en pasado o futuro do pretérito (condicional), va en **imperfeito do subjuntivo**."
+    - "En portugués, estas conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) seguidas de verbo conjugado exigen **subjuntivo**, incluso para hechos reales: *Embora o prazo seja curto, entregaremos a proposta* (mientras que *se bem que* y *apesar de que* admiten indicativo)."
+    - "Las condicionales *caso*, *contanto que*, *desde que*, *a menos que* y *sem que* (modal o condicional negativa) rigen presente o imperfeito do subjuntivo. Ojo con *caso*: **nunca** lleva futuro do subjuntivo (*Caso haja atraso*, nunca ~~Caso houver atraso~~), a diferencia de *se* (*Se houver atraso*)."
+    - "*antes que* y *a fim de que* exigen modo subjuntivo; *até que* lleva subjuntivo cuando el límite temporal todavía no ocurrió o es incierto (*Ficaremos aqui até que o voo chegue*)."
+    - "Concordancia de tiempos: si la oración principal está en presente, futuro o imperativo, la subordinada suele ir en **presente do subjuntivo**; si está en pasado o futuro do pretérito (condicional), suele ir en **imperfeito do subjuntivo** (con principal en pasado, el presente do subjuntivo es posible si la situación sigue abierta o futura)."
   table:
     head: ["Valor", "Conjunções", "Tempo do subjuntivo", "Exemplo"]
     rows:
-      - ["Condição", "caso, contanto que, desde que, a menos que, sem que", "Presente / Imperfeito", "Caso haja atraso, avisaremos o grupo."]
+      - ["Condição / Modo", "caso, contanto que, desde que, a menos que, sem que", "Presente / Imperfeito", "Caso haja atraso, avisaremos o grupo."]
       - ["Concessão", "embora, ainda que, mesmo que, por mais que", "Presente / Imperfeito", "Embora o orçamento seja curto, o plano avança."]
       - ["Tempo", "antes que, até que", "Presente / Imperfeito", "Enviamos a ata antes que o prazo termine."]
       - ["Finalidade", "a fim de que", "Presente / Imperfeito", "Ampliamos o debate a fim de que todos participem."]
@@ -45,7 +45,7 @@ steps:
           - {pt: "Por mais que tentem reduzir custos, a reforma exige verba.", highlight: "Por mais que tentem"}
           - {pt: "Embora seja um bairro antigo, a infraestrutura funciona bem.", highlight: "Embora seja"}
         rules:
-          - {text: "Las conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) exigen siempre modo subjuntivo en portugués, incluso para hechos reales.", correct: true}
+          - {text: "Estas conjunciones concesivas (*embora*, *ainda que*, *mesmo que*, *por mais que*) seguidas de verbo conjugado exigen modo subjuntivo en portugués, incluso para hechos reales.", correct: true}
           - {text: "Con hechos reales, *embora* se construye con presente de indicativo igual que *aunque* en español."}
           - {text: "Después de *ainda que* y *mesmo que* el verbo queda siempre en infinitivo."}
         apply:
@@ -65,7 +65,7 @@ steps:
           - {pt: "O trem sai às oito, a menos que ocorra algum imprevisto.", highlight: "a menos que ocorra"}
           - {pt: "Não alteramos o cronograma sem que a diretoria aprove.", highlight: "sem que a diretoria aprove"}
         rules:
-          - {text: "*caso*, *contanto que*, *desde que*, *a menos que* y *sem que* exigen subjuntivo; a diferencia de *se*, *caso* nunca usa futuro do subjuntivo.", correct: true}
+          - {text: "*caso*, *contanto que*, *desde que* (condicional), *a menos que* y *sem que* exigen subjuntivo; a diferencia de *se*, *caso* nunca usa futuro do subjuntivo.", correct: true}
           - {text: "*caso* funciona igual que *se* y se combina con el futuro do subjuntivo."}
           - {text: "*desde que* y *contanto que* van siempre con presente de indicativo cuando expresan condición."}
         apply:
@@ -94,7 +94,7 @@ steps:
         prompt_es: "Ana comenta un obstáculo real del proyecto de movilidad. ¿Qué frase es correcta en portugués?"
         options:
           - {text: "Embora a obra custe caro, ela beneficia milhares de passageiros.", correct: true}
-          - {text: "Embora a obra custa caro, ela beneficia milhares de passageiros.", rule: "En portugués, *embora* exige siempre modo subjuntivo, incluso al hablar de hechos reales."}
+          - {text: "Embora a obra custa caro, ela beneficia milhares de passageiros.", rule: "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo, incluso al hablar de hechos reales."}
           - {text: "Embora a obra custar caro, ela beneficia milhares de passageiros.", rule: "*embora* no se combina con infinitivo ni con futuro do subjuntivo."}
         dims: {clause: conc, tense: pres}
         reviewed: true
@@ -110,7 +110,7 @@ steps:
           - {pt: "Simplificamos o edital a fim de que pequenas empresas participem.", highlight: "a fim de que pequenas empresas participem"}
           - {pt: "A Lea revisou o mapa antes que o grupo embarcasse.", highlight: "antes que o grupo embarcasse"}
         rules:
-          - {text: "*antes que*, *até que* (prospectivo) y *a fim de que* piden presente do subjuntivo si la principal está en presente o futuro, e imperfeito do subjuntivo si está en pasado.", correct: true}
+          - {text: "*antes que*, *até que* (prospectivo) y *a fim de que* piden presente do subjuntivo si la principal está en presente o futuro, e imperfeito do subjuntivo si la acción queda en un marco pasado cerrado.", correct: true}
           - {text: "Con *antes que* y *a fim de que* el verbo subordinado va siempre en presente de indicativo."}
           - {text: "El tiempo de la oración principal no influye en la elección entre presente e imperfeito do subjuntivo."}
         apply:
@@ -125,9 +125,9 @@ steps:
         prompt: "A Lea relata uma negociação da semana passada. Qual opção respeita a concordância verbal?"
         prompt_es: "Lea relata una negociación de la semana pasada. ¿Qué opción respeta la concordancia verbal?"
         options:
-          - {text: "Aceitamos o acordo, contanto que eles mantivessem o prazo original.", correct: true}
-          - {text: "Aceitamos o acordo, contanto que eles mantenham o prazo original.", rule: "Si la acción principal ocurrió en pasado, la subordinada exige imperfeito do subjuntivo."}
-          - {text: "Aceitamos o acordo, contanto que eles mantiveram o prazo original.", rule: "*contanto que* rige modo subjuntivo, no pretérito perfeito do indicativo."}
+          - {text: "Naquele contrato de janeiro, aceitamos o acordo, contanto que eles mantivessem o prazo original.", correct: true}
+          - {text: "Naquele contrato de janeiro, aceitamos o acordo, contanto que eles mantêm o prazo original.", rule: "*contanto que* rige modo subjuntivo, no presente de indicativo."}
+          - {text: "Naquele contrato de janeiro, aceitamos o acordo, contanto que eles mantiveram o prazo original.", rule: "*contanto que* rige modo subjuntivo, no pretérito perfeito do indicativo."}
         dims: {clause: cond, tense: imp}
         reviewed: true
 
@@ -158,7 +158,7 @@ steps:
         answers: ["tenha"]
         dims: {clause: conc, tense: pres}
         errors:
-          - {answer: "tem", rule: "En portugués, *embora* exige siempre subjuntivo, incluso con hechos reales."}
+          - {answer: "tem", rule: "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo, incluso con hechos reales."}
           - {answer: "tiver", rule: "*embora* no se combina con futuro do subjuntivo."}
         reviewed: true
 
@@ -184,7 +184,7 @@ steps:
         answers: ["feche"]
         dims: {clause: temp, tense: pres}
         errors:
-          - {answer: "fecha", rule: "*antes que* exige siempre modo subjuntivo."}
+          - {answer: "fecha", rule: "*antes que* exige modo subjuntivo."}
           - {answer: "fechar", rule: "Con *antes que* el verbo va conjugado en subjuntivo, no en infinitivo."}
         reviewed: true
 
@@ -210,7 +210,7 @@ steps:
         answers: ["possam"]
         dims: {clause: fin, tense: pres}
         errors:
-          - {answer: "podem", rule: "*a fim de que* rige siempre modo subjuntivo."}
+          - {answer: "podem", rule: "*a fim de que* rige modo subjuntivo."}
           - {answer: "puderem", rule: "No se usa futuro do subjuntivo después de *a fim de que*."}
         reviewed: true
 
@@ -224,7 +224,7 @@ steps:
         dims: {clause: conc, tense: imp}
         errors:
           - {answer: "seja", rule: "Con futuro do pretérito en la principal, la subordinada va en imperfeito do subjuntivo."}
-          - {answer: "era", rule: "*mesmo que* exige siempre modo subjuntivo."}
+          - {answer: "era", rule: "*mesmo que* seguido de verbo conjugado exige modo subjuntivo."}
         reviewed: true
 
       - id: b2t1-2-gap-ate-que-chegar
@@ -270,7 +270,7 @@ steps:
         tokens: ["Embora", "o", "metrô", "funciona", "bem,", "os", "ônibus", "atrasam."]
         wrong: 3
         corrections: ["funcione"]
-        rule: "En portugués, *embora* exige siempre modo subjuntivo, nunca indicativo."
+        rule: "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo, nunca indicativo."
         dims: {clause: conc, tense: pres}
         reviewed: true
 
@@ -291,7 +291,7 @@ steps:
         prompt_es: "Ana confirma el horario de la visita técnica. ¿Qué frase es correcta?"
         options:
           - {text: "Saímos às oito, a menos que chova forte pela manhã.", correct: true}
-          - {text: "Saímos às oito, a menos que chove forte pela manhã.", rule: "*a menos que* exige siempre modo subjuntivo, no indicativo."}
+          - {text: "Saímos às oito, a menos que chove forte pela manhã.", rule: "*a menos que* exige modo subjuntivo, no indicativo."}
           - {text: "Saímos às oito, a menos que chover forte pela manhã.", rule: "*a menos que* no se construye con futuro do subjuntivo."}
         dims: {clause: cond, tense: pres}
         reviewed: true
@@ -340,7 +340,7 @@ steps:
         tokens: ["Ainda", "que", "o", "hotel", "fica", "longe,", "o", "preço", "compensa."]
         wrong: 4
         corrections: ["fique"]
-        rule: "*ainda que* exige siempre modo subjuntivo, nunca indicativo."
+        rule: "*ainda que* seguido de verbo conjugado exige modo subjuntivo, nunca indicativo."
         dims: {clause: conc, tense: pres}
         reviewed: true
 
@@ -410,7 +410,7 @@ steps:
         answers: ["Embora o orçamento seja curto, entregaremos o relatório.", "Ainda que o orçamento seja curto, entregaremos o relatório.", "Mesmo que o orçamento seja curto, entregaremos o relatório."]
         dims: {clause: conc, tense: pres}
         errors:
-          - {answer: "Embora o orçamento é curto, entregaremos o relatório.", rule: "En portugués, *embora* exige siempre presente do subjuntivo, nunca indicativo."}
+          - {answer: "Embora o orçamento é curto, entregaremos o relatório.", rule: "En portugués, *embora* seguido de verbo conjugado exige modo subjuntivo (presente aquí por el marco temporal), nunca indicativo."}
         reviewed: true
 
       - id: b2t1-3-se-desde-que-fut
@@ -421,7 +421,7 @@ steps:
         tokens: ["Aprovamos", "a", "verba,", "desde", "que", "a", "equipe", "entregar", "os", "dados", "hoje."]
         wrong: 7
         corrections: ["entregue"]
-        rule: "*desde que* condicional rige presente do subjuntivo, nunca futuro do subjuntivo."
+        rule: "*desde que* condicional rige modo subjuntivo (presente aquí por el marco temporal), nunca futuro do subjuntivo."
         dims: {clause: cond, tense: pres}
         reviewed: true
 
@@ -444,7 +444,7 @@ steps:
         tokens: ["Confirmem", "os", "quartos", "antes", "que", "os", "preços", "sobem", "no", "feriado."]
         wrong: 7
         corrections: ["subam"]
-        rule: "*antes que* exige siempre modo subjuntivo, nunca indicativo."
+        rule: "*antes que* exige modo subjuntivo, nunca indicativo."
         dims: {clause: temp, tense: pres}
         reviewed: true
 
@@ -479,7 +479,7 @@ steps:
         answers: ["Publicamos os dados a fim de que todos participem."]
         dims: {clause: fin, tense: pres}
         errors:
-          - {answer: "Publicamos os dados a fim de que todos participam.", rule: "*a fim de que* rige siempre modo subjuntivo."}
+          - {answer: "Publicamos os dados a fim de que todos participam.", rule: "*a fim de que* rige modo subjuntivo."}
         reviewed: true
 
       - id: b2t1-3-se-contanto-que-ind
@@ -490,7 +490,7 @@ steps:
         tokens: ["Aceito", "coordenar", "o", "painel,", "contanto", "que", "vocês", "enviam", "o", "roteiro", "hoje."]
         wrong: 7
         corrections: ["enviem"]
-        rule: "*contanto que* introduce una condición y exige siempre modo subjuntivo."
+        rule: "*contanto que* introduce una condición y exige modo subjuntivo."
         dims: {clause: cond, tense: pres}
         reviewed: true
 
@@ -516,7 +516,7 @@ steps:
         tokens: ["Por", "mais", "que", "tentamos", "sair", "cedo,", "o", "túnel", "congestiona."]
         wrong: 3
         corrections: ["tentemos"]
-        rule: "*por mais que* rige siempre modo subjuntivo, nunca indicativo."
+        rule: "*por mais que* rige modo subjuntivo, nunca indicativo."
         dims: {clause: conc, tense: pres}
         reviewed: true
 
@@ -529,7 +529,7 @@ steps:
         answers: ["O voo sai às nove, a menos que haja neblina.", "O voo parte às nove, a menos que haja neblina."]
         dims: {clause: cond, tense: pres}
         errors:
-          - {answer: "O voo sai às nove, a menos que há neblina.", rule: "*a menos que* exige siempre presente do subjuntivo."}
+          - {answer: "O voo sai às nove, a menos que há neblina.", rule: "*a menos que* exige modo subjuntivo (presente aquí por el marco temporal)."}
         reviewed: true
 
   # ───────────────────────────── Etapa 4 ─────────────────────────────
@@ -577,7 +577,7 @@ steps:
             answers: ["pareça"]
             dims: {clause: conc, tense: pres}
             errors:
-              - {answer: "parece", rule: "*embora* exige siempre modo subjuntivo."}
+              - {answer: "parece", rule: "*embora* seguido de verbo conjugado exige modo subjuntivo."}
           - tag: b2.subj.adverbial
             answers: ["aprove"]
             dims: {clause: fin, tense: pres}
@@ -620,7 +620,7 @@ steps:
         type: transform
         tag: b2.subj.adverbial
         source: "Aceitamos o prazo, desde que eles reduzam os custos."
-        instruction: "Passe a frase para o passado trocando *Aceitamos* por *Aceitaríamos*."
+        instruction: "Passe a frase para o condicional (futuro do pretérito) trocando *Aceitamos* por *Aceitaríamos*."
         answers: ["Aceitaríamos o prazo, desde que eles reduzissem os custos."]
         dims: {clause: cond, tense: imp}
         reviewed: true
@@ -635,7 +635,7 @@ steps:
         dims: {clause: conc, tense: imp}
         errors:
           - {answer: "haja", rule: "Con futuro do pretérito en la principal, la subordinada exige imperfeito do subjuntivo."}
-          - {answer: "havia", rule: "*ainda que* rige siempre modo subjuntivo."}
+          - {answer: "havia", rule: "*ainda que* seguido de verbo conjugado rige modo subjuntivo."}
         reviewed: true
 
       - id: b2t1-4-sit-retrospectiva
@@ -660,13 +660,13 @@ steps:
       - id: b2t1-4-gap-por-mais-que-tentar
         type: gap
         tag: b2.subj.adverbial
-        context: "Complete no presente do subjuntivo (tentar)."
-        context_es: "Completá en presente del subjuntivo (tentar)."
+        context: "Complete no presente do subjuntivo (nós, tentar)."
+        context_es: "Completá en presente del subjuntivo (nós, tentar)."
         text: "Por mais que ___ antecipar o embarque, o voo só abre às seis."
         answers: ["tentemos"]
         dims: {clause: conc, tense: pres}
         errors:
-          - {answer: "tentamos", rule: "*por mais que* exige siempre modo subjuntivo."}
+          - {answer: "tentamos", rule: "*por mais que* exige modo subjuntivo."}
         reviewed: true
 
       - id: b2t1-4-dict-caso
@@ -683,7 +683,7 @@ steps:
         reserve: true
         source: "O transporte é caro, mas a equipe visita todos os bairros."
         instruction: "Reescreva usando uma oração concessiva no início."
-        answers: ["Embora o transporte seja caro, a equipe visita todos os bairros."]
+        answers: ["Embora o transporte seja caro, a equipe visita todos os bairros.", "Ainda que o transporte seja caro, a equipe visita todos os bairros.", "Mesmo que o transporte seja caro, a equipe visita todos os bairros."]
         dims: {clause: conc, tense: pres}
         reviewed: true
 
@@ -727,7 +727,7 @@ steps:
           - "Recordá que *caso* nunca va con futuro do subjuntivo: *caso surja*, *caso precisem*."
           - "Con *embora*, el verbo va siempre en subjuntivo incluso al describir un hecho real."
         checklist:
-          - "Todas las conjunciones adverbiales rigen subjuntivo."
+          - "Usaste modo subjuntivo con las conjunciones concesivas, condicionales y finales de este tema."
           - "La concordancia temporal entre oración principal y subordinada es coherente."
           - "El tono es profesional y propone condiciones concretas."
         model: "Oi, Ana! Embora o cronograma deste mês seja bastante apertado, nossa equipe topa conduzir a nova fase do projeto. Assinamos o termo hoje, desde que o cliente envie os arquivos atualizados até terça-feira. Caso surja alguma alteração no escopo, ajustaremos as datas antes que o trimestre termine. Também deixaremos um relatório semanal aberto a fim de que todos acompanhem o andamento. Aguardo sua confirmação para iniciarmos os trabalhos."

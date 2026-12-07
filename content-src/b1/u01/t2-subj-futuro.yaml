@@ -13,9 +13,9 @@ arbitrary: false
 hides: []
 ficha:
   short:
-    - "El **futuro do subjuntivo** es la gran firma del portugués brasileño. Se usa siempre después de *quando*, *se*, *assim que*, *logo que*, *enquanto* y *sempre que* al hablar de hechos futuros o condicionales."
-    - "Donde el español usa presente de indicativo (*Si vas...*) o presente de subjuntivo (*Cuando llegues...*), el portugués exige futuro do subjuntivo: *Se você **for**...*, *Quando você **chegar**...*."
-    - "Regla de oro para formarlo: tomá la **3ª persona del plural del pretérito perfeito** y sacá *-am*: *falaram → falar*, *foram → for*, *tiveram → tiver*, *fizeram → fizer*, *puderam → puder*, *quiseram → quiser*."
+    - "El **futuro do subjuntivo** es un rasgo característico del portugués. Se usa después de *quando*, *se*, *assim que*, *logo que*, *enquanto* y *sempre que* al hablar de **hechos futuros o eventuales** (para condiciones presentes o habituales va indicativo: *Se chove, fico em casa*; *Se você está cansado, descanse*)."
+    - "Donde el español usa presente de indicativo (*Si vas mañana...*) o presente de subjuntivo (*Cuando llegues...*), el portugués exige futuro do subjuntivo para hechos futuros o eventuales: *Se você **for**...*, *Quando você **chegar**...*."
+    - "Regla de formación: tomá la **3ª persona del plural del pretérito perfeito** y sacá *-am*: *falaram → falar*, *foram → for*, *tiveram → tiver*, *fizeram → fizer*, *puderam → puder*, *quiseram → quiser* (en verbos en *-air / -uir* como *saíram*, cae la tilde: *sair / sairmos / saírem*)."
     - "Las terminaciones son iguales para regulares e irregulares: *eu/você/ele* = raíz base; *nós* = **+-mos** (*falarmos*, *formos*); *eles/vocês* = **+-em** (*falarem*, *forem*)."
   table:
     head: ["Infinitivo", "3ª pl. pretérito", "Futuro do subjuntivo (eu/ele · nós · eles)", "Exemplo"]
@@ -31,7 +31,7 @@ ficha:
     - "Cuidado con el par trampa **vir vs. ver**: como *vir* hace *vieram* en pretérito, su futuro do subjuntivo es *vier* (*Quando o Tom vier ao Rio*); como *ver* hace *viram*, su futuro do subjuntivo es *vir* (*Se você vir a Ana*)."
     - "Los verbos regulares coinciden con el infinitivo en *eu / você / ele / ela / a gente* (*quando eu falar*, *se ela comer*, *assim que ele sair*), pero en *nós* y *eles/vocês* siempre llevan marca personal: *falarmos*, *falarem*."
     - "En la cláusula principal (el resultado), el portugués brasileño usa presente de indicativo (*aviso*), *ir + infinitivo* (*vou avisar*), futuro (*avisarei*) o imperativo (*avise*): *Quando você chegar, me avise* / *eu aviso*."
-    - "Nunca uses *se* + presente de indicativo para una condición futura puntual: *Se você ~~vai~~ amanhã* → *Se você **for** amanhã*; *Se você ~~tem~~ dúvida* → *Se você **tiver** dúvida*."
+    - "No uses *se* + presente de indicativo para una condición **futura puntual**: *Se você ~~vai~~ amanhã* → *Se você **for** amanhã*; *Se você ~~tem~~ tempo amanhã* → *Se você **tiver** tempo amanhã*."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -88,7 +88,7 @@ steps:
           - {text: "Quando você chegar ao aeroporto, avise no grupo.", correct: true}
           - {text: "Quando você chegue ao aeroporto, avise no grupo.", rule: "Con *quando* referido al futuro, el portugués usa futuro do subjuntivo y no presente de subjuntivo."}
           - {text: "Quando você chega ao aeroporto, avise no grupo.", rule: "Para un evento futuro puntual después de *quando*, hace falta futuro do subjuntivo."}
-          - {text: "Quando você chegará ao aeroporto, avise no grupo.", rule: "Después de *quando* no se usa el futuro del indicativo."}
+          - {text: "Quando você chegará ao aeroporto, avise no grupo.", rule: "En oraciones subordinadas temporales con *quando*, no se usa el futuro del indicativo."}
         dims: {person: ele, reg: reg}
         reviewed: true
 
@@ -101,7 +101,7 @@ steps:
           - {text: "Se você for ao cais amanhã, confirme o horário.", correct: true}
           - {text: "Se você vai ao cais amanhã, confirme o horário.", rule: "A diferencia del español (*Si vas*), en portugués *se* con valor futuro exige futuro do subjuntivo."}
           - {text: "Se você vá ao cais amanhã, confirme o horário.", rule: "Esa es la forma del presente de subjuntivo; después de *se* va el futuro do subjuntivo."}
-          - {text: "Se você irá ao cais amanhã, confirme o horário.", rule: "Después de *se* condicional no se usa el futuro del indicativo."}
+          - {text: "Se você irá ao cais amanhã, confirme o horário.", rule: "En oraciones subordinadas condicionales con *se*, no se usa el futuro del indicativo."}
         dims: {person: ele, reg: irreg}
         reviewed: true
 
@@ -133,9 +133,9 @@ steps:
         prompt_es: "El Martín pregunta por los documentos del viaje. ¿Qué frase está bien?"
         options:
           - {text: "Se você tiver alguma dúvida, escreva para a Ana.", correct: true}
-          - {text: "Se você tem alguma dúvida, escreva para a Ana.", rule: "Con *se* condicional de valor futuro, el portugués usa futuro do subjuntivo y no presente de indicativo."}
-          - {text: "Se você tenha alguma dúvida, escreva para a Ana.", rule: "Esa forma es del presente de subjuntivo; con *se* hace falta la raíz del pretérito sin *-am*."}
-          - {text: "Se você terá alguma dúvida, escreva para a Ana.", rule: "No se usa el futuro del indicativo después de *se*."}
+          - {text: "Se você ter alguma dúvida, escreva para a Ana.", rule: "*ter* es irregular en futuro do subjuntivo porque cambia la raíz a partir del pretérito perfeito."}
+          - {text: "Se você tenha alguma dúvida, escreva para a Ana.", rule: "Esa forma es del presente de subjuntivo; con *se* condicional para hechos eventuales va el futuro do subjuntivo."}
+          - {text: "Se você terá alguma dúvida, escreva para a Ana.", rule: "En oraciones subordinadas condicionales con *se*, no se usa el futuro del indicativo."}
         dims: {person: ele, reg: irreg}
         reviewed: true
 
@@ -153,7 +153,7 @@ steps:
         answers: ["for"]
         dims: {person: ele, reg: irreg}
         errors:
-          - {answer: "vai", rule: "En portugués *se* condicional exige futuro do subjuntivo, con raíz irregular del pretérito perfecto."}
+          - {answer: "vai", rule: "En portugués *se* condicional para hechos futuros o eventuales exige futuro do subjuntivo, con raíz irregular del pretérito perfecto."}
           - {answer: "vá", rule: "Esa es la forma del presente de subjuntivo; después de *se* va el futuro do subjuntivo."}
         reviewed: true
 
@@ -168,7 +168,7 @@ steps:
         errors:
           - {answer: "temos", rule: "Con *quando* referido al futuro se usa futuro do subjuntivo concordado con la persona en la raíz irregular del pretérito."}
           - {answer: "tenhamos", rule: "Esa forma es del presente de subjuntivo; *quando* + futuro pide futuro do subjuntivo."}
-          - {answer: "teremos", rule: "No se usa futuro del indicativo después de *quando*."}
+          - {answer: "teremos", rule: "En oraciones subordinadas temporales con *quando*, no se usa futuro del indicativo."}
         reviewed: true
 
       - id: b1t2-2-gap-fazer-eu
@@ -216,11 +216,11 @@ steps:
         tag: b1.subj.futuro
         context: "Complete no futuro do subjuntivo (querer)."
         context_es: "Completá en futuro do subjuntivo (querer)."
-        text: "Se vocês ___ mudar o voo, avisem a agência."
+        text: "Se vocês ___ mudar o voo na semana que vem, avisem a agência."
         answers: ["quiserem"]
         dims: {person: eles, reg: irreg}
         errors:
-          - {answer: "querem", rule: "Con *se* condicional va el futuro do subjuntivo concordado en plural, con raíz irregular del pretérito."}
+          - {answer: "querem", rule: "Con *se* condicional para hechos futuros o eventuales va el futuro do subjuntivo concordado en plural, con raíz irregular del pretérito."}
           - {answer: "queiram", rule: "Esa es la forma del presente de subjuntivo."}
           - {answer: "quererem", rule: "Este verbo es irregular: su raíz viene de la 3ª persona plural del pretérito."}
         reviewed: true
@@ -259,7 +259,7 @@ steps:
         tokens: ["Se", "você", "vai", "ao", "aeroporto", "amanhã,", "leve", "o", "passaporte."]
         wrong: 2
         corrections: ["for"]
-        rule: "A diferencia del español (*Si vas*), en portugués *se* condicional exige futuro do subjuntivo con raíz irregular del pretérito."
+        rule: "A diferencia del español (*Si vas mañana*), en portugués *se* condicional para hechos futuros o eventuales exige futuro do subjuntivo con raíz irregular del pretérito."
         dims: {person: ele, reg: irreg}
         reviewed: true
 
@@ -388,7 +388,7 @@ steps:
             prompt: "O que o grupo deve fazer assim que chegar ao hotel na quinta?"
             options:
               - {text: "Deixar as malas na recepção e avisar no grupo.", correct: true}
-              - {text: "Ir direto ao escritório do Rafa.", rule: "El Rafa es quien viene del escritório por la tarde.", content: true}
+              - {text: "Ir direto ao escritório do Rafa.", rule: "El Rafa es quien viene de la oficina por la tarde.", content: true}
               - {text: "Comprar os ingressos do museu na hora.", rule: "La Ana compra las entradas cuando tengan la lista cerrada.", content: true}
             dims: {person: eles, reg: reg}
           - tag: b1.subj.futuro
@@ -446,7 +446,7 @@ steps:
         answers: ["Se você for ao centro hoje, compre água.", "Se for ao centro hoje, compre água."]
         dims: {person: ele, reg: irreg}
         errors:
-          - {answer: "Se você vai ao centro hoje, compre água.", rule: "En portugués *se* condicional exige futuro do subjuntivo con raíz irregular del pretérito."}
+          - {answer: "Se você vai ao centro hoje, compre água.", rule: "En portugués *se* condicional para hechos futuros o eventuales exige futuro do subjuntivo con raíz irregular del pretérito."}
           - {answer: "Se você vá ao centro hoje, compre água.", rule: "Esa es la forma del presente de subjuntivo."}
         reviewed: true
 
@@ -455,10 +455,10 @@ steps:
         tag: b1.subj.futuro
         prompt: "Aviso do Rafa no grupo da equipe. Há um erro."
         prompt_es: "Aviso del Rafa en el grupo del equipo. Hay un error."
-        tokens: ["Se", "eles", "querem", "mudar", "o", "horário,", "precisam", "avisar", "hoje."]
+        tokens: ["Quando", "eles", "querem", "mudar", "o", "horário", "amanhã,", "terão", "de", "avisar", "antes."]
         wrong: 2
         corrections: ["quiserem"]
-        rule: "Con *se* condicional referido al futuro se usa futuro do subjuntivo concordado en plural, con raíz irregular del pretérito."
+        rule: "Con *quando* orientado al futuro (*amanhã*, *terão de*), el portugués exige futuro do subjuntivo con raíz irregular, no presente de indicativo."
         dims: {person: eles, reg: irreg}
         reviewed: true
 
@@ -563,7 +563,7 @@ steps:
             answers: ["fizer"]
             dims: {person: ele, reg: irreg}
             errors:
-              - {answer: "faz", rule: "Con *se* condicional de valor futuro va el futuro do subjuntivo con raíz irregular."}
+              - {answer: "faz", rule: "Con *se* condicional para hechos futuros o eventuales va el futuro do subjuntivo con raíz irregular."}
               - {answer: "faça", rule: "Esa es la forma del presente de subjuntivo."}
           - tag: b1.subj.futuro
             answers: ["tivermos"]

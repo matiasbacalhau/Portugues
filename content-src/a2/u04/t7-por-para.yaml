@@ -13,9 +13,9 @@ hides: []
 ficha:
   short:
     - "Usá **por** para causa o motivo (*por causa da chuva*), trayecto (*passar pela ponte*), medio (*por telefone*, *por e-mail*), intercambio o precio (*vinte reais por pessoa*) y duración aproximada (*por duas horas*)."
-    - "Delante de un artículo definido, **por** se contrae obligatoriamente: *por + o = **pelo***, *por + a = **pela***, *por + os = **pelos***, *por + as = **pelas***. Nunca se escribe ~~por o~~ ni ~~por a~~."
+    - "Delante de un sustantivo con artículo definido, **por** se contrae obligatoriamente: *por + o = **pelo***, *por + a = **pela***, *por + os = **pelos***, *por + as = **pelas*** (solo no se contrae cuando el artículo pertenece al sujeto de un infinitivo: *por o projeto ter dado certo*, o ante pronombre *por o ajudar*)."
     - "Usá **para** para destino (*ir para a praia*, *voltar para casa*), finalidad (*para aprender português*), destinatario (*esse livro é para você*), plazo (*o projeto é para sexta-feira*) y opinión (*para mim*)."
-    - "Trampa clave del español: en Brasil, llamar por teléfono a alguien es siempre *ligar **para*** (*Vou ligar para a Ana*), nunca ~~ligar a~~."
+    - "**Tip de uso:** en Brasil, llamar por teléfono a alguien se dice casi siempre *ligar **para*** (*Vou ligar para a Ana*), aunque *ligar a* existe en el uso formal y en Portugal."
   table:
     head: ["Preposición / Contracción", "Usos principales", "Ejemplo"]
     rows:
@@ -45,14 +45,14 @@ steps:
           - {pt: "O ônibus atrasou por causa da chuva.", highlight: "por causa"}
           - {pt: "Eles passaram pelas ruas do centro.", highlight: "pelas ruas"}
         rules:
-          - {text: "Cuando se indica causa, trayecto o medio y sigue un artículo definido, la preposición se contrae siempre en *pelo / pela / pelos / pelas*.", correct: true}
+          - {text: "Cuando se indica causa, trayecto o medio delante de un sustantivo con artículo definido, la preposición se contrae siempre en *pelo / pela / pelos / pelas*.", correct: true}
           - {text: "En portugués se mantiene siempre la preposición separada del artículo definido."}
           - {text: "La contracción solo existe en singular y nunca cambia en plural."}
         apply:
           - {text: "Obrigada ___ convite, Ana! (por + o)", answers: ["pelo"], dims: {prep: contracao, uso: causa}}
           - {text: "Nós vamos passar ___ ponte nova. (por + a)", answers: ["pela"], dims: {prep: contracao, uso: trajeto}}
           - {text: "O Rafa avisou o cliente ___ e-mail. (meio)", answers: ["por"], dims: {prep: por, uso: meio}}
-        curiosities: ["En portugués nunca existe *por o* ni *por a*: siempre se contrae en *pelo / pela*."]
+        curiosities: ["Delante de un sustantivo con artículo definido (fuera de sujeto de infinitivo), *por + o/a* se contrae en *pelo / pela*."]
         reviewed: true
 
       - id: a2t7-1-det-para
@@ -81,7 +81,7 @@ steps:
         prompt_es: "El Tom agradece la ayuda de la Lea con la entrega. ¿Qué frase está bien?"
         options:
           - {text: "Obrigado pela ajuda, Lea!", correct: true}
-          - {text: "Obrigado por a ajuda, Lea!", rule: "Nunca se escriben separadas esa preposición y el artículo definido femenino."}
+          - {text: "Obrigado por a ajuda, Lea!", rule: "Delante de un sustantivo con artículo definido femenino, esa preposición y el artículo se contraen en una sola palabra."}
           - {text: "Obrigado para a ajuda, Lea!", rule: "Cuando agradecemos un motivo o causa, no usamos la preposición de destino."}
           - {text: "Obrigado pelo ajuda, Lea!", rule: "*ajuda* es femenino, así que la contracción debe concordar en género."}
         dims: {prep: contracao, uso: causa}
@@ -94,8 +94,8 @@ steps:
         prompt_es: "El Martín necesita llamar al Rafa antes de las cinco. ¿Qué frase suena natural en Brasil?"
         options:
           - {text: "Vou ligar para o Rafa antes das cinco.", correct: true}
-          - {text: "Vou ligar ao Rafa antes das cinco.", rule: "En Brasil, el verbo *ligar* (llamar) no se construye con *ao*."}
-          - {text: "Vou ligar pelo Rafa antes das cinco.", rule: "Con *ligar* no se usa contracción de causa ni trayecto."}
+          - {text: "Vou ligar pelo Rafa antes das cinco.", rule: "Con *ligar* para indicar destinatario de la llamada se usa *para* (o *a* en registro formal/Portugal), no contracción de causa o trayecto."}
+          - {text: "Vou ligar em o Rafa antes das cinco.", rule: "No se usa *em* (ni separado) para el destinatario de una llamada."}
         dims: {prep: para, uso: destino}
         reviewed: true
 
@@ -145,7 +145,7 @@ steps:
         answers: ["pelo"]
         dims: {prep: contracao, uso: trajeto}
         errors:
-          - {answer: "por o", rule: "En portugués nunca se escriben separadas esa preposición y el artículo masculino singular."}
+          - {answer: "por o", rule: "Delante de un sustantivo con artículo masculino singular, esa preposición y el artículo se contraen."}
           - {answer: "pela", rule: "*parque* es masculino, así que la contracción debe ser masculina."}
         reviewed: true
 
@@ -194,11 +194,10 @@ steps:
         context: "Indique o meio de comunicação usado."
         context_es: "Indicá el medio de comunicación usado."
         text: "A Ana resolveu o pedido ___ telefone."
-        answers: ["por"]
+        answers: ["por", "pelo"]
         dims: {prep: por, uso: meio}
         errors:
           - {answer: "para", rule: "Con medios de comunicación se usa la preposición de medio, no *para*."}
-          - {answer: "pelo", rule: "Aquí no hay artículo delante de *telefone*, así que no se contrae."}
         reviewed: true
 
       - id: a2t7-2-gap-para-praia
@@ -427,11 +426,10 @@ steps:
         tag: a2.por.para
         from: es
         source: "Voy a llamar a la Ana."
-        answers: ["Vou ligar para a Ana.", "Eu vou ligar para a Ana."]
+        answers: ["Vou ligar para a Ana.", "Eu vou ligar para a Ana.", "Vou ligar à Ana.", "Eu vou ligar à Ana."]
         dims: {prep: para, uso: destino}
         errors:
-          - {answer: "Vou ligar à Ana.", rule: "En Brasil, *ligar* no se usa con *à* ni *a*."}
-          - {answer: "Vou ligar a Ana.", rule: "En Brasil, *ligar* lleva la preposición de destinatario."}
+          - {answer: "Vou ligar por a Ana.", rule: "El destinatario de una llamada se expresa con *para* (o *a*), no con *por*."}
         reviewed: true
 
       - id: a2t7-3-se-meio
@@ -451,10 +449,9 @@ steps:
         tag: a2.por.para
         from: es
         source: "Quiero volver a casa temprano."
-        answers: ["Quero voltar para casa cedo.", "Eu quero voltar para casa cedo."]
+        answers: ["Quero voltar para casa cedo.", "Eu quero voltar para casa cedo.", "Quero voltar a casa cedo.", "Eu quero voltar a casa cedo."]
         dims: {prep: para, uso: destino}
         errors:
-          - {answer: "Quero voltar a casa cedo.", rule: "En Brasil, con *voltar* + *casa* se usa la preposición de destino."}
           - {answer: "Quero voltar por casa cedo.", rule: "Aquí *casa* es el destino final, no un lugar de paso."}
         reviewed: true
 
@@ -503,7 +500,7 @@ steps:
         answers: ["Para mim, o café está ótimo.", "Para mim o café está ótimo."]
         dims: {prep: para, uso: opiniao}
         errors:
-          - {answer: "Por mim, o café está ótimo.", rule: "Las opiniones personales se introducen con la preposición de perspectiva."}
+          - {answer: "Por mim, o café está ótimo.", rule: "Las opiniones personales ('en mi opinión') se introducen con la preposición de perspectiva (*Por mim* significa 'por mi parte / estoy de acuerdo')."}
         reviewed: true
 
       - id: a2t7-3-se-destinatario
@@ -725,7 +722,7 @@ steps:
           - "Incluí un plazo y un destinatario con *para*."
           - "Entre 4 y 6 oraciones."
         tips:
-          - "Nunca escribas *por o* ni *por a*: siempre *pelo / pela*."
+          - "Delante de un sustantivo con artículo, contraé en *pelo / pela* (evitá *por o / por a*)."
           - "Podés agradecer al cierre con *Obrigado/a pela ajuda*."
         checklist:
           - "Contraíste *por* + artículo en todas las frases donde correspondía."
@@ -744,13 +741,13 @@ steps:
           - "Incluí un destino con *para* y un trayecto o motivo con *pelo / pela*."
           - "Entre 4 y 6 oraciones."
         tips:
-          - "Recordá: en Brasil se dice *ligar para o Leo*, nunca *ligar ao Leo*."
+          - "Tip de uso: en Brasil lo más habitual es *ligar para o Leo* (aunque *ligar ao Leo* existe en uso formal o en Portugal)."
           - "Podés sumar tu opinión con *Para mim,...*."
         checklist:
           - "Usaste *ligar para* correctamente."
           - "Diferenciaste destino (*para*) de trayecto o agradecimiento (*pelo / pela*)."
           - "Tiene saludo y cierre natural."
-        model: "Oi, Leo! Obrigado pelo café de ontem. Hoje à noite eu vou ligar para você para combinar o sábado. Para mim, podemos ir para a praia cedo e caminhar pelo calçadão depois do almoço. Me avisa por mensagem se esse plano funciona!"
+        model: "Oi, Leo! Obrigado pelo café de ontem. Hoje à noite eu vou ligar para você para combinar o sábado. Para mim, podemos ir para a praia cedo e caminhar pelo calçadão depois do almoço. Avise-me por mensagem se esse plano funciona!"
         reviewed: true
 
       - id: a2t7-5-wf-rotina-rio

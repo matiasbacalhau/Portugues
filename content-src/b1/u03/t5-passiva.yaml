@@ -130,7 +130,7 @@ steps:
         options:
           - {text: "A obra foi feita pela artista.", correct: true}
           - {text: "A obra foi fazida pela artista.", rule: "El verbo *fazer* tiene participio irregular."}
-          - {text: "A obra foi feita da artista.", rule: "El agente de la pasiva se introduce con *por* y sus contracciones, no con *de*."}
+          - {text: "A obra foi feita da artista.", rule: "El agente de la pasiva de acción se introduce con *por* y sus contracciones, no con *de* (*de* aparece con algunos participios de estado como *coberto de*, *cercado de*)."}
         dims: {kind: passiva_ser, tense: passado}
         reviewed: true
 
@@ -647,12 +647,12 @@ steps:
           - {who: me, text: "Verdade! Naquela esquina ___ (vender + se) casa antiga e no prédio ao lado ___ (alugar + se) apartamentos."}
         gaps:
           - tag: b1.passiva
-            answers: ["vende-se"]
+            answers: ["vende-se", "se vende"]
             dims: {kind: sintetica_se, tense: presente}
             errors:
               - {answer: "vendem-se", rule: "El sustantivo *casa* está en singular."}
           - tag: b1.passiva
-            answers: ["alugam-se"]
+            answers: ["alugam-se", "se alugam"]
             dims: {kind: sintetica_se, tense: presente}
             errors:
               - {answer: "aluga-se", rule: "El sustantivo *apartamentos* está en plural."}
@@ -695,7 +695,7 @@ steps:
         context: "Complete na voz passiva sintética com *falar*."
         context_es: "Completá en voz pasiva sintética con *falar*."
         text: "Aqui ___ português e espanhol no atendimento."
-        answers: ["se fala"]
+        answers: ["se fala", "se falam"]
         dims: {kind: sintetica_se, tense: presente}
         errors:
           - {answer: "fala-se", rule: "Después del adverbio *aqui*, el pronombre átono suele ir delante del verbo."}
@@ -745,12 +745,12 @@ steps:
           - "Entre 4 y 6 oraciones."
         tips:
           - "Para avisos en la entrada, usá *Vendem-se...*, *Alugam-se...* o *Aqui se fala...*"
-          - "No empieces ninguna oración con *Se* delante del verbo."
+          - "No empieces ninguna oración con el pronombre átono *se* delante del verbo."
         checklist:
           - "Contrastaste bien *ser + particípio* (acción) y *estar + particípio* (estado)."
           - "La pasiva sintética concuerda en número con el sustantivo."
           - "El mensaje tiene saludo y cierre natural para la Ana."
-        model: "Oi, Ana! Ontem visitei a nova exposição no centro e adorei. O catálogo foi escrito por historiadores do Rio e o pátio interno foi coberto de vidro. Todas as salas já estão abertas e bem iluminadas. Na entrada, vendem-se livros ilustrados e aqui também se fala espanhol no atendimento. Vale muito a visita!"
+        model: "Oi, Ana! Ontem visitei a nova exposição no centro e adorei. O catálogo foi escrito por historiadores do Rio e o pátio interno foi coberto de vidro. Todas as salas já estão abertas e bem iluminadas. Na entrada, vendem-se livros ilustrados e lá também se fala espanhol no atendimento. Vale muito a visita!"
         reviewed: true
 
       - id: b1t5-5-wf-reforma

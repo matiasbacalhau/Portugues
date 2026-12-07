@@ -14,17 +14,17 @@ ficha:
   short:
     - "A diferencia del español (*mi*, *tu*, *su* invariables), los posesivos en portugués cambian según el género y el número de la cosa poseída: *meu quarto* / *minha mala*, *meus tênis* / *minhas roupas*."
     - "En Brasil, *seu / sua / seus / suas* se refiere casi siempre a *você* ('tu / tuyo'): *Sua camisa está aqui* ('Tu camisa está acá')."
-    - "Para hablar de una tercera persona ('de él', 'de ella', 'de ellos/as') sin ambigüedad, se pone *dele / dela / deles / delas* **después** del sustantivo: *o casaco dele*, *a jaqueta dela*, *os livros deles*."
+    - "Tip de uso: para hablar de una tercera persona ('de él', 'de ella', 'de ellos/as') sin ambigüedad con *você*, en Brasil suele ponerse *dele / dela / deles / delas* **después** del sustantivo (*o casaco dele*, *a jaqueta dela*); en textos escritos también existe *seu/sua* para tercera persona."
     - "Con *nós* se usa *nosso / nossa / nossos / nossas*; en el habla cotidiana con *a gente*, también es muy común *da gente* después del sustantivo (*a casa da gente*)."
   table:
     head: ["Poseedor", "Masc. sg.", "Fem. sg.", "Plural", "Ejemplo"]
     rows:
       - ["eu", "meu", "minha", "meus / minhas", "meu livro · minha camisa"]
       - ["você", "seu", "sua", "seus / suas", "seu chapéu · sua mala"]
-      - ["ele", "… dele", "… dele", "… dele", "o quarto dele · a blusa dele"]
-      - ["ela", "… dela", "… dela", "… dela", "o sapato dela · a foto dela"]
+      - ["ele", "… dele (o seu)", "… dele (o sua)", "… dele", "o quarto dele · a blusa dele"]
+      - ["ela", "… dela (o seu)", "… dela (o sua)", "… dela", "o sapato dela · a foto dela"]
       - ["nós", "nosso", "nossa", "nossos / nossas", "nosso mapa · nossa aula"]
-      - ["eles / elas", "… deles / delas", "… deles / delas", "… deles / delas", "os cadernos deles · as chaves delas"]
+      - ["eles / elas", "… deles / delas (o seu)", "… deles / delas (o sua)", "… deles / delas", "os cadernos deles · as chaves delas"]
   more:
     - "Contraste clave: *meu / minha* y *nosso / nossa* miran el género de la **cosa** (*minha foto*, *meu caderno*); *dele / dela* miran el género de la **persona** (*a mala dele* = la valija de él; *o casaco dela* = el abrigo de ella)."
     - "Artículo antes del posesivo: en Brasil es opcional decir *minha mochila* o *a minha mochila*; las dos formas son correctas. Con *dele/dela* el artículo sí va delante del sustantivo: *o livro dele*, *a caneta dela*."
@@ -67,7 +67,7 @@ steps:
           - {pt: "As fotos delas são ótimas.", highlight: "delas"}
           - {pt: "Sua blusa está seca, Ana!", highlight: "Sua"}
         rules:
-          - {text: "Para tercera persona se pone *dele / dela / deles / delas* después del sustantivo, y esa forma concuerda con el poseedor (no con la cosa).", correct: true}
+          - {text: "Tip de uso: para evitar ambigüedad en tercera persona suele usarse *dele / dela / deles / delas* después del sustantivo, y esa forma concuerda con el poseedor (no con la cosa).", correct: true}
           - {text: "*dele* se usa solo con sustantivos masculinos y *dela* solo con sustantivos femeninos."}
           - {text: "*dele / dela* siempre se colocan antes del sustantivo."}
         apply:

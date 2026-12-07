@@ -13,9 +13,9 @@
    "ficha": {
     "short": [
      "El examen Celpe-Bras evalúa la **adecuación al género textual**, al interlocutor y al propósito comunicativo, integrando información de las fuentes con voz propia y sin copiar fragmentos.",
-     "Los cuatro géneros escritos centrales son la **Carta do leitor** (*Prezada redação*, reacción a una publicación), el **Ofício / Requerimento** (*Prezado diretor*, *Diante do exposto*), la **Resenha crítica** (análisis de obra cultural) y el **Comunicado / Folheto informativo** (orientación al público).",
+     "Cuatro géneros escritos muy frecuentes en el Celpe-Bras son la **Carta do leitor** (*Prezada redação*, reacción a una publicación), el **Ofício / Requerimento** (*Prezado diretor*, *Diante do exposto*), la **Resenha crítica** (análisis de obra cultural) y el **Comunicado / Folheto informativo** (orientación al público).",
      "Para citar fuentes y tomar postura en portugués brasileño usá marcadores fijos: *Segundo a matéria*, *De acordo com o levantamento*, *A meu ver*, *Cabe ressaltar que* y *É imprescindível que* (+ presente del subjuntivo).",
-     "Cuidá los calcos del español: en prensa brasileña se dice *matéria* o *reportagem* (no *artigo* informativo), el saludo formal es *Prezado(a)* (no *Estimado*) y *ressaltar* lleva doble *s*."
+     "Cuidá los calcos del español: en prensa brasileña se dice *matéria* o *reportagem* (no *artigo* informativo) y *ressaltar* lleva doble *s*. **Tip de uso:** En la correspondencia institucional brasileña se prefiere *Prezado(a)* frente a *Estimado(a)* (aunque ambos son válidos en portugués)."
     ],
     "table": {
      "head": [
@@ -60,7 +60,7 @@
     "more": [
      "En Brasil, *matéria* y *reportagem* designan una pieza periodística informativa, mientras que *levantamento* o *pesquisa* equivalen a un relevamiento o estudio de datos.",
      "El tratamiento *Prezado(a)* concuerda en género y número con el destinatario: *Prezada redação*, *Prezado diretor*, *Prezados moradores*.",
-     "Las fórmulas de necesidad y recomendación con *que* rigen siempre presente del subjuntivo: *É imprescindível que a prefeitura amplie o horário* (no ~~amplia~~).",
+     "Las fórmulas de necesidad y recomendación con *que* rigen modo subjuntivo (presente o imperfecto según el marco temporal): *É imprescindível que a prefeitura amplie o horário* (no ~~amplia~~).",
      "En el cierre del texto, evitá exclamaciones forzadas y despedidas demasiado coloquiales en géneros formales; una oración completa como *Agradeço pela atenção.* cierra con naturalidad."
     ]
    },
@@ -326,7 +326,7 @@
        ],
        "rules": [
         {
-         "text": "Las construcciones de necesidad, conveniencia o recomendación con *que* rigen presente del subjuntivo en la subordinada.",
+         "text": "Las construcciones de necesidad, conveniencia o recomendación con *que* rigen modo subjuntivo (presente aquí por el marco temporal) en la subordinada.",
          "correct": true
         },
         {
@@ -417,16 +417,14 @@
        "context_es": "Completá el saludo formal de una carta de lector (femenino).",
        "text": "___ redação, acompanho o jornal há anos e gostaria de comentar a reportagem de ontem.",
        "answers": [
-        "Prezada"
+        "Prezada",
+        "Estimada",
+        "Cara"
        ],
        "dims": {
         "genre": "carta"
        },
        "errors": [
-        {
-         "answer": "Estimada",
-         "rule": "En el portugués brasileño formal se emplea el tratamiento habitual con *p-*, no el calco del español."
-        },
         {
          "answer": "Prezado",
          "rule": "El sustantivo *redação* es femenino y exige concordancia."
@@ -643,10 +641,10 @@
        "id": "c1t4-2-se-estimada",
        "type": "spot-error",
        "tag": "c1.celpe.bras",
-       "prompt": "Início da carta do leitor escrita pelo Martín. Há um erro de adequação.",
-       "prompt_es": "Inicio de la carta de lector escrita por el Martín. Hay un error de adecuación.",
+       "prompt": "Início da carta do leitor escrita pelo Martín. Há um erro de concordância.",
+       "prompt_es": "Inicio de la carta de lector escrita por el Martín. Hay un error de concordancia.",
        "tokens": [
-        "Estimada",
+        "Estimado",
         "redação,",
         "escrevo",
         "sobre",
@@ -657,9 +655,11 @@
        ],
        "wrong": 0,
        "corrections": [
-        "Prezada"
+        "Prezada",
+        "Cara",
+        "Estimada"
        ],
-       "rule": "En cartas formales en Brasil se emplea el tratamiento habitual con *p-* en lugar del calco del español.",
+       "rule": "El vocativo formal debe concordar en género con el sustantivo femenino *redação*.",
        "dims": {
         "genre": "carta"
        },
@@ -1075,7 +1075,11 @@
         "Segundo a matéria, o museu ampliará seu horário em julho.",
         "Segundo a matéria, o museu ampliará o horário em julho.",
         "De acordo com a matéria, o museu ampliará seu horário em julho.",
-        "De acordo com a matéria, o museu ampliará o horário em julho."
+        "De acordo com a matéria, o museu ampliará o horário em julho.",
+        "Segundo a reportagem, o museu ampliará seu horário em julho.",
+        "Segundo a reportagem, o museu ampliará o horário em julho.",
+        "De acordo com a reportagem, o museu ampliará seu horário em julho.",
+        "De acordo com a reportagem, o museu ampliará o horário em julho."
        ],
        "dims": {
         "genre": "carta"
@@ -1269,7 +1273,7 @@
        "corrections": [
         "deixe"
        ],
-       "rule": "La conjunción concesiva *embora* exige siempre presente del subjuntivo.",
+       "rule": "La conjunción concesiva *embora* seguida de verbo conjugado exige modo subjuntivo (presente aquí por el marco temporal).",
        "dims": {
         "genre": "resenha"
        },
@@ -1341,17 +1345,12 @@
        "from": "es",
        "source": "Ante lo expuesto, solicitamos la reforma de la biblioteca.",
        "answers": [
-        "Diante do exposto, solicitamos a reforma da biblioteca."
+        "Diante do exposto, solicitamos a reforma da biblioteca.",
+        "Ante o exposto, solicitamos a reforma da biblioteca."
        ],
        "dims": {
         "genre": "oficio"
        },
-       "errors": [
-        {
-         "answer": "Ante o exposto, solicitamos a reforma da biblioteca.",
-         "rule": "En oficios brasileños la fórmula estándar comienza con *Diante...*."
-        }
-       ],
        "reviewed": true,
        "words": []
       }
@@ -1389,17 +1388,13 @@
         {
          "tag": "c1.celpe.bras",
          "answers": [
-          "Prezada"
+          "Prezada",
+          "Estimada",
+          "Cara"
          ],
          "dims": {
           "genre": "carta"
-         },
-         "errors": [
-          {
-           "answer": "Estimada",
-           "rule": "En Brasil se usa la fórmula formal habitual con *p-*."
-          }
-         ]
+         }
         },
         {
          "tag": "c1.celpe.bras",
@@ -1613,17 +1608,14 @@
        "context_es": "Completá el conector que introduce un punto relevante en el comunicado.",
        "text": "___ ressaltar que as inscrições se encerram na sexta-feira.",
        "answers": [
-        "Cabe"
+        "Cabe",
+        "Vale",
+        "Convém",
+        "Cumpre"
        ],
        "dims": {
         "genre": "comunicado"
        },
-       "errors": [
-        {
-         "answer": "Vale",
-         "rule": "La colocación formal con *ressaltar que* usa el verbo *caber* en tercera persona singular."
-        }
-       ],
        "reviewed": true,
        "words": [
         "feira",
@@ -1832,7 +1824,7 @@
         "Entre 6 y 8 oraciones."
        ],
        "tips": [
-        "Evitá *Estimado* y *expuesto*: usá *Prezado* y *exposto*.",
+        "**Tip de uso:** Evitá el calco *expuesto* (en portugués es *exposto*) y preferí *Prezado* como fórmula institucional estándar en Brasil.",
         "Cerrá con una oración formal completa en lugar de una exclamación."
        ],
        "checklist": [
@@ -1877,7 +1869,7 @@
    "ficha": {
     "short": [
      "El verbo *dar* arma varias de las expresiones más frecuentes del Brasil cotidiano: *dar um jeito* ('encontrar una solución'), *dar certo / dar errado* ('salir bien / mal'), *dar conta de* ('poder con / abarcar') y *dar bola* ('prestar atención / hacer caso').",
-     "Cuidado con los calcos del español: en portugués algo **faz sentido** (nunca ~~tem sentido~~), alguien o algo **faz falta** ('hace falta / se extraña'), una experiencia **vale a pena** y uno **leva a sério** un compromiso.",
+     "**Tip de uso:** En el portugués brasileño actual suele preferirse **fazer sentido** (aunque *ter sentido* también es válido y tradicional en la lengua). Cuidá además las colocaciones y regencias fijas: alguien o algo **faz falta** ('hace falta / se extraña'), una experiencia **vale a pena** y uno **leva a sério** un compromiso.",
      "Muchas expresiones usan metáforas corporales o cotidianas con preposición fija: *abrir mão de* ('renunciar a'), *pôr a mão na massa* ('ponerse manos a la obra'), *pisar na bola* ('meter la pata / fallar'), *quebrar um galho* ('sacar de un apuro') y *tirar de letra* ('hacerlo sin esfuerzo').",
      "Para situarse en el tiempo, el trato o la información se usan *em cima da hora* ('sobre la hora / a último momento'), *ficar à vontade* ('sentirse cómodo', con crase) y *estar por dentro / por fora* ('estar al tanto / desactualizado')."
     ],
@@ -1904,7 +1896,7 @@
       [
        "fazer sentido",
        "tener sentido",
-       "nunca *ter sentido*",
+       "**Tip de uso:** preferido en Brasil (aunque *ter sentido* también existe)",
        "Essa proposta faz muito sentido."
       ],
       [
@@ -2074,11 +2066,11 @@
        ],
        "rules": [
         {
-         "text": "En portugués se usa *fazer* (no *ter*) con *sentido*, crase en *à vontade* y la preposición *a* antes de *sério*.",
+         "text": "En portugués actual suele usarse *fazer* con *sentido* y *falta*, crase en *à vontade* y la preposición *a* antes de *sério*.",
          "correct": true
         },
         {
-         "text": "Igual que en español, se dice *ter sentido* y *levar em sério*."
+         "text": "En portugués se dice *levar em sério* y *dar falta* igual que en español."
         },
         {
          "text": "En *ficar à vontade* nunca se usa acento grave porque *vontade* es masculino."
@@ -2143,8 +2135,8 @@
          "correct": true
         },
         {
-         "text": "O que você propôs tem todo sentido.",
-         "rule": "Es un calco del español: en portugués esa expresión se construye con el verbo *fazer*."
+         "text": "O que você propôs vale todo sentido.",
+         "rule": "*valer* se combina con *a pena*, no con *sentido*."
         },
         {
          "text": "O que você propôs dá todo sentido.",
@@ -2554,27 +2546,28 @@
        "prompt": "Comentário do Martín durante a reunião. Há um erro.",
        "prompt_es": "Comentario del Martín durante la reunión. Hay un error.",
        "tokens": [
-        "Essa",
-        "proposta",
-        "tem",
-        "muito",
-        "sentido",
-        "para",
-        "o",
-        "grupo."
+        "Não",
+        "vou",
+        "abrir",
+        "mão",
+        "em",
+        "participar",
+        "do",
+        "projeto."
        ],
-       "wrong": 2,
+       "wrong": 4,
        "corrections": [
-        "faz"
+        "de"
        ],
-       "rule": "Calco del español: con *sentido* se usa el verbo *fazer* en tercera persona del singular.",
+       "rule": "La locución *abrir mão* exige la preposición fija de origen/separación antes de su complemento.",
        "dims": {
-        "familia": "fazer",
+        "familia": "corpo",
         "registro": "neutro"
        },
        "reviewed": true,
        "words": [
-        "proposta"
+        "abrir",
+        "projeto"
        ]
       },
       {
@@ -2885,12 +2878,12 @@
           },
           {
            "text": "Que o grupo decidiu entregar o trabalho com menos revisão.",
-           "rule": "*não abrir mão de* significa justamente manter algo, sem renunciar a ello.",
+           "rule": "*não abrir mão de* significa justamente mantener algo, sin renunciar a ello.",
            "content": true
           },
           {
            "text": "Que o grupo adiou a apresentação para o mês seguinte.",
-           "rule": "Eles terminaram antes de voltar.",
+           "rule": "Terminaron antes de volver.",
            "content": true
           }
          ],
@@ -2909,12 +2902,12 @@
           },
           {
            "text": "Ele apresentou os slides no lugar dela hoje de manhã.",
-           "rule": "Quem lidou com as perguntas difíceis hoje de manhã foi a Ana.",
+           "rule": "Quien respondió a las preguntas difíciles hoy por la mañana fue la Ana.",
            "content": true
           },
           {
            "text": "Ele ignorou o esquecimento dela porque já era tarde.",
-           "rule": "*quebrar um galho* significa ajudar a resolver um problema.",
+           "rule": "*quebrar um galho* significa ayudar a resolver un problema.",
            "content": true
           }
          ],
@@ -2933,12 +2926,12 @@
           },
           {
            "text": "Porque ela evitou responder às perguntas mais técnicas.",
-           "rule": "*tirar de letra* significa resolver algo com facilidade, não evitar.",
+           "rule": "*tirar de letra* significa resolver algo con facilidad, no evitarlo.",
            "content": true
           },
           {
            "text": "Porque ela decorou o discurso em cima da hora.",
-           "rule": "O texto explica que ela está sempre atualizada sobre os dados.",
+           "rule": "El texto explica que ella siempre está actualizada sobre los datos.",
            "content": true
           }
          ],
@@ -2957,12 +2950,12 @@
           },
           {
            "text": "De frustração, porque o primeiro cronograma não funcionou.",
-           "rule": "Ela diz que superaram o imprevisto e que a experiência compensou muito.",
+           "rule": "Dice que superaron el imprevisto y que la experiencia compensó mucho.",
            "content": true
           },
           {
            "text": "De indiferença em relação à volta para casa.",
-           "rule": "Ela encerra dizendo que as conversas vão deixar muita saudade.",
+           "rule": "Cierra diciendo que las charlas se van a extrañar mucho.",
            "content": true
           }
          ],
@@ -3061,22 +3054,14 @@
        "source": "Tu explicación tiene mucho sentido para el equipo.",
        "answers": [
         "Sua explicação faz muito sentido para a equipe.",
-        "A sua explicação faz muito sentido para a equipe."
+        "A sua explicação faz muito sentido para a equipe.",
+        "Sua explicação tem muito sentido para a equipe.",
+        "A sua explicação tem muito sentido para a equipe."
        ],
        "dims": {
         "familia": "fazer",
         "registro": "neutro"
        },
-       "errors": [
-        {
-         "answer": "Sua explicação tem muito sentido para a equipe.",
-         "rule": "Evitá el calco del español: en portugués se usa *fazer* con *sentido*."
-        },
-        {
-         "answer": "A sua explicação tem muito sentido para a equipe.",
-         "rule": "Evitá el calco del español: en portugués se usa *fazer* con *sentido*."
-        }
-       ],
        "reviewed": true,
        "words": []
       },
@@ -3444,7 +3429,9 @@
          "tag": "c1.expressoes",
          "answers": [
           "quebrou um galho",
-          "me quebrou um galho"
+          "me quebrou um galho",
+          "quebrou o galho",
+          "nos quebrou um galho"
          ],
          "dims": {
           "familia": "corpo",
@@ -3790,7 +3777,7 @@
        ],
        "checklist": [
         "Incluiste al menos cuatro expresiones idiomáticas bien conjugadas.",
-        "Evitaste calcos del español como *ter sentido* o *levar em sério*.",
+        "Evitaste calcos del español como *levar em sério* o *em cima do tempo*.",
         "El tono suena natural para un grupo de amigos y colegas en Brasil."
        ],
        "model": "Pessoal, já estou fechando a mala aqui na Pousada Maré e queria dizer que esse mês no Rio valeu muito a pena. Mesmo quando o cronograma apertou e parecia que nada ia dar certo, todo mundo pôs a mão na massa e demos um jeito juntos. Obrigado especial ao Tom, que me quebrou um galho enorme na revisão final, e à Ana, que tirou a apresentação de letra. Quando vocês passarem pela minha cidade, fiquem à vontade para avisar. Essas conversas na varanda vão fazer muita falta!",

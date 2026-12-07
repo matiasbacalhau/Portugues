@@ -16,7 +16,7 @@
    "ficha": {
     "short": [
      "Como en español, el portugués tiene dos verbos: *ser* para lo que algo es (origen, profesión, cómo es) y *estar* para cómo está ahora o dónde está. Casi siempre reparten igual que en español.",
-     "En Brasil se habla con *você*, que conjuga como *ele* (tercera persona), igual que *usted*. El *tu* existe, pero en buena parte del país casi no se oye, y con *você* nunca te equivocás.",
+     "Tip de uso: en gran parte de Brasil se habla con *você*, que conjuga como *ele* (tercera persona), igual que *usted*. El *tu* se oye mucho en regiones como el Sur, Norte o Río, pero con *você* te entienden en todo el país (en trato formal con mayores va *o senhor / a senhora*).",
      "*a gente* quiere decir *nosotros* en la charla de todos los días, pero conjuga en singular, como *ele*: *a gente está cansado*. *nós* también se usa, sobre todo al escribir.",
      "El sujeto se puede omitir como en español (*Sou da Argentina*), pero con *você* conviene decirlo: *é* sirve para *você*, *ele*, *ela* y *a gente*, y sin pronombre no se sabe de quién hablás.",
      "Tres diferencias con el español: el hambre, el sueño, el frío y el apuro se dicen con *estar com* (*estou com fome*: tengo hambre); dónde queda un lugar fijo se dice sobre todo con *ficar* (*Onde fica o banheiro?*); y para tratar de usted a alguien mayor se usa *o senhor* / *a senhora*, que conjuga como *ele*."
@@ -68,7 +68,7 @@
      "La tilde no es decoración. *é* (es) y *e* (y) son palabras distintas; *está* (está) y *esta* (esta) también. Por eso en estos casos la app no te perdona la tilde.",
      "*estar com*: *estou com fome* (tengo hambre), *com sede* (sed), *com sono* (sueño), *com frio* (frío), *com calor*, *com pressa* (apuro), *com medo* (miedo). *Tenho fome* también existe, pero en Brasil suena a libro.",
      "*ficar* para ubicar lugares: *A praia fica perto* (la playa queda cerca). *Onde é o banheiro?* y *Onde está o banheiro?* también se dicen y se entienden; *fica* es lo más natural para algo que no se mueve.",
-     "La edad se *tiene*, como en español: *Tenho 30 anos*. Y el estado civil se dice con *ser*: *Sou casado*, *sou solteiro* (en español rioplatense se suele decir *estoy casado*).",
+     "La edad se *tiene*, como en español: *Tenho 30 anos*. Tip de uso: el estado civil suele decirse con *ser* (*Sou casado*, *sou solteiro*), aunque *estar casado/solteiro* también existe (en español rioplatense predomina *estoy casado*).",
      "*o senhor* / *a senhora*: así se trata de usted a alguien mayor o en un contexto muy formal. Conjuga como *ele*: *A senhora está no quarto 3*. Entre gente joven, en una pousada, todo el mundo es *você*."
     ]
    },
@@ -286,7 +286,7 @@
         },
         {
          "text": "Estou muita fome.",
-         "rule": "En portugués el hambre no se *tiene* ni se *es*: se *está con* ella. Falta la preposición."
+         "rule": "Con *estar* para hambre, sueño o frío hace falta la preposición *com* (que es la forma más habitual en Brasil)."
         },
         {
          "text": "Sou muita fome.",
@@ -1120,7 +1120,7 @@
         "de",
         "Rosario",
         "e",
-        "amamos",
+        "ama",
         "a",
         "pousada!"
        ],
@@ -2031,7 +2031,7 @@
        "tag": "a1.pron.sujeito",
        "reserve": true,
        "context": "A Ana aponta para duas meninas que entram no quarto ao lado, cada uma com uma mala.",
-       "context_es": "La Ana te señala a dos chicas que entran al cuarto de al lado con una mala cada una.",
+       "context_es": "La Ana te señala a dos chicas que entran al cuarto de al lado con una valija cada una.",
        "text": "Essas são a Júlia e a Bia. ___ são de Minas Gerais.",
        "answers": [
         "Elas",
@@ -2156,9 +2156,9 @@
     "short": [
      "Los artículos son casi los del español: *o*, *a*, *os*, *as* (el, la, los, las) y *um*, *uma*, *uns*, *umas* (un, una, unos, unas).",
      "Casi siempre el género coincide con el español. Pero hay una lista corta de palabras que cambian, y son muy usadas: *o leite*, *o sal*, *o mel*, *o nariz*, *o sangue*, *o legume* son masculinas; *a viagem*, *a mensagem*, *a garagem*, *a bagagem* y *a cor* son femeninas.",
-     "Regla de oro: las palabras en *-agem* (el *-aje* del español) son femeninas.",
-     "*em* (en) y *de* + artículo se juntan en una sola palabra, siempre: *em + o = no*, *em + a = na*, *de + o = do*, *de + a = da* (y sus plurales). Nunca se escribe *em o* ni *de a*.",
-     "Los países casi siempre llevan artículo: *o Brasil*, *a Argentina*, *o Chile*. Por eso *Sou da Argentina* y *Moro no Brasil*. Algunos no lo llevan, como *Portugal* o *Cuba*: *Sou de Portugal*."
+     "Tip de uso: casi todas las palabras en *-agem* (el *-aje* del español) son femeninas (*a viagem*, *a mensagem*, *a garagem*); hay excepciones raras como *o/a personagem*.",
+     "*em* (en) y *de* + artículo definido delante de un sustantivo se juntan en una sola palabra: *em + o = no*, *em + a = na*, *de + o = do*, *de + a = da* (y sus plurales). No se escriben separados (*em o*, *de a*), salvo si el artículo encabeza el sujeto de un infinitivo.",
+     "La mayoría de los países llevan artículo: *o Brasil*, *a Argentina*, *o Chile*. Por eso *Sou da Argentina* y *Moro no Brasil*. Muchos otros no lo llevan, como *Portugal*, *Cuba* o *Angola*: *Sou de Portugal*."
     ],
     "table": {
      "head": [
@@ -2192,13 +2192,13 @@
      ]
     },
     "more": [
-     "Por qué *o leite*. En latín *lac* era neutro. Al perderse el neutro, cada idioma lo mandó a un lado distinto: el castellano a *la leche*, el portugués a *o leite*. Lo mismo pasó con *sal*, *mel* y *sangue*. No es que el portugués sea caprichoso: el español tampoco tenía cómo saberlo.",
-     "*-agem* y *-aje* vienen del francés *-age* (*voyage*, *message*), que es masculino. El castellano conservó el masculino; el portugués lo pasó al femenino. Por eso *a viagem* y *el viaje*, *a mensagem* y *el mensaje*: una regla con muy pocas excepciones.",
+     "Por qué *o leite*. En latín *lac* y *mel* eran neutros, y *sal* oscilaba entre masculino y neutro; al perderse el neutro, español y portugués tomaron géneros distintos. En cambio, *sanguis* en latín era masculino: el portugués conservó el masculino (*o sangue*) y el español lo pasó al femenino (*la sangre*).",
+     "*-agem* y *-aje*: palabras como *a viagem* o *a mensagem* vienen de préstamos galorromances (*-atge / -age*), que en portugués tomaron el género femenino por atracción de los sustantivos femeninos heredados del latín en *-āginem* (*a imagem*, *a ferrugem*, *a vertigem*). Es una tendencia muy regular con pocas excepciones (*o/a personagem*, *o/a selvagem*).",
      "*a cor* (el color) y *a dor* (el dolor): en el portugués antiguo, y todavía en algún dialecto del castellano, *la color* y *la dolor* eran femeninas. El portugués las dejó así.",
-     "Las contracciones no son opcionales. En español solo se juntan *a + el* y *de + el* (*al*, *del*). El portugués junta muchas más, y escribirlas separadas es tan raro como escribir *de el* en castellano.",
+     "Las contracciones no son opcionales ante sustantivo: el portugués contrae las preposiciones *a*, *de*, *em* y *por* con el artículo definido (y con indefinido existe *num/numa*; *em um/de um* quedan separados en la escritura cuidada). Solo no se contraen *de* y *em* cuando el artículo pertenece al sujeto de un infinitivo (*Antes de o sol nascer*).",
      "*num* y *numa* (*em um*, *em uma*) son comunísimas en el habla: *Moro num apartamento*. Por escrito, *em um* también es correcto. Las dos valen.",
      "Artículo con nombres de persona: en buena parte de Brasil se dice *o Tom*, *a Mia*, *a Ana*, igual que en algunos lugares de Argentina (*la Mia*). Por eso *a mochila da Mia* (de + a Mia). En el nordeste muchos lo dicen sin artículo: las dos formas son correctas.",
-     "*o Rio*, *a Bahia* y *o Rio Grande do Sul* llevan artículo; *São Paulo*, *Brasília*, *Salvador* y casi todas las ciudades, no. *Moro em São Paulo*, pero *moro no Rio*."
+     "Estados y ciudades: casi todos los estados brasileños llevan artículo (*a Bahia*, *o Rio Grande do Sul*, *o Paraná*); casi todas las ciudades no lo llevan (*São Paulo*, *Brasília*, *Salvador*), con excepciones conocidas como *o Rio de Janeiro*, *o Recife* y *o Porto*. Por eso *Moro em São Paulo*, pero *moro no Rio*."
     ]
    },
    "steps": [
@@ -2283,7 +2283,7 @@
         }
        ],
        "curiosities": [
-        "El español junta solo *a + el* y *de + el*. El portugués junta casi todas las preposiciones cortas con el artículo."
+        "El español junta solo *a + el* y *de + el*. En portugués estándar se contraen con el artículo definido cuatro preposiciones: *a*, *de*, *em* y *por*."
        ],
        "reviewed": true,
        "words": [
@@ -2330,7 +2330,7 @@
        ],
        "rules": [
         {
-         "text": "Los países llevan artículo y *de* se junta con él; si el país no lleva artículo, va *de* solo.",
+         "text": "La mayoría de los países llevan artículo y *de* se junta con él; si el país no lleva artículo, va *de* solo.",
          "correct": true
         },
         {
@@ -2415,7 +2415,7 @@
         },
         {
          "text": "O viagem foi ótimo, obrigada.",
-         "rule": "Las palabras en *-agem* (el *-aje* del español) tienen el otro género en portugués."
+         "rule": "La gran mayoría de las palabras en *-agem* (el *-aje* del español) son femeninas en portugués."
         },
         {
          "text": "O viaje foi ótimo, obrigada.",
@@ -2443,7 +2443,7 @@
         },
         {
          "text": "Eu sou do Portugal.",
-         "rule": "*Portugal* es uno de los pocos países que no llevan artículo: no hay con qué contraer."
+         "rule": "*Portugal* es uno de los países que no llevan artículo: no hay con qué contraer."
         },
         {
          "text": "Eu sou da Portugal.",
@@ -2454,7 +2454,7 @@
         "gender": "m"
        },
        "curiosities": [
-        "*Portugal*, *Cuba*, *Angola* y *Moçambique* van sin artículo; casi todos los demás países lo llevan."
+        "*Portugal*, *Cuba*, *Angola*, *Moçambique* e *Israel* van sin artículo; la mayoría de los países lo llevan."
        ],
        "reviewed": true,
        "words": [
@@ -2486,7 +2486,7 @@
        ],
        "rules": [
         {
-         "text": "Las palabras en *-agem* son femeninas, aunque en español (*-aje*) sean masculinas.",
+         "text": "La gran mayoría de las palabras en *-agem* son femeninas, aunque en español (*-aje*) sean masculinas.",
          "correct": true
         },
         {
@@ -2620,7 +2620,7 @@
        "corrections": [
         "na"
        ],
-       "rule": "*em* + artículo se escribe en una sola palabra; separados no van.",
+       "rule": "*em* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van.",
        "dims": {
         "gender": "f"
        },
@@ -2675,7 +2675,7 @@
        "corrections": [
         "a"
        ],
-       "rule": "Las palabras en *-agem* tienen en portugués el otro género que en español.",
+       "rule": "La gran mayoría de las palabras en *-agem* tienen en portugués el otro género que en español.",
        "dims": {
         "gender": "f"
        },
@@ -2765,7 +2765,7 @@
        "corrections": [
         "de"
        ],
-       "rule": "*Portugal* es de los pocos países que no llevan artículo: no hay artículo con qué contraer.",
+       "rule": "*Portugal* es uno de los países que no llevan artículo: no hay artículo con qué contraer.",
        "dims": {
         "gender": "m"
        },
@@ -2874,7 +2874,7 @@
        "corrections": [
         "do"
        ],
-       "rule": "*de* + artículo se escribe en una sola palabra; separados no van.",
+       "rule": "*de* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van.",
        "dims": {
         "gender": "m"
        },
@@ -2930,7 +2930,7 @@
        "corrections": [
         "na"
        ],
-       "rule": "Las palabras en *-agem* tienen en portugués el otro género que en español, y la contracción lo sigue.",
+       "rule": "La gran mayoría de las palabras en *-agem* tienen en portugués el otro género que en español, y la contracción lo sigue.",
        "dims": {
         "gender": "f"
        },
@@ -3044,7 +3044,7 @@
        "corrections": [
         "nos"
        ],
-       "rule": "*em* + artículo se escribe en una sola palabra; separados no van.",
+       "rule": "*em* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van.",
        "dims": {
         "gender": "m",
         "number": "pl"
@@ -3244,7 +3244,7 @@
        "corrections": [
         "no"
        ],
-       "rule": "*em* + artículo se escribe en una sola palabra; separados no van.",
+       "rule": "*em* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van.",
        "dims": {
         "gender": "m"
        },
@@ -3304,7 +3304,7 @@
         "é",
         "verde",
         "e",
-        "amarelo!"
+        "amarela!"
        ],
        "wrong": 3,
        "corrections": [
@@ -3338,7 +3338,7 @@
        "errors": [
         {
          "answer": "O mensagem da Ana é para você.",
-         "rule": "Las palabras en *-agem* son femeninas en portugués."
+         "rule": "La gran mayoría de las palabras en *-agem* son femeninas en portugués."
         },
         {
          "answer": "O mensaje da Ana é para você.",
@@ -3494,7 +3494,7 @@
        "errors": [
         {
          "answer": "O garagem está fechado.",
-         "rule": "Las palabras en *-agem* son femeninas en portugués, y el adjetivo las sigue."
+         "rule": "La gran mayoría de las palabras en *-agem* son femeninas en portugués, y el adjetivo las sigue."
         },
         {
          "answer": "A garagem está fechado.",
@@ -3971,7 +3971,7 @@
         "Incluí al menos una de estas palabras: *leite*, *sal*, *mel*."
        ],
        "tips": [
-        "*em* + artículo se contrae siempre: *no armário*, *na geladeira*.",
+        "*em* + artículo definido delante de sustantivo se contrae siempre: *no armário*, *na geladeira*.",
         "Ojo con *o leite*, *o sal* y *o mel*: en portugués son masculinos."
        ],
        "checklist": [
@@ -4043,9 +4043,9 @@
     "short": [
      "El presente regular se arma como en español: raíz + terminación. *falar → fal- + o, a, amos, am*; *comer → com- + o, e, emos, em*; *abrir → abr- + o, e, imos, em*.",
      "En Brasil hay cuatro formas para aprender: *eu*, la de *você/ele/ela/a gente*, *nós* y la de *vocês/eles/elas*.",
-     "La tercera del plural termina en *-m*, nunca en *-n*: *eles falam*, *vocês comem*. Al oído casi no se nota: la *-m* final no se pronuncia como consonante, vuelve nasal la vocal.",
+     "En el presente regular, la tercera del plural termina en *-m*, nunca en *-n*: *eles falam*, *vocês comem* (solo unos pocos irregulares y el futuro usan *-ão*: *são, estão, vão, dão, falarão*). Al oído casi no se nota: la *-m* final no se pronuncia como consonante, vuelve nasal la vocal.",
      "El portugués tiene vocales nasales (*ã*, *õ*, y la vocal antes de *m* o *n* en la misma sílaba): el aire sale también por la nariz. *pão* (pan) y *pau* (palo) son palabras distintas.",
-     "Y tiene una *e* y una *o* abiertas (*é*, *ó*) además de las cerradas (*ê*, *ô*): *avó* es abuela y *avô* es abuelo. La tilde te dice cuál es."
+     "Y tiene una *e* y una *o* abiertas (*é*, *ó*) además de las cerradas (*ê*, *ô*): *avó* es abuela y *avô* es abuelo. Muchas palabras no llevan acento gráfico aunque cambie el timbre (*bola/bolo*, *ela/ele*); cuando la palabra sí lleva acento por las reglas generales, `´` indica abierta y `^` indica cerrada."
     ],
     "table": {
      "head": [
@@ -4087,7 +4087,7 @@
      "*cansado* (cansado) y *casado* (casado) solo se diferencian por la nasal. Decir *estou casado* cuando querías decir *estou cansado* es un clásico de los hispanohablantes en Brasil.",
      "Vocales abiertas: la *é* de *café* y la *ó* de *avó* suenan con la boca más abierta que en español; la *ê* de *você* y la *ô* de *avô*, más cerradas. El español tiene una sola *e* y una sola *o*, en el medio.",
      "*gostar de*: en portugués no *te gusta* algo, *gostás de* algo. *Eu gosto de café* (me gusta el café). La *de* se contrae con el artículo: *Eu gosto do Rio*.",
-     "*morar* y *viver*: *Eu moro no Rio* (vivo en Rio, mi casa está ahí). *viver* es 'vivir' en sentido amplio: *viver bem*, *viver muitos anos*. *Vivo no Rio* se entiende, pero suena a portuñol.",
+     "Tip de uso para *morar* y *viver*: en Brasil, para decir dónde está tu casa se prefiere *morar* (*Eu moro no Rio*). *Viver em* también es gramatical y se usa (*Eu vivo no Rio*), pero suele emplearse con un sentido más general o formal (*viver bem*, *viver muitos anos*).",
      "*você* conjuga como *ele*: *você fala*, nunca *você falas*. Es la trampa más común del hispanohablante, que oye *você* y piensa en *vos*."
     ]
    },
@@ -4172,7 +4172,7 @@
         }
        ],
        "curiosities": [
-        "*falam* se escribe con *-m*, como todas las terceras del plural del portugués."
+        "*falam* se escribe con *-m*, como la gran mayoría de las terceras del plural del portugués (fuera de *são, estão, vão, dão* y el futuro en *-ão*)."
        ],
        "reviewed": true,
        "words": [
@@ -4313,7 +4313,7 @@
         },
         {
          "text": "Você falas inglês?",
-         "rule": "*você* conjuga en tercera persona, como *usted*: la *-s* del *vos* no va."
+         "rule": "*você* conjuga en tercera persona, como *usted*: la *-s* de segunda persona (*tu* / español *tú*) no va."
         },
         {
          "text": "Você falamos inglês?",
@@ -4345,8 +4345,8 @@
          "es": "allá"
         }
        ],
-       "rule": "La tilde *~* vuelve nasal la vocal; el acento *´* solo marca dónde cae el acento. Escuchá si la *a* suena nasal.",
-       "rule_pt": "O til torna a vogal nasal; o acento agudo só marca a sílaba tônica.",
+       "rule": "El til (*~*) vuelve nasal la vocal; el acento agudo (*´*) marca vocal oral abierta y sílaba tónica. Escuchá si la *a* suena nasal.",
+       "rule_pt": "O til (*~*) torna a vogal nasal; o acento agudo (*´*) indica vogal oral aberta e sílaba tônica.",
        "reviewed": true,
        "words": []
       },
@@ -4469,7 +4469,7 @@
        "corrections": [
         "falam"
        ],
-       "rule": "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español.",
+       "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español.",
        "dims": {
         "person": "eles"
        },
@@ -4524,7 +4524,7 @@
        "corrections": [
         "mora"
        ],
-       "rule": "*você* conjuga en tercera persona, como *usted*: la *-s* del *vos* no va.",
+       "rule": "*você* conjuga en tercera persona, como *usted*: la *-s* de segunda persona (*tu* / español *tú*) no va.",
        "dims": {
         "person": "ele"
        },
@@ -4673,7 +4673,7 @@
         "o",
         "Leo",
         "e",
-        "vivo",
+        "mora",
         "em",
         "Rosario."
        ],
@@ -4681,13 +4681,10 @@
        "corrections": [
         "moro"
        ],
-       "rule": "Para decir en qué ciudad está tu casa, el portugués usa otro verbo: *viver* es 'vivir' en sentido amplio.",
+       "rule": "Con *eu*, el verbo regular en *-ar* lleva la terminación de primera persona singular.",
        "dims": {
         "person": "eu"
        },
-       "curiosities": [
-        "*Vivo em Rosario* se entiende, pero un brasileño diría siempre *moro*."
-       ],
        "reviewed": true,
        "words": []
       },
@@ -4742,7 +4739,7 @@
        "corrections": [
         "comem"
        ],
-       "rule": "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español.",
+       "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español.",
        "dims": {
         "person": "eles"
        },
@@ -4843,7 +4840,7 @@
        "corrections": [
         "trabalham"
        ],
-       "rule": "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español.",
+       "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español.",
        "dims": {
         "person": "eles"
        },
@@ -4927,7 +4924,7 @@
           },
           {
            "text": "Eles falan três línguas.",
-           "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+           "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."
           },
           {
            "text": "Eles fala três línguas.",
@@ -5048,7 +5045,7 @@
        "corrections": [
         "estudam"
        ],
-       "rule": "En portugués la tercera del plural termina en *-m*, nunca en *-n* como en español.",
+       "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n* como en español.",
        "dims": {
         "person": "eles"
        },
@@ -5066,7 +5063,8 @@
         "Trabalha aqui?",
         "Você trabalha aqui",
         "Tu trabalha aqui?",
-        "Cê trabalha aqui?"
+        "Cê trabalha aqui?",
+        "Trabalhas aqui?"
        ],
        "dims": {
         "person": "ele"
@@ -5075,10 +5073,6 @@
         {
          "answer": "Você trabalhas aqui?",
          "rule": "*você* conjuga en tercera persona, como *usted*."
-        },
-        {
-         "answer": "Trabalhas aqui?",
-         "rule": "En Brasil se trata de *você*, que conjuga en tercera persona."
         }
        ],
        "reviewed": true,
@@ -5122,16 +5116,14 @@
        "answers": [
         "Moramos perto da praia.",
         "Nós moramos perto da praia.",
-        "A gente mora perto da praia."
+        "A gente mora perto da praia.",
+        "Vivemos perto da praia.",
+        "Nós vivemos perto da praia."
        ],
        "dims": {
         "person": "nos"
        },
        "errors": [
-        {
-         "answer": "Vivemos perto da praia.",
-         "rule": "Para decir dónde está tu casa, el portugués usa otro verbo."
-        },
         {
          "answer": "A gente moramos perto da praia.",
          "rule": "*a gente* conjuga en singular, como *ele*."
@@ -5164,7 +5156,7 @@
        "corrections": [
         "come"
        ],
-       "rule": "*você* conjuga en tercera persona, como *usted*: la *-s* del *vos* no va.",
+       "rule": "*você* conjuga en tercera persona, como *usted*: la *-s* de segunda persona (*tu* / español *tú*) no va.",
        "dims": {
         "person": "ele"
        },
@@ -5191,7 +5183,7 @@
        "errors": [
         {
          "answer": "Eles falan muito rápido.",
-         "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+         "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."
         },
         {
          "answer": "Eles falam muy rápido.",
@@ -5389,7 +5381,7 @@
          "errors": [
           {
            "answer": "comen",
-           "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+           "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."
           },
           {
            "answer": "comemos",
@@ -5482,7 +5474,7 @@
          "errors": [
           {
            "answer": "toman",
-           "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+           "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."
           },
           {
            "answer": "toma",
@@ -5668,7 +5660,7 @@
        "errors": [
         {
          "answer": "venden",
-         "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+         "rule": "En el presente regular la tercera del plural termina en *-m*, nunca en *-n*."
         },
         {
          "answer": "vende",
@@ -5726,8 +5718,8 @@
         "Al menos 3 verbos distintos en presente."
        ],
        "tips": [
-        "La tercera del plural termina en *-m*: *eles falam*, *elas comem*.",
-        "*morar em* para dónde vive alguien."
+        "En el presente regular, la tercera del plural termina en *-m*: *eles falam*, *elas comem*.",
+        "Tip de uso: *morar em* es el verbo preferido en Brasil para decir dónde vive alguien."
        ],
        "checklist": [
         "Hablaste de una persona y de dos personas juntas.",

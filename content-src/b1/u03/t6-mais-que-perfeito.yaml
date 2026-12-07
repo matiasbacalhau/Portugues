@@ -13,8 +13,8 @@ hides: []
 ficha:
   short:
     - "Para hablar de una acción que ocurrió **antes de otra acción pasada** (el equivalente al español *había hecho*), Brasil usa **ter en imperfecto** (*tinha, tinha, tínhamos, tinham*) + **participio**: *Quando cheguei ao porto, o barco já tinha saído.*"
-    - "Primera trampa para hispanohablantes: en portugués cotidiano se usa **ter** (*eu tinha visto*, *nós tínhamos comprado*), **no** *había* (*havia + particípio* queda reservado a textos formales)."
-    - "El participio con *ter* es **siempre invariable** (masculino singular): nunca concuerda con el sujeto ni con el objeto (*A Ana tinha chegado*, *Elas tinham comprado as passagens*)."
+    - "**Tip de uso:** En el portugués brasileño cotidiano se usa **ter** (*eu tinha visto*, *nós tínhamos comprado*); *havia + particípio* también es gramatical y habitual en la narración y la escritura cuidada."
+    - "El participio con el **auxiliar** *ter* (o *haver*) es **siempre invariable** (masculino singular): nunca concuerda con el sujeto ni con el objeto (*A Ana tinha chegado*, *Elas tinham comprado as passagens*)."
     - "Siete participios irregulares muy frecuentes que van con *tinha*: **feito** (*fazer*), **dito** (*dizer*), **visto** (*ver*), **posto** (*pôr*), **aberto** (*abrir*), **escrito** (*escrever*) y **vindo** (*vir*)."
   table:
     head: ["Pessoa", "Ter (imperfeito)", "Particípio (invariável)", "Exemplo"]
@@ -27,7 +27,7 @@ ficha:
     - "Participios regulares: verbos en *-ar* forman *-ado* (*chegar → chegado*, *comprar → comprado*); verbos en *-er* e *-ir* forman *-ido* (*comer → comido*, *sair → saído*, *perder → perdido*)."
     - "Cuidá la tilde de **tínhamos** (esdrújula, siempre en la *i*) y de **saído** / **caído** (hiato con *i* tónica)."
     - "Contraste de línea temporal: el **mais-que-perfeito** marca el hecho anterior (*o trem já tinha partido*) y el **pretérito perfeito** marca el hecho posterior (*quando chegamos à estação*)."
-    - "En literatura, prensa o textos jurídicos existen dos formas cultas equivalentes: *havia + particípio* (*o barco havia saído*) y el *mais-que-perfeito simples* (*o barco saíra*). En conversación y escritura normal, usá siempre *tinha + particípio*."
+    - "**Tip de uso:** En escritura cuidada, prensa o narración existen dos formas equivalentes: *havia + particípio* (*o barco havia saído*) y el *mais-que-perfeito simples* literario (*o barco saíra*). En la conversación diaria en Brasil predomina *tinha + particípio*."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -401,7 +401,7 @@ steps:
         tag: b1.mais.que.perfeito
         from: es
         source: "Yo ya había hecho la reserva."
-        answers: ["Eu já tinha feito a reserva.", "Já tinha feito a reserva."]
+        answers: ["Eu já tinha feito a reserva.", "Já tinha feito a reserva.", "Eu já havia feito a reserva.", "Já havia feito a reserva."]
         dims: {person: eu, participle: irreg}
         errors:
           - {answer: "Eu já había feito a reserva.", rule: "En portugués se usa el imperfecto de *ter*, no *había*."}
@@ -425,7 +425,7 @@ steps:
         tag: b1.mais.que.perfeito
         from: es
         source: "Nosotros nunca habíamos visto el mar."
-        answers: ["Nós nunca tínhamos visto o mar.", "Nunca tínhamos visto o mar."]
+        answers: ["Nós nunca tínhamos visto o mar.", "Nunca tínhamos visto o mar.", "Nós nunca havíamos visto o mar.", "Nunca havíamos visto o mar."]
         dims: {person: nos, participle: irreg}
         errors:
           - {answer: "Nós nunca habíamos visto o mar.", rule: "En portugués se usa el imperfecto de *ter*."}
@@ -448,7 +448,7 @@ steps:
         tag: b1.mais.que.perfeito
         from: es
         source: "Cuando llegamos, el barco ya había salido."
-        answers: ["Quando chegamos, o barco já tinha saído."]
+        answers: ["Quando chegamos, o barco já tinha saído.", "Quando chegamos, o barco já havia saído."]
         dims: {person: ele, participle: reg}
         errors:
           - {answer: "Quando chegamos, o barco já había saído.", rule: "En portugués se usa el imperfecto de *ter*, no *había*."}
@@ -471,7 +471,7 @@ steps:
         tag: b1.mais.que.perfeito
         from: es
         source: "Ellos ya habían escrito el mensaje."
-        answers: ["Eles já tinham escrito a mensagem."]
+        answers: ["Eles já tinham escrito a mensagem.", "Eles já haviam escrito a mensagem."]
         dims: {person: eles, participle: irreg}
         errors:
           - {answer: "Eles já tinham escrevido a mensagem.", rule: "El verbo *escrever* usa participio irregular con *ter*."}
@@ -497,7 +497,7 @@ steps:
         reserve: true
         from: es
         source: "La tienda todavía no había abierto."
-        answers: ["A loja ainda não tinha aberto."]
+        answers: ["A loja ainda não tinha aberto.", "A loja ainda não havia aberto."]
         dims: {person: ele, participle: irreg}
         errors:
           - {answer: "A loja ainda não tinha abierto.", rule: "*abierto* es del español; en portugués no lleva diptongo *ie*."}
@@ -522,7 +522,7 @@ steps:
         reserve: true
         from: es
         source: "Antes de este año, yo nunca había venido a Río."
-        answers: ["Antes deste ano, eu nunca tinha vindo ao Rio.", "Antes deste ano, nunca tinha vindo ao Rio."]
+        answers: ["Antes deste ano, eu nunca tinha vindo ao Rio.", "Antes deste ano, nunca tinha vindo ao Rio.", "Antes deste ano, eu nunca havia vindo ao Rio.", "Antes deste ano, nunca havia vindo ao Rio."]
         dims: {person: eu, participle: irreg}
         errors:
           - {answer: "Antes deste ano, eu nunca tinha venido ao Rio.", rule: "*venido* es del español; el participio portugués de *vir* es más corto."}
@@ -556,7 +556,7 @@ steps:
         tag: b1.mais.que.perfeito
         source: "O ônibus saiu às sete horas."
         instruction: "Reescreva a frase no mais-que-perfeito composto para indicar um fato anterior no passado."
-        answers: ["O ônibus tinha saído às sete horas."]
+        answers: ["O ônibus tinha saído às sete horas.", "O ônibus havia saído às sete horas."]
         dims: {person: ele, participle: reg}
         reviewed: true
 
@@ -615,7 +615,7 @@ steps:
         tag: b1.mais.que.perfeito
         source: "Eles abriram a loja antes das nove."
         instruction: "Reescreva a frase no mais-que-perfeito composto."
-        answers: ["Eles tinham aberto a loja antes das nove."]
+        answers: ["Eles tinham aberto a loja antes das nove.", "Eles haviam aberto a loja antes das nove."]
         dims: {person: eles, participle: irreg}
         reviewed: true
 
@@ -676,7 +676,7 @@ steps:
         reserve: true
         source: "Nós fizemos todas as compras de manhã."
         instruction: "Reescreva a frase no mais-que-perfeito composto."
-        answers: ["Nós tínhamos feito todas as compras de manhã."]
+        answers: ["Nós tínhamos feito todas as compras de manhã.", "Nós havíamos feito todas as compras de manhã."]
         dims: {person: nos, participle: irreg}
         reviewed: true
 
@@ -717,9 +717,9 @@ steps:
           - "Entre 4 y 6 oraciones."
         tips:
           - "Combiná el *pretérito perfeito* (el momento en que te diste cuenta) con *tinha + particípio* (lo que había ocurrido antes)."
-          - "Acordate: el participio es siempre masculino singular (*tinha esquecido*, *tinham saído*)."
+          - "Acordate: el participio con el auxiliar *ter* (o *haver*) es siempre masculino singular (*tinha esquecido*, *tinham saído*)."
         checklist:
-          - "Usaste *ter* en imperfecto (y nunca *había*)."
+          - "Usaste *ter* (o *haver*) en imperfecto (y nunca *había*)."
           - "Incluiste al menos un participio irregular correcto."
           - "La secuencia temporal entre los dos pasados quedó clara."
         model: "No mês passado, eu e o Leo quase perdemos o ônibus para Paraty. Quando chegamos à rodoviária, o embarque já tinha começado e a fila estava enorme. Na hora de mostrar os documentos, percebi que tinha posto a carteira no fundo da mochila grande. Por sorte, o Leo já tinha feito a cópia das passagens no celular e conseguimos subir a tempo."
@@ -753,7 +753,7 @@ steps:
           - "Alterná *pretérito perfeito* (eventos principales) y *mais-que-perfeito composto* (antecedentes)."
           - "Probá combinar participios regulares (*chegado*, *saído*, *comprado*) con irregulares (*feito*, *dito*, *visto*, *posto*, *aberto*, *escrito*, *vindo*)."
         checklist:
-          - "Usaste *tinha / tínhamos / tinham* + participio invariable en todo el relato."
+          - "Usaste *tinha / tínhamos / tinham* (o *havia / havíamos / haviam*) + participio invariable en todo el relato."
           - "No aparecieron formas del español (*había*, *dicho*, *abierto*, *puesto*, *venido*)."
           - "La historia tiene inicio, desarrollo y cierre claros."
         model: "No domingo de manhã, decidimos visitar a feira antiga do centro. A Lea já tinha dito que o lugar ficava cheio cedo, mas mesmo assim saímos atrasados. Quando chegamos à praça, quase todas as barracas já tinham aberto e os músicos já tinham começado a tocar samba. Mesmo assim, encontramos um café tranquilo onde o Tom já tinha vindo meses antes. Eu nunca tinha visto tanta gente animada tão cedo num domingo, e acabamos ficando ali até a hora do almoço."

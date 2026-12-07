@@ -98,3 +98,7 @@ test('notice detecta segundo acento faltante y matchAnswer rechaza ç antes de e
   assert.equal(matchAnswer('reçepção', ['recepção'], lax).ok, false);
   assert.deepEqual(wrongWords('one two', [], lax), []);
 });
+test('palabras sin par mínimo real no se bloquean en modo no ortográfico', () => {
+  assert.deepEqual(matchAnswer('pe', ['pé'], lax), {ok: true, notice: 'ojo: é'});
+  assert.deepEqual(matchAnswer('pos', ['pôs'], lax), {ok: true, notice: 'ojo: ô'});
+});

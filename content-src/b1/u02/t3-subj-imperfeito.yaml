@@ -15,7 +15,7 @@ ficha:
   short:
     - "El **imperfeito do subjuntivo** en portugués usa **solo la terminación *-sse*** (nunca el *-ra* del español): se parte de la 3.ª persona del plural del pretérito perfecto, se quita *-ram* y se agrega *-sse / -ssemos / -ssem* (*falaram → falasse*, *tiveram → tivesse*, *foram → fosse*, *puderam → pudesse*)."
     - "En **nós**, el imperfeito do subjuntivo lleva siempre acento gráfico en la vocal anterior a *-ssemos*: *falássemos*, *tivéssemos*, *pudéssemos*, *fôssemos*, *abríssemos*."
-    - "El **condicional** (*futuro do pretérito*) se forma con el infinitivo + *-ia, -ia, -íamos, -iam* (*viajaria, gostaria, iria*). Solo hay **3 verbos irregulares**: *fazer → faria*, *dizer → diria*, *trazer → traria*. Todos los demás —incluidos *ter, poder, saber, querer, vir*— son regulares (*teria, poderia, saberia, quereria, viria*)."
+    - "El **condicional** (*futuro do pretérito*) se forma con el infinitivo + *-ia, -ia, -íamos, -iam* (*viajaria, gostaria, iria*). Solo hay **3 verbos irregulares** (y sus derivados, como *refazer, contradizer*): *fazer → faria*, *dizer → diria*, *trazer → traria* (*pôr → poria* pierde el acento). Todos los demás —incluidos *ter, poder, saber, querer, vir*— son regulares (*teria, poderia, saberia, quereria, viria*)."
     - "Se combinan para expresar hipótesis (*Se eu tivesse tempo, viajaria mais*), pedidos o deseos corteses (*Eu gostaria de um café*, *Você poderia ajudar?*) y comparaciones irreales con *como se* (*Ele fala como se morasse aqui*)."
   table:
     head: ["Verbo", "Pret. perf. (eles)", "Imperf. subjuntivo (eu · nós · eles)", "Condicional (eu · nós · eles)"]
@@ -30,8 +30,8 @@ ficha:
       - ["dizer", "disseram", "dissesse · disséssemos · dissessem", "diria · diríamos · diriam"]
       - ["trazer", "trouxeram", "trouxesse · trouxéssemos · trouxessem", "traria · traríamos · trariam"]
   more:
-    - "Después de *como se* va siempre el imperfeito do subjuntivo, incluso al hablar del presente: *Ela conhece o bairro como se morasse aqui há dez anos.*"
-    - "Para pedir algo con cortesía, evitá calcar el español *quisiera*: en portugués se dice *Eu gostaria de...*, *Você poderia...?* o *Eu queria...* (*quisesse* solo aparece en cláusulas con *se*, *como se* o *tomara que*)."
+    - "La locución comparativa hipotética *como se* exige el imperfeito do subjuntivo (simple o compuesto con *tivesse*), incluso al hablar del presente: *Ela conhece o bairro como se morasse aqui há dez anos.*"
+    - "Para pedir algo con cortesía, evitá calcar el español *quisiera*: en portugués se dice *Eu gostaria de...*, *Você poderia...?* o *Eu queria...* (*quisesse* es subjuntivo —para hipótesis, deseos o subordinadas en pasado: *se eu quisesse*, *esperava que ele quisesse*, *embora quisesse*—, no cortesía directa)."
     - "En el portugués hablado de Brasil es muy común reemplazar el condicional por el imperfecto del indicativo en la consecuencia (*Se eu tivesse dinheiro, comprava uma casa*), pero el condicional (*compraria*) sigue siendo la forma estándar en textos y pedidos formales."
     - "Otros irregulares frecuentes del imperfeito do subjuntivo que salen directo del pretérito perfecto: *estivesse* (*estiveram*), *viesse* (*vieram*), *soubesse* (*souberam*), *desse* (*deram*), *pusesse* (*puseram*), *quisesse* (*quiseram*)."
 
@@ -58,7 +58,7 @@ steps:
           - {text: "Se eu ___ mais tempo livre, estudaria música. (ter)", answers: ["tivesse"], dims: {person: eu, form: subj}}
           - {text: "Se a Ana ___ perto do mar, caminharia na praia todo dia. (morar)", answers: ["morasse"], dims: {person: ele, form: subj}}
           - {text: "Se nós ___ de ônibus, gastaríamos bem menos. (ir)", answers: ["fôssemos"], dims: {person: nos, form: subj}}
-        curiosities: ["A diferencia del español (*tuviera/tuviese*), el portugués nunca usa *-ra* para el imperfecto del subjuntivo."]
+        curiosities: ["A diferencia del español (*tuviera/tuviese*), el portugués nunca usa *-ra* en el paradigma productivo del imperfecto del subjuntivo (sobreviven fósiles como *Tomara que...* y *Quem me dera*)."]
         reviewed: true
 
       - id: b1t3-1-det-cond
@@ -71,14 +71,14 @@ steps:
           - {pt: "Você poderia recomendar um bom café por aqui?", highlight: "poderia"}
           - {pt: "Se tivesse outra chance, o Leo faria o mesmo curso.", highlight: "faria"}
         rules:
-          - {text: "El condicional se forma con el infinitivo más *-ia, -íamos, -iam*; *ter* y *poder* son regulares y solo *fazer, dizer, trazer* acortan la raíz.", correct: true}
+          - {text: "El condicional se forma con el infinitivo más *-ia, -íamos, -iam*; *ter* y *poder* son regulares y solo *fazer, dizer, trazer* (y sus derivados) acortan la raíz (*pôr → poria* sin acento).", correct: true}
           - {text: "Verbos como *ter* y *poder* son irregulares en condicional y pierden la vocal del infinitivo."}
           - {text: "El condicional termina en *-sse* igual que el imperfecto del subjuntivo."}
         apply:
           - {text: "Se eu ganhasse um ano sabático, ___ por várias regiões. (viajar)", answers: ["viajaria"], dims: {person: eu, form: cond}}
           - {text: "Você ___ me emprestar o mapa da cidade? (poder)", answers: ["poderia"], dims: {person: ele, form: cortesia}}
           - {text: "No seu lugar, o Rafa ___ a mesma escolha. (fazer)", answers: ["faria"], dims: {person: ele, form: cond}}
-        curiosities: ["Recordá los únicos tres irregulares del condicional en portugués: *fazer → faria*, *dizer → diria*, *trazer → traria*."]
+        curiosities: ["Recordá los tres irregulares del condicional (y sus derivados): *fazer → faria*, *dizer → diria*, *trazer → traria* (y *pôr → poria* sin acento)."]
         reviewed: true
 
       - id: b1t3-1-ch-hipotese
@@ -101,9 +101,9 @@ steps:
         prompt_es: "La Lea comenta la manera natural en que el Martín habla portugués. ¿Qué frase está bien?"
         options:
           - {text: "Ele fala português como se morasse no Brasil há anos.", correct: true}
-          - {text: "Ele fala português como se mora no Brasil há anos.", rule: "Después de *como se* se usa siempre el imperfecto del subjuntivo, no el presente del indicativo."}
-          - {text: "Ele fala português como se moraria no Brasil há anos.", rule: "Después de *como se* va el imperfecto del subjuntivo, nunca el condicional."}
-          - {text: "Ele fala português como se morará no Brasil há anos.", rule: "Después de *como se* se usa el imperfecto del subjuntivo, no el futuro."}
+          - {text: "Ele fala português como se mora no Brasil há anos.", rule: "En la locución comparativa hipotética *como se* se usa el imperfecto del subjuntivo (simple o compuesto con *tivesse*), no el presente del indicativo."}
+          - {text: "Ele fala português como se moraria no Brasil há anos.", rule: "En la locución comparativa hipotética *como se* va el imperfecto del subjuntivo, nunca el condicional."}
+          - {text: "Ele fala português como se morará no Brasil há anos.", rule: "En la locución comparativa hipotética *como se* se usa el imperfecto del subjuntivo, no el futuro."}
         dims: {person: ele, form: como_se}
         reviewed: true
 
@@ -118,7 +118,7 @@ steps:
           - {pt: "Você anda de metrô como se estivesse aqui há meses.", highlight: "estivesse"}
           - {pt: "Eles conversam como se conhecessem a vizinhança inteira.", highlight: "conhecessem"}
         rules:
-          - {text: "La locución *como se* exige siempre imperfecto del subjuntivo, incluso cuando la oración principal está en presente.", correct: true}
+          - {text: "La locución comparativa hipotética *como se* exige siempre imperfecto del subjuntivo (simple o compuesto con *tivesse*), incluso cuando la oración principal está en presente.", correct: true}
           - {text: "Después de *como se* el verbo va en condicional si la acción es presente."}
           - {text: "Después de *como se* se usa el presente del indicativo para comparar."}
         apply:
@@ -227,7 +227,7 @@ steps:
         answers: ["diria"]
         dims: {person: ele, form: cond}
         errors:
-          - {answer: "dizeria", rule: "*dizer* es uno de los tres verbos irregulares en condicional y pierde la sílaba *-ze-*."}
+          - {answer: "dizeria", rule: "*dizer* es uno de los tres verbos irregulares en condicional (junto a *fazer*, *trazer* y sus derivados) y pierde la sílaba *-ze-*."}
         reviewed: true
 
       - id: b1t3-2-gap-eles-trazer
@@ -317,8 +317,8 @@ steps:
         prompt_es: "Pedido del Martín en el café de la esquina. Hay un error."
         tokens: ["Eu", "quisesse", "uma", "xícara", "de", "chá,", "por", "favor."]
         wrong: 1
-        corrections: ["queria"]
-        rule: "En portugués no se usa el imperfecto del subjuntivo para pedidos corteses: usá el imperfecto del indicativo o *gostaria de*."
+        corrections: ["queria", "quereria", "quero"]
+        rule: "En portugués no se usa el imperfecto del subjuntivo para pedidos corteses: usá el imperfecto o condicional de indicativo o *gostaria de*."
         dims: {person: eu, form: cortesia}
         reviewed: true
 
@@ -342,7 +342,7 @@ steps:
         tokens: ["O", "vizinho", "age", "como", "se", "era", "o", "dono", "da", "rua."]
         wrong: 5
         corrections: ["fosse"]
-        rule: "Después de *como se* va siempre el imperfecto del subjuntivo en *-sse*, nunca el indicativo."
+        rule: "En la locución comparativa hipotética *como se* va el imperfecto del subjuntivo en *-sse*, nunca el indicativo."
         dims: {person: ele, form: como_se}
         reviewed: true
 
@@ -453,7 +453,7 @@ steps:
         tag: b1.subj.imperfeito
         from: es
         source: "¿Podría decirme dónde queda la biblioteca? (con você)"
-        answers: ["Você poderia me dizer onde fica a biblioteca?", "Você poderia dizer onde fica a biblioteca?"]
+        answers: ["Você poderia me dizer onde fica a biblioteca?", "Você poderia dizer onde fica a biblioteca?", "Você poderia dizer-me onde fica a biblioteca?"]
         dims: {person: ele, form: cortesia}
         errors:
           - {answer: "Você podria me dizer onde fica a biblioteca?", rule: "*poder* es regular en condicional en portugués y conserva la *e* del infinitivo."}
@@ -593,7 +593,7 @@ steps:
         dims: {person: ele, form: como_se}
         errors:
           - {answer: "sabesse", rule: "El pretérito perfecto de *saber* es *souberam*, por eso la raíz del subjuntivo es irregular."}
-          - {answer: "saberia", rule: "Después de *como se* va siempre el imperfecto del subjuntivo."}
+          - {answer: "saberia", rule: "En la locución comparativa hipotética *como se* va el imperfecto del subjuntivo."}
         reviewed: true
 
       - id: b1t3-4-sit-praca
@@ -723,7 +723,7 @@ steps:
           - "Incluí un deseo cortés con *Eu gostaria de...*"
           - "Entre 5 y 7 oraciones."
         tips:
-          - "Recordá usar siempre *-sse* tras *se* (*se eu pudesse*, *se eu morasse*, *se tivesse*)."
+          - "Recordá usar *-sse* tras *se* en hipótesis irreales (*se eu pudesse*, *se eu morasse*, *se tivesse*)."
           - "Aprovechá los condicionales regulares (*teria*, *poderia*, *viajaria*) y alguno irregular (*faria*, *diria*)."
         checklist:
           - "Ningún imperfecto del subjuntivo termina en *-ra*."

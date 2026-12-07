@@ -13,7 +13,7 @@ hides: []
 ficha:
   short:
     - "El *pretérito perfeito* cuenta acciones terminadas en el pasado. Sus terminaciones regulares cambian según el grupo del verbo: **-ar** (*falei, falou, falamos, falaram*), **-er** (*comi, comeu, comemos, comeram*) e **-ir** (*abri, abriu, abrimos, abriram*)."
-    - "Ojo con *eu*: en **-ar** termina siempre en **-ei** (*falei, viajei, comprei* — nunca *-é*); en **-er** e **-ir** termina en **-i** sin tilde (*comi, escrevi, abri, dormi* — nunca *-í*)."
+    - "Ojo con *eu*: en **-ar** termina en **-ei** (*falei, viajei, comprei* — nunca *-é*); en **-er** e **-ir** termina en **-i** sin acento tras consonante (*comi, escrevi, abri, dormi*), y solo lleva acento agudo cuando forma hiato con otra vocal (*saí, caí, construí*)."
     - "En singular (*você / ele / ela / a gente*) termina en **-ou / -eu / -iu** (*falou, comeu, abriu* — nunca *-ó / -ió*). En plural (*vocês / eles / elas*) termina en **-aram / -eram / -iram** con *-m* final (nunca *-aron / -ieron*)."
     - "Tres ajustes de escritura solo en *eu* (para mantener el sonido antes de *-ei*): **-car → -quei** (*fiquei*), **-gar → -guei** (*cheguei*), **-çar → -cei** (*comecei*, sin cedilla)."
   table:
@@ -65,7 +65,7 @@ steps:
           - {pt: "A Lea dormiu nove horas depois do passeio.", highlight: "dormiu"}
           - {pt: "Eles abriram a janela cedo.", highlight: "abriram"}
         rules:
-          - {text: "Los verbos en -er e -ir terminan en *-i* sin tilde en *eu*, en *-eu / -iu* en *você/ele/ela/a gente*, y en *-eram / -iram* en plural.", correct: true}
+          - {text: "Los verbos en -er e -ir terminan en *-i* en *eu* (sin acento tras consonante; con acento agudo solo en hiatos como *saí*), en *-eu / -iu* en *você/ele/ela/a gente*, y en *-eram / -iram* en plural.", correct: true}
           - {text: "En *eu*, los verbos en -er e -ir llevan tilde en la última letra (*-í*), igual que en español."}
           - {text: "En *você/ele/ela*, tanto -er como -ir terminan en *-ió*."}
         apply:
@@ -373,29 +373,29 @@ steps:
             prompt: "O que a Ana comprou antes do embarque?"
             options:
               - {text: "Água para a trilha.", correct: true}
-              - {text: "Frutas na feira.", rule: "Ela menciona outra coisa no segundo parágrafo.", content: true}
-              - {text: "Um livro novo.", rule: "Ela não fala de livros nessa mensagem.", content: true}
+              - {text: "Frutas na feira.", rule: "Ella menciona otra cosa en el segundo párrafo.", content: true}
+              - {text: "Um livro novo.", rule: "No habla de libros en ese mensaje.", content: true}
             dims: {person: eu, conj: ar}
           - tag: a1.perfeito.regular
             prompt: "O que o Tom e o Leo fizeram na ilha?"
             options:
               - {text: "Caminharam até a cachoeira e nadaram.", correct: true}
-              - {text: "Ficaram na areia escutando música.", rule: "Esse foi o plano da Ana e da Lea.", content: true}
-              - {text: "Voltaram cedo para a pousada.", rule: "Todo mundo voltou apenas no domingo.", content: true}
+              - {text: "Ficaram na areia escutando música.", rule: "Ese fue el plan de la Ana y la Lea.", content: true}
+              - {text: "Voltaram cedo para a pousada.", rule: "Todos volvieron recién el domingo.", content: true}
             dims: {person: eles, conj: ar}
           - tag: a1.perfeito.regular
             prompt: "Qual prato o Rafa escolheu no restaurante do porto?"
             options:
               - {text: "Peixe com salada.", correct: true}
-              - {text: "Apenas água de coco.", rule: "A Ana e a Lea beberam água de coco na areia.", content: true}
-              - {text: "Arroz com feijão.", rule: "O texto menciona outro prato no último parágrafo.", content: true}
+              - {text: "Apenas água de coco.", rule: "La Ana y la Lea tomaron agua de coco en la arena.", content: true}
+              - {text: "Arroz com feijão.", rule: "El texto menciona otro plato en el último párrafo.", content: true}
             dims: {person: ele, conj: er}
           - tag: a1.perfeito.regular
             prompt: "Como terminou o domingo na pousada?"
             options:
               - {text: "Eles voltaram cansados e dormiram muito bem.", correct: true}
-              - {text: "Ninguém conseguiu descansar.", rule: "Veja a última frase antes da assinatura.", content: true}
-              - {text: "O grupo saiu para jantar no centro.", rule: "O texto não fala de saída à noite.", content: true}
+              - {text: "Ninguém conseguiu descansar.", rule: "Mirá la última frase antes de la firma.", content: true}
+              - {text: "O grupo saiu para jantar no centro.", rule: "El texto no habla de salidas a la noche.", content: true}
             dims: {person: nos, conj: ir}
         reviewed: true
 
@@ -716,7 +716,7 @@ steps:
           - "Incluí al menos dos marcadores de pasado (*ontem*, *no sábado passado*, *anteontem*)."
           - "Entre 4 y 6 oraciones."
         tips:
-          - "Recordá las terminaciones de *eu*: *-ei* (-ar) y *-i* sin tilde (-er/-ir)."
+          - "Recordá las terminaciones de *eu*: *-ei* (-ar) y *-i* sin acento tras consonante en -er/-ir (con tilde en hiatos como *saí*)."
           - "Para *eles/elas* usá *-aram / -eram / -iram* con *-m* final."
         checklist:
           - "Conjugaste verbos de -ar, -er e -ir sin mezclar terminaciones del español."

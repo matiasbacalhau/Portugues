@@ -12,7 +12,7 @@
    "hides": [],
    "ficha": {
     "short": [
-     "Cuando relatamos en pasado lo que alguien dijo, el verbo retrocede un tiempo: presente → imperfeito (*\"Estou pronto\"* → *Ele disse que **estava** pronto*) y perfeito → mais-que-perfeito composto (*\"Viajei\"* → *Ela contou que **tinha viajado***).",
+     "**Tip de uso:** Cuando relatamos en pasado lo que alguien dijo sobre un hecho ya cerrado o pasado, el verbo suele retroceder un tiempo: presente → imperfeito (*\"Estou pronto\"* → *Ele disse que **estava** pronto*) y perfeito → mais-que-perfeito composto (*\"Viajei\"* → *Ela contou que **tinha viajado***). Si el hecho sigue vigente o la secuencia ya queda clara, también es válido conservar el tiempo original.",
      "El futuro (*vou sair / sairei*) retrocede a *ia + infinitivo* (muy común en Brasil) o condicional: *Ele explicou que **ia sair** cedo* / *que **sairia** cedo*.",
      "Las preguntas cerradas se introducen con *perguntar se* (*Ele perguntou **se** eu morava lá*) y las abiertas mantienen el interrogativo (*perguntou **onde / quando** ia ser o evento*).",
      "Los pedidos en imperativo pasan a *pedir que* + imperfeito do subjuntivo (*A Ana pediu que eu **chegasse** cedo*) o, muy usado en el Brasil cotidiano, *pedir para* + infinitivo (*pediu **para eu chegar** cedo*)."
@@ -52,9 +52,9 @@
      ]
     },
     "more": [
-     "Los marcadores de tiempo y lugar también cambian: *hoje → naquele dia*, *amanhã → no dia seguinte*, *ontem → no dia anterior*, *aqui → lá*.",
+     "**Tip de uso:** Cuando el marco cambia respecto al momento original, los marcadores de tiempo y lugar también se adaptan: *hoje → naquele dia*, *amanhã → no dia seguinte*, *ontem → no dia anterior*, *aqui → lá*.",
      "Los posesivos y pronombres se ajustan a quien habla: *meu livro → o livro dele / seu livro*, *eu → ele / ela*.",
-     "Diferencia con el español: para el pluscuamperfecto en Brasil casi siempre se usa *tinha + particípio* (*tinha falado*, *tinha visto*), no *havia*.",
+     "**Tip de uso:** Para el pluscuamperfecto en Brasil predomina *tinha + particípio* (*tinha falado*, *tinha visto*), aunque *havia + particípio* también es gramatical en escritura cuidada.",
      "Cuando el verbo introductor está en presente (*Ela diz que...*), los tiempos verbales no retroceden: *Ela diz que está cansada*."
     ]
    },
@@ -96,7 +96,7 @@
        ],
        "rules": [
         {
-         "text": "Cuando el verbo introductor está en pasado, el presente pasa a imperfeito, el perfeito pasa a *tinha + particípio* y el futuro pasa a *ia + infinitivo* o condicional.",
+         "text": "Cuando el verbo introductor está en pasado y la situación quedó atrás o anclada en ese momento, el presente suele pasar a imperfeito, el perfeito a *tinha + particípio* y el futuro a *ia + infinitivo* o condicional.",
          "correct": true
         },
         {
@@ -383,7 +383,7 @@
         },
         {
          "text": "O produtor perguntou que eu já li o roteiro.",
-         "rule": "Las preguntas cerradas (de sí o no) se introducen con la conjunción condicional, no con *que*."
+         "rule": "Las preguntas cerradas (de sí o no) se introducen con la conjunción subordinativa integrante, no con *que*."
         },
         {
          "text": "O produtor perguntou se eu já leio o roteiro.",
@@ -486,7 +486,7 @@
        "errors": [
         {
          "answer": "viajou",
-         "rule": "Para marcar anterioridad en el relato pasado, usá el mais-que-perfeito composto."
+         "rule": "La consigna pide el *mais-que-perfeito composto* para marcar la anterioridad respecto de *na semana anterior*."
         },
         {
          "answer": "había viajado",
@@ -521,7 +521,7 @@
         },
         {
          "answer": "fez",
-         "rule": "El pretérito perfeito retrocede al mais-que-perfeito composto."
+         "rule": "La consigna pide el retroceso al *mais-que-perfeito composto* (*ter* + participio)."
         }
        ],
        "reviewed": true,
@@ -714,7 +714,10 @@
        "prompt": "Anotação do Tom sobre um pedido da produtora. Há um erro no verbo.",
        "prompt_es": "Anotación del Tom sobre un pedido de la productora. Hay un error en el verbo.",
        "tokens": [
-        "A",
+        "Na",
+        "semana",
+        "passada,",
+        "a",
         "produtora",
         "pediu",
         "que",
@@ -722,19 +725,24 @@
         "mande",
         "o",
         "áudio",
-        "logo."
+        "naquela",
+        "mesma",
+        "tarde."
        ],
-       "wrong": 5,
+       "wrong": 8,
        "corrections": [
         "mandasse"
        ],
-       "rule": "Con *pediu que* en pasado, el verbo subordinado va en imperfeito do subjuntivo.",
+       "rule": "Con *pediu que* en pasado y un plazo ya cerrado (*na semana passada / naquela mesma tarde*), el verbo subordinado va en imperfeito do subjuntivo.",
        "dims": {
         "shift": "imp_subj",
         "verb": "pedir"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "semana",
+        "tarde"
+       ]
       },
       {
        "id": "b1t7-2-ord-contou-tinha",
@@ -1029,7 +1037,7 @@
           },
           {
            "text": "Porque estava ocupada no museu.",
-           "rule": "La entrevista del museu era con la directora.",
+           "rule": "La entrevista del museo era con la directora.",
            "content": true
           },
           {
@@ -1152,7 +1160,8 @@
        "from": "es",
        "source": "Ella contó que había viajado el día anterior.",
        "answers": [
-        "Ela contou que tinha viajado no dia anterior."
+        "Ela contou que tinha viajado no dia anterior.",
+        "Ela contou que havia viajado no dia anterior."
        ],
        "dims": {
         "shift": "perf_mqp",
@@ -1180,27 +1189,34 @@
        "prompt": "Resumo do Tom sobre a ligação de uma ouvinte. Há um erro de tempo verbal.",
        "prompt_es": "Resumen del Tom sobre la llamada de una oyente. Hay un error de tiempo verbal.",
        "tokens": [
-        "A",
+        "Ontem,",
+        "a",
         "ouvinte",
         "perguntou",
         "se",
         "o",
         "posto",
         "abre",
-        "no",
-        "sábado."
+        "naquele",
+        "feriado",
+        "do",
+        "ano",
+        "passado."
        ],
-       "wrong": 6,
+       "wrong": 7,
        "corrections": [
         "abria"
        ],
-       "rule": "En una pregunta indirecta introducida en pasado, el presente retrocede a imperfeito.",
+       "rule": "En una pregunta indirecta introducida en pasado sobre un hecho cerrado, el presente retrocede a imperfeito.",
        "dims": {
         "shift": "perg",
         "verb": "perguntar"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "feriado",
+        "ano"
+       ]
       },
       {
        "id": "b1t7-3-tr-perguntou-onde",
@@ -1412,7 +1428,7 @@
        "errors": [
         {
          "answer": "Ela perguntou que eu morava lá.",
-         "rule": "Las preguntas cerradas llevan conjunción condicional, no *que*."
+         "rule": "Las preguntas cerradas llevan conjunción subordinativa integrante, no *que*."
         }
        ],
        "reviewed": true,
@@ -1445,7 +1461,7 @@
         },
         {
          "who": "me",
-         "text": "Consegui! A assessora explicou que a obra ___ (estar) quase pronta e contou que eles ___ (ter + plantar) vinte árvores novas na semana anterior."
+         "text": "Consegui! Na semana passada, a assessora explicou que a obra ___ (estar) quase pronta e contou que eles ___ (ter + plantar) vinte árvores novas na semana anterior."
         }
        ],
        "gaps": [
@@ -1461,7 +1477,7 @@
          "errors": [
           {
            "answer": "está",
-           "rule": "Con el verbo introductor en pasado, el presente retrocede a imperfeito."
+           "rule": "En un marco pasado cerrado, el presente retrocede a imperfeito."
           },
           {
            "answer": "estaba",
@@ -1481,7 +1497,7 @@
          "errors": [
           {
            "answer": "plantaram",
-           "rule": "Para una acción anterior en el relato pasado, usá el mais-que-perfeito composto."
+           "rule": "La consigna pide el *mais-que-perfeito composto* (*ter* + participio) para la acción anterior."
           },
           {
            "answer": "tinha plantado",
@@ -1535,7 +1551,7 @@
         },
         {
          "who": "me",
-         "text": "Sim, ele garantiu que a equipe ___ (ir + terminar) a pintura na sexta e pediu que os ciclistas ___ (respeitar) a sinalização temporária."
+         "text": "Sim, na entrevista da semana passada ele garantiu que a equipe ___ (ir + terminar) a pintura na sexta seguinte e pediu que os ciclistas ___ (respeitar) a sinalização temporária."
         }
        ],
        "gaps": [
@@ -1552,7 +1568,7 @@
          "errors": [
           {
            "answer": "vai terminar",
-           "rule": "En pasado, el auxiliar del futuro próximo retrocede a imperfeito."
+           "rule": "En un marco pasado cerrado, el auxiliar del futuro próximo retrocede a imperfeito."
           },
           {
            "answer": "ia a terminar",
@@ -1572,7 +1588,7 @@
          "errors": [
           {
            "answer": "respeitem",
-           "rule": "Después de *pediu que* en pasado, usá imperfeito do subjuntivo."
+           "rule": "En un relato pasado cerrado tras *pediu que*, usá imperfeito do subjuntivo."
           },
           {
            "answer": "respeitasse",
@@ -1583,7 +1599,9 @@
        ],
        "reviewed": true,
        "words": [
-        "ir"
+        "ir",
+        "semana",
+        "entrevista"
        ]
       },
       {
@@ -1644,7 +1662,7 @@
          "errors": [
           {
            "answer": "que o programa",
-           "rule": "Las preguntas cerradas usan la conjunción condicional, no *que*."
+           "rule": "Las preguntas cerradas usan la conjunción subordinativa integrante, no *que*."
           }
          ]
         },
@@ -1968,7 +1986,7 @@
        "checklist": [
         "Usaste discurso indireto en pasado con concordancia verbal correcta.",
         "Incluiste al menos una pregunta indirecta y un pedido indirecto.",
-        "El texto fluye con naturalidad en português brasileiro."
+        "El texto fluye con naturalidad en portugués brasileño."
        ],
        "model": "Ontem à tarde conversei por telefone com o diretor do centro cultural do bairro. Ele contou que o espaço tinha reaberto na semana anterior após uma reforma longa. Explicou que o teatro estava funcionando com programação gratuita e que eles iam lançar oficinas de música no mês seguinte. Durante a conversa, ele perguntou se eu conhecia artistas locais interessados em participar e pediu que eu divulgasse o convite entre os meus amigos.",
        "reviewed": true,
@@ -1988,7 +2006,7 @@
    "ficha": {
     "short": [
      "Para marcar **contraste**, además de *mas*, el portugués usa *porém*, *contudo*, *no entanto* y *todavia*. Trampa clave: *todavia* en portugués significa «sin embargo», nunca «todavía» (que se dice *ainda*).",
-     "Para expresar **concesión**, *embora* («aunque») y *mesmo que* exigen siempre **subjuntivo** (*Embora esteja chovendo*). En cambio, *apesar de* va con **sustantivo o infinitivo** (*Apesar da chuva*, *Apesar de estar cansado*).",
+     "Para expresar **concesión**, *embora* («aunque») y *mesmo que* seguidos de verbo conjugado exigen **subjuntivo** (*Embora esteja chovendo*). En cambio, *apesar de* se combina con **sustantivo, pronombre, adjetivo o infinitivo** (*Apesar da chuva*, *Apesar de estar cansado*; con verbo conjugado necesita *que*: *apesar de que*).",
      "Para **causa** usá *porque*, *já que* o *como* (solo al inicio de la oración). Para **consecuencia**, usá *por isso*, *portanto* (en una sola palabra, sin «lo»), *então* o *assim*.",
      "Para **sumar y ordenar** ideas en un texto, usá *além disso* («además»), *também*, *em primeiro lugar*, *por fim* y *enquanto* («mientras», no «en cuanto»)."
     ],
@@ -2170,7 +2188,7 @@
        ],
        "rules": [
         {
-         "text": "*embora* y *mesmo que* exigen siempre verbo en subjuntivo; *apesar de* va seguido de sustantivo o infinitivo.",
+         "text": "*embora* y *mesmo que* seguidos de verbo conjugado exigen subjuntivo; *apesar de* va seguido de sustantivo, pronombre, adjetivo o infinitivo.",
          "correct": true
         },
         {
@@ -2210,7 +2228,7 @@
         }
        ],
        "curiosities": [
-        "A diferencia del español «aunque», que admite indicativo o subjuntivo, *embora* en portugués exige subjuntivo el 100% de las veces."
+        "A diferencia del español «aunque», que admite indicativo o subjuntivo, *embora* seguido de verbo conjugado en portugués exige subjuntivo (también aparece en cláusulas sin verbo como *Embora cansada...*)."
        ],
        "reviewed": true,
        "words": [
@@ -2276,11 +2294,11 @@
         },
         {
          "text": "Embora está cansada, a Ana vai ao debate.",
-         "rule": "La conjunción concesiva *embora* exige siempre el verbo en subjuntivo, nunca en indicativo."
+         "rule": "La conjunción concesiva *embora* seguida de verbo conjugado exige subjuntivo, nunca indicativo."
         },
         {
          "text": "Apesar de esteja cansada, a Ana vai ao debate.",
-         "rule": "*apesar de* se combina con sustantivo o infinitivo, no con verbo conjugado."
+         "rule": "*apesar de* (sin *que*) se combina con sustantivo, pronombre, adjetivo o infinitivo, no con verbo conjugado."
         },
         {
          "text": "Embora cansada estar, a Ana vai ao debate.",
@@ -2423,7 +2441,7 @@
        "errors": [
         {
          "answer": "tem",
-         "rule": "Después de *embora* el verbo va siempre en subjuntivo, nunca en indicativo."
+         "rule": "Después de *embora* seguido de verbo conjugado, el verbo va en modo subjuntivo, no en indicativo."
         }
        ],
        "reviewed": true,
@@ -2496,7 +2514,8 @@
        "answers": [
         "porém",
         "contudo",
-        "todavia"
+        "todavia",
+        "entretanto"
        ],
        "dims": {
         "type": "contraste"
@@ -2601,7 +2620,7 @@
        "errors": [
         {
          "answer": "custa",
-         "rule": "Después de *mesmo que* el verbo va siempre en presente de subjuntivo."
+         "rule": "Después de *mesmo que* el verbo va en modo subjuntivo (presente aquí por el marco temporal)."
         }
        ],
        "reviewed": true,
@@ -2633,7 +2652,7 @@
        "corrections": [
         "seja"
        ],
-       "rule": "La conjunción *embora* exige siempre el verbo en subjuntivo, nunca en indicativo.",
+       "rule": "La conjunción *embora* seguida de verbo conjugado exige modo subjuntivo, nunca indicativo.",
        "dims": {
         "type": "concessao"
        },
@@ -2867,7 +2886,10 @@
        ],
        "wrong": 3,
        "corrections": [
-        "então"
+        "então",
+        "portanto",
+        "assim",
+        "logo"
        ],
        "rule": "La segunda cláusula es consecuencia de la primera, no contraste: hace falta un conector consecutivo.",
        "dims": {
@@ -3084,7 +3106,7 @@
        "corrections": [
         "demore"
        ],
-       "rule": "La locución *mesmo que* exige presente de subjuntivo, no indicativo.",
+       "rule": "La locución *mesmo que* exige modo subjuntivo (presente en esta oración), no indicativo.",
        "dims": {
         "type": "concessao"
        },
@@ -3453,7 +3475,8 @@
           "mas",
           "porém",
           "contudo",
-          "todavia"
+          "todavia",
+          "entretanto"
          ],
          "dims": {
           "type": "contraste"
@@ -3684,7 +3707,7 @@
        "errors": [
         {
          "answer": "faz",
-         "rule": "Después de *embora* el verbo va siempre en subjuntivo."
+         "rule": "Después de *embora* seguido de verbo conjugado, el verbo va en subjuntivo."
         }
        ],
        "reviewed": true,
@@ -3790,7 +3813,7 @@
         "Entre 5 y 7 oraciones."
        ],
        "tips": [
-        "Acordate: *embora* exige siempre subjuntivo (*Embora o bilhete seja caro...*).",
+        "Acordate: *embora* seguido de verbo conjugado exige subjuntivo (*Embora o bilhete seja caro...*).",
         "No confundas *todavia* («sin embargo») con *ainda* («todavía»)."
        ],
        "checklist": [

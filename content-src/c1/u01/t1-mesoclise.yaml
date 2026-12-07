@@ -14,12 +14,12 @@ ficha:
   short:
     - "En el portugués brasileño formal (edictos, oficios, dictámenes jurídicos y textos académicos), el pronombre átono (*se, lhe, nos, o/a*) adopta tres posiciones normativas: **próclise** (antes del verbo), **ênclise** (detrás con guion) y **mesóclise** (en el medio del futuro, entre dos guiones)."
     - "**Próclise obligatoria**: si hay una palabra atractora antes del verbo —negación (*não, nunca, jamais*), adverbio sin pausa (*sempre, já*), relativo/indefinido/interrogativo (*que, quem, todos, ninguém*) o conjunción subordinada (*embora, quando, se*)—, el pronombre va **siempre antes** (*Não se aceita*, *Quem lhe enviou*)."
-    - "**Ênclise obligatoria**: no se inicia oración ni se escribe tras coma sin atractor con pronombre átono; el pronombre va detrás del verbo con guion (*Informa-se que*, *Trata-se de*, *Envie-nos*, *Apresentou-lhe*)."
+    - "**Ênclise obligatoria**: no se inicia oración ni va el verbo inmediatamente después de coma sin atractor con pronombre átono; el pronombre va detrás del verbo con guion (*Informa-se que*, *Trata-se de*, *Envie-nos*, *Apresentou-lhe*). En *futuro do presente / do pretérito* nunca se usa ênclise (sin atractor piden mesóclise)."
     - "**Mesóclise**: exclusiva del *futuro do presente* y del *futuro do pretérito* **sin palabra atractora** delante (*Far-se-á*, *Dir-se-ia*, *Entregar-lhe-emos*, *Realizar-se-ão*). Si aparece cualquier atractor, **gana la próclise** (*Não se fará*, *Nunca lhe diria*)."
   table:
     head: ["Contexto formal", "Posición", "Regla clave", "Ejemplo"]
     rows:
-      - ["Inicio de oración o tras pausa", "Ênclise", "Verbo + guion + pronombre", "Informa-se que o prazo encerra hoje."]
+      - ["Inicio de oración o verbo tras coma (no futuro)", "Ênclise", "Verbo + guion + pronombre", "Informa-se que o prazo encerra hoje."]
       - ["Con atractor (não, que, sempre...)", "Próclise", "Atractor + pronombre + verbo", "Não se admite recurso fora do prazo."]
       - ["Futuro (pres./pret.) sin atractor", "Mesóclise", "Raíz + pronombre + desinencia", "Realizar-se-ão novas audiências."]
       - ["Futuro con atractor (não, nunca...)", "Próclise", "La próclise vence a la mesóclise", "Nunca lhe diria algo infundado."]
@@ -111,7 +111,7 @@ steps:
           - {pt: "Embora se reconheça o esforço, o prazo expirou.", highlight: "se reconheça"}
           - {pt: "Quando nos enviarem a ata, responderemos.", highlight: "nos enviarem"}
         rules:
-          - {text: "Una pausa marcada por coma bloquea la atracción y pide ênclise; en cambio, conjunciones subordinadas como *embora* y *quando* exigen próclise.", correct: true}
+          - {text: "Una pausa marcada por coma inmediatamente antes del verbo (en presente, pasado o imperativo, sin atractor) bloquea la atracción y pide ênclise; en cambio, conjunciones subordinadas como *embora* y *quando* exigen próclise.", correct: true}
           - {text: "Después de una coma siempre se exige próclise en portugués formal."}
           - {text: "Las conjunciones subordinadas piden ênclise detrás del verbo."}
         apply:
@@ -746,7 +746,7 @@ steps:
           - "Incluí al menos una próclise con *já*, *sempre*, *embora* o *não*. Entre 4 y 6 oraciones."
         tips:
           - "Podés abrir con *Prezado Coordenador,* y cerrar con *Atenciosamente,*."
-          - "Recordá que después de una coma sin atractor corresponde ênclise (*Contudo, apresentou-lhe...*)."
+          - "Recordá que cuando el verbo va justo después de una coma sin atractor corresponde ênclise —o mesóclise si está en futuro (*Contudo, apresentou-lhe...*)."
         checklist:
           - "Usaste tono institucional coherente de principio a fin."
           - "No combinaste ênclise con futuro ni mesóclise con atractor."

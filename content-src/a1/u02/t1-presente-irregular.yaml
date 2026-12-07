@@ -13,7 +13,7 @@ hides: []
 ficha:
   short:
     - "Los cinco verbos irregulares más frecuentes en el día a día son *ter*, *ir*, *fazer*, *poder* y *querer*."
-    - "*poder* y *querer* nunca llevan diptongo en portugués: *posso / pode / podemos / podem* y *quero / quer / queremos / querem* (nunca *puedo* ni *quiero*)."
+    - "En el presente de indicativo, *poder* y *querer* no llevan los diptongos *ue/ie* del español: *posso / pode / podemos / podem* y *quero / quer / queremos / querem* (en subjuntivo sí existe *queira*)."
     - "*ter* cambia en *eu* (*tenho*), en *você/ele/a gente* (*tem*) y lleva acento circunflejo en el plural (*vocês/eles têm*). Además funciona como *haber*: *Tem café na cozinha* ('Hay café en la cocina')."
     - "*ir* es completamente irregular: *vou*, *vai*, *vamos*, *vão*. *fazer* lleva *ç* en *eu* (*faço*) y *z* en el resto (*faz*, *fazemos*, *fazem*)."
   table:
@@ -25,9 +25,9 @@ ficha:
       - ["vocês · eles · elas", "têm", "vão", "fazem", "podem", "querem"]
   more:
     - "*tem* y *têm*: al hablar suenan prácticamente igual en casi todo Brasil; al escribir, el acento circunflejo marca que el sujeto es plural (*Eles têm dois cachorros*)."
-    - "*ter* existencial: en Brasil, para decir 'hay' en la lengua hablada y escrita cotidiana se usa *tem* (siempre en singular): *Tem um bar na esquina*, *Tem muita gente na praia*. *Há* existe pero suena formal."
+    - "*ter* existencial (Tip de uso): en Brasil, para decir 'hay' en el habla y en la escritura cotidiana se usa *tem* (siempre en singular): *Tem um bar na esquina*, *Tem muita gente na praia*. En textos formales y exámenes suele preferirse *há*."
     - "*ir* + destino: para un paseo corto se usa *ir a* (*vou ao cinema*, *vou à praia*) o *ir para* (*vou para o centro*); en la charla brasileña *ir pra* es omnipresente."
-    - "*fazer* en *eu* se escribe *faço* con cedilla (*ç*) para mantener el sonido de *s* antes de *o*; en *ele faz* no lleva *-e* final, igual que *ele quer*."
+    - "*fazer* en *eu* es irregular (*faço*, con *ç*, heredado del latín *facio*, con sonido /s/ frente a la /z/ de *fazer*); en *ele faz* no lleva *-e* final, igual que *ele quer*."
     - "Como en los regulares, *você* y *a gente* siguen yendo con la tercera del singular: *você vai*, *a gente faz*, *você pode*."
 
 steps:
@@ -66,7 +66,7 @@ steps:
           - {pt: "A Ana pode ajudar agora.", highlight: "pode"}
           - {pt: "Eu quero ir ao cinema e o Leo quer ir ao parque.", highlight: "quero"}
         rules:
-          - {text: "En *poder* y *querer* no hay diptongo (*ue/ie*), y en *eu* aparecen formas propias (*faço*, *posso*, *quero*); en tercera del singular *fazer* y *querer* pierden la *-e* final.", correct: true}
+          - {text: "En el presente de indicativo *poder* y *querer* no tienen diptongo (*ue/ie*), *fazer* y *poder* cambian la raíz en *eu* (*faço*, *posso*) mientras *querer* es regular en *eu*, y en 3.ª singular *faz* y *quer* pierden la *-e* final.", correct: true}
           - {text: "En portugués *poder* y *querer* cambian la vocal por *ue* y *ie*, igual que en español."}
           - {text: "Todos los verbos terminan en *-e* en la forma de *ele*."}
         apply:
@@ -95,7 +95,7 @@ steps:
         prompt_es: "La Mia invita al Tom a cenar afuera. ¿Qué frase está bien?"
         options:
           - {text: "Você quer ir a um restaurante hoje?", correct: true}
-          - {text: "Você quiere ir a um restaurante hoje?", rule: "En portugués *querer* nunca diptonga y pierde la *-e* final en tercera del singular."}
+          - {text: "Você quiere ir a um restaurante hoje?", rule: "En el presente de indicativo *querer* no diptonga (*ie*) y pierde la *-e* final en tercera del singular."}
           - {text: "Você queres ir a um restaurante hoje?", rule: "*você* conjuga en tercera persona, sin *-s* final."}
           - {text: "Você quero ir a um restaurante hoje?", rule: "Esa forma es la de *eu*; acá el sujeto es *você*."}
         dims: {person: ele}
@@ -147,7 +147,7 @@ steps:
         tokens: ["Eu", "puedo", "chegar", "às", "sete", "no", "bar."]
         wrong: 1
         corrections: ["posso"]
-        rule: "En portugués *poder* no diptonga: la primera persona es irregular y se escribe con doble *s*."
+        rule: "En portugués *poder* no diptonga en *ue*: la primera persona es irregular y se escribe con doble *s*."
         dims: {person: eu}
         reviewed: true
 
@@ -237,7 +237,7 @@ steps:
         tokens: ["O", "Tom", "quiere", "comprar", "um", "mapa", "novo."]
         wrong: 2
         corrections: ["quer"]
-        rule: "En portugués *querer* no diptonga y la tercera del singular termina en *-r*, sin *-e*."
+        rule: "En el presente de indicativo *querer* no diptonga y la tercera del singular termina en *-r*, sin *-e*."
         dims: {person: ele}
         reviewed: true
 
@@ -259,7 +259,7 @@ steps:
         tokens: ["Vocês", "poden", "trazer", "as", "dúvidas", "para", "a", "aula."]
         wrong: 1
         corrections: ["podem"]
-        rule: "En portugués la tercera del plural termina en *-m*, nunca en *-n*."
+        rule: "En este verbo la tercera del plural termina en *-m*, nunca en *-n*."
         dims: {person: eles}
         reviewed: true
 
@@ -281,7 +281,7 @@ steps:
         options:
           - {text: "O que vocês fazem no domingo?", correct: true}
           - {text: "O que vocês faz no domingo?", rule: "*vocês* es plural: el verbo va en la forma de plural."}
-          - {text: "O que vocês fazen no domingo?", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+          - {text: "O que vocês fazen no domingo?", rule: "En este verbo la tercera del plural termina en *-m*, nunca en *-n*."}
         dims: {person: eles}
         reviewed: true
 
@@ -342,7 +342,7 @@ steps:
         tokens: ["O", "Leo", "e", "o", "Tom", "queren", "ir", "ao", "bar."]
         wrong: 5
         corrections: ["querem"]
-        rule: "La tercera del plural termina en *-m*, nunca en *-n*."
+        rule: "En este verbo la tercera del plural termina en *-m*, nunca en *-n*."
         dims: {person: eles}
         reviewed: true
 
@@ -380,7 +380,7 @@ steps:
             options:
               - {text: "Ela pode ir ao bar depois do filme.", correct: true}
               - {text: "Ela vai ao parque às três.", rule: "La Mia trabaja hasta las cinco.", content: true}
-              - {text: "Ela puede ir depois do filme.", rule: "*poder* no diptonga en portugués."}
+              - {text: "Ela puede ir depois do filme.", rule: "*poder* no diptonga en *ue*."}
             dims: {person: ele}
           - tag: a1.presente.irregular
             prompt: "O que o Rafa e a Ana planejam no parque?"
@@ -447,8 +447,8 @@ steps:
         answers: ["Eles querem ir ao cinema.", "Eles querem ir para o cinema.", "Querem ir ao cinema."]
         dims: {person: eles}
         errors:
-          - {answer: "Eles quieren ir ao cinema.", rule: "*querer* no diptonga en portugués y la tercera del plural termina en *-m*."}
-          - {answer: "Eles queren ir ao cinema.", rule: "La tercera del plural termina en *-m*, nunca en *-n*."}
+          - {answer: "Eles quieren ir ao cinema.", rule: "En el presente de indicativo *querer* no diptonga y la tercera del plural termina en *-m*."}
+          - {answer: "Eles queren ir ao cinema.", rule: "En este verbo la tercera del plural termina en *-m*, nunca en *-n*."}
         reviewed: true
 
       - id: u2t1-3-se-voce-vai-s
@@ -513,8 +513,8 @@ steps:
             answers: ["posso", "quero", "vou"]
             dims: {person: eu}
             errors:
-              - {answer: "puedo", rule: "*poder* no diptonga en portugués."}
-              - {answer: "quiero", rule: "*querer* no diptonga en portugués."}
+              - {answer: "puedo", rule: "*poder* no diptonga en *ue*."}
+              - {answer: "quiero", rule: "*querer* no diptonga en *ie*."}
               - {answer: "pode", rule: "Esa es la forma de *você/ele*; el sujeto es *eu*."}
         reviewed: true
 
@@ -544,7 +544,7 @@ steps:
             answers: ["quero", "vou", "posso"]
             dims: {person: eu}
             errors:
-              - {answer: "quiero", rule: "*querer* no diptonga en portugués."}
+              - {answer: "quiero", rule: "*querer* no diptonga en *ie*."}
               - {answer: "quer", rule: "Esa es la forma de *você/ele*; el sujeto es *eu*."}
         reviewed: true
 
@@ -610,7 +610,7 @@ steps:
         dims: {person: nos}
         errors:
           - {answer: "podem", rule: "Esa es la forma de *vocês/eles*; el sujeto es *nós*."}
-          - {answer: "puedo", rule: "*poder* no diptonga en portugués y el sujeto es *nós*."}
+          - {answer: "puedo", rule: "*poder* no diptonga en *ue* y el sujeto es *nós*."}
         reviewed: true
 
       # Reserva
@@ -654,7 +654,7 @@ steps:
         answers: ["quer"]
         dims: {person: ele}
         errors:
-          - {answer: "quiere", rule: "*querer* no diptonga en portugués y termina en *-r*."}
+          - {answer: "quiere", rule: "En el presente de indicativo *querer* no diptonga y termina en *-r*."}
           - {answer: "quero", rule: "Esa es la forma de *eu*; el sujeto es *a Mia*."}
         reviewed: true
 

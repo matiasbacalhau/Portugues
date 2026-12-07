@@ -15,18 +15,18 @@ ficha:
     - "Los verbos reflexivos llevan un pronombre que concuerda con el sujeto: *eu me*, *você/ele/ela/a gente se*, *nós nos*, *vocês/eles/elas se*."
     - "Trampa clave para hispanohablantes: *acordar* («despertarse») y *dormir* («dormirse») **no llevan pronombre** en portugués (*Eu acordo às sete*, *Eu durmo cedo* — nunca ~~Eu me acordo~~)."
     - "Con *você*, el pronombre reflexivo estándar es **se** (*Você se sente bem?*, *Não se preocupe!*), no *te*."
-    - "En Brasil el pronombre suele ir **antes del verbo**, pero al escribir colocá siempre el sujeto o una negación/adverbio delante (*Eu me levanto*, *Nós nos encontramos*, *Nunca me esqueço*)."
+    - "Tip de uso: en Brasil el pronombre suele ir **antes del verbo**, y al escribir conviene poner un sujeto o negación/adverbio delante (*Eu me levanto*, *Nós nos encontramos*, *Nunca me esqueço*), aunque también es correcta la ênclise formal (*Levanto-me*, *Encontramo-nos*)."
   table:
-    head: ["Sujeito", "Pronome", "Exemplo reflexivo", "Nota para hispanohablantes"]
+    head: ["Sujeto", "Pronombre", "Ejemplo reflexivo", "Nota para hispanohablantes"]
     rows:
-      - ["eu", "me", "Eu me levanto às sete.", "Con *acordar* y *dormir*: sin pronombre (*Eu acordo*)."]
-      - ["você / ele / ela", "se", "Você se sente bem hoje?", "Con *você* va *se*, nunca *te*."]
+      - ["eu", "me", "Eu me levanto às sete.", "Con *acordar* y *dormir* ('despertarse/dormirse'): sin pronombre (*Eu acordo*)."]
+      - ["você / ele / ela", "se", "Você se sente bem hoje?", "Como reflexivo estándar con *você* se usa *se*."]
       - ["a gente", "se", "A gente se encontra no café.", "*a gente* siempre conjuga en 3.ª singular."]
       - ["nós", "nos", "Nós nos lembramos da rua.", "Verbo en 1.ª plural + *nos*."]
       - ["vocês / eles / elas", "se", "Eles se divertem no Rio.", "Mismo pronombre *se* en 3.ª plural."]
   more:
     - "Verbos reflexivos muy frecuentes en la rutina y el trato diario: *levantar-se*, *sentar-se*, *vestir-se*, *sentir-se*, *chamar-se*, *lembrar-se de*, *esquecer-se de*, *encontrar-se*, *preocupar-se*, *divertir-se*."
-    - "En el portugués hablado de Brasil, verbos como *casar*, *mudar* y *deitar* se usan muchas veces sin pronombre (*Eles casaram*, *Eu mudei de casa*), mientras *sentir-se*, *preocupar-se*, *divertir-se* y *levantar-se* conservan el pronombre."
+    - "En el portugués hablado de Brasil, verbos como *casar*, *mudar*, *deitar*, *levantar* y *sentar* se usan muchas veces sin pronombre (*Eles casaram*, *Eu levanto às seis*), mientras *sentir-se*, *preocupar-se* y *divertir-se* suelen conservar el pronombre."
     - "Ojo con la preposición *de* en *lembrar-se de* y *esquecer-se de*: *Eu me lembro do nome*, *Ela se esquece da chave*."
     - "Cuidá la ortografía del presente en portugués (sin diptongación del español): *ele se sente* (no ~~siente~~), *eles se divertem* (no ~~divierten~~), *a gente se senta* (no ~~sienta~~)."
 
@@ -83,8 +83,8 @@ steps:
         prompt_es: "El Leo quiere decir que se despierta a las siete de la mañana. ¿Qué frase está bien?"
         options:
           - {text: "Eu acordo às sete da manhã.", correct: true}
-          - {text: "Eu me acordo às sete da manhã.", rule: "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."}
-          - {text: "Eu se acordo às sete da manhã.", rule: "Además de que *acordar* no lleva pronombre, *se* no concuerda con *eu*."}
+          - {text: "Eu me acordo às sete da manhã.", rule: "A diferencia del español, *acordar* ('despertarse') no lleva pronombre reflexivo en portugués estándar."}
+          - {text: "Eu se acordo às sete da manhã.", rule: "Además de que *acordar* ('despertarse') no lleva pronombre, *se* no concuerda con *eu*."}
         dims: {person: eu, kind: assimetrico}
         reviewed: true
 
@@ -147,7 +147,7 @@ steps:
         dims: {person: eu, kind: reflexivo}
         errors:
           - {answer: "se levanto", rule: "Con *eu*, el pronombre reflexivo es el de primera persona singular."}
-          - {answer: "levanto", rule: "Este verbo lleva pronombre reflexivo antes de la forma conjugada."}
+          - {answer: "levanto", rule: "La consigna pide conjugar la forma pronominal (*levantar-se*)."}
         reviewed: true
 
       - id: a2t8-2-gap-voce-sentir
@@ -197,7 +197,7 @@ steps:
         answers: ["acordo"]
         dims: {person: eu, kind: assimetrico}
         errors:
-          - {answer: "me acordo", rule: "A diferencia del español, *acordar* no lleva pronombre reflexivo en portugués."}
+          - {answer: "me acordo", rule: "A diferencia del español, *acordar* ('despertarse') no lleva pronombre reflexivo en portugués estándar."}
         reviewed: true
 
       - id: a2t8-2-gap-ela-preocupar
@@ -403,7 +403,7 @@ steps:
         tag: a2.reflexivos
         from: es
         source: "Me levanto a las siete todos los días."
-        answers: ["Eu me levanto às sete todos os dias."]
+        answers: ["Eu me levanto às sete todos os dias.", "Levanto-me às sete todos os dias."]
         dims: {person: eu, kind: reflexivo}
         errors:
           - {answer: "Eu se levanto às sete todos os dias.", rule: "Con *eu*, el pronombre reflexivo es el de primera persona singular."}
@@ -429,7 +429,7 @@ steps:
         answers: ["Eu acordo cedo todos os dias.", "Acordo cedo todos os dias."]
         dims: {person: eu, kind: assimetrico}
         errors:
-          - {answer: "Eu me acordo cedo todos os dias.", rule: "En portugués, *acordar* no lleva pronombre reflexivo."}
+          - {answer: "Eu me acordo cedo todos os dias.", rule: "En portugués estándar, *acordar* ('despertarse') no lleva pronombre reflexivo."}
         reviewed: true
 
       - id: a2t8-3-se-eles-nos
@@ -459,9 +459,9 @@ steps:
       - id: a2t8-3-se-eu-te-lembro
         type: spot-error
         tag: a2.reflexivos
-        prompt: "Frase do Rafa na conversa. Há um erro."
-        prompt_es: "Frase del Rafa en la conversación. Hay un error."
-        tokens: ["Eu", "te", "lembro", "muito", "bem", "daquele", "dia."]
+        prompt: "O Rafa conta uma lembrança própria na conversa. Há um erro."
+        prompt_es: "El Rafa cuenta un recuerdo propio en la conversación. Hay un error."
+        tokens: ["Eu", "se", "lembro", "muito", "bem", "daquele", "dia."]
         wrong: 1
         corrections: ["me"]
         rule: "Para hablar de un recuerdo propio con *eu*, el pronombre reflexivo es el de primera persona singular."
@@ -523,7 +523,7 @@ steps:
         reserve: true
         from: es
         source: "Nos encontramos en la plaza a las seis."
-        answers: ["Nós nos encontramos na praça às seis."]
+        answers: ["Nós nos encontramos na praça às seis.", "Encontramo-nos na praça às seis.", "A gente se encontra na praça às seis."]
         dims: {person: nos, kind: reflexivo}
         errors:
           - {answer: "Nós se encontramos na praça às seis.", rule: "Con *nós*, hace falta el pronombre reflexivo de primera persona plural."}
@@ -580,7 +580,7 @@ steps:
             answers: ["acordo"]
             dims: {person: eu, kind: assimetrico}
             errors:
-              - {answer: "me acordo", rule: "En portugués *acordar* no es reflexivo."}
+              - {answer: "me acordo", rule: "En portugués estándar *acordar* ('despertarse') no es reflexivo."}
         reviewed: true
 
       - id: a2t8-4-gap-eu-preocupar
@@ -644,7 +644,7 @@ steps:
             answers: ["nos encontramos"]
             dims: {person: nos, kind: reflexivo}
             errors:
-              - {answer: "se encontramos", rule: "*Eu e o Rafa* equivale a *nós*."}
+              - {answer: "se encontramos", rule: "El sujeto es *Nós*, que pide el pronombre reflexivo de primera persona plural."}
           - tag: a2.reflexivos
             answers: ["se diverte"]
             dims: {person: ele, kind: reflexivo}
@@ -743,7 +743,7 @@ steps:
           - "Usaste *você se...* (sin *te*)."
           - "Combinaste el encuentro con *nós nos...* o *a gente se...*."
           - "Incluiste *não se preocupe* en un contexto natural."
-        model: "Oi, Leo! Você se sente melhor daquela gripe hoje? Não se preocupe com o trabalho, o mais importante é descansar. Se você estiver disposto no sábado, nós nos encontramos na praça às dez para tomar um café. A gente se senta na sombra e conversa com calma. Tenho certeza de que nós nos divertimos bastante!"
+        model: "Oi, Leo! Você se sente melhor daquela gripe hoje? Não se preocupe com o trabalho, o mais importante é descansar. Se você estiver disposto no sábado, nós nos encontramos na praça às dez para tomar um café. A gente se senta na sombra e conversa com calma. Tenho certeza de que vamos nos divertir bastante!"
         reviewed: true
 
       - id: a2t8-5-wf-semana

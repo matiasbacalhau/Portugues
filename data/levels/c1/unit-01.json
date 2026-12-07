@@ -14,7 +14,7 @@
     "short": [
      "En el portugués brasileño formal (edictos, oficios, dictámenes jurídicos y textos académicos), el pronombre átono (*se, lhe, nos, o/a*) adopta tres posiciones normativas: **próclise** (antes del verbo), **ênclise** (detrás con guion) y **mesóclise** (en el medio del futuro, entre dos guiones).",
      "**Próclise obligatoria**: si hay una palabra atractora antes del verbo —negación (*não, nunca, jamais*), adverbio sin pausa (*sempre, já*), relativo/indefinido/interrogativo (*que, quem, todos, ninguém*) o conjunción subordinada (*embora, quando, se*)—, el pronombre va **siempre antes** (*Não se aceita*, *Quem lhe enviou*).",
-     "**Ênclise obligatoria**: no se inicia oración ni se escribe tras coma sin atractor con pronombre átono; el pronombre va detrás del verbo con guion (*Informa-se que*, *Trata-se de*, *Envie-nos*, *Apresentou-lhe*).",
+     "**Ênclise obligatoria**: no se inicia oración ni va el verbo inmediatamente después de coma sin atractor con pronombre átono; el pronombre va detrás del verbo con guion (*Informa-se que*, *Trata-se de*, *Envie-nos*, *Apresentou-lhe*). En *futuro do presente / do pretérito* nunca se usa ênclise (sin atractor piden mesóclise).",
      "**Mesóclise**: exclusiva del *futuro do presente* y del *futuro do pretérito* **sin palabra atractora** delante (*Far-se-á*, *Dir-se-ia*, *Entregar-lhe-emos*, *Realizar-se-ão*). Si aparece cualquier atractor, **gana la próclise** (*Não se fará*, *Nunca lhe diria*)."
     ],
     "table": {
@@ -26,7 +26,7 @@
      ],
      "rows": [
       [
-       "Inicio de oración o tras pausa",
+       "Inicio de oración o verbo tras coma (no futuro)",
        "Ênclise",
        "Verbo + guion + pronombre",
        "Informa-se que o prazo encerra hoje."
@@ -318,7 +318,7 @@
        ],
        "rules": [
         {
-         "text": "Una pausa marcada por coma bloquea la atracción y pide ênclise; en cambio, conjunciones subordinadas como *embora* y *quando* exigen próclise.",
+         "text": "Una pausa marcada por coma inmediatamente antes del verbo (en presente, pasado o imperativo, sin atractor) bloquea la atracción y pide ênclise; en cambio, conjunciones subordinadas como *embora* y *quando* exigen próclise.",
          "correct": true
         },
         {
@@ -1835,7 +1835,7 @@
        ],
        "tips": [
         "Podés abrir con *Prezado Coordenador,* y cerrar con *Atenciosamente,*.",
-        "Recordá que después de una coma sin atractor corresponde ênclise (*Contudo, apresentou-lhe...*)."
+        "Recordá que cuando el verbo va justo después de una coma sin atractor corresponde ênclise —o mesóclise si está en futuro (*Contudo, apresentou-lhe...*)."
        ],
        "checklist": [
         "Usaste tono institucional coherente de principio a fin.",
@@ -1878,10 +1878,10 @@
    "hides": [],
    "ficha": {
     "short": [
-     "Verbos impersonales: **haver** existencial (*Houve muitos debates*, *Havia poucas vagas*, *Deve haver soluções*) y **fazer** de tiempo transcurrido (*Faz três anos*) van **siempre en singular**, incluso con auxiliar. En cambio, **existir** concorda normalmente (*Existem muitas soluções*).",
-     "Partícula **se**: sin preposición detrás del verbo es **pasiva** y el verbo concuerda con el sustantivo (*Vendem-se livros*, *Analisam-se os dados*). Con preposición (*de*, *em*, *a*), indetermina el sujeto y el verbo queda **siempre en singular** (*Precisa-se de voluntários*, *Trata-se de temas urgentes*).",
-     "Porcentajes y partitivos: con *a maioria de* + plural se admite singular o plural (*A maioria dos alunos concorda / concordam*). Con porcentajes, el verbo concuerda con el determinante o con el número (*30% da população apoia*, *20% dos leitores preferem*).",
-     "Trampas nominales: **anexo / anexa** concuerda con el sustantivo (*Seguem anexas as planilhas*); **meio** adverbio es invariable (*meio cansada*), pero como numeral varía (*meia hora*); **obrigado / obrigada** concuerda con quien habla; **é proibido** solo concuerda en femenino si hay artículo (*É proibido entrada* vs. *É proibida a entrada*)."
+     "Verbos impersonales: **haver** existencial (*Houve muitos debates*, *Havia poucas vagas*, *Deve haver soluções*) y **fazer** de tiempo transcurrido (*Faz três anos*) van **siempre en singular**, incluso con auxiliar. En cambio, **existir** concuerda normalmente (*Existem muitas soluções*).",
+     "Partícula **se**: con verbo transitivo directo o bitransitivo (sin preposición en el paciente) es **apassivadora** y el verbo concuerda con el sujeto (*Vendem-se livros*, *Entregam-se diplomas aos alunos*). Con verbo intransitivo, de enlace o transitivo indirecto (con preposición como *de, em, a*), indetermina el sujeto y el verbo queda **siempre en singular** (*Precisa-se de voluntários*, *Vive-se bem*, *É-se feliz*).",
+     "Porcentajes y partitivos: con *a maioria de* + plural se admite singular o plural (*A maioria dos alunos concorda / concordam*). Con porcentajes + especificador singular o plural, el verbo puede concordar con el determinante o con el número (*30% da população apoia / apoiam*, *20% dos leitores preferem*).",
+     "Trampas nominales: **anexo / anexa** concuerda con el sustantivo (*Seguem anexas as planilhas*); **meio** adverbio es invariable (*meio cansada*), pero como numeral varía (*meia hora*); **obrigado / obrigada** concuerda con quien habla; **é proibido** solo concuerda en femenino cuando hay determinante —artículo, demostrativo o posesivo— (*É proibido entrada* vs. *É proibida a entrada*)."
     ],
     "table": {
      "head": [
@@ -1898,22 +1898,22 @@
        "Houve muitos debates; faz três anos."
       ],
       [
-       "*se* apassivador (VTD)",
-       "concorda com o sujeito",
+       "*se* apassivador (VTD/VTDI)",
+       "concorda com o sujeito paciente",
        "deixar no singular (*Vende-se livros*)",
-       "Vendem-se livros; analisam-se os dados."
+       "Vendem-se livros; entregam-se diplomas aos alunos."
       ],
       [
-       "*se* indeterminado (VTI)",
+       "*se* indeterminado (VTI/VI/VL)",
        "sempre no singular",
-       "pluralizar (*Precisam-se de...*, *Tratam-se de...*)",
-       "Precisa-se de voluntários; trata-se de temas urgentes."
+       "pluralizar (*Precisam-se de...*, *Vivem-se bem*)",
+       "Precisa-se de voluntários; vive-se bem aqui."
       ],
       [
        "Porcentagens / partitivos",
-       "concorda com o especificador",
-       "misturar singular e plural sem critério",
-       "30% da população apoia; 20% dos leitores preferem."
+       "concorda com o determinante ou o numeral",
+       "erro de número fora da regra",
+       "30% da população apoia / apoiam; 20% dos leitores preferem."
       ],
       [
        "Nominal (*anexo*, *meio*, *proibido*)",
@@ -1926,7 +1926,7 @@
     "more": [
      "En locuciones verbales con *haver* existencial, la impersonalidad sube al verbo auxiliar: *Deve haver soluções* (nunca ~~Devem haver~~), *Pode haver atrasos* (nunca ~~Podem haver~~).",
      "*Bastante* es adverbio invariable delante de adjetivos o verbos (*Estavam bastante satisfeitos*), pero es adjetivo variable cuando significa 'muchos' delante de sustantivo plural (*Havia bastantes argumentos*).",
-     "Con *é bom*, *é necessário* y *é proibido*, el determinante decide: sin artículo quedan en masculino neutro (*É proibido entrada*); con artículo concuerdan (*É proibida a entrada*).",
+     "Con *é bom*, *é necessário* y *é proibido*, el determinante (artículo, demostrativo o posesivo) decide: sin determinante quedan en masculino neutro (*É proibido entrada*); con determinante concuerdan (*É proibida a entrada*, *É proibida essa entrada*).",
      "En agradecimientos formales e informales, *obrigado / obrigada* concuerda con el género de quien habla, no de quien escucha: una mujer siempre dice *obrigada*."
     ]
    },
@@ -2008,7 +2008,7 @@
         }
        ],
        "curiosities": [
-        "En español también es norma culta *Hubo muchos debates* y *Hace tres años*, pero en portugués la impersonalidad también alcanza al auxiliar (*Deve haver soluções*)."
+        "En español también se usa singular con *haber* (*Hubo muchos debates*, *Debe haber soluciones*); en portugués el plural coloquial (*houveram*, *devem haver*) es frecuente al hablar, pero se evita en la norma culta."
        ],
        "reviewed": true,
        "words": [
@@ -2049,7 +2049,7 @@
        ],
        "rules": [
         {
-         "text": "Sin preposición después del verbo (*se* pasivo), el verbo concuerda con el sustantivo; con preposición (*de*, *em*, *a*), el verbo queda siempre en singular.",
+         "text": "Con verbo transitivo directo (*se* apassivador), el verbo concuerda con el sujeto paciente; con verbo transitivo indirecto (con preposición) o intransitivo, el sujeto es indeterminado y el verbo queda siempre en singular.",
          "correct": true
         },
         {
@@ -2191,7 +2191,7 @@
        ],
        "rules": [
         {
-         "text": "*Meio* es invariable como adverbio ('un poco') y variable como numeral ('mitad'); *é proibido* solo concuerda en femenino cuando hay artículo delante del sustantivo.",
+         "text": "*Meio* es invariable como adverbio ('un poco') y variable como numeral ('mitad'); *é proibido* solo concuerda en femenino cuando hay determinante (artículo, demostrativo o posesivo) delante del sustantivo.",
          "correct": true
         },
         {
@@ -2239,15 +2239,15 @@
        "prompt_es": "La Ana le agradece al Rafa por la revisión del boletín. ¿Qué frase sigue la concordancia nominal estándar?",
        "options": [
         {
-         "text": "Muito obrigada pela revisão cuidadosa, Ana.",
+         "text": "Rafa, muito obrigada pela revisão cuidadosa.",
          "correct": true
         },
         {
-         "text": "Muito obrigado pela revisão cuidadosa, Rafa.",
+         "text": "Rafa, muito obrigado pela revisão cuidadosa.",
          "rule": "Quien agradece es mujer, así que el adjetivo de agradecimiento concuerda en femenino."
         },
         {
-         "text": "Fiquei bastantes satisfeita com a revisão, Rafa.",
+         "text": "Rafa, fiquei bastantes satisfeita com a revisão.",
          "rule": "Cuando modifica a un adjetivo, el intensificador funciona como adverbio invariable."
         }
        ],
@@ -2703,7 +2703,7 @@
        "corrections": [
         "proibido"
        ],
-       "rule": "Sin artículo delante del sustantivo, la expresión se mantiene en masculino neutro.",
+       "rule": "Sin determinante delante del sustantivo, la expresión se mantiene en masculino neutro.",
        "dims": {
         "case": "nominal"
        },
@@ -3339,17 +3339,12 @@
         {
          "tag": "c1.concordancia",
          "answers": [
-          "apoia"
+          "apoia",
+          "apoiam"
          ],
          "dims": {
           "case": "porcentagem"
-         },
-         "errors": [
-          {
-           "answer": "apoiam",
-           "rule": "Con porcentaje seguido de determinante singular (*da população*), el verbo queda en singular."
-          }
-         ]
+         }
         },
         {
          "tag": "c1.concordancia",
@@ -3582,7 +3577,7 @@
         "Entre 5 y 7 oraciones."
        ],
        "tips": [
-        "Chequeá si el verbo con *se* lleva preposición (*precisa-se de*, *trata-se de* siempre en singular; *analisam-se os dados* en plural).",
+        "Chequeá si el verbo con *se* lleva preposición rígida (VTI *precisa-se de*, *trata-se de* siempre en singular) o paciente directo (*analisam-se os dados* en plural).",
         "Recordá que *anexo* varía en género y número igual que cualquier adjetivo."
        ],
        "checklist": [
@@ -3607,12 +3602,12 @@
         "Entre 5 y 7 oraciones."
        ],
        "tips": [
-        "Con *é proibido*, ponelo en femenino solo si el sustantivo lleva artículo (*é proibida a entrada*).",
+        "Con *é proibido*, ponelo en femenino solo si el sustantivo lleva determinante (*é proibida a entrada*).",
         "*Meio* con sentido de 'un poco' es siempre invariable (*meio sobrecarregada*)."
        ],
        "checklist": [
-        "Concordaste los porcentajes con su determinante.",
-        "Aplicaste bien la regla de artículo en *é proibido / proibida*.",
+        "Concordaste los porcentajes con su determinante o numeral.",
+        "Aplicaste bien la regla de determinante en *é proibido / proibida*.",
         "Usaste *meio* o *bastante(s)* sin errores de flexión."
        ],
        "model": "A Universidade divulga hoje os dados da consulta sobre o novo laboratório de mídia. Segundo o levantamento, 40% da comunidade apoia o funcionamento aos sábados, e 25% dos estudantes preferem agendar horários à noite. Existem bastantes demandas por equipamentos atualizados, e deve haver um novo edital ainda neste semestre. A equipe esteve meio sobrecarregada durante a apuração, mas entregou o relatório no prazo. Com a reforma elétrica em andamento, é proibida a entrada de pessoas sem crachá na sala de servidores. Os resultados detalhados ficam disponíveis no portal institucional.",
@@ -3654,7 +3649,7 @@
      "El estilo nominal condensa acciones en sustantivos abstractos para ganar precisión y densidad: *ampliar → ampliação*, *reduzir → redução*, *implementar → implementação*, *desenvolver → desenvolvimento*, *crescer → crescimento*, *melhorar → melhoria*, *analisar → análise*, *concluir → conclusão*, *investir → investimento*.",
      "En textos académicos y técnicos de Brasil se evita la primera persona opinativa (*eu acho*, *a gente viu*) y se usan marcas de impersonalidad y atribución: *observa-se que*, *constata-se que*, *conforme os dados*, *segundo a pesquisa*.",
      "La cohesión formal encadena causas, medios y temas mediante locuciones precisas: *diante desse cenário*, *por meio de*, *em virtude de*, *a partir de*, *no que diz respeito a*.",
-     "Trampas frecuentes para hispanohablantes: *a análise* es **femenino** (*da análise*, nunca ~~do análise~~), *a melhoria* designa avances estructurales (*a melhoria do transporte público*) y *investimento* traduce 'inversión' económica (no *inversão*)."
+     "Trampas frecuentes para hispanohablantes: *a análise* es **femenino** (*da análise*, nunca ~~do análise~~), **Tip de uso:** *a melhoria* suele preferirse en informes de infraestructura o servicios (*a melhoria do transporte público*, aunque *melhora* también es válido), y *investimento* traduce 'inversión' económica (no *inversão*)."
     ],
     "table": {
      "head": [
@@ -3724,7 +3719,7 @@
      "Condensación de cláusulas: en vez de *Quando o transporte público melhorou, mais pessoas usaram o metrô*, el estilo nominal sintetiza *Com a melhoria do transporte público, aumentou o uso do metrô*.",
      "Sufijos productivos en portugués académico: *-ção* (*ampliação*, *redução*, *implementação*), *-mento* (*desenvolvimento*, *crescimento*, *investimento*), *-ia* (*melhoria*) y *-são* (*conclusão*).",
      "Atención a las contracciones obligatorias con locuciones: *a partir da análise*, *em virtude do crescimento*, *por meio da ampliação*, *no que diz respeito à tarifa* (con crase ante sustantivo femenino).",
-     "Con *conforme* y *segundo* no se agrega preposición intermedia: se dice *conforme os dados* y *segundo a pesquisa* (nunca ~~conforme aos dados~~ ni ~~segundo da pesquisa~~)."
+     "Con *conforme* en función prepositiva (= *segundo*) y con *segundo* no se agrega preposición intermedia: se dice *conforme os dados* y *segundo a pesquisa* (nunca ~~conforme aos dados~~ ni ~~segundo da pesquisa~~; distinto es el adjetivo *conforme a / com a lei*)."
     ]
    },
    "steps": [
@@ -4038,12 +4033,12 @@
          "correct": true
         },
         {
-         "text": "O investimento contínuo garantiu a melhora do serviço.",
-         "rule": "Para calidad de servicios o políticas públicas se prefiere la forma terminada en *-ia*; la otra se usa más para salud o clima."
+         "text": "O investimento contínuo garantiu a mejora do serviço.",
+         "rule": "*mejora* es del español; en informes de servicios en Brasil se usa el derivado en *-ia* (o *melhora*)."
         },
         {
          "text": "O investimento contínuo garantiu o melhoramento do serviço.",
-         "rule": "En informes de movilidad urbana en Brasil la forma habitual termina en *-ia*."
+         "rule": "En informes de movilidad urbana en Brasil la forma más habitual es *melhoria* (o *melhora*), mientras que *melhoramento* suele aludir a obras puntuales o mejora genética."
         }
        ],
        "dims": {
@@ -4276,17 +4271,14 @@
        "context_es": "Completá la locución formal que delimita el tema (cuatro palabras, sin preposición final).",
        "text": "___ à tarifa integrada, o relatório sugere subsídio parcial.",
        "answers": [
-        "No que diz respeito"
+        "No que diz respeito",
+        "No que se refere"
        ],
        "dims": {
         "recurso": "coesao",
         "genero": "relatorio"
        },
        "errors": [
-        {
-         "answer": "No que se refere",
-         "rule": "Esta locución lleva *diz* y el sustantivo equivalente a 'respecto' en portugués."
-        },
         {
          "answer": "No que diz respecto",
          "rule": "En portugués no se escribe *ct*: el sustantivo lleva diptongo *ei*."
@@ -4383,7 +4375,7 @@
        "corrections": [
         "os"
        ],
-       "rule": "En portugués, *conforme* introduce directamente el artículo definido sin preposición *a*.",
+       "rule": "En función prepositiva (= *segundo*), *conforme* introduce directamente el artículo definido sin preposición *a*.",
        "dims": {
         "recurso": "coesao",
         "genero": "relatorio"
@@ -4814,18 +4806,14 @@
        "source": "Con la mejora del transporte público, creció el número de usuarios.",
        "answers": [
         "Com a melhoria do transporte público, cresceu o número de usuários.",
-        "Com a melhoria do transporte público, o número de usuários cresceu."
+        "Com a melhoria do transporte público, o número de usuários cresceu.",
+        "Com a melhora do transporte público, cresceu o número de usuários.",
+        "Com a melhora do transporte público, o número de usuários cresceu."
        ],
        "dims": {
         "recurso": "condensacao",
         "genero": "artigo"
        },
-       "errors": [
-        {
-         "answer": "Com a melhora do transporte público, cresceu o número de usuários.",
-         "rule": "Para calidad estructural de servicios públicos se usa el sustantivo terminado en *-ia*."
-        }
-       ],
        "reviewed": true,
        "words": [
         "transporte",
@@ -5044,7 +5032,7 @@
        "errors": [
         {
          "answer": "Conforme aos dados da pesquisa, a conclusão é positiva.",
-         "rule": "En portugués *conforme* no lleva preposición *a* antes del artículo."
+         "rule": "En función prepositiva (= *segundo*), *conforme* no lleva preposición *a* antes del artículo."
         }
        ],
        "reviewed": true,
@@ -5372,18 +5360,13 @@
         {
          "tag": "c1.estilo.nominal",
          "answers": [
-          "melhoria"
+          "melhoria",
+          "melhora"
          ],
          "dims": {
           "recurso": "nominalizacao",
           "genero": "sintese"
-         },
-         "errors": [
-          {
-           "answer": "melhora",
-           "rule": "En informes de servicios públicos se prefiere la forma terminada en *-ia*."
-          }
-         ]
+         }
         }
        ],
        "reviewed": true,

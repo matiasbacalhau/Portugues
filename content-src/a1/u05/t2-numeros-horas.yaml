@@ -15,7 +15,7 @@ ficha:
     - "A diferencia del español (*dos casas*, invariable), en portugués el **1** y el **2** concuerdan en género con el sustantivo: *um quarto / uma cama*, *dois ônibus / duas malas*, *vinte e duas horas*."
     - "Cuidá la ortografía de los números: *dezesseis*, *dezessete* (con *z* y doble *s*), *dezoito*, *dezenove*, *vinte e um* (separados con *e*), *cem* (100 exacto) vs. *cento e dez* (101–199), y *duzentos/duzentas*."
     - "Para decir la hora: **É** en singular (*É uma hora*, *É meio-dia*, *É meia-noite*) y **São** en plural (*São duas horas*, *São três e meia*, *São dez para as cinco*), **sin** el artículo *as*. Para 'a las 2', usá crase: *às duas horas*."
-    - "En las fechas, el día 1 usa el ordinal (*dia primeiro de maio*); los demás usan cardinal (*dia quinze de março*). Los meses (*janeiro*..*dezembro*) y días (*segunda-feira*..*domingo*) van siempre en minúscula."
+    - "En las fechas en Brasil, el uso estándar para el día 1 es el ordinal (*dia primeiro de maio*); los demás usan cardinal (*dia quinze de março*). Los meses (*janeiro*..*dezembro*) y días (*segunda-feira*..*domingo*) se escriben en minúscula (salvo al inicio de oración)."
   table:
     head: ["Tema", "Portugués (BR)", "Trampa del español", "Ejemplo"]
     rows:
@@ -73,7 +73,7 @@ steps:
         apply:
           - {text: "Olha o relógio: agora ___! (12:00)", answers: ["é meio-dia"], dims: {kind: hora}}
           - {text: "O ônibus para o centro sai ___ em ponto. (14:00)", answers: ["às duas horas", "às duas"], dims: {kind: hora}}
-          - {text: "Já ___ da tarde na pousada. (15:30)", answers: ["são três e meia"], dims: {kind: hora}}
+          - {text: "Já ___ da tarde na pousada. (15:30)", answers: ["são três e meia", "são quinze e trinta"], dims: {kind: hora}}
         reviewed: true
 
       - id: u5t2-1-ch-horas-sem-artigo
@@ -96,8 +96,8 @@ steps:
         prompt_es: "La Ana confirma la llegada del Martín (01/05). ¿Qué frase está bien?"
         options:
           - {text: "Ele chega no dia primeiro de maio.", correct: true}
-          - {text: "Ele chega no dia um de maio.", rule: "Para el día 1 de cualquier mes, el portugués usa el número ordinal, no el cardinal."}
-          - {text: "Ele chega no dia primeiro de Maio.", rule: "En portugués los meses del año se escriben siempre con minúscula."}
+          - {text: "Ele chega no dia um de maio.", rule: "Tip de uso: en Brasil, el uso estándar para el día 1 es el número ordinal, no el cardinal (que es propio de Portugal o del habla coloquial)."}
+          - {text: "Ele chega no dia primeiro de Maio.", rule: "En portugués los meses del año se escriben en minúscula."}
         dims: {kind: data}
         reviewed: true
 
@@ -602,12 +602,10 @@ steps:
             answers: ["dia primeiro de maio", "primeiro de maio"]
             dims: {kind: data}
             errors:
-              - {answer: "dia um de maio", rule: "El día 1 de cualquier mes usa el número ordinal."}
+              - {answer: "dia um de maio", rule: "En el uso estándar brasileño, el día 1 del mes se dice con ordinal."}
           - tag: a1.numeros
-            answers: ["meia-zero-quatro", "meia zero quatro"]
+            answers: ["meia-zero-quatro", "meia zero quatro", "seis-zero-quatro", "seis zero quatro"]
             dims: {kind: numero}
-            errors:
-              - {answer: "seis-zero-quatro", rule: "En Brasil, al dictar dígitos sueltos, el 6 suele decirse con la forma corta de media docena."}
         reviewed: true
 
       - id: u5t2-4-tf-data-primeiro
@@ -639,7 +637,7 @@ steps:
           - {who: me, text: "Agora ___ (16:50). A gente encontra a Lea ___ (20:00) em ponto."}
         gaps:
           - tag: a1.numeros
-            answers: ["são dez para as cinco", "são dez pras cinco"]
+            answers: ["são dez para as cinco", "são dez pras cinco", "são quatro e cinquenta", "são dezesseis e cinquenta"]
             dims: {kind: hora}
             errors:
               - {answer: "são cinco menos dez", rule: "En Brasil se indican primero los minutos que faltan seguidos de *para as*."}
@@ -736,7 +734,7 @@ steps:
           - "Entre 4 y 6 oraciones."
         tips:
           - "Los meses y días van en minúscula: *sábado*, *quarta-feira*, *abril*, *maio*."
-          - "Para el día 1 de cualquier mes, siempre *dia primeiro*."
+          - "En el uso estándar brasileño, para el día 1 del mes se usa *dia primeiro*."
         checklist:
           - "Escribiste meses y días de la semana en minúscula."
           - "Usaste el ordinal *primeiro* si mencionaste el día 1, o bien *dezesseis/dezessete/dezoito/dezenove*."

@@ -13,7 +13,7 @@ arbitrary: false
 hides: []
 ficha:
   short:
-    - "Cuando relatamos en pasado lo que alguien dijo, el verbo retrocede un tiempo: presente → imperfeito (*\"Estou pronto\"* → *Ele disse que **estava** pronto*) y perfeito → mais-que-perfeito composto (*\"Viajei\"* → *Ela contou que **tinha viajado***)."
+    - "**Tip de uso:** Cuando relatamos en pasado lo que alguien dijo sobre un hecho ya cerrado o pasado, el verbo suele retroceder un tiempo: presente → imperfeito (*\"Estou pronto\"* → *Ele disse que **estava** pronto*) y perfeito → mais-que-perfeito composto (*\"Viajei\"* → *Ela contou que **tinha viajado***). Si el hecho sigue vigente o la secuencia ya queda clara, también es válido conservar el tiempo original."
     - "El futuro (*vou sair / sairei*) retrocede a *ia + infinitivo* (muy común en Brasil) o condicional: *Ele explicou que **ia sair** cedo* / *que **sairia** cedo*."
     - "Las preguntas cerradas se introducen con *perguntar se* (*Ele perguntou **se** eu morava lá*) y las abiertas mantienen el interrogativo (*perguntou **onde / quando** ia ser o evento*)."
     - "Los pedidos en imperativo pasan a *pedir que* + imperfeito do subjuntivo (*A Ana pediu que eu **chegasse** cedo*) o, muy usado en el Brasil cotidiano, *pedir para* + infinitivo (*pediu **para eu chegar** cedo*)."
@@ -26,9 +26,9 @@ ficha:
       - ["\"Chegue cedo!\"", "A Ana pediu que eu chegasse cedo / para eu chegar cedo.", "Imperativo → Imp. subj. / para + inf."]
       - ["\"Você mora aqui?\"", "O Leo perguntou se eu morava lá.", "Pergunta → se + ajuste de lugar"]
   more:
-    - "Los marcadores de tiempo y lugar también cambian: *hoje → naquele dia*, *amanhã → no dia seguinte*, *ontem → no dia anterior*, *aqui → lá*."
+    - "**Tip de uso:** Cuando el marco cambia respecto al momento original, los marcadores de tiempo y lugar también se adaptan: *hoje → naquele dia*, *amanhã → no dia seguinte*, *ontem → no dia anterior*, *aqui → lá*."
     - "Los posesivos y pronombres se ajustan a quien habla: *meu livro → o livro dele / seu livro*, *eu → ele / ela*."
-    - "Diferencia con el español: para el pluscuamperfecto en Brasil casi siempre se usa *tinha + particípio* (*tinha falado*, *tinha visto*), no *havia*."
+    - "**Tip de uso:** Para el pluscuamperfecto en Brasil predomina *tinha + particípio* (*tinha falado*, *tinha visto*), aunque *havia + particípio* también es gramatical en escritura cuidada."
     - "Cuando el verbo introductor está en presente (*Ela diz que...*), los tiempos verbales no retroceden: *Ela diz que está cansada*."
 
 steps:
@@ -47,7 +47,7 @@ steps:
           - {pt: "O prefeito afirmou que o metrô funcionaria no domingo.", highlight: "funcionaria"}
           - {pt: "O técnico garantiu que eles tinham resolvido o problema.", highlight: "tinham resolvido"}
         rules:
-          - {text: "Cuando el verbo introductor está en pasado, el presente pasa a imperfeito, el perfeito pasa a *tinha + particípio* y el futuro pasa a *ia + infinitivo* o condicional.", correct: true}
+          - {text: "Cuando el verbo introductor está en pasado y la situación quedó atrás o anclada en ese momento, el presente suele pasar a imperfeito, el perfeito a *tinha + particípio* y el futuro a *ia + infinitivo* o condicional.", correct: true}
           - {text: "Cuando el verbo introductor está en pasado, el verbo de la cita mantiene exactamente el mismo tiempo original."}
           - {text: "En portugués de Brasil solo se puede usar el condicional para relatar cualquier tiempo verbal."}
         apply:
@@ -128,7 +128,7 @@ steps:
         prompt_es: "El productor le preguntó al Rafa: \"¿Ya leíste el guion?\" ¿Cómo lo cuenta el Rafa después?"
         options:
           - {text: "O produtor perguntou se eu já tinha lido o roteiro.", correct: true}
-          - {text: "O produtor perguntou que eu já li o roteiro.", rule: "Las preguntas cerradas (de sí o no) se introducen con la conjunción condicional, no con *que*."}
+          - {text: "O produtor perguntou que eu já li o roteiro.", rule: "Las preguntas cerradas (de sí o no) se introducen con la conjunción subordinativa integrante, no con *que*."}
           - {text: "O produtor perguntou se eu já leio o roteiro.", rule: "Una acción anterior al momento de la pregunta retrocede al mais-que-perfeito composto."}
         dims: {shift: perg, verb: perguntar}
         reviewed: true
@@ -173,7 +173,7 @@ steps:
         answers: ["tinha viajado"]
         dims: {shift: perf_mqp, verb: contar}
         errors:
-          - {answer: "viajou", rule: "Para marcar anterioridad en el relato pasado, usá el mais-que-perfeito composto."}
+          - {answer: "viajou", rule: "La consigna pide el *mais-que-perfeito composto* para marcar la anterioridad respecto de *na semana anterior*."}
           - {answer: "había viajado", rule: "*había* es del español: en portugués de Brasil se usa el auxiliar *ter* en imperfeito."}
         reviewed: true
 
@@ -187,7 +187,7 @@ steps:
         dims: {shift: perf_mqp, verb: dizer}
         errors:
           - {answer: "tinha fazido", rule: "*fazer* tiene participio irregular en portugués."}
-          - {answer: "fez", rule: "El pretérito perfeito retrocede al mais-que-perfeito composto."}
+          - {answer: "fez", rule: "La consigna pide el retroceso al *mais-que-perfeito composto* (*ter* + participio)."}
         reviewed: true
 
       - id: b1t7-2-gap-fut-ia
@@ -269,10 +269,10 @@ steps:
         tag: b1.discurso.indireto
         prompt: "Anotação do Tom sobre um pedido da produtora. Há um erro no verbo."
         prompt_es: "Anotación del Tom sobre un pedido de la productora. Hay un error en el verbo."
-        tokens: ["A", "produtora", "pediu", "que", "eu", "mande", "o", "áudio", "logo."]
-        wrong: 5
+        tokens: ["Na", "semana", "passada,", "a", "produtora", "pediu", "que", "eu", "mande", "o", "áudio", "naquela", "mesma", "tarde."]
+        wrong: 8
         corrections: ["mandasse"]
-        rule: "Con *pediu que* en pasado, el verbo subordinado va en imperfeito do subjuntivo."
+        rule: "Con *pediu que* en pasado y un plazo ya cerrado (*na semana passada / naquela mesma tarde*), el verbo subordinado va en imperfeito do subjuntivo."
         dims: {shift: imp_subj, verb: pedir}
         reviewed: true
 
@@ -389,7 +389,7 @@ steps:
             prompt: "Por que a cantora Marina avisou que não poderia ir ao estúdio?"
             options:
               - {text: "Porque tinha perdido o voo.", correct: true}
-              - {text: "Porque estava ocupada no museu.", rule: "La entrevista del museu era con la directora.", content: true}
+              - {text: "Porque estava ocupada no museu.", rule: "La entrevista del museo era con la directora.", content: true}
               - {text: "Porque o serviço de barcas parou.", rule: "El técnico confirmó que las barcas funcionaban normalmente.", content: true}
             dims: {shift: perf_mqp, verb: dizer}
           - tag: b1.discurso.indireto
@@ -430,7 +430,7 @@ steps:
         tag: b1.discurso.indireto
         from: es
         source: "Ella contó que había viajado el día anterior."
-        answers: ["Ela contou que tinha viajado no dia anterior."]
+        answers: ["Ela contou que tinha viajado no dia anterior.", "Ela contou que havia viajado no dia anterior."]
         dims: {shift: perf_mqp, verb: contar}
         errors:
           - {answer: "Ela contou que había viajado no dia anterior.", rule: "En portugués de Brasil se usa el auxiliar *ter* en imperfeito, no *había*."}
@@ -442,10 +442,10 @@ steps:
         tag: b1.discurso.indireto
         prompt: "Resumo do Tom sobre a ligação de uma ouvinte. Há um erro de tempo verbal."
         prompt_es: "Resumen del Tom sobre la llamada de una oyente. Hay un error de tiempo verbal."
-        tokens: ["A", "ouvinte", "perguntou", "se", "o", "posto", "abre", "no", "sábado."]
-        wrong: 6
+        tokens: ["Ontem,", "a", "ouvinte", "perguntou", "se", "o", "posto", "abre", "naquele", "feriado", "do", "ano", "passado."]
+        wrong: 7
         corrections: ["abria"]
-        rule: "En una pregunta indirecta introducida en pasado, el presente retrocede a imperfeito."
+        rule: "En una pregunta indirecta introducida en pasado sobre un hecho cerrado, el presente retrocede a imperfeito."
         dims: {shift: perg, verb: perguntar}
         reviewed: true
 
@@ -532,7 +532,7 @@ steps:
         answers: ["Ela perguntou se eu morava lá.", "Ela perguntou se eu vivia lá."]
         dims: {shift: perg, verb: perguntar}
         errors:
-          - {answer: "Ela perguntou que eu morava lá.", rule: "Las preguntas cerradas llevan conjunción condicional, no *que*."}
+          - {answer: "Ela perguntou que eu morava lá.", rule: "Las preguntas cerradas llevan conjunción subordinativa integrante, no *que*."}
         reviewed: true
 
   # ───────────────────────────── Etapa 4 ─────────────────────────────
@@ -546,19 +546,19 @@ steps:
         scene: {title: "Ligação da assessoria", context: "17:35 · a Ana pergunta o que a assessoria respondeu por telefone", context_es: "17:35 · la Ana pregunta qué respondió prensa por teléfono"}
         bubbles:
           - {who: them, text: "Você conseguiu falar com a assessoria sobre a reforma da praça? O que eles disseram?"}
-          - {who: me, text: "Consegui! A assessora explicou que a obra ___ (estar) quase pronta e contou que eles ___ (ter + plantar) vinte árvores novas na semana anterior."}
+          - {who: me, text: "Consegui! Na semana passada, a assessora explicou que a obra ___ (estar) quase pronta e contou que eles ___ (ter + plantar) vinte árvores novas na semana anterior."}
         gaps:
           - tag: b1.discurso.indireto
             answers: ["estava"]
             dims: {shift: pres_imp, verb: explicar}
             errors:
-              - {answer: "está", rule: "Con el verbo introductor en pasado, el presente retrocede a imperfeito."}
+              - {answer: "está", rule: "En un marco pasado cerrado, el presente retrocede a imperfeito."}
               - {answer: "estaba", rule: "*estaba* es del español: en portugués lleva *v*."}
           - tag: b1.discurso.indireto
             answers: ["tinham plantado"]
             dims: {shift: perf_mqp, verb: contar}
             errors:
-              - {answer: "plantaram", rule: "Para una acción anterior en el relato pasado, usá el mais-que-perfeito composto."}
+              - {answer: "plantaram", rule: "La consigna pide el *mais-que-perfeito composto* (*ter* + participio) para la acción anterior."}
               - {answer: "tinha plantado", rule: "El sujeto es plural (*eles*)."}
         reviewed: true
 
@@ -576,19 +576,19 @@ steps:
         scene: {title: "Reportagem sobre o trânsito", context: "17:45 · o Leo confere os dados que você anotou na entrevista", context_es: "17:45 · el Leo revisa los datos que anotaste en la entrevista"}
         bubbles:
           - {who: them, text: "O diretor de trânsito deu alguma previsão para a ciclovia?"}
-          - {who: me, text: "Sim, ele garantiu que a equipe ___ (ir + terminar) a pintura na sexta e pediu que os ciclistas ___ (respeitar) a sinalização temporária."}
+          - {who: me, text: "Sim, na entrevista da semana passada ele garantiu que a equipe ___ (ir + terminar) a pintura na sexta seguinte e pediu que os ciclistas ___ (respeitar) a sinalização temporária."}
         gaps:
           - tag: b1.discurso.indireto
             answers: ["ia terminar", "terminaria"]
             dims: {shift: fut_ia, verb: dizer}
             errors:
-              - {answer: "vai terminar", rule: "En pasado, el auxiliar del futuro próximo retrocede a imperfeito."}
+              - {answer: "vai terminar", rule: "En un marco pasado cerrado, el auxiliar del futuro próximo retrocede a imperfeito."}
               - {answer: "ia a terminar", rule: "Sin *a* entre el auxiliar y el infinitivo."}
           - tag: b1.discurso.indireto
             answers: ["respeitassem"]
             dims: {shift: imp_subj, verb: pedir}
             errors:
-              - {answer: "respeitem", rule: "Después de *pediu que* en pasado, usá imperfeito do subjuntivo."}
+              - {answer: "respeitem", rule: "En un relato pasado cerrado tras *pediu que*, usá imperfeito do subjuntivo."}
               - {answer: "respeitasse", rule: "El sujeto es plural (*os ciclistas*)."}
         reviewed: true
 
@@ -616,7 +616,7 @@ steps:
             answers: ["se o programa"]
             dims: {shift: perg, verb: perguntar}
             errors:
-              - {answer: "que o programa", rule: "Las preguntas cerradas usan la conjunción condicional, no *que*."}
+              - {answer: "que o programa", rule: "Las preguntas cerradas usan la conjunción subordinativa integrante, no *que*."}
           - tag: b1.discurso.indireto
             answers: ["para eu enviar"]
             dims: {shift: imp_subj, verb: pedir}
@@ -773,6 +773,6 @@ steps:
         checklist:
           - "Usaste discurso indireto en pasado con concordancia verbal correcta."
           - "Incluiste al menos una pregunta indirecta y un pedido indirecto."
-          - "El texto fluye con naturalidad en português brasileiro."
+          - "El texto fluye con naturalidad en portugués brasileño."
         model: "Ontem à tarde conversei por telefone com o diretor do centro cultural do bairro. Ele contou que o espaço tinha reaberto na semana anterior após uma reforma longa. Explicou que o teatro estava funcionando com programação gratuita e que eles iam lançar oficinas de música no mês seguinte. Durante a conversa, ele perguntou se eu conhecia artistas locais interessados em participar e pediu que eu divulgasse o convite entre os meus amigos."
         reviewed: true

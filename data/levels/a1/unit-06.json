@@ -13,7 +13,7 @@
    "ficha": {
     "short": [
      "El *pretérito perfeito* cuenta acciones terminadas en el pasado. Sus terminaciones regulares cambian según el grupo del verbo: **-ar** (*falei, falou, falamos, falaram*), **-er** (*comi, comeu, comemos, comeram*) e **-ir** (*abri, abriu, abrimos, abriram*).",
-     "Ojo con *eu*: en **-ar** termina siempre en **-ei** (*falei, viajei, comprei* — nunca *-é*); en **-er** e **-ir** termina en **-i** sin tilde (*comi, escrevi, abri, dormi* — nunca *-í*).",
+     "Ojo con *eu*: en **-ar** termina en **-ei** (*falei, viajei, comprei* — nunca *-é*); en **-er** e **-ir** termina en **-i** sin acento tras consonante (*comi, escrevi, abri, dormi*), y solo lleva acento agudo cuando forma hiato con otra vocal (*saí, caí, construí*).",
      "En singular (*você / ele / ela / a gente*) termina en **-ou / -eu / -iu** (*falou, comeu, abriu* — nunca *-ó / -ió*). En plural (*vocês / eles / elas*) termina en **-aram / -eram / -iram** con *-m* final (nunca *-aron / -ieron*).",
      "Tres ajustes de escritura solo en *eu* (para mantener el sonido antes de *-ei*): **-car → -quei** (*fiquei*), **-gar → -guei** (*cheguei*), **-çar → -cei** (*comecei*, sin cedilla)."
     ],
@@ -187,7 +187,7 @@
        ],
        "rules": [
         {
-         "text": "Los verbos en -er e -ir terminan en *-i* sin tilde en *eu*, en *-eu / -iu* en *você/ele/ela/a gente*, y en *-eram / -iram* en plural.",
+         "text": "Los verbos en -er e -ir terminan en *-i* en *eu* (sin acento tras consonante; con acento agudo solo en hiatos como *saí*), en *-eu / -iu* en *você/ele/ela/a gente*, y en *-eram / -iram* en plural.",
          "correct": true
         },
         {
@@ -997,12 +997,12 @@
           },
           {
            "text": "Frutas na feira.",
-           "rule": "Ela menciona outra coisa no segundo parágrafo.",
+           "rule": "Ella menciona otra cosa en el segundo párrafo.",
            "content": true
           },
           {
            "text": "Um livro novo.",
-           "rule": "Ela não fala de livros nessa mensagem.",
+           "rule": "No habla de libros en ese mensaje.",
            "content": true
           }
          ],
@@ -1021,12 +1021,12 @@
           },
           {
            "text": "Ficaram na areia escutando música.",
-           "rule": "Esse foi o plano da Ana e da Lea.",
+           "rule": "Ese fue el plan de la Ana y la Lea.",
            "content": true
           },
           {
            "text": "Voltaram cedo para a pousada.",
-           "rule": "Todo mundo voltou apenas no domingo.",
+           "rule": "Todos volvieron recién el domingo.",
            "content": true
           }
          ],
@@ -1045,12 +1045,12 @@
           },
           {
            "text": "Apenas água de coco.",
-           "rule": "A Ana e a Lea beberam água de coco na areia.",
+           "rule": "La Ana y la Lea tomaron agua de coco en la arena.",
            "content": true
           },
           {
            "text": "Arroz com feijão.",
-           "rule": "O texto menciona outro prato no último parágrafo.",
+           "rule": "El texto menciona otro plato en el último párrafo.",
            "content": true
           }
          ],
@@ -1069,12 +1069,12 @@
           },
           {
            "text": "Ninguém conseguiu descansar.",
-           "rule": "Veja a última frase antes da assinatura.",
+           "rule": "Mirá la última frase antes de la firma.",
            "content": true
           },
           {
            "text": "O grupo saiu para jantar no centro.",
-           "rule": "O texto não fala de saída à noite.",
+           "rule": "El texto no habla de salidas a la noche.",
            "content": true
           }
          ],
@@ -1867,7 +1867,7 @@
         "Entre 4 y 6 oraciones."
        ],
        "tips": [
-        "Recordá las terminaciones de *eu*: *-ei* (-ar) y *-i* sin tilde (-er/-ir).",
+        "Recordá las terminaciones de *eu*: *-ei* (-ar) y *-i* sin acento tras consonante en -er/-ir (con tilde en hiatos como *saí*).",
         "Para *eles/elas* usá *-aram / -eram / -iram* con *-m* final."
        ],
        "checklist": [
@@ -1935,9 +1935,9 @@
    "hides": [],
    "ficha": {
     "short": [
-     "**Gostar de** funciona al revés del español *gustar*: el sujeto es la persona que siente el gusto y la preposición *de* es obligatoria (*Eu gosto de café*, *Nós gostamos de viajar* — nunca ~~Me gosta~~).",
+     "**Gostar de** funciona al revés del español *gustar*: el sujeto es la persona que siente el gusto y la preposición *de* es obligatoria ante sustantivos, pronombres e infinitivos (*Eu gosto de café*, *Nós gostamos de viajar* — nunca ~~Me gosta~~).",
      "Cuando *gostar de* va seguido de un sustantivo con artículo, *de* se contrae: *gosto do Rio* (*de + o*), *gosta da praia* (*de + a*), *gostam dos pratos* (*de + os*), *gosta das frutas* (*de + as*).",
-     "**Precisar de** lleva *de* antes de un sustantivo (*Preciso de ajuda*, *Precisamos do mapa*, *Ela precisa de um casaco*), pero antes de un infinitivo en Brasil va sin preposición (*Preciso estudar*, *Você precisa descansar*).",
+     "**Precisar de** lleva *de* antes de un sustantivo (*Preciso de ajuda*, *Precisamos do mapa*, *Ela precisa de um casaco*). **Tip de uso:** antes de un infinitivo, en Brasil suele omitirse (*Preciso estudar*), aunque *precisar de + infinitivo* también es gramatical en la norma tradicional y en Portugal.",
      "**Querer** nunca lleva *de*, ni con sustantivo ni con infinitivo: *Quero um café*, *Queremos conhecer a cidade*. En *eu* es *quero* (sin diptongo *ie*) y en *ele/ela/você* es *quer*."
     ],
     "table": {
@@ -1957,8 +1957,8 @@
       [
        "precisar (de)",
        "Preciso de ajuda / do mapa.",
-       "Preciso estudar hoje.",
-       "Sin de ante infinitivo en Brasil"
+       "Preciso estudar hoje. (o de estudar)",
+       "En Brasil suele omitirse de ante infinitivo"
       ],
       [
        "querer",
@@ -1970,7 +1970,7 @@
        "gostar (ele / eles)",
        "A Ana gosta da praia.",
        "Eles gostam de samba.",
-       "Preposición de obligatoria siempre"
+       "Preposición de obligatoria (salvo ante que)"
       ],
       [
        "precisar (ele / eles)",
@@ -1982,9 +1982,9 @@
     },
     "more": [
      "Para un gusto general sin artículo, usá solo *de*: *Eu gosto de música*, *Ela gosta de pão de queijo*. Para algo específico o que lleva artículo en portugués, contraé: *Eu gosto do Brasil*, *Nós gostamos da comida baiana*.",
-     "Con *gostar de*, nunca pongas *me*, *te* o *lhe* como sujeto ni *à* antes del nombre: *A Ana gosta de café* (no ~~À Ana gosta~~ ni ~~Me gosta~~).",
+     "Con *gostar de*, nunca pongas *me*, *te* o *lhe* como sujeto ni *à* antes del nombre: *A Ana gosta de café* (no ~~À Ana gosta~~ ni ~~Me gosta~~). Ante una oración con *que*, *de* es opcional (*Gosto que você venha*).",
      "Conjugación de *querer* en presente: *eu quero*, *você/ele/ela quer* (sin *-e* final), *nós queremos*, *vocês/eles/elas querem*.",
-     "En el portugués hablado de Brasil, *precisar* ante infinitivo a veces aparece con *de*, pero la forma más natural y recomendada es *precisar de + sustantivo* y *precisar + infinitivo*."
+     "Registro de *precisar*: en la norma tradicional y en Portugal es habitual *precisar de + infinitivo* (*Preciso de estudar*); en el portugués brasileño contemporáneo predomina *precisar + infinitivo* sin *de* (*Preciso estudar*), ambas formas válidas."
     ]
    },
    "steps": [
@@ -2025,7 +2025,7 @@
        ],
        "rules": [
         {
-         "text": "Con *gostar*, el sujeto es quien siente el gusto y la preposición *de* es obligatoria (y se contrae con el artículo en *do / da / dos / das*).",
+         "text": "Con *gostar* (ante sustantivo o infinitivo), el sujeto es quien siente el gusto y la preposición *de* es obligatoria (y se contrae con el artículo en *do / da / dos / das*).",
          "correct": true
         },
         {
@@ -2115,7 +2115,7 @@
        ],
        "rules": [
         {
-         "text": "*Precisar* lleva *de* (o contracción) ante sustantivos, pero va sin preposición ante infinitivos; *querer* nunca lleva *de*.",
+         "text": "*Precisar* lleva *de* (o contracción) ante sustantivos, mientras en Brasil suele ir sin *de* ante infinitivos; *querer* nunca lleva *de*.",
          "correct": true
         },
         {
@@ -2324,7 +2324,7 @@
         },
         {
          "text": "Preciso de um descansar agora.",
-         "rule": "Ante un verbo en infinitivo no hace falta artículo ni preposición."
+         "rule": "Después de *precisar* ante un infinitivo no va artículo (ni hace falta *de* en Brasil)."
         },
         {
          "text": "Precisa descansar um pouco agora.",
@@ -3252,7 +3252,7 @@
        "errors": [
         {
          "answer": "Você precisa de um descansar um pouco.",
-         "rule": "Ante infinitivo no se usa artículo ni preposición."
+         "rule": "Después de *precisar* ante infinitivo no va artículo (y en Brasil suele omitirse *de*)."
         }
        ],
        "reviewed": true,
@@ -3450,18 +3450,13 @@
         {
          "tag": "a1.gostar.de",
          "answers": [
-          "precisamos"
+          "precisamos",
+          "precisamos de"
          ],
          "dims": {
           "verb": "precisar",
           "person": "nos"
-         },
-         "errors": [
-          {
-           "answer": "precisamos de",
-           "rule": "Antes de un infinitivo en Brasil no hace falta *de*."
-          }
-         ]
+         }
         }
        ],
        "reviewed": true,
@@ -3800,7 +3795,7 @@
         "Con artículo definido, contraé: *gosto da praia*, *gosto do café brasileiro*."
        ],
        "checklist": [
-        "Usaste *gostar* siempre con la preposición *de* (o contracción).",
+        "Usaste *gostar* con la preposición *de* (o contracción) antes de sustantivos e infinitivos.",
         "Incluiste al menos una contracción (*do / da / dos / das*) y una negación.",
         "No usaste *me gosta*."
        ],
@@ -3815,16 +3810,16 @@
        "prompt": "Escreva uma mensagem para a Ana contando o que você quer fazer no próximo mês no Rio e do que precisa para se organizar.",
        "prompt_es": "Escribí un mensaje para la Ana contando qué querés hacer el próximo mes en Río y qué necesitás para organizarte.",
        "constraints": [
-        "Usá *precisar de* + sustantivo y *precisar* + infinitivo (sin *de*).",
+        "Usá *precisar de* + sustantivo y *precisar* + infinitivo (sin *de*, como es habitual en Brasil).",
         "Usá *querer* al menos dos veces (sin *de*).",
         "Entre 4 y 6 oraciones."
        ],
        "tips": [
-        "Contrastá *preciso de um mapa* (sustantivo) con *preciso estudar* (infinitivo).",
+        "Contrastá *preciso de um mapa* (sustantivo) con *preciso estudar* (infinitivo; aunque *precisar de + infinitivo* también existe en la norma tradicional).",
         "*Querer* nunca lleva *de*: *Quero ficar mais um mês*, *Quero um quarto tranquilo*."
        ],
        "checklist": [
-        "Usaste *precisar de* ante sustantivo y *precisar* sin preposición ante infinitivo.",
+        "Usaste *precisar de* ante sustantivo y practicaste *precisar* sin *de* ante infinitivo.",
         "Usaste *querer* sin *de* y sin diptongo *ie*.",
         "El mensaje suena natural y claro."
        ],

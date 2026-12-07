@@ -16,7 +16,7 @@ ficha:
     - "El estilo nominal condensa acciones en sustantivos abstractos para ganar precisión y densidad: *ampliar → ampliação*, *reduzir → redução*, *implementar → implementação*, *desenvolver → desenvolvimento*, *crescer → crescimento*, *melhorar → melhoria*, *analisar → análise*, *concluir → conclusão*, *investir → investimento*."
     - "En textos académicos y técnicos de Brasil se evita la primera persona opinativa (*eu acho*, *a gente viu*) y se usan marcas de impersonalidad y atribución: *observa-se que*, *constata-se que*, *conforme os dados*, *segundo a pesquisa*."
     - "La cohesión formal encadena causas, medios y temas mediante locuciones precisas: *diante desse cenário*, *por meio de*, *em virtude de*, *a partir de*, *no que diz respeito a*."
-    - "Trampas frecuentes para hispanohablantes: *a análise* es **femenino** (*da análise*, nunca ~~do análise~~), *a melhoria* designa avances estructurales (*a melhoria do transporte público*) y *investimento* traduce 'inversión' económica (no *inversão*)."
+    - "Trampas frecuentes para hispanohablantes: *a análise* es **femenino** (*da análise*, nunca ~~do análise~~), **Tip de uso:** *a melhoria* suele preferirse en informes de infraestructura o servicios (*a melhoria do transporte público*, aunque *melhora* también es válido), y *investimento* traduce 'inversión' económica (no *inversão*)."
   table:
     head: ["Verbo / ideia", "Substantivo nominal", "Preposição / uso", "Exemplo acadêmico"]
     rows:
@@ -33,7 +33,7 @@ ficha:
     - "Condensación de cláusulas: en vez de *Quando o transporte público melhorou, mais pessoas usaram o metrô*, el estilo nominal sintetiza *Com a melhoria do transporte público, aumentou o uso do metrô*."
     - "Sufijos productivos en portugués académico: *-ção* (*ampliação*, *redução*, *implementação*), *-mento* (*desenvolvimento*, *crescimento*, *investimento*), *-ia* (*melhoria*) y *-são* (*conclusão*)."
     - "Atención a las contracciones obligatorias con locuciones: *a partir da análise*, *em virtude do crescimento*, *por meio da ampliação*, *no que diz respeito à tarifa* (con crase ante sustantivo femenino)."
-    - "Con *conforme* y *segundo* no se agrega preposición intermedia: se dice *conforme os dados* y *segundo a pesquisa* (nunca ~~conforme aos dados~~ ni ~~segundo da pesquisa~~)."
+    - "Con *conforme* en función prepositiva (= *segundo*) y con *segundo* no se agrega preposición intermedia: se dice *conforme os dados* y *segundo a pesquisa* (nunca ~~conforme aos dados~~ ni ~~segundo da pesquisa~~; distinto es el adjetivo *conforme a / com a lei*)."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -131,8 +131,8 @@ steps:
         prompt_es: "La Lea revisa el párrafo final de un texto sobre el metro carioca. ¿Qué frase suena más precisa?"
         options:
           - {text: "O investimento contínuo garantiu a melhoria do serviço.", correct: true}
-          - {text: "O investimento contínuo garantiu a melhora do serviço.", rule: "Para calidad de servicios o políticas públicas se prefiere la forma terminada en *-ia*; la otra se usa más para salud o clima."}
-          - {text: "O investimento contínuo garantiu o melhoramento do serviço.", rule: "En informes de movilidad urbana en Brasil la forma habitual termina en *-ia*."}
+          - {text: "O investimento contínuo garantiu a mejora do serviço.", rule: "*mejora* es del español; en informes de servicios en Brasil se usa el derivado en *-ia* (o *melhora*)."}
+          - {text: "O investimento contínuo garantiu o melhoramento do serviço.", rule: "En informes de movilidad urbana en Brasil la forma más habitual es *melhoria* (o *melhora*), mientras que *melhoramento* suele aludir a obras puntuales o mejora genética."}
         dims: {recurso: nominalizacao, genero: sintese}
         reviewed: true
 
@@ -238,10 +238,9 @@ steps:
         context: "Complete a locução formal que delimita o tema (quatro palavras, sem preposição final)."
         context_es: "Completá la locución formal que delimita el tema (cuatro palabras, sin preposición final)."
         text: "___ à tarifa integrada, o relatório sugere subsídio parcial."
-        answers: ["No que diz respeito"]
+        answers: ["No que diz respeito", "No que se refere"]
         dims: {recurso: coesao, genero: relatorio}
         errors:
-          - {answer: "No que se refere", rule: "Esta locución lleva *diz* y el sustantivo equivalente a 'respecto' en portugués."}
           - {answer: "No que diz respecto", rule: "En portugués no se escribe *ct*: el sustantivo lleva diptongo *ei*."}
         reviewed: true
 
@@ -275,7 +274,7 @@ steps:
         tokens: ["Conforme", "aos", "dados", "da", "secretaria,", "o", "uso", "do", "trem", "cresceu."]
         wrong: 1
         corrections: ["os"]
-        rule: "En portugués, *conforme* introduce directamente el artículo definido sin preposición *a*."
+        rule: "En función prepositiva (= *segundo*), *conforme* introduce directamente el artículo definido sin preposición *a*."
         dims: {recurso: coesao, genero: relatorio}
         reviewed: true
 
@@ -437,9 +436,9 @@ steps:
         answers:
           - "Com a melhoria do transporte público, cresceu o número de usuários."
           - "Com a melhoria do transporte público, o número de usuários cresceu."
+          - "Com a melhora do transporte público, cresceu o número de usuários."
+          - "Com a melhora do transporte público, o número de usuários cresceu."
         dims: {recurso: condensacao, genero: artigo}
-        errors:
-          - {answer: "Com a melhora do transporte público, cresceu o número de usuários.", rule: "Para calidad estructural de servicios públicos se usa el sustantivo terminado en *-ia*."}
         reviewed: true
 
       - id: c1t3-3-se-desarrolho
@@ -540,7 +539,7 @@ steps:
           - "Conforme os dados da pesquisa, a conclusão é positiva."
         dims: {recurso: coesao, genero: resumo}
         errors:
-          - {answer: "Conforme aos dados da pesquisa, a conclusão é positiva.", rule: "En portugués *conforme* no lleva preposición *a* antes del artículo."}
+          - {answer: "Conforme aos dados da pesquisa, a conclusão é positiva.", rule: "En función prepositiva (= *segundo*), *conforme* no lleva preposición *a* antes del artículo."}
         reviewed: true
 
   # ───────────────────────────── Etapa 4 ─────────────────────────────
@@ -664,10 +663,8 @@ steps:
             errors:
               - {answer: "inversão", rule: "Falso amigo del español: para recursos financieros se usa el derivado masculino de *investir*."}
           - tag: c1.estilo.nominal
-            answers: ["melhoria"]
+            answers: ["melhoria", "melhora"]
             dims: {recurso: nominalizacao, genero: sintese}
-            errors:
-              - {answer: "melhora", rule: "En informes de servicios públicos se prefiere la forma terminada en *-ia*."}
         reviewed: true
 
       - id: c1t3-4-gap-conclusao

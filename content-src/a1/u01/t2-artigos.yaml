@@ -12,22 +12,22 @@ ficha:
   short:
     - "Los artículos son casi los del español: *o*, *a*, *os*, *as* (el, la, los, las) y *um*, *uma*, *uns*, *umas* (un, una, unos, unas)."
     - "Casi siempre el género coincide con el español. Pero hay una lista corta de palabras que cambian, y son muy usadas: *o leite*, *o sal*, *o mel*, *o nariz*, *o sangue*, *o legume* son masculinas; *a viagem*, *a mensagem*, *a garagem*, *a bagagem* y *a cor* son femeninas."
-    - "Regla de oro: las palabras en *-agem* (el *-aje* del español) son femeninas."
-    - "*em* (en) y *de* + artículo se juntan en una sola palabra, siempre: *em + o = no*, *em + a = na*, *de + o = do*, *de + a = da* (y sus plurales). Nunca se escribe *em o* ni *de a*."
-    - "Los países casi siempre llevan artículo: *o Brasil*, *a Argentina*, *o Chile*. Por eso *Sou da Argentina* y *Moro no Brasil*. Algunos no lo llevan, como *Portugal* o *Cuba*: *Sou de Portugal*."
+    - "Tip de uso: casi todas las palabras en *-agem* (el *-aje* del español) son femeninas (*a viagem*, *a mensagem*, *a garagem*); hay excepciones raras como *o/a personagem*."
+    - "*em* (en) y *de* + artículo definido delante de un sustantivo se juntan en una sola palabra: *em + o = no*, *em + a = na*, *de + o = do*, *de + a = da* (y sus plurales). No se escriben separados (*em o*, *de a*), salvo si el artículo encabeza el sujeto de un infinitivo."
+    - "La mayoría de los países llevan artículo: *o Brasil*, *a Argentina*, *o Chile*. Por eso *Sou da Argentina* y *Moro no Brasil*. Muchos otros no lo llevan, como *Portugal*, *Cuba* o *Angola*: *Sou de Portugal*."
   table:
     head: ["", "o", "a", "os", "as", "um", "uma"]
     rows:
       - ["em", "no", "na", "nos", "nas", "num / em um", "numa / em uma"]
       - ["de", "do", "da", "dos", "das", "de um", "de uma"]
   more:
-    - "Por qué *o leite*. En latín *lac* era neutro. Al perderse el neutro, cada idioma lo mandó a un lado distinto: el castellano a *la leche*, el portugués a *o leite*. Lo mismo pasó con *sal*, *mel* y *sangue*. No es que el portugués sea caprichoso: el español tampoco tenía cómo saberlo."
-    - "*-agem* y *-aje* vienen del francés *-age* (*voyage*, *message*), que es masculino. El castellano conservó el masculino; el portugués lo pasó al femenino. Por eso *a viagem* y *el viaje*, *a mensagem* y *el mensaje*: una regla con muy pocas excepciones."
+    - "Por qué *o leite*. En latín *lac* y *mel* eran neutros, y *sal* oscilaba entre masculino y neutro; al perderse el neutro, español y portugués tomaron géneros distintos. En cambio, *sanguis* en latín era masculino: el portugués conservó el masculino (*o sangue*) y el español lo pasó al femenino (*la sangre*)."
+    - "*-agem* y *-aje*: palabras como *a viagem* o *a mensagem* vienen de préstamos galorromances (*-atge / -age*), que en portugués tomaron el género femenino por atracción de los sustantivos femeninos heredados del latín en *-āginem* (*a imagem*, *a ferrugem*, *a vertigem*). Es una tendencia muy regular con pocas excepciones (*o/a personagem*, *o/a selvagem*)."
     - "*a cor* (el color) y *a dor* (el dolor): en el portugués antiguo, y todavía en algún dialecto del castellano, *la color* y *la dolor* eran femeninas. El portugués las dejó así."
-    - "Las contracciones no son opcionales. En español solo se juntan *a + el* y *de + el* (*al*, *del*). El portugués junta muchas más, y escribirlas separadas es tan raro como escribir *de el* en castellano."
+    - "Las contracciones no son opcionales ante sustantivo: el portugués contrae las preposiciones *a*, *de*, *em* y *por* con el artículo definido (y con indefinido existe *num/numa*; *em um/de um* quedan separados en la escritura cuidada). Solo no se contraen *de* y *em* cuando el artículo pertenece al sujeto de un infinitivo (*Antes de o sol nascer*)."
     - "*num* y *numa* (*em um*, *em uma*) son comunísimas en el habla: *Moro num apartamento*. Por escrito, *em um* también es correcto. Las dos valen."
     - "Artículo con nombres de persona: en buena parte de Brasil se dice *o Tom*, *a Mia*, *a Ana*, igual que en algunos lugares de Argentina (*la Mia*). Por eso *a mochila da Mia* (de + a Mia). En el nordeste muchos lo dicen sin artículo: las dos formas son correctas."
-    - "*o Rio*, *a Bahia* y *o Rio Grande do Sul* llevan artículo; *São Paulo*, *Brasília*, *Salvador* y casi todas las ciudades, no. *Moro em São Paulo*, pero *moro no Rio*."
+    - "Estados y ciudades: casi todos los estados brasileños llevan artículo (*a Bahia*, *o Rio Grande do Sul*, *o Paraná*); casi todas las ciudades no lo llevan (*São Paulo*, *Brasília*, *Salvador*), con excepciones conocidas como *o Rio de Janeiro*, *o Recife* y *o Porto*. Por eso *Moro em São Paulo*, pero *moro no Rio*."
 
 steps:
   # ───────────────────────────── Etapa 1 ─────────────────────────────
@@ -53,7 +53,7 @@ steps:
           - {text: "O leite está ___ geladeira.", answers: ["na"], dims: {gender: f}}
           - {text: "As chaves estão ___ sofá.", answers: ["no"], dims: {gender: m}}
           - {text: "Os pratos estão ___ mesas.", answers: ["nas"], dims: {gender: f, number: pl}}
-        curiosities: ["El español junta solo *a + el* y *de + el*. El portugués junta casi todas las preposiciones cortas con el artículo."]
+        curiosities: ["El español junta solo *a + el* y *de + el*. En portugués estándar se contraen con el artículo definido cuatro preposiciones: *a*, *de*, *em* y *por*."]
         reviewed: true
 
       - id: t2-1-det-de
@@ -66,7 +66,7 @@ steps:
           - {pt: "O Tom é do Canadá.", highlight: "do"}
           - {pt: "A Dona Célia é de Portugal.", highlight: "de"}
         rules:
-          - {text: "Los países llevan artículo y *de* se junta con él; si el país no lleva artículo, va *de* solo.", correct: true}
+          - {text: "La mayoría de los países llevan artículo y *de* se junta con él; si el país no lleva artículo, va *de* solo.", correct: true}
           - {text: "*de* se junta con el artículo solo con los países de América."}
           - {text: "La forma depende de si la persona es hombre o mujer."}
         apply:
@@ -94,7 +94,7 @@ steps:
         prompt_es: "La Ana le pregunta a Dona Célia, que llegó de Lisboa, cómo le fue. Dona Célia contesta:"
         options:
           - {text: "A viagem foi ótima, obrigada.", correct: true}
-          - {text: "O viagem foi ótimo, obrigada.", rule: "Las palabras en *-agem* (el *-aje* del español) tienen el otro género en portugués."}
+          - {text: "O viagem foi ótimo, obrigada.", rule: "La gran mayoría de las palabras en *-agem* (el *-aje* del español) son femeninas en portugués."}
           - {text: "O viaje foi ótimo, obrigada.", rule: "Esa palabra está en español: en portugués termina en *-agem* y cambia de género."}
         dims: {gender: f}
         reviewed: true
@@ -106,10 +106,10 @@ steps:
         prompt_es: "Dona Célia se presenta en la cocina. ¿Qué dice?"
         options:
           - {text: "Eu sou de Portugal.", correct: true}
-          - {text: "Eu sou do Portugal.", rule: "*Portugal* es uno de los pocos países que no llevan artículo: no hay con qué contraer."}
+          - {text: "Eu sou do Portugal.", rule: "*Portugal* es uno de los países que no llevan artículo: no hay con qué contraer."}
           - {text: "Eu sou da Portugal.", rule: "*Portugal* no lleva artículo (y si lo llevara no sería femenino)."}
         dims: {gender: m}
-        curiosities: ["*Portugal*, *Cuba*, *Angola* y *Moçambique* van sin artículo; casi todos los demás países lo llevan."]
+        curiosities: ["*Portugal*, *Cuba*, *Angola*, *Moçambique* e *Israel* van sin artículo; la mayoría de los países lo llevan."]
         reviewed: true
 
       # Reserva
@@ -123,7 +123,7 @@ steps:
           - {pt: "A bagagem do Tom é enorme.", highlight: "A"}
           - {pt: "A viagem foi longa.", highlight: "A"}
         rules:
-          - {text: "Las palabras en *-agem* son femeninas, aunque en español (*-aje*) sean masculinas.", correct: true}
+          - {text: "La gran mayoría de las palabras en *-agem* son femeninas, aunque en español (*-aje*) sean masculinas.", correct: true}
           - {text: "Todas las palabras que terminan en *-m* son femeninas."}
           - {text: "El artículo es femenino porque la frase habla de una mujer."}
         apply:
@@ -166,7 +166,7 @@ steps:
         tokens: ["Gente,", "o", "bolo", "está", "em a", "mesa!"]
         wrong: 4
         corrections: ["na"]
-        rule: "*em* + artículo se escribe en una sola palabra; separados no van."
+        rule: "*em* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van."
         dims: {gender: f}
         reviewed: true
 
@@ -188,7 +188,7 @@ steps:
         tokens: ["Leo,", "o", "mensagem", "da", "Ana", "é", "urgente."]
         wrong: 1
         corrections: ["a"]
-        rule: "Las palabras en *-agem* tienen en portugués el otro género que en español."
+        rule: "La gran mayoría de las palabras en *-agem* tienen en portugués el otro género que en español."
         dims: {gender: f}
         reviewed: true
 
@@ -223,7 +223,7 @@ steps:
         tokens: ["Nome:", "Célia", "Ramos.", "Origem:", "do", "Portugal."]
         wrong: 4
         corrections: ["de"]
-        rule: "*Portugal* es de los pocos países que no llevan artículo: no hay artículo con qué contraer."
+        rule: "*Portugal* es uno de los países que no llevan artículo: no hay artículo con qué contraer."
         dims: {gender: m}
         reviewed: true
 
@@ -267,7 +267,7 @@ steps:
         tokens: ["A", "senha", "de o", "wi-fi", "não", "funciona."]
         wrong: 2
         corrections: ["do"]
-        rule: "*de* + artículo se escribe en una sola palabra; separados no van."
+        rule: "*de* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van."
         dims: {gender: m}
         reviewed: true
 
@@ -291,7 +291,7 @@ steps:
         tokens: ["As", "bicicletas", "ficam", "no", "garagem."]
         wrong: 3
         corrections: ["na"]
-        rule: "Las palabras en *-agem* tienen en portugués el otro género que en español, y la contracción lo sigue."
+        rule: "La gran mayoría de las palabras en *-agem* tienen en portugués el otro género que en español, y la contracción lo sigue."
         dims: {gender: f}
         reviewed: true
 
@@ -340,7 +340,7 @@ steps:
         tokens: ["Os", "ovos", "estão", "em os", "potes", "azuis."]
         wrong: 3
         corrections: ["nos"]
-        rule: "*em* + artículo se escribe en una sola palabra; separados no van."
+        rule: "*em* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van."
         dims: {gender: m, number: pl}
         reviewed: true
 
@@ -412,7 +412,7 @@ steps:
         tokens: ["A", "pousada", "fica", "em o", "bairro", "mais", "bonito", "do", "Rio."]
         wrong: 3
         corrections: ["no"]
-        rule: "*em* + artículo se escribe en una sola palabra; separados no van."
+        rule: "*em* + artículo definido delante de un sustantivo se escribe en una sola palabra; separados no van."
         dims: {gender: m}
         reviewed: true
 
@@ -434,7 +434,7 @@ steps:
         tag: a1.genero.fem
         prompt: "Mensagem do Tom, direto da feira. Tem um erro."
         prompt_es: "Mensaje del Tom desde la feria. Tiene un error."
-        tokens: ["Comprei", "uma", "camiseta.", "O", "cor", "é", "verde", "e", "amarelo!"]
+        tokens: ["Comprei", "uma", "camiseta.", "O", "cor", "é", "verde", "e", "amarela!"]
         wrong: 3
         corrections: ["A"]
         rule: "Esta palabra tiene en portugués el otro género que en español."
@@ -449,7 +449,7 @@ steps:
         answers: ["A mensagem da Ana é para você.", "A mensagem da Ana é pra você.", "A mensagem de Ana é para você.", "A mensagem de Ana é pra você."]
         dims: {gender: f}
         errors:
-          - {answer: "O mensagem da Ana é para você.", rule: "Las palabras en *-agem* son femeninas en portugués."}
+          - {answer: "O mensagem da Ana é para você.", rule: "La gran mayoría de las palabras en *-agem* son femeninas en portugués."}
           - {answer: "O mensaje da Ana é para você.", rule: "Esa palabra está en español: en portugués termina en *-agem* y cambia de género."}
         reviewed: true
 
@@ -513,7 +513,7 @@ steps:
         answers: ["A garagem está fechada.", "A garagem tá fechada."]
         dims: {gender: f}
         errors:
-          - {answer: "O garagem está fechado.", rule: "Las palabras en *-agem* son femeninas en portugués, y el adjetivo las sigue."}
+          - {answer: "O garagem está fechado.", rule: "La gran mayoría de las palabras en *-agem* son femeninas en portugués, y el adjetivo las sigue."}
           - {answer: "A garagem está fechado.", rule: "El adjetivo tiene que concordar con el género del sustantivo."}
         reviewed: true
 
@@ -703,7 +703,7 @@ steps:
           - "Usá *no*, *na*, *nos* o *nas* al menos 3 veces."
           - "Incluí al menos una de estas palabras: *leite*, *sal*, *mel*."
         tips:
-          - "*em* + artículo se contrae siempre: *no armário*, *na geladeira*."
+          - "*em* + artículo definido delante de sustantivo se contrae siempre: *no armário*, *na geladeira*."
           - "Ojo con *o leite*, *o sal* y *o mel*: en portugués son masculinos."
         checklist:
           - "Hay al menos 4 cosas con su lugar."

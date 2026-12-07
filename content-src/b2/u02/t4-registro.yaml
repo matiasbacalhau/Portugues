@@ -14,8 +14,8 @@ hides: []
 ficha:
   short:
     - "En el portugués de Brasil la distancia entre el **habla cotidiana** y la **escritura formal** es mucho mayor que en español. Cambiar de un chat con amigos a un correo institucional exige ajustar pronombres, verbos, saludos y vocabulario de forma coherente."
-    - "En la lengua oral vas a escuchar todo el tiempo reducciones como ***pra*** (*para / para a*), ***pro*** (*para o*), ***tô*** (*estou*), ***tá*** (*está*), ***tamos*** (*estamos*) y ***tão*** (*estão*): *Tô indo pro trabalho*, *Tá tudo certo pra reunião*. Reconocelas al oír o leer mensajes relajados, pero **nunca** las lleves a textos formales: ahí siempre van *para a, para o, estou, está, estamos, estão*."
-    - "Cinco cambios gramaticales clave al pasar al registro formal: ***cadê*** → ***onde está / onde estão***, ***a gente*** → ***nós*** (con concordancia en 1.ª persona plural), ***tem*** existencial → ***há*** (siempre invariable), y ***ir + infinitivo*** (*vamos enviar*) → **futuro sintético** (*enviaremos*)."
+    - "En la lengua oral vas a escuchar todo el tiempo reducciones como ***pra*** (*para / para a*), ***pro*** (*para o*), ***tô*** (*estou*), ***tá*** (*está*), ***tamos*** (*estamos*) y ***tão*** (*estão*): *Tô indo pro trabalho*, *Tá tudo certo pra reunião*. Reconocelas al oír o leer mensajes relajados, pero **nunca** las lleves a textos formales: ahí siempre van *para, para a, para o, estou, está, estamos, estão*."
+    - "Cuatro cambios gramaticales clave al pasar al registro formal: ***cadê*** → ***onde está / onde estão***, ***a gente*** → ***nós*** (con concordancia en 1.ª persona plural), ***tem*** existencial → ***há*** (siempre invariable), y ***ir + infinitivo*** (*vamos enviar*) → **futuro sintético** (*enviaremos*)."
     - "El léxico y las fórmulas de cortesía también cambian de capa: ***oi / valeu / legal*** pasan a ***prezado(a) / agradeço / adequado(a)***, y verbos cotidianos como ***achar / pedir / falar*** pasan a ***considerar / solicitar / informar***."
   table:
     head: ["Registro informal", "Registro formal", "Tipo de mudança", "Exemplo formal"]
@@ -271,8 +271,8 @@ steps:
         prompt_es: "Correo de Martín a una biblioteca de Río. Una palabra desentona con el tono."
         tokens: ["Prezada", "coordenadora,", "valeu", "pelo", "envio", "do", "certificado."]
         wrong: 2
-        corrections: ["agradeço"]
-        rule: "No mezcles un saludo institucional con una expresión coloquial: usá el verbo formal en primera persona."
+        corrections: ["agradeço", "obrigado", "obrigada"]
+        rule: "No mezcles un saludo institucional con una expresión coloquial: usá el verbo formal en primera persona o una fórmula cortés de agradecimiento."
         dims: {reg: formal, feature: saudacao}
         reviewed: true
 
@@ -341,7 +341,7 @@ steps:
         prompt_es: "Fragmento de una nota oficial de Lea. Una palabra es demasiado informal para el contexto."
         tokens: ["O", "espaço", "oferecido", "parece", "muito", "legal", "para", "o", "seminário."]
         wrong: 5
-        corrections: ["adequado"]
+        corrections: ["adequado", "apropriado", "positivo", "favorável"]
         rule: "En un documento institucional, reemplazá el adjetivo coloquial por uno de registro culto."
         dims: {reg: formal, feature: lexical}
         reviewed: true
@@ -448,7 +448,7 @@ steps:
         prompt_es: "Dictamen formal escrito por Rafa. Hay una palabra demasiado coloquial."
         tokens: ["O", "orçamento", "apresentado", "é", "muito", "legal", "para", "o", "projeto."]
         wrong: 5
-        corrections: ["adequado"]
+        corrections: ["adequado", "apropriado", "positivo", "favorável"]
         rule: "Evitá adjetivos de charla informal en informes técnicos."
         dims: {reg: formal, feature: lexical}
         reviewed: true
@@ -471,7 +471,7 @@ steps:
         prompt_es: "Inicio de correo para el coordinador del curso. Ajustá el saludo."
         tokens: ["Oi", "coordenador,", "encaminho", "em", "anexo", "o", "meu", "relatório."]
         wrong: 0
-        corrections: ["Prezado"]
+        corrections: ["Prezado", "Caro"]
         rule: "Para abrir un correo institucional, reemplazá el saludo de chat por una fórmula cortés."
         dims: {reg: formal, feature: saudacao}
         reviewed: true
@@ -494,7 +494,7 @@ steps:
         prompt_es: "Respuesta formal de Ana a un comité. Cambiá el verbo coloquial."
         tokens: ["Eu", "acho", "esta", "alternativa", "muito", "segura", "para", "todos."]
         wrong: 1
-        corrections: ["considero"]
+        corrections: ["considero", "entendo", "julgo"]
         rule: "En textos formales, sustituí *achar* por un verbo de opinión más preciso."
         dims: {reg: formal, feature: lexical}
         reviewed: true
@@ -520,7 +520,7 @@ steps:
         prompt_es: "Correo de Tom a un cliente. Ajustá el verbo de comunicación."
         tokens: ["Prezado", "cliente,", "falo", "que", "o", "pedido", "já", "saiu."]
         wrong: 2
-        corrections: ["informo"]
+        corrections: ["informo", "comunico"]
         rule: "Con encabezado institucional, usá un verbo de comunicación formal en lugar de *falar*."
         dims: {reg: formal, feature: lexical}
         reviewed: true

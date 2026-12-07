@@ -19,32 +19,32 @@
     ],
     "table": {
      "head": [
-      "Uso na narrativa",
-      "Tempo verbal",
+      "Uso en la narrativa",
+      "Tiempo verbal",
       "Marcador típico",
-      "Exemplo"
+      "Ejemplo"
      ],
      "rows": [
       [
-       "Cenário, clima, hora, estado",
+       "Escenario, clima, hora, estado",
        "Imperfeito",
        "enquanto, naquela noite",
        "Chovia forte e fazia frio."
       ],
       [
-       "Evento pontual ou interrupção",
+       "Evento puntual o interrupción",
        "Perfeito",
        "quando, de repente, ontem",
        "O ônibus quebrou na avenida."
       ],
       [
-       "Hábito repetido no passado",
+       "Hábito repetido en el pasado",
        "Imperfeito",
        "sempre, todos os dias",
        "Todo sábado nós íamos à praia."
       ],
       [
-       "Plano frustrado no passado",
+       "Plan frustrado en el pasado",
        "ia + infinitivo",
        "mas, só que",
        "Eu ia nadar, mas o mar ficou agitado."
@@ -53,8 +53,8 @@
     },
     "more": [
      "La pareja *estava + gerúndio* + *quando* + *perfeito* es muy frecuente para interrupciones: *Eu estava cozinhando quando a luz acabou*.",
-     "Para decir la hora o la edad en el pasado se usa siempre *imperfeito*: *Eram nove horas*, *Ela tinha vinte anos*.",
-     "Con *ia + infinitivo*, nunca pongas *a* en el medio: *Nós íamos visitar o museu* (nunca ~~íamos a visitar~~).",
+     "Para decir la hora o la edad como escenario o marco de un relato en el pasado se usa *imperfeito*: *Eram nove horas*, *Ela tinha vinte anos*.",
+     "Con *ia + infinitivo* en Brasil, no va *a* entre *ir* y el infinitivo: *Nós íamos visitar o museu* (nunca ~~íamos a visitar~~).",
      "Recordá que en portugués los verbos en *-ar* llevan *-ava* en imperfecto (*pegava*, *morava*, *caminhava*), nunca *-aba*."
     ]
    },
@@ -139,7 +139,7 @@
         }
        ],
        "curiosities": [
-        "Para clima, hora y estado en el pasado, el portugués usa siempre imperfecto, igual que el español."
+        "Para clima, hora y estado como escenario de un relato en el pasado, el portugués usa imperfecto, igual que el español (para hechos puntuales cerrados existe el perfecto: *Ontem choveu muito*)."
        ],
        "reviewed": true,
        "words": [
@@ -288,7 +288,7 @@
         },
         {
          "text": "Eu ia a subir o morro, mas ficou muito nublado.",
-         "rule": "En portugués no se escribe *a* entre el verbo auxiliar y el infinitivo."
+         "rule": "En la perífrasis de futuro en pasado (*ia + infinitivo*) no se escribe *a* entre el verbo auxiliar y el infinitivo."
         },
         {
          "text": "Eu fui subir o morro, mas ficava muito nublado.",
@@ -480,7 +480,7 @@
        "errors": [
         {
          "answer": "Foram",
-         "rule": "Para decir la hora en el pasado se usa siempre el imperfecto."
+         "rule": "Para indicar la hora como escenario de un relato pasado se usa el imperfecto."
         }
        ],
        "reviewed": true,
@@ -567,7 +567,7 @@
        "errors": [
         {
          "answer": "íamos a visitar",
-         "rule": "En portugués nunca va *a* entre el auxiliar y el infinitivo."
+         "rule": "En la perífrasis de futuro en pasado no va *a* entre *ir* y el infinitivo."
         },
         {
          "answer": "fomos visitar",
@@ -886,9 +886,10 @@
        "prompt_es": "Nota de la Ana sobre el plan cancelado. Hay un error.",
        "tokens": [
         "Nós",
-        "fomos",
+        "vamos",
         "almoçar",
-        "fora,",
+        "fora",
+        "ontem,",
         "mas",
         "o",
         "restaurante",
@@ -899,7 +900,7 @@
        "corrections": [
         "íamos"
        ],
-       "rule": "Si el plan no se cumplió, se usa el imperfecto de *ir* + infinitivo.",
+       "rule": "Para un plan del pasado que no se cumplió (*ontem... estava fechado*), se usa el imperfecto de *ir* + infinitivo.",
        "dims": {
         "role": "plano",
         "tense": "ia_inf"
@@ -1223,7 +1224,7 @@
        "errors": [
         {
          "answer": "Foram oito horas quando o ônibus quebrou.",
-         "rule": "La hora en el pasado va siempre en imperfecto."
+         "rule": "La hora como escenario de un relato pasado va en imperfecto."
         }
        ],
        "reviewed": true,
@@ -1336,7 +1337,7 @@
        "errors": [
         {
          "answer": "Nós íamos a jantar fora, mas o restaurante fechou.",
-         "rule": "Sin *a* antes del infinitivo en portugués."
+         "rule": "En *ir + infinitivo* no va *a* antes del infinitivo en portugués."
         }
        ],
        "reviewed": true,
@@ -1366,7 +1367,7 @@
        "corrections": [
         "tinha"
        ],
-       "rule": "La edad en el pasado se expresa siempre en imperfecto.",
+       "rule": "La edad como marco de una historia pasada se expresa en imperfecto.",
        "dims": {
         "role": "cenario",
         "tense": "imperfeito"
@@ -1524,7 +1525,7 @@
          "errors": [
           {
            "answer": "íamos a visitar",
-           "rule": "Sin *a* entre el verbo auxiliar y el infinitivo."
+           "rule": "En *ia + infinitivo* no va *a* entre el verbo auxiliar y el infinitivo."
           },
           {
            "answer": "fomos visitar",
@@ -1685,7 +1686,7 @@
        "errors": [
         {
          "answer": "teve",
-         "rule": "La edad como marco de una historia pasada va siempre en imperfecto."
+         "rule": "La edad como marco de una historia pasada suele ir en imperfecto."
         }
        ],
        "reviewed": true,
@@ -1726,7 +1727,7 @@
          "errors": [
           {
            "answer": "foram",
-           "rule": "La hora en el pasado va siempre en imperfecto."
+           "rule": "La hora como escenario en el pasado va en imperfecto."
           }
          ]
         },
@@ -1774,7 +1775,7 @@
        "errors": [
         {
          "answer": "ia a correr",
-         "rule": "Sin *a* entre el verbo auxiliar y el infinitivo."
+         "rule": "En *ia + infinitivo* no va *a* entre el verbo auxiliar y el infinitivo."
         },
         {
          "answer": "foi correr",
@@ -1962,7 +1963,7 @@
     "short": [
      "Los pronombres objeto más usados en Brasil son **me**, **te** (se combina libremente con *você* en el uso cotidiano: *Eu te aviso*, *Posso te ajudar?*), **nos** y **para ele / ela / eles** en lugar de *lhe*.",
      "En portugués brasileño la posición preferida es **antes del verbo (próclise)** cuando hay sujeto o palabra atractora: *Eu te ligo*, *Você me ajuda?*, *A Ana já nos avisou*.",
-     "Hay palabras que **exigen** el pronombre antes del verbo: negaciones (*não me disse*, *nunca te vi*), adverbios (*já nos mandou*, *sempre me ajuda*), interrogativos (*quem te falou?*) y *que* (*o livro que me emprestou*).",
+     "Hay palabras que **exigen** el pronombre antes del verbo cuando van unidas a él (sin coma ni pausa intermedia): negaciones (*não me disse*, *nunca te vi*), adverbios (*já nos mandou*, *sempre me ajuda*), interrogativos (*quem te falou?*) y *que* (*o livro que me emprestou*).",
      "En escritura estándar se evita empezar la frase con un pronombre átono (*Avise-me* o *Você pode me avisar* en lugar de *Me avise*), y tras infinitivos en *-r*, *o / a / os / as* pasan a **-lo / -la / -los / -las** (*encontrá-lo*, *vê-la*)."
     ],
     "table": {
@@ -2007,7 +2008,7 @@
     },
     "more": [
      "En la charla diaria en Brasil vas a escuchar *Me passa o sal?* o *Te ligo depois*, empezando con pronombre. Al escribir en registros neutros o formales, poné un sujeto delante (*Você me passa o sal?*, *Eu te ligo depois*) o usá ênclise (*Passe-me o sal*).",
-     "Con infinitivos terminados en *-r* (*comprar*, *fazer*, *ver*, *ouvir*), el pronombre *o / a / os / as* elimina la *-r* final y toma *-l-*: *comprá-lo*, *fazê-la*, *vê-los*, *ouvi-la*. Notá el acento en *-á-* y *-ê-*.",
+     "Con verbos terminados en *-r* (o *-s/-z*) seguidos del pronombre directo *o / a / os / as*, cae la consonante final y el pronombre toma *-l-*: *comprá-lo*, *fazê-la*, *vê-los*, *pô-lo*, *ouvi-la*, *atraí-lo* (siguen la regla general de acentuación sobre la forma verbal truncada: llevan acento las terminadas en *-a, -e, -o* tónicas y el hiato en *-í-*; tras consonante *-i-* no lleva acento). Tras sonido nasal (*-m, -ão, -õe*), toma *-n-* (*compram-no*).",
      "En español decís *te lo mando* o *me la prestó*. En portugués brasileño **no se juntan dos pronombres átonos** (*~~mo~~*, *~~to~~* están en desuso): se dice *Eu te mando isso*, *Ela me emprestou o livro* o *Eu mandei o arquivo para você*.",
      "En correos formales de trabajo podés encontrar *lhe / lhes* (*Envio-lhe o relatório*) y ênclise al inicio de oración (*Agradeço-lhe a atenção*, *Envie-me os dados*). Con colegas, *Eu envio o relatório para você* suena más natural."
     ]
@@ -2133,7 +2134,7 @@
        ],
        "rules": [
         {
-         "text": "Las palabras negativas, los adverbios de tiempo o frecuencia, los interrogativos y el relativo *que* atraen el pronombre átono hacia adelante del verbo (próclise obligatoria).",
+         "text": "Las palabras negativas, los adverbios de tiempo o frecuencia (sin pausa intermedia), los interrogativos y el relativo *que* atraen el pronombre átono hacia adelante del verbo (con negación + infinitivo también es válida la ênclise).",
          "correct": true
         },
         {
@@ -2269,7 +2270,7 @@
        ],
        "rules": [
         {
-         "text": "Cuando un infinitivo termina en *-r* y se une a un pronombre de tercera persona, cae la *-r* y el pronombre toma *-l-*, con acento en *-á-* y *-ê-*.",
+         "text": "Cuando un infinitivo termina en *-r* y se une a los pronombres directos *o / a / os / as*, cae la *-r* y el pronombre toma *-l-* (con acento según la regla general en *-á-*, *-ê-*, *-ô-* e hiatos *-í-*).",
          "correct": true
         },
         {
@@ -2357,17 +2358,14 @@
        "context_es": "Completá con pronombre (referido a você) + presente de *avisar*.",
        "text": "Fica tranquilo: eu ___ assim que sair da aula.",
        "answers": [
-        "te aviso"
+        "te aviso",
+        "aviso-te"
        ],
        "dims": {
         "pron": "te",
         "pos": "proclise"
        },
        "errors": [
-        {
-         "answer": "aviso-te",
-         "rule": "Con sujeto explícito delante, en Brasil el pronombre va antes del verbo."
-        },
         {
          "answer": "se aviso",
          "rule": "Para dirigirse a *você* se usa el pronombre objeto de segunda persona."
@@ -2496,18 +2494,13 @@
        "context_es": "Completá con preposición de destino + pronombre tónico (3.ª masc. sing.).",
        "text": "O Leo esqueceu o caderno aqui; eu vou levar o caderno ___ amanhã.",
        "answers": [
-        "para ele"
+        "para ele",
+        "a ele"
        ],
        "dims": {
         "pron": "para",
         "pos": "prep"
        },
-       "errors": [
-        {
-         "answer": "a ele",
-         "rule": "En el uso brasileño cotidiano se prefiere la preposición de destino antes del pronombre tónico."
-        }
-       ],
        "reviewed": true,
        "words": [
         "caderno"
@@ -2886,12 +2879,12 @@
           },
           {
            "text": "A Lea.",
-           "rule": "Ela recebeu uma cópia, mas ainda não respondeu.",
+           "rule": "Ella recibió una copia, pero todavía no respondió.",
            "content": true
           },
           {
            "text": "O Rafa.",
-           "rule": "O Rafa vai receber a chave da sala.",
+           "rule": "El Rafa va a recibir la llave de la sala.",
            "content": true
           }
          ],
@@ -2910,12 +2903,12 @@
           },
           {
            "text": "Vai entregá-lo ao Tom hoje.",
-           "rule": "O texto diz que ele leva o livro amanhã para a aula.",
+           "rule": "El texto dice que lleva el libro mañana para la clase.",
            "content": true
           },
           {
            "text": "Vai deixá-lo na casa do Rafa.",
-           "rule": "Para o Rafa, o Leo precisa entregar a chave da sala.",
+           "rule": "Al Rafa, el Leo necesita entregarle la llave de la sala.",
            "content": true
           }
          ],
@@ -2934,12 +2927,12 @@
           },
           {
            "text": "Porque quer pedir os slides da apresentação.",
-           "rule": "Os slides já foram enviados pelo Tom.",
+           "rule": "Las diapositivas ya fueron enviadas por el Tom.",
            "content": true
           },
           {
            "text": "Porque quer devolver um carregador.",
-           "rule": "O texto menciona a chave da sala, não um carregador.",
+           "rule": "El texto menciona la llave de la sala, no un cargador.",
            "content": true
           }
          ],
@@ -2958,12 +2951,12 @@
           },
           {
            "text": "Porque o verbo está no presente simples.",
-           "rule": "O verbo está no passado; o motivo é a palavra negativa.",
+           "rule": "El verbo está en pasado; el motivo es la palabra negativa.",
            "content": true
           },
           {
            "text": "Porque se trata de uma frase muito formal.",
-           "rule": "A próclise após negação vale em todos os registros.",
+           "rule": "La próclise tras negación rige en todos los registros.",
            "content": true
           }
          ],
@@ -3317,36 +3310,27 @@
         {
          "tag": "a2.pron.objeto",
          "answers": [
-          "me emprestar"
+          "me emprestar",
+          "emprestar-me"
          ],
          "dims": {
           "pron": "me",
           "pos": "proclise"
-         },
-         "errors": [
-          {
-           "answer": "emprestar-me",
-           "rule": "En Brasil, con auxiliar *poder* + infinitivo, el pronombre va delante del infinitivo."
-          }
-         ]
+         }
         },
         {
          "tag": "a2.pron.objeto",
          "answers": [
-          "te devolvo"
+          "te devolvo",
+          "devolvo-te"
          ],
          "dims": {
           "pron": "te",
           "pos": "proclise"
-         },
-         "errors": [
-          {
-           "answer": "devolvo-te",
-           "rule": "Con sujeto *eu* delante, el uso brasileño coloca el pronombre antes del verbo."
-          }
-         ]
+         }
         }
        ],
+       "lt_ignore": "falso positivo: *emprestar-me* em ênclise dispara falso erro de concordância em LanguageTool.",
        "reviewed": true,
        "words": [
         "celular"
@@ -3753,7 +3737,7 @@
         "Entre 4 y 6 oraciones."
        ],
        "tips": [
-        "Al caer la *-r* de verbos en *-ar* o *-er*, acordate de la tilde: *revisá-lo*, *fazê-lo*.",
+        "Al caer la *-r* de formas terminadas en *-a*, *-e* o *-o* tónicas (o *-i-* en hiato), se acentúa la vocal final: *revisá-lo*, *fazê-lo*, *pô-lo*.",
         "Para cerrar de forma formal podés usar *Agradeço-lhe desde já*."
        ],
        "checklist": [
@@ -3777,7 +3761,7 @@
        ],
        "checklist": [
         "Alternaste pronombres átonos y formas con *para*.",
-        "Todas las negaciones y adverbios llevan el pronombre antes del verbo.",
+        "Las negaciones y adverbios sin pausa intermedia llevan el pronombre antes del verbo.",
         "El texto evita empezar oraciones con pronombres átonos."
        ],
        "model": "Hoje o dia no escritório foi bem corrido, mas todo mundo nos ajudou bastante. Logo cedo, o Rafa me ligou para confirmar a entrega dos documentos e eu já enviei a versão final para ele. No almoço, a Lea trouxe o caderno que eu lhe emprestei na terça-feira e eu nem me lembrava mais dele. À tarde, o Tom precisou do meu carregador e eu te garanto que ele devolveu tudo antes das cinco. Agora só falta terminar um texto curto, mas vou deixá-lo para amanhã de manhã.",

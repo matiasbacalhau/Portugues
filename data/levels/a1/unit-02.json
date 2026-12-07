@@ -13,7 +13,7 @@
    "ficha": {
     "short": [
      "Los cinco verbos irregulares más frecuentes en el día a día son *ter*, *ir*, *fazer*, *poder* y *querer*.",
-     "*poder* y *querer* nunca llevan diptongo en portugués: *posso / pode / podemos / podem* y *quero / quer / queremos / querem* (nunca *puedo* ni *quiero*).",
+     "En el presente de indicativo, *poder* y *querer* no llevan los diptongos *ue/ie* del español: *posso / pode / podemos / podem* y *quero / quer / queremos / querem* (en subjuntivo sí existe *queira*).",
      "*ter* cambia en *eu* (*tenho*), en *você/ele/a gente* (*tem*) y lleva acento circunflejo en el plural (*vocês/eles têm*). Además funciona como *haber*: *Tem café na cozinha* ('Hay café en la cocina').",
      "*ir* es completamente irregular: *vou*, *vai*, *vamos*, *vão*. *fazer* lleva *ç* en *eu* (*faço*) y *z* en el resto (*faz*, *fazemos*, *fazem*)."
     ],
@@ -63,9 +63,9 @@
     },
     "more": [
      "*tem* y *têm*: al hablar suenan prácticamente igual en casi todo Brasil; al escribir, el acento circunflejo marca que el sujeto es plural (*Eles têm dois cachorros*).",
-     "*ter* existencial: en Brasil, para decir 'hay' en la lengua hablada y escrita cotidiana se usa *tem* (siempre en singular): *Tem um bar na esquina*, *Tem muita gente na praia*. *Há* existe pero suena formal.",
+     "*ter* existencial (Tip de uso): en Brasil, para decir 'hay' en el habla y en la escritura cotidiana se usa *tem* (siempre en singular): *Tem um bar na esquina*, *Tem muita gente na praia*. En textos formales y exámenes suele preferirse *há*.",
      "*ir* + destino: para un paseo corto se usa *ir a* (*vou ao cinema*, *vou à praia*) o *ir para* (*vou para o centro*); en la charla brasileña *ir pra* es omnipresente.",
-     "*fazer* en *eu* se escribe *faço* con cedilla (*ç*) para mantener el sonido de *s* antes de *o*; en *ele faz* no lleva *-e* final, igual que *ele quer*.",
+     "*fazer* en *eu* es irregular (*faço*, con *ç*, heredado del latín *facio*, con sonido /s/ frente a la /z/ de *fazer*); en *ele faz* no lleva *-e* final, igual que *ele quer*.",
      "Como en los regulares, *você* y *a gente* siguen yendo con la tercera del singular: *você vai*, *a gente faz*, *você pode*."
     ]
    },
@@ -194,7 +194,7 @@
        ],
        "rules": [
         {
-         "text": "En *poder* y *querer* no hay diptongo (*ue/ie*), y en *eu* aparecen formas propias (*faço*, *posso*, *quero*); en tercera del singular *fazer* y *querer* pierden la *-e* final.",
+         "text": "En el presente de indicativo *poder* y *querer* no tienen diptongo (*ue/ie*), *fazer* y *poder* cambian la raíz en *eu* (*faço*, *posso*) mientras *querer* es regular en *eu*, y en 3.ª singular *faz* y *quer* pierden la *-e* final.",
          "correct": true
         },
         {
@@ -297,7 +297,7 @@
         },
         {
          "text": "Você quiere ir a um restaurante hoje?",
-         "rule": "En portugués *querer* nunca diptonga y pierde la *-e* final en tercera del singular."
+         "rule": "En el presente de indicativo *querer* no diptonga (*ie*) y pierde la *-e* final en tercera del singular."
         },
         {
          "text": "Você queres ir a um restaurante hoje?",
@@ -449,7 +449,7 @@
        "corrections": [
         "posso"
        ],
-       "rule": "En portugués *poder* no diptonga: la primera persona es irregular y se escribe con doble *s*.",
+       "rule": "En portugués *poder* no diptonga en *ue*: la primera persona es irregular y se escribe con doble *s*.",
        "dims": {
         "person": "eu"
        },
@@ -695,7 +695,7 @@
        "corrections": [
         "quer"
        ],
-       "rule": "En portugués *querer* no diptonga y la tercera del singular termina en *-r*, sin *-e*.",
+       "rule": "En el presente de indicativo *querer* no diptonga y la tercera del singular termina en *-r*, sin *-e*.",
        "dims": {
         "person": "ele"
        },
@@ -760,7 +760,7 @@
        "corrections": [
         "podem"
        ],
-       "rule": "En portugués la tercera del plural termina en *-m*, nunca en *-n*.",
+       "rule": "En este verbo la tercera del plural termina en *-m*, nunca en *-n*.",
        "dims": {
         "person": "eles"
        },
@@ -822,7 +822,7 @@
         },
         {
          "text": "O que vocês fazen no domingo?",
-         "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+         "rule": "En este verbo la tercera del plural termina en *-m*, nunca en *-n*."
         }
        ],
        "dims": {
@@ -976,7 +976,7 @@
        "corrections": [
         "querem"
        ],
-       "rule": "La tercera del plural termina en *-m*, nunca en *-n*.",
+       "rule": "En este verbo la tercera del plural termina en *-m*, nunca en *-n*.",
        "dims": {
         "person": "eles"
        },
@@ -1063,7 +1063,7 @@
           },
           {
            "text": "Ela puede ir depois do filme.",
-           "rule": "*poder* no diptonga en portugués."
+           "rule": "*poder* no diptonga en *ue*."
           }
          ],
          "dims": {
@@ -1244,11 +1244,11 @@
        "errors": [
         {
          "answer": "Eles quieren ir ao cinema.",
-         "rule": "*querer* no diptonga en portugués y la tercera del plural termina en *-m*."
+         "rule": "En el presente de indicativo *querer* no diptonga y la tercera del plural termina en *-m*."
         },
         {
          "answer": "Eles queren ir ao cinema.",
-         "rule": "La tercera del plural termina en *-m*, nunca en *-n*."
+         "rule": "En este verbo la tercera del plural termina en *-m*, nunca en *-n*."
         }
        ],
        "reviewed": true,
@@ -1407,11 +1407,11 @@
          "errors": [
           {
            "answer": "puedo",
-           "rule": "*poder* no diptonga en portugués."
+           "rule": "*poder* no diptonga en *ue*."
           },
           {
            "answer": "quiero",
-           "rule": "*querer* no diptonga en portugués."
+           "rule": "*querer* no diptonga en *ie*."
           },
           {
            "answer": "pode",
@@ -1499,7 +1499,7 @@
          "errors": [
           {
            "answer": "quiero",
-           "rule": "*querer* no diptonga en portugués."
+           "rule": "*querer* no diptonga en *ie*."
           },
           {
            "answer": "quer",
@@ -1667,7 +1667,7 @@
         },
         {
          "answer": "puedo",
-         "rule": "*poder* no diptonga en portugués y el sujeto es *nós*."
+         "rule": "*poder* no diptonga en *ue* y el sujeto es *nós*."
         }
        ],
        "reviewed": true,
@@ -1771,7 +1771,7 @@
        "errors": [
         {
          "answer": "quiere",
-         "rule": "*querer* no diptonga en portugués y termina en *-r*."
+         "rule": "En el presente de indicativo *querer* no diptonga y termina en *-r*."
         },
         {
          "answer": "quero",
@@ -1877,9 +1877,9 @@
    "ficha": {
     "short": [
      "En portugués las preguntas llevan solo el signo de cierre (*?*), nunca *¿* al principio. Las preguntas de sí/no tienen el mismo orden que una afirmación: cambia solo la entonación (*Você mora aqui?*).",
-     "En Brasil, una pregunta de sí/no se responde repitiendo el verbo: *— Você fala português? — Falo.* (o *Falo, sim.*). Responder solo *Sim* suena seco.",
-     "Para negar se pone *não* antes del verbo (*Eu não sei*). Con *nada*, *ninguém* o *nunca* después del verbo, *não* se mantiene (*Não tem nada*, *Não conheço ninguém*). En la charla cotidiana también se repite al final para suavizar: *Não sei, não.*",
-     "Palabras de pregunta: *o que* (qué; *o quê?* al final), *onde* (dónde; *cadê?* informal), *quem* (quién), *quando* (cuándo), *como* (cómo), *qual / quais* (cuál / cuáles), *quanto/a/os/as* (cuánto), *por que* (por qué, separado en pregunta; *porque* junto en respuesta)."
+     "Tip de uso: en Brasil, una pregunta de sí/no suele responderse repitiendo el verbo: *— Você fala português? — Falo.* (o *Falo, sim.*). Responder solo *Sim* es gramatical, pero puede sonar seco.",
+     "Para negar se pone *não* antes del verbo (*Eu não sei*). Con *nada*, *ninguém* o *nunca* después del verbo, *não* se mantiene (*Não tem nada*, *Não conheço ninguém*). En la charla cotidiana también se repite al final: *Não sei, não.*",
+     "Palabras de pregunta: *o que* (qué; *o quê?* al final), *onde* (dónde; *cadê?* informal), *quem* (quién), *quando* (cuándo), *como* (cómo), *qual / quais* (cuál / cuáles), *quanto/a/os/as* (cuánto), *por que* (por qué, separado en pregunta; *por quê?* al final; *porque* junto en respuesta)."
     ],
     "table": {
      "head": [
@@ -1928,8 +1928,8 @@
     "more": [
      "*é que* en preguntas: en Brasil es muy común reforzar la palabra interrogativa con *é que* (*Onde é que você mora?*, *O que é que tem para comer?*). No cambia el sentido y suena muy natural.",
      "*Cadê?* viene de *que é de* y reemplaza a *Onde está?* en la lengua hablada: *Cadê o meu celular?*, *Cadê a Ana?*. No lleva verbo detrás.",
-     "*Por que* vs *porque*: igual que en español, separado en pregunta (*Por que você não vem?*) y junto en respuesta (*Porque eu trabalho*).",
-     "Negación suave al final (*Não vou, não* / *Não gosto, não*): no equivale a una doble negación lógica; al contrario, hace que el rechazo suene más amable."
+     "*Por que* vs *porque*: en preguntas va separado al inicio o en medio (*Por que você não vem?*) y lleva circunflejo al final o antes de puntuación (*Você não vem por quê?*); en la respuesta o causa va junto (*Porque eu trabalho*).",
+     "Negación al final (*Não vou, não* / *Não gosto, não*): no equivale a una doble negación lógica; según el tono, suaviza o refuerza el rechazo."
     ]
    },
    "steps": [
@@ -1966,7 +1966,7 @@
        ],
        "rules": [
         {
-         "text": "En Brasil, las preguntas de sí/no se responden repitiendo el verbo conjugado en la persona del que contesta.",
+         "text": "Tip de uso: en Brasil, las preguntas de sí/no suelen responderse repitiendo el verbo conjugado en la persona del que contesta.",
          "correct": true
         },
         {
@@ -2046,7 +2046,7 @@
          "correct": true
         },
         {
-         "text": "Cuando aparece *nada* o *ninguém*, desaparece la palabra negativa antes del verbo."
+         "text": "Cuando aparece *nada* o *ninguém* después del verbo, desaparece la palabra negativa antes del verbo."
         },
         {
          "text": "La partícula negativa va siempre al final de la oración."
@@ -2179,7 +2179,7 @@
        ],
        "rules": [
         {
-         "text": "Las palabras interrogativas abren la pregunta y nunca llevan tilde gráfica en portugués (ni signo de apertura).",
+         "text": "En portugués no hay signo de apertura (*¿*) ni tilde especial solo por ser interrogativo: únicamente llevan acento si lo piden las reglas generales (*o quê?*, *por quê?*, *cadê?*).",
          "correct": true
         },
         {
@@ -2233,7 +2233,7 @@
         },
         {
          "text": "Porque você não vai ao cinema?",
-         "rule": "En una pregunta, las dos palabras van separadas; juntas se usan para responder."
+         "rule": "En una pregunta al inicio o medio de frase, las dos palabras van separadas (sin circunflejo); juntas se usan para responder."
         },
         {
          "text": "Por que você no vai ao cinema?",
@@ -2892,7 +2892,8 @@
        "answers": [
         "Onde você mora?",
         "Onde mora?",
-        "Onde é que você mora?"
+        "Onde é que você mora?",
+        "Onde você vive?"
        ],
        "dims": {
         "kind": "wh"
@@ -2905,10 +2906,6 @@
         {
          "answer": "¿Onde você mora?",
          "rule": "En portugués nunca se usa el signo de apertura *¿*."
-        },
-        {
-         "answer": "Onde você vive?",
-         "rule": "Para preguntar dónde está la casa de alguien, se usa *morar*."
         }
        ],
        "reviewed": true,
@@ -2932,7 +2929,7 @@
        "corrections": [
         "Por que"
        ],
-       "rule": "En una pregunta se escriben dos palabras separadas; juntas se usan para dar la causa.",
+       "rule": "Al inicio de una pregunta se escriben dos palabras separadas; juntas se usan para dar la causa.",
        "dims": {
         "kind": "wh"
        },
@@ -2988,7 +2985,7 @@
        "corrections": [
         "falam"
        ],
-       "rule": "La tercera del plural termina en *-m*, nunca en *-n*.",
+       "rule": "En este verbo la tercera del plural termina en *-m*, nunca en *-n*.",
        "dims": {
         "kind": "wh"
        },
@@ -3095,7 +3092,7 @@
        "corrections": [
         "onde"
        ],
-       "rule": "Esa palabra es del español: en portugués empieza sin *d-*.",
+       "rule": "Para preguntar por un lugar, en portugués va sin *d-* inicial (*donde* solo existe en registro literario con sentido de 'de donde').",
        "dims": {
         "kind": "wh"
        },
@@ -3229,7 +3226,7 @@
           },
           {
            "answer": "Sim",
-           "rule": "En Brasil antes de *, sim* se repite el verbo de la pregunta."
+           "rule": "Antes de *, sim* la respuesta natural en Brasil repite el verbo de la pregunta."
           }
          ]
         },
@@ -3719,7 +3716,7 @@
         "Explicá el motivo con *porque*."
        ],
        "tips": [
-        "En la respuesta, *porque* va junto; en pregunta, *por que* separado.",
+        "En la respuesta, *porque* va junto; al inicio de pregunta, *por que* separado (y *por quê?* al final).",
         "Para suavizar el no: *Hoje eu não posso ir, não.*"
        ],
        "checklist": [
