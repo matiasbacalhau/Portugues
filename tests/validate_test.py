@@ -113,6 +113,22 @@ class ValidateTest(unittest.TestCase):
         ejercicios(d, 5)[0]['type'] = 'writing-free'
         self.assertError(d, 'escalón 5')
 
+    def test_escalon_6_cancion(self):
+        cancion = {'id': 'c', 'type': 'cancao', 'tag': 'a1.nom.mask', 'reviewed': True,
+                   'song': {'id': 's', 'title': 'T', 'artist': 'A', 'album': 'B', 'year': 1971, 'lyrics_url': 'https://x'},
+                   'targets': [{'form': 'no', 'tag': 'a1.nom.mask'}]}
+        d = minimo()
+        d['units']['a1.u01']['topics'][0]['steps'].append({'n': 6, 'name': 'c', 'scene': {'title': 't'}, 'exercises': [cancion]})
+        self.assertEqual(validate(d), [])
+        cancion['targets'][0]['tag'] = 'a1.otro'
+        self.assertError(d, 'tag inexistente: a1.otro')
+        cancion['targets'][0]['tag'] = 'a1.nom.mask'
+        cancion['lyrics'] = 'la letra entera'
+        self.assertError(d, 'derechos de autor')
+        del cancion['lyrics']
+        del cancion['song']['lyrics_url']
+        self.assertError(d, 'lyrics_url')
+
     def test_ltmap_tag_inexistente(self):
         d = minimo()
         d['ltMap']['rules']['R']['tag'] = 'a1.nada'

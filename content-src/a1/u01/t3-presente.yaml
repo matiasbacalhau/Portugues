@@ -694,3 +694,49 @@ steps:
           - "Suena a invitación: hay saludo y despedida."
         model: "Oi, pessoal! No sábado a gente faz um churrasco argentino na varanda, às oito da noite. Eu cozinho a carne e a Mia prepara a salada. Vocês trazem as bebidas? A gente come, bebe e conversa até tarde. Beijos!"
         reviewed: true
+
+  # ───────────────────────────── Etapa 6 ─────────────────────────────
+  # La canción del tema. Audio y letra los carga el usuario en su teléfono (derechos de autor): acá solo los datos para
+  # encontrarla y las formas del tema que se vuelven huecos. "Cotidiano" cuenta la rutina en presente (el estribillo
+  # vuelve con *beija*) y rima en vocales nasales (manhã, hortelã, feijão, paixão, portão). Otras formas del presente
+  # de la canción son irregulares (*faz*, *diz*, *sorri*) y no se ahuecan acá.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Cotidiano, de Chico Buarque · álbum Construção (1971)"}
+    exercises:
+      - id: t3-6-cancao
+        type: cancao
+        tag: a1.presente.regular
+        prompt: "Ouça a canção e complete o verbo da rotina e as palavras com som nasal."
+        prompt_es: "Escuchá la canción y completá el verbo de la rutina y las palabras con sonido nasal."
+        song: {id: cotidiano, title: "Cotidiano", artist: "Chico Buarque", album: "Construção", year: 1971, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/97"}
+        targets:
+          - {form: "beija", tag: a1.presente.regular}
+          - {form: "manhã", tag: a1.som.nasal}
+          - {form: "hortelã", tag: a1.som.nasal}
+          - {form: "feijão", tag: a1.som.nasal}
+          - {form: "paixão", tag: a1.som.nasal}
+          - {form: "portão", tag: a1.som.nasal}
+        reviewed: true
+
+      - id: t3-6-ch-beijar
+        type: choice
+        tag: a1.presente.regular
+        prompt: "Na canção, ela beija todo dia. E se quem conta é ela mesma, qual frase está certa?"
+        prompt_es: "En la canción, ella besa todos los días. ¿Y si lo cuenta ella misma, qué frase está bien?"
+        options:
+          - {text: "Eu beijo todo dia.", correct: true}
+          - {text: "Eu beija todo dia.", rule: "Esa es la forma de *ela* y *você*: con *eu* la terminación es otra."}
+          - {text: "Eu beijamos todo dia.", rule: "Esa es la forma de *nós*: habla de varias personas."}
+        reviewed: true
+
+      - id: t3-6-ch-nasal
+        type: choice
+        tag: a1.som.nasal
+        prompt: "As rimas da canção: *manhã*, *hortelã*, *feijão*, *paixão*. O que elas têm em comum no som?"
+        prompt_es: "Las rimas de la canción: *manhã*, *hortelã*, *feijão*, *paixão*. ¿Qué tienen en común en el sonido?"
+        options:
+          - {text: "Uma vogal nasal no final.", correct: true}
+          - {text: "Uma vogal aberta no final.", rule: "La vocal abierta se marca con *é* u *ó*; el signo de estas palabras es otro y cambia otra cosa del sonido."}
+          - {text: "Um h que se pronuncia.", rule: "En portugués la *h* no suena sola; fijate en el signo sobre la vocal."}
+        reviewed: true

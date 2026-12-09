@@ -66,6 +66,11 @@ export function itemInfo(ex, key) {
     case 'choice': return {tag: ex.tag, dims: ex.dims, answers: correctTexts(ex.options), label: null};
     case 'order': return {tag: ex.tag, dims: ex.dims, answers: ex.answers.map(a => a.join(' ')), label: null};
     case 'spot-error': return {tag: ex.tag, dims: ex.dims, answers: ex.corrections, label: null};
+    // Los huecos de la canción salen de la letra guardada en el teléfono (checks/cancao.js); el verso es la etiqueta.
+    case 'cancao': {
+      const g = ex.gaps[n];
+      return {tag: g.tag, dims: undefined, answers: g.answers, label: g.line};
+    }
     case 'pares': return {tag: ex.tag, dims: ex.dims, answers: ex.pair.map(p => p.pt), label: null};
     case 'writing-guided':
     case 'writing-free': return {tag: null, dims: undefined, answers: [], label: null};

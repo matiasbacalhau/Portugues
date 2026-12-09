@@ -16,6 +16,10 @@ Cada tema sube de menor a mayor carga cognitiva (Teoría de la Carga Cognitiva d
 
 **Por qué Etapa 3 (*Aplicar no contexto*) precede a Etapa 4 (*Produzir com apoio*):** decodificar y monitorear formas en textos reales (`reading`, `spot-error`) exige memoria de reconocimiento con indicios y prepara el *noticing*; exigir producción dialógica y transformación estructural (`situation`, `transform`) antes de consolidar la lectura satura la memoria de trabajo en nivel inicial.
 
+**Etapa 6 en Português: Ouvir a canção.** Diferencia con DeutschLernen, donde las canciones están en una pantalla aparte: acá cada tema con una canción suma una sexta etapa, que cuenta para dominarlo. La canción se elige porque el tema aparece denso en su letra (estribillo o estrofa que se repite), cotejada con la letra oficial de chicobuarque.com.br; no por gusto. Se escucha en bucle A–B (lo marca el usuario) y se completan huecos que son solo las formas del tema (`targets`, cada una con su tag), más 2 `choice` sobre la regla. El audio y la letra tienen derechos de autor: los carga el usuario en su teléfono (base `portugues-media`, fuera del backup); el repo trae solo el enlace a la letra oficial y las formas. Sin repaso de otros temas ni tarjetas. Ver `js/core/cancao.js` y `js/exercises/cancao.js`.
+
+---
+
 ## 2. Reglas didácticas invariantes
 
 1. **Cero spoilers (Regla 1):** ninguna consigna, contexto, glosario, imagen (`alt` en español) ni botón de audio revela la forma evaluada antes de responder. `tests/content-leaks.test.js` verifica esto sobre todo el contenido compilado.

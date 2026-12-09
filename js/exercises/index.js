@@ -12,8 +12,9 @@ import * as writing from './writing.js';
 import * as card from './card.js';
 import * as dictation from './dictation.js';
 import * as pares from './pares.js';
+import * as cancao from './cancao.js';
 
-const PLUGINS = { choice, gap, situation, transform, translate, order, 'spot-error': spotError, reading, detective, 'writing-guided': writing, 'writing-free': writing, card, dictation, pares };
+const PLUGINS = { choice, gap, situation, transform, translate, order, 'spot-error': spotError, reading, detective, 'writing-guided': writing, 'writing-free': writing, card, dictation, pares, cancao };
 
 export function render(exercise, el, opts) {
   const p = PLUGINS[exercise.type];

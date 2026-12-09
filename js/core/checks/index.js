@@ -12,8 +12,9 @@ import { check as writing } from './writing.js';
 import { check as card } from './card.js';
 import { check as dictation } from './dictation.js';
 import { check as pares } from './pares.js';
+import { check as cancao } from './cancao.js';
 
-const CHECKS = {choice, gap, situation, transform, translate, order, 'spot-error': spotError, reading, detective, 'writing-guided': writing, 'writing-free': writing, card, dictation, pares};
+const CHECKS = {choice, gap, situation, transform, translate, order, 'spot-error': spotError, reading, detective, 'writing-guided': writing, 'writing-free': writing, card, dictation, pares, cancao};
 
 export async function checkExercise(exercise, answer, ctx) {
   const fn = CHECKS[exercise.type];

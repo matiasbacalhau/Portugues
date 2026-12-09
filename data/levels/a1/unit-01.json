@@ -2137,6 +2137,93 @@
        "words": []
       }
      ]
+    },
+    {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Ela é dançarina, de Chico Buarque · álbum Almanaque (1981)"
+     },
+     "exercises": [
+      {
+       "id": "t1-6-cancao",
+       "type": "cancao",
+       "tag": "a1.ser.presente",
+       "prompt": "Ouça a canção e complete as formas de *ser*.",
+       "prompt_es": "Escuchá la canción y completá las formas de *ser*.",
+       "song": {
+        "id": "ela-e-dancarina",
+        "title": "Ela é dançarina",
+        "artist": "Chico Buarque",
+        "album": "Almanaque",
+        "year": 1981,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/235"
+       },
+       "targets": [
+        {
+         "form": "sou",
+         "tag": "a1.ser.presente"
+        },
+        {
+         "form": "é",
+         "tag": "a1.ser.presente"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t1-6-ch-profissao",
+       "type": "choice",
+       "tag": "a1.ser.estar",
+       "prompt": "Na canção, ele diz a profissão dele e a dela. Por que com *ser* e não com *estar*?",
+       "prompt_es": "En la canción él dice su profesión y la de ella. ¿Por qué con *ser* y no con *estar*?",
+       "options": [
+        {
+         "text": "Porque a profissão é uma característica da pessoa.",
+         "correct": true
+        },
+        {
+         "text": "Porque é um estado passageiro.",
+         "rule": "Un estado pasajero (cansado, con hambre) va con el otro verbo; la profesión se presenta como parte de quién es la persona."
+        },
+        {
+         "text": "Porque os dois estão no trabalho.",
+         "rule": "Decir dónde está alguien no es decir qué es: la profesión no habla de un lugar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "trabalho"
+       ]
+      },
+      {
+       "id": "t1-6-ch-pessoas",
+       "type": "choice",
+       "tag": "a1.ser.presente",
+       "prompt": "Como na canção, uma pessoa fala de si e de outra. Qual frase está certa?",
+       "prompt_es": "Como en la canción, alguien habla de sí y de otra persona. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu sou professor e ela é médica.",
+         "correct": true
+        },
+        {
+         "text": "Eu é professor e ela sou médica.",
+         "rule": "Cada persona tiene su forma de *ser*: las dos están cambiadas de lugar."
+        },
+        {
+         "text": "Eu sou professor e ela sou médica.",
+         "rule": "La forma de *eu* no sirve para *ela*: *ela* conjuga como *você*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "professor"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4027,6 +4114,99 @@
        "words": []
       }
      ]
+    },
+    {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Tem mais samba, de Chico Buarque · álbum Chico Buarque de Hollanda (1966)"
+     },
+     "exercises": [
+      {
+       "id": "t2-6-cancao",
+       "type": "cancao",
+       "tag": "a1.contr.em",
+       "prompt": "Ouça a canção e complete as contrações de *em* com o artigo.",
+       "prompt_es": "Escuchá la canción y completá las contracciones de *em* con el artículo.",
+       "song": {
+        "id": "tem-mais-samba",
+        "title": "Tem mais samba",
+        "artist": "Chico Buarque",
+        "album": "Chico Buarque de Hollanda",
+        "year": 1966,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/17"
+       },
+       "targets": [
+        {
+         "form": "no",
+         "tag": "a1.contr.em"
+        },
+        {
+         "form": "na",
+         "tag": "a1.contr.em"
+        },
+        {
+         "form": "nos",
+         "tag": "a1.contr.em"
+        },
+        {
+         "form": "nas",
+         "tag": "a1.contr.em"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t2-6-ch-genero",
+       "type": "choice",
+       "tag": "a1.contr.em",
+       "prompt": "Na canção, *no encontro* e *na espera*. Por que uma contração é diferente da outra?",
+       "prompt_es": "En la canción, *no encontro* y *na espera*. ¿Por qué una contracción es distinta de la otra?",
+       "options": [
+        {
+         "text": "Porque encontro é masculino e espera é feminino.",
+         "correct": true
+        },
+        {
+         "text": "Porque uma palavra começa com vogal.",
+         "rule": "La contracción no depende del sonido que viene después: copia algo del sustantivo."
+        },
+        {
+         "text": "Porque as duas formas são livres.",
+         "rule": "No es indistinto: cada sustantivo pide una sola contracción."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "encontro"
+       ]
+      },
+      {
+       "id": "t2-6-ch-maos",
+       "type": "choice",
+       "tag": "a1.contr.em",
+       "prompt": "Como na canção: a Mia tem a chave ___ mãos.",
+       "prompt_es": "Como en la canción: Mia tiene la llave ___ manos (en las manos).",
+       "options": [
+        {
+         "text": "nas",
+         "correct": true
+        },
+        {
+         "text": "nos",
+         "rule": "*mãos* es femenino en portugués, aunque termine en *-o*: la contracción copia el género."
+        },
+        {
+         "text": "em as",
+         "rule": "La preposición y el artículo se juntan en una sola palabra; nunca se escriben separados."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
     }
    ]
   },
@@ -5746,6 +5926,107 @@
         "Suena a invitación: hay saludo y despedida."
        ],
        "model": "Oi, pessoal! No sábado a gente faz um churrasco argentino na varanda, às oito da noite. Eu cozinho a carne e a Mia prepara a salada. Vocês trazem as bebidas? A gente come, bebe e conversa até tarde. Beijos!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Cotidiano, de Chico Buarque · álbum Construção (1971)"
+     },
+     "exercises": [
+      {
+       "id": "t3-6-cancao",
+       "type": "cancao",
+       "tag": "a1.presente.regular",
+       "prompt": "Ouça a canção e complete o verbo da rotina e as palavras com som nasal.",
+       "prompt_es": "Escuchá la canción y completá el verbo de la rutina y las palabras con sonido nasal.",
+       "song": {
+        "id": "cotidiano",
+        "title": "Cotidiano",
+        "artist": "Chico Buarque",
+        "album": "Construção",
+        "year": 1971,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/97"
+       },
+       "targets": [
+        {
+         "form": "beija",
+         "tag": "a1.presente.regular"
+        },
+        {
+         "form": "manhã",
+         "tag": "a1.som.nasal"
+        },
+        {
+         "form": "hortelã",
+         "tag": "a1.som.nasal"
+        },
+        {
+         "form": "feijão",
+         "tag": "a1.som.nasal"
+        },
+        {
+         "form": "paixão",
+         "tag": "a1.som.nasal"
+        },
+        {
+         "form": "portão",
+         "tag": "a1.som.nasal"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t3-6-ch-beijar",
+       "type": "choice",
+       "tag": "a1.presente.regular",
+       "prompt": "Na canção, ela beija todo dia. E se quem conta é ela mesma, qual frase está certa?",
+       "prompt_es": "En la canción, ella besa todos los días. ¿Y si lo cuenta ella misma, qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu beijo todo dia.",
+         "correct": true
+        },
+        {
+         "text": "Eu beija todo dia.",
+         "rule": "Esa es la forma de *ela* y *você*: con *eu* la terminación es otra."
+        },
+        {
+         "text": "Eu beijamos todo dia.",
+         "rule": "Esa es la forma de *nós*: habla de varias personas."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "dia"
+       ]
+      },
+      {
+       "id": "t3-6-ch-nasal",
+       "type": "choice",
+       "tag": "a1.som.nasal",
+       "prompt": "As rimas da canção: *manhã*, *hortelã*, *feijão*, *paixão*. O que elas têm em comum no som?",
+       "prompt_es": "Las rimas de la canción: *manhã*, *hortelã*, *feijão*, *paixão*. ¿Qué tienen en común en el sonido?",
+       "options": [
+        {
+         "text": "Uma vogal nasal no final.",
+         "correct": true
+        },
+        {
+         "text": "Uma vogal aberta no final.",
+         "rule": "La vocal abierta se marca con *é* u *ó*; el signo de estas palabras es otro y cambia otra cosa del sonido."
+        },
+        {
+         "text": "Um h que se pronuncia.",
+         "rule": "En portugués la *h* no suena sola; fijate en el signo sobre la vocal."
+        }
+       ],
        "reviewed": true,
        "words": []
       }

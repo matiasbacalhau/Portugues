@@ -13,7 +13,6 @@ const MIN_ITEMS = {1: 10, 2: 14, 3: 12, 4: 14, 5: 3};
 const PASS = 0.8;
 const MASTERED = 0.8;
 const WEAK = 0.5;
-const STEPS = [1, 2, 3, 4, 5];
 
 export const stepKey = (topic, n) => `${topic}/${n}`;
 const items = exs => exs.reduce((a, e) => a + countItems(e), 0);
@@ -64,7 +63,8 @@ export function buildGroup(unit, topicId, n, progress, mastery, {now, rng, templ
     add(old);
   }
   let review = [];
-  if (n > 1) {
+  // La etapa 6 (la canción) no lleva repaso de otros temas: es solo la canción.
+  if (n > 1 && n < 6) {
     const count = n === 5 ? 4 + Math.floor(rng() * 3) : Math.round(items(main) / 4);
     const cands = otherExercises.filter(e => countItems(e) === 1);
     review = pickReview(cands, mastery, {now, rng, count, excludeTags: topic.tags, curriculum}).map(e => ({...e, review: true}));
@@ -207,7 +207,8 @@ export function topicStatus(topic, progress, mastery, curriculum, units = []) {
   const entry = curriculum?.topics?.find(t => t.id === id);
   const def = units.flatMap(u => u.topics).find(t => t.topic === id);
   if (!entry?.unit || !hasContent(def)) return 'proximamente';
-  const lasts = STEPS.map(n => last(progress, id, n));
+  // Todas las etapas del tema cuentan: con canción (etapa 6) son seis.
+  const lasts = def.steps.map(s => last(progress, id, s.n));
   if (!lasts.some(Boolean)) return 'nuevo';
   const ms = def.tags.map(tag => masteryOf(mastery, tag)).filter(m => m !== null);
   const min = ms.length ? Math.min(...ms) : null;

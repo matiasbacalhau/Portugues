@@ -35,10 +35,10 @@ export function pickListening(units, progress, topicId, {skip = new Set(), exclu
 // `glossary`: lemas del glosario del grupo, que no salen en sus tarjetas ni en su dictado (regla 1).
 // Suma al grupo las tarjetas (escalones 1–4) y, con `audio`, un ítem de escucha (escalones 2–4): un dictado o una
 // situación vista, el orden de prueba al azar. Así nunca hay más de 4 extras (3 tarjetas y 1 de escucha); el
-// escalón 5 no lleva ninguno.
+// escalón 5 y la canción (6) no llevan ninguno.
 export function buildExtras(group, {srs, now, rng, unit, units, progress, lexicon, templates, mastery, curriculum, pool, audio, glossary = []}) {
   const n = group.step;
-  if (n === 5) return group;
+  if (n >= 5) return group;
   const topic = unit.topics.find((t) => t.topic === group.topic);
   const cards = pickCards(srs, {
     now, rng, lexicon, templates, topic, groupExercises: group.exercises, glossary, mastery, curriculum, audio, pool, max: 3,

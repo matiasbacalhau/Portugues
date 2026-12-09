@@ -8,6 +8,7 @@ ROOT = os.path.join(os.path.dirname(__file__), '..')
 MINIMOS = {1: 10, 2: 14, 3: 12, 4: 14}
 STEP_NAMES = {2: 'Reconhecer', 5: 'Escrever livremente'}
 CLOSED_TYPES = ('gap', 'choice', 'order', 'transform', 'translate', 'spot-error', 'dictation', 'detective')
+SONG_CAMPOS = ['id', 'title', 'artist', 'album', 'year', 'lyrics_url']
 LEXICO_CAMPOS = ['lemma', 'pos', 'es', 'field', 'freq', 'level']
 
 
@@ -26,7 +27,7 @@ def count_items(ex):
 def tags_de(ex):
     """Todos los tags que usa un ejercicio, incluidos los de gaps, preguntas y apply internos."""
     out = [ex['tag']] if ex.get('tag') else []
-    for sub in ex.get('gaps', []) + ex.get('questions', []) + ex.get('apply', []):
+    for sub in ex.get('gaps', []) + ex.get('questions', []) + ex.get('apply', []) + ex.get('targets', []):
         if sub.get('tag'):
             out.append(sub['tag'])
     return out
@@ -190,6 +191,21 @@ def validar_escalon(tid, s, errs):
         tipos = [e.get('type') for e in exs]
         if tipos.count('writing-guided') != 2 or tipos.count('writing-free') != 1:
             errs.append(f'{tid}: escalón 5 necesita 2 writing-guided y 1 writing-free')
+    elif n == 6:
+        # La canción: el audio y la letra los pone el usuario; el contenido trae los datos para encontrarla y las formas
+        # del tema que se vuelven huecos. Nunca la letra (derechos de autor).
+        canciones = [e for e in exs if e.get('type') == 'cancao']
+        if len(canciones) != 1:
+            errs.append(f'{tid}: escalón 6 necesita exactamente una cancao')
+        for e in canciones:
+            song = e.get('song', {})
+            faltan = [k for k in SONG_CAMPOS if not song.get(k)]
+            if faltan:
+                errs.append(f'{e.get("id")}: a song le falta {", ".join(faltan)}')
+            if not e.get('targets') or any(not t.get('form') or not t.get('tag') for t in e['targets']):
+                errs.append(f'{e.get("id")}: targets necesita al menos una forma, cada una con form y tag')
+            if 'lyrics' in e or 'lines' in e:
+                errs.append(f'{e.get("id")}: la letra no va en el contenido (derechos de autor)')
 
 
 def validar_unidades(units, tags, errs):
@@ -205,8 +221,10 @@ def validar_unidades(units, tags, errs):
                     validar_ejercicio(ex, tags, ids, errs)
                 if not topic.get('draft'):
                     validar_escalon(tid, s, errs)
-            if not topic.get('draft') and len(topic.get('steps', [])) != 5:
-                errs.append(f'{tid}: necesita 5 escalones')
+            # 5 escalones, más la canción (6) si el tema tiene una.
+            ns = [s.get('n') for s in topic.get('steps', [])]
+            if not topic.get('draft') and ns not in ([1, 2, 3, 4, 5], [1, 2, 3, 4, 5, 6]):
+                errs.append(f'{tid}: necesita los escalones 1 a 5 (y opcionalmente el 6, la canción)')
 
 
 def validate(data):
