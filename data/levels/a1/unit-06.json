@@ -1847,6 +1847,121 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Valsinha, de Chico Buarque · álbum Construção (1971)"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-6-cancao",
+       "type": "cancao",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Ouça a canção e complete os verbos no pretérito perfeito.",
+       "prompt_es": "Escuchá la canción y completá los verbos en pretérito perfecto.",
+       "song": {
+        "id": "valsinha",
+        "title": "Valsinha",
+        "artist": "Chico Buarque",
+        "album": "Construção",
+        "year": 1971,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/102"
+       },
+       "targets": [
+        {
+         "form": "chegou",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "olhou",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "deixou",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "convidou",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "despertou",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "iluminou",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "amanheceu",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "compreendeu",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "dançaram",
+         "tag": "a1.perfeito.regular"
+        },
+        {
+         "form": "começaram",
+         "tag": "a1.perfeito.regular"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-6-ch-eu",
+       "type": "choice",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Na canção, ele chega em casa. Se quem conta é ele mesmo: *Eu ___ em casa*.",
+       "prompt_es": "En la canción él llega a casa. Si lo cuenta él mismo: *Yo llegué a casa*.",
+       "options": [
+        {
+         "text": "cheguei",
+         "correct": true
+        },
+        {
+         "text": "chegou",
+         "rule": "Esa es la forma de *ele*: con *eu* la terminación es otra."
+        },
+        {
+         "text": "chegué",
+         "rule": "Esa es la forma del español; en portugués la terminación de *eu* es distinta."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-6-ch-eles",
+       "type": "choice",
+       "tag": "a1.perfeito.regular",
+       "prompt": "Eles ___ a noite toda (dançar), e a festa acabou.",
+       "prompt_es": "Ellos bailaron toda la noche, y la fiesta terminó.",
+       "options": [
+        {
+         "text": "dançaram",
+         "correct": true
+        },
+        {
+         "text": "dançou",
+         "rule": "Esa forma es singular y el sujeto es plural."
+        },
+        {
+         "text": "dançavam",
+         "rule": "Esa forma describe algo habitual o de fondo; acá es una acción terminada."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {

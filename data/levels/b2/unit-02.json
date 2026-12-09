@@ -1818,6 +1818,91 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Essa moça tá diferente, de Chico Buarque · álbum Chico Buarque de Hollanda vol. 4 (1970)"
+     },
+     "exercises": [
+      {
+       "id": "b2t4-6-cancao",
+       "type": "cancao",
+       "tag": "b2.registro",
+       "prompt": "Ouça a canção e complete as formas do registro falado.",
+       "prompt_es": "Escuchá la canción y completá las formas del registro hablado.",
+       "song": {
+        "id": "essa-moca-ta-diferente",
+        "title": "Essa moça tá diferente",
+        "artist": "Chico Buarque",
+        "album": "Chico Buarque de Hollanda vol. 4",
+        "year": 1970,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/73"
+       },
+       "targets": [
+        {
+         "form": "pra",
+         "tag": "b2.registro"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t4-6-ch-email",
+       "type": "choice",
+       "tag": "b2.registro",
+       "prompt": "Num e-mail formal, qual frase você escreve?",
+       "prompt_es": "En un correo formal, ¿qué frase escribís?",
+       "options": [
+        {
+         "text": "Envio o relatório para a diretoria.",
+         "correct": true
+        },
+        {
+         "text": "Envio o relatório pra diretoria.",
+         "rule": "Esa forma reducida es oral; en un texto formal la preposición va completa."
+        },
+        {
+         "text": "Envio o relatório por a diretoria.",
+         "rule": "Esa preposición expresa otra cosa (camino, causa) y además se contrae con el artículo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "relatório"
+       ]
+      },
+      {
+       "id": "b2t4-6-ch-ta",
+       "type": "choice",
+       "tag": "b2.registro",
+       "prompt": "No título da canção, *tá* é a forma falada de qual verbo?",
+       "prompt_es": "En el título de la canción, ¿de qué verbo es la forma hablada *tá*?",
+       "options": [
+        {
+         "text": "estar",
+         "correct": true
+        },
+        {
+         "text": "ter",
+         "rule": "*tá* no tiene relación con ese verbo."
+        },
+        {
+         "text": "tomar",
+         "rule": "*tá* no tiene relación con ese verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "estar",
+        "tomar",
+        "ter"
+       ]
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {

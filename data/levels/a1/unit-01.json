@@ -2060,6 +2060,89 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Ela é dançarina, de Chico Buarque · álbum Almanaque (1981)"
+     },
+     "exercises": [
+      {
+       "id": "t1-6-cancao",
+       "type": "cancao",
+       "tag": "a1.ser.presente",
+       "prompt": "Ouça a canção e complete a forma de *ser* com *eu*.",
+       "prompt_es": "Escuchá la canción y completá la forma de *ser* con *eu*.",
+       "song": {
+        "id": "ela-e-dancarina",
+        "title": "Ela é dançarina",
+        "artist": "Chico Buarque",
+        "album": "Almanaque",
+        "year": 1981,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/235"
+       },
+       "targets": [
+        {
+         "form": "sou",
+         "tag": "a1.ser.presente"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t1-6-ch-profissao",
+       "type": "choice",
+       "tag": "a1.ser.estar",
+       "prompt": "Na canção, ele diz a profissão dele e a dela. Por que com *ser* e não com *estar*?",
+       "prompt_es": "En la canción él dice su profesión y la de ella. ¿Por qué con *ser* y no con *estar*?",
+       "options": [
+        {
+         "text": "Porque a profissão é uma característica da pessoa.",
+         "correct": true
+        },
+        {
+         "text": "Porque é um estado passageiro.",
+         "rule": "Un estado pasajero (cansado, con hambre) va con el otro verbo; la profesión se presenta como parte de quién es la persona."
+        },
+        {
+         "text": "Porque os dois estão no trabalho.",
+         "rule": "Decir dónde está alguien no es decir qué es: la profesión no habla de un lugar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "trabalho"
+       ]
+      },
+      {
+       "id": "t1-6-ch-pessoas",
+       "type": "choice",
+       "tag": "a1.ser.presente",
+       "prompt": "Como na canção, uma pessoa fala de si e de outra. Qual frase está certa?",
+       "prompt_es": "Como en la canción, alguien habla de sí y de otra persona. ¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Eu sou professor e ela é médica.",
+         "correct": true
+        },
+        {
+         "text": "Eu é professor e ela sou médica.",
+         "rule": "Cada persona tiene su forma de *ser*: las dos están cambiadas de lugar."
+        },
+        {
+         "text": "Eu sou professor e ela sou médica.",
+         "rule": "La forma de *eu* no sirve para *ela*: *ela* conjuga como *você*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "professor"
+       ]
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {
@@ -2135,93 +2218,6 @@
        "model": "No quarto 12 somos três: a Lea, o Tom e eu. A Lea é da Espanha e é muito simpática. O Tom é do Canadá. Ele é engraçado, mas de noite ele ronca muito. Hoje a gente está muito cansado. Alguém tem protetor de ouvido?",
        "reviewed": true,
        "words": []
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "name": "Ouvir a canção",
-     "scene": {
-      "title": "Canção",
-      "context": "Ela é dançarina, de Chico Buarque · álbum Almanaque (1981)"
-     },
-     "exercises": [
-      {
-       "id": "t1-6-cancao",
-       "type": "cancao",
-       "tag": "a1.ser.presente",
-       "prompt": "Ouça a canção e complete as formas de *ser*.",
-       "prompt_es": "Escuchá la canción y completá las formas de *ser*.",
-       "song": {
-        "id": "ela-e-dancarina",
-        "title": "Ela é dançarina",
-        "artist": "Chico Buarque",
-        "album": "Almanaque",
-        "year": 1981,
-        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/235"
-       },
-       "targets": [
-        {
-         "form": "sou",
-         "tag": "a1.ser.presente"
-        },
-        {
-         "form": "é",
-         "tag": "a1.ser.presente"
-        }
-       ],
-       "reviewed": true,
-       "words": []
-      },
-      {
-       "id": "t1-6-ch-profissao",
-       "type": "choice",
-       "tag": "a1.ser.estar",
-       "prompt": "Na canção, ele diz a profissão dele e a dela. Por que com *ser* e não com *estar*?",
-       "prompt_es": "En la canción él dice su profesión y la de ella. ¿Por qué con *ser* y no con *estar*?",
-       "options": [
-        {
-         "text": "Porque a profissão é uma característica da pessoa.",
-         "correct": true
-        },
-        {
-         "text": "Porque é um estado passageiro.",
-         "rule": "Un estado pasajero (cansado, con hambre) va con el otro verbo; la profesión se presenta como parte de quién es la persona."
-        },
-        {
-         "text": "Porque os dois estão no trabalho.",
-         "rule": "Decir dónde está alguien no es decir qué es: la profesión no habla de un lugar."
-        }
-       ],
-       "reviewed": true,
-       "words": [
-        "trabalho"
-       ]
-      },
-      {
-       "id": "t1-6-ch-pessoas",
-       "type": "choice",
-       "tag": "a1.ser.presente",
-       "prompt": "Como na canção, uma pessoa fala de si e de outra. Qual frase está certa?",
-       "prompt_es": "Como en la canción, alguien habla de sí y de otra persona. ¿Qué frase está bien?",
-       "options": [
-        {
-         "text": "Eu sou professor e ela é médica.",
-         "correct": true
-        },
-        {
-         "text": "Eu é professor e ela sou médica.",
-         "rule": "Cada persona tiene su forma de *ser*: las dos están cambiadas de lugar."
-        },
-        {
-         "text": "Eu sou professor e ela sou médica.",
-         "rule": "La forma de *eu* no sirve para *ela*: *ela* conjuga como *você*."
-        }
-       ],
-       "reviewed": true,
-       "words": [
-        "professor"
-       ]
       }
      ]
     }
@@ -4038,84 +4034,6 @@
      ]
     },
     {
-     "n": 5,
-     "name": "Escrever livremente",
-     "scene": {
-      "title": "Grupo da Pousada Maré",
-      "context": "Domingo · a geladeira compartilhada virou um caos e alguém precisa organizar",
-      "context_es": "Domingo · la heladera compartida es un caos y alguien tiene que poner orden"
-     },
-     "exercises": [
-      {
-       "id": "t2-5-wg-geladeira",
-       "type": "writing-guided",
-       "topic": "a1.u1.t2",
-       "prompt": "Escreva no grupo onde fica cada coisa na cozinha, para ninguém mais perguntar.",
-       "prompt_es": "Escribí en el grupo dónde está cada cosa en la cocina, para que nadie más pregunte.",
-       "constraints": [
-        "Al menos 4 cosas, cada una con su lugar.",
-        "Usá *no*, *na*, *nos* o *nas* al menos 3 veces.",
-        "Incluí al menos una de estas palabras: *leite*, *sal*, *mel*."
-       ],
-       "tips": [
-        "*em* + artículo definido delante de sustantivo se contrae siempre: *no armário*, *na geladeira*.",
-        "Ojo con *o leite*, *o sal* y *o mel*: en portugués son masculinos."
-       ],
-       "checklist": [
-        "Hay al menos 4 cosas con su lugar.",
-        "Todas las contracciones siguen el género del sustantivo.",
-        "Suena a mensaje de grupo: hay saludo."
-       ],
-       "model": "Oi, gente! O leite está na geladeira, na porta. O sal e o açúcar estão no armário de cima. Os copos estão na pia. E o mel da Lea está na mesa. Beijos!",
-       "reviewed": true,
-       "words": []
-      },
-      {
-       "id": "t2-5-wg-apresentacao",
-       "type": "writing-guided",
-       "topic": "a1.u1.t2",
-       "prompt": "Apresente três pessoas da pousada: de onde cada uma é e onde mora agora.",
-       "prompt_es": "Presentá a tres personas de la pousada: de dónde es cada una y dónde vive ahora.",
-       "constraints": [
-        "Tres personas, cada una con su país.",
-        "Al menos un país sin artículo (*Portugal*, *Cuba*…).",
-        "Usá *do*, *da* o *de* según el país."
-       ],
-       "tips": [
-        "*ser* + *de* para el origen: *é do Chile*, *é da Espanha*, *é de Portugal*.",
-        "*morar* + *em* para dónde vive: *mora no Brasil*, *mora em Portugal*."
-       ],
-       "checklist": [
-        "Hay tres personas con su país de origen.",
-        "Las contracciones siguen el artículo de cada país.",
-        "Hay un país sin artículo."
-       ],
-       "model": "A Mia é do Chile, mas agora mora no Brasil. O Tom é do Canadá e mora na Espanha. A Dona Célia é de Portugal e mora em Lisboa.",
-       "reviewed": true,
-       "words": []
-      },
-      {
-       "id": "t2-5-wf-viagem",
-       "type": "writing-free",
-       "topic": "a1.u1.t2",
-       "prompt": "Conte para um amigo, por mensagem, como é a pousada: o quarto, a cozinha, a varanda e as pessoas. Conte também alguma coisa da sua viagem.",
-       "prompt_es": "Contale a un amigo por mensaje cómo es la pousada: el cuarto, la cocina, la varanda y la gente. Contale también algo de tu viaje.",
-       "tips": [
-        "Usá las palabras de la cocina y de la casa que viste en esta unidad.",
-        "*a viagem*, *a mensagem* y *a cor* son femeninas."
-       ],
-       "checklist": [
-        "Describiste al menos tres lugares de la pousada.",
-        "Usaste al menos una contracción con *em* y una con *de*.",
-        "Contaste algo del viaje."
-       ],
-       "model": "Oi, Santi! A viagem foi longa, mas a pousada é ótima. O meu quarto fica no segundo andar e a cama é muito boa. A cozinha é pequena e o leite sempre acaba. A varanda é o melhor lugar da casa: de lá, a gente vê o mar. As pessoas da pousada são do Chile, do Canadá e da Espanha. Até logo!",
-       "reviewed": true,
-       "words": []
-      }
-     ]
-    },
-    {
      "n": 6,
      "name": "Ouvir a canção",
      "scene": {
@@ -4203,6 +4121,84 @@
          "rule": "La preposición y el artículo se juntan en una sola palabra; nunca se escriben separados."
         }
        ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Grupo da Pousada Maré",
+      "context": "Domingo · a geladeira compartilhada virou um caos e alguém precisa organizar",
+      "context_es": "Domingo · la heladera compartida es un caos y alguien tiene que poner orden"
+     },
+     "exercises": [
+      {
+       "id": "t2-5-wg-geladeira",
+       "type": "writing-guided",
+       "topic": "a1.u1.t2",
+       "prompt": "Escreva no grupo onde fica cada coisa na cozinha, para ninguém mais perguntar.",
+       "prompt_es": "Escribí en el grupo dónde está cada cosa en la cocina, para que nadie más pregunte.",
+       "constraints": [
+        "Al menos 4 cosas, cada una con su lugar.",
+        "Usá *no*, *na*, *nos* o *nas* al menos 3 veces.",
+        "Incluí al menos una de estas palabras: *leite*, *sal*, *mel*."
+       ],
+       "tips": [
+        "*em* + artículo definido delante de sustantivo se contrae siempre: *no armário*, *na geladeira*.",
+        "Ojo con *o leite*, *o sal* y *o mel*: en portugués son masculinos."
+       ],
+       "checklist": [
+        "Hay al menos 4 cosas con su lugar.",
+        "Todas las contracciones siguen el género del sustantivo.",
+        "Suena a mensaje de grupo: hay saludo."
+       ],
+       "model": "Oi, gente! O leite está na geladeira, na porta. O sal e o açúcar estão no armário de cima. Os copos estão na pia. E o mel da Lea está na mesa. Beijos!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t2-5-wg-apresentacao",
+       "type": "writing-guided",
+       "topic": "a1.u1.t2",
+       "prompt": "Apresente três pessoas da pousada: de onde cada uma é e onde mora agora.",
+       "prompt_es": "Presentá a tres personas de la pousada: de dónde es cada una y dónde vive ahora.",
+       "constraints": [
+        "Tres personas, cada una con su país.",
+        "Al menos un país sin artículo (*Portugal*, *Cuba*…).",
+        "Usá *do*, *da* o *de* según el país."
+       ],
+       "tips": [
+        "*ser* + *de* para el origen: *é do Chile*, *é da Espanha*, *é de Portugal*.",
+        "*morar* + *em* para dónde vive: *mora no Brasil*, *mora em Portugal*."
+       ],
+       "checklist": [
+        "Hay tres personas con su país de origen.",
+        "Las contracciones siguen el artículo de cada país.",
+        "Hay un país sin artículo."
+       ],
+       "model": "A Mia é do Chile, mas agora mora no Brasil. O Tom é do Canadá e mora na Espanha. A Dona Célia é de Portugal e mora em Lisboa.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t2-5-wf-viagem",
+       "type": "writing-free",
+       "topic": "a1.u1.t2",
+       "prompt": "Conte para um amigo, por mensagem, como é a pousada: o quarto, a cozinha, a varanda e as pessoas. Conte também alguma coisa da sua viagem.",
+       "prompt_es": "Contale a un amigo por mensaje cómo es la pousada: el cuarto, la cocina, la varanda y la gente. Contale también algo de tu viaje.",
+       "tips": [
+        "Usá las palabras de la cocina y de la casa que viste en esta unidad.",
+        "*a viagem*, *a mensagem* y *a cor* son femeninas."
+       ],
+       "checklist": [
+        "Describiste al menos tres lugares de la pousada.",
+        "Usaste al menos una contracción con *em* y una con *de*.",
+        "Contaste algo del viaje."
+       ],
+       "model": "Oi, Santi! A viagem foi longa, mas a pousada é ótima. O meu quarto fica no segundo andar e a cama é muito boa. A cozinha é pequena e o leite sempre acaba. A varanda é o melhor lugar da casa: de lá, a gente vê o mar. As pessoas da pousada são do Chile, do Canadá e da Espanha. Até logo!",
        "reviewed": true,
        "words": []
       }
@@ -5855,83 +5851,6 @@
      ]
     },
     {
-     "n": 5,
-     "name": "Escrever livremente",
-     "scene": {
-      "title": "Blog da Pousada Maré",
-      "context": "Sábado · o Rafa pede um texto para o blog",
-      "context_es": "Sábado · el Rafa te pide un texto para el blog"
-     },
-     "exercises": [
-      {
-       "id": "t3-5-wg-rotina",
-       "type": "writing-guided",
-       "topic": "a1.u1.t3",
-       "prompt": "Conte a sua rotina na pousada: a que horas você acorda, o que você come no café da manhã, o que você faz à tarde e à noite.",
-       "prompt_es": "Contá tu rutina en la pousada: a qué hora te levantás, qué desayunás, qué hacés a la tarde y a la noche.",
-       "constraints": [
-        "Al menos 4 verbos distintos en presente.",
-        "Entre 4 y 6 oraciones."
-       ],
-       "tips": [
-        "Verbos útiles: *acordar* (despertarse), *tomar*, *comer*, *estudar*, *trabalhar*, *jantar*.",
-        "*eu* + raíz + *-o*: *eu acordo*, *eu como*, *eu abro*.",
-        "*gostar de*: *eu gosto de…*"
-       ],
-       "checklist": [
-        "Contaste la mañana, la tarde y la noche.",
-        "Usaste al menos 4 verbos distintos.",
-        "Ninguna tercera del plural termina en *-n*."
-       ],
-       "model": "Eu acordo às oito. Tomo café na varanda e como pão com manteiga. De tarde, eu estudo português e caminho na praia. De noite, a gente janta na cozinha. Eu gosto muito desta rotina!",
-       "reviewed": true,
-       "words": []
-      },
-      {
-       "id": "t3-5-wg-pessoas",
-       "type": "writing-guided",
-       "topic": "a1.u1.t3",
-       "prompt": "Escreva para o blog sobre duas pessoas da pousada: o que fazem, onde moram, que línguas falam.",
-       "prompt_es": "Escribí para el blog sobre dos personas de la pousada: qué hacen, dónde viven, qué idiomas hablan.",
-       "constraints": [
-        "Una persona con *ele* o *ela* y dos personas juntas con *eles* o *elas*.",
-        "Al menos 3 verbos distintos en presente."
-       ],
-       "tips": [
-        "En el presente regular, la tercera del plural termina en *-m*: *eles falam*, *elas comem*.",
-        "Tip de uso: *morar em* es el verbo preferido en Brasil para decir dónde vive alguien."
-       ],
-       "checklist": [
-        "Hablaste de una persona y de dos personas juntas.",
-        "Las formas del plural terminan en *-m*.",
-        "El texto se entiende de punta a punta."
-       ],
-       "model": "A Mia mora em Santiago e estuda medicina. Ela fala espanhol e inglês. O Tom e a Lea trabalham pela internet. Eles moram em Madri e falam três línguas.",
-       "reviewed": true,
-       "words": []
-      },
-      {
-       "id": "t3-5-wf-convite",
-       "type": "writing-free",
-       "topic": "a1.u1.t3",
-       "prompt": "Escreva para o pessoal da pousada e convide todo mundo para um churrasco argentino: que dia, a que horas, o que vocês vão comer e beber.",
-       "prompt_es": "Escribile a la gente de la pousada para invitarlos a un asado argentino: qué día, a qué hora, qué comen y qué toman.",
-       "tips": [
-        "Podés hablarles con *vocês* y contar lo que van a hacer con *a gente* o *nós*.",
-        "*a gente* conjuga como *ele*; *nós*, con *-mos*."
-       ],
-       "checklist": [
-        "Dijiste el día, la hora, la comida y la bebida.",
-        "Usaste *vocês* y *a gente* o *nós*.",
-        "Suena a invitación: hay saludo y despedida."
-       ],
-       "model": "Oi, pessoal! No sábado a gente faz um churrasco argentino na varanda, às oito da noite. Eu cozinho a carne e a Mia prepara a salada. Vocês trazem as bebidas? A gente come, bebe e conversa até tarde. Beijos!",
-       "reviewed": true,
-       "words": []
-      }
-     ]
-    },
-    {
      "n": 6,
      "name": "Ouvir a canção",
      "scene": {
@@ -6027,6 +5946,83 @@
          "rule": "En portugués la *h* no suena sola; fijate en el signo sobre la vocal."
         }
        ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Escrever livremente",
+     "scene": {
+      "title": "Blog da Pousada Maré",
+      "context": "Sábado · o Rafa pede um texto para o blog",
+      "context_es": "Sábado · el Rafa te pide un texto para el blog"
+     },
+     "exercises": [
+      {
+       "id": "t3-5-wg-rotina",
+       "type": "writing-guided",
+       "topic": "a1.u1.t3",
+       "prompt": "Conte a sua rotina na pousada: a que horas você acorda, o que você come no café da manhã, o que você faz à tarde e à noite.",
+       "prompt_es": "Contá tu rutina en la pousada: a qué hora te levantás, qué desayunás, qué hacés a la tarde y a la noche.",
+       "constraints": [
+        "Al menos 4 verbos distintos en presente.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Verbos útiles: *acordar* (despertarse), *tomar*, *comer*, *estudar*, *trabalhar*, *jantar*.",
+        "*eu* + raíz + *-o*: *eu acordo*, *eu como*, *eu abro*.",
+        "*gostar de*: *eu gosto de…*"
+       ],
+       "checklist": [
+        "Contaste la mañana, la tarde y la noche.",
+        "Usaste al menos 4 verbos distintos.",
+        "Ninguna tercera del plural termina en *-n*."
+       ],
+       "model": "Eu acordo às oito. Tomo café na varanda e como pão com manteiga. De tarde, eu estudo português e caminho na praia. De noite, a gente janta na cozinha. Eu gosto muito desta rotina!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t3-5-wg-pessoas",
+       "type": "writing-guided",
+       "topic": "a1.u1.t3",
+       "prompt": "Escreva para o blog sobre duas pessoas da pousada: o que fazem, onde moram, que línguas falam.",
+       "prompt_es": "Escribí para el blog sobre dos personas de la pousada: qué hacen, dónde viven, qué idiomas hablan.",
+       "constraints": [
+        "Una persona con *ele* o *ela* y dos personas juntas con *eles* o *elas*.",
+        "Al menos 3 verbos distintos en presente."
+       ],
+       "tips": [
+        "En el presente regular, la tercera del plural termina en *-m*: *eles falam*, *elas comem*.",
+        "Tip de uso: *morar em* es el verbo preferido en Brasil para decir dónde vive alguien."
+       ],
+       "checklist": [
+        "Hablaste de una persona y de dos personas juntas.",
+        "Las formas del plural terminan en *-m*.",
+        "El texto se entiende de punta a punta."
+       ],
+       "model": "A Mia mora em Santiago e estuda medicina. Ela fala espanhol e inglês. O Tom e a Lea trabalham pela internet. Eles moram em Madri e falam três línguas.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "t3-5-wf-convite",
+       "type": "writing-free",
+       "topic": "a1.u1.t3",
+       "prompt": "Escreva para o pessoal da pousada e convide todo mundo para um churrasco argentino: que dia, a que horas, o que vocês vão comer e beber.",
+       "prompt_es": "Escribile a la gente de la pousada para invitarlos a un asado argentino: qué día, a qué hora, qué comen y qué toman.",
+       "tips": [
+        "Podés hablarles con *vocês* y contar lo que van a hacer con *a gente* o *nós*.",
+        "*a gente* conjuga como *ele*; *nós*, con *-mos*."
+       ],
+       "checklist": [
+        "Dijiste el día, la hora, la comida y la bebida.",
+        "Usaste *vocês* y *a gente* o *nós*.",
+        "Suena a invitación: hay saludo y despedida."
+       ],
+       "model": "Oi, pessoal! No sábado a gente faz um churrasco argentino na varanda, às oito da noite. Eu cozinho a carne e a Mia prepara a salada. Vocês trazem as bebidas? A gente come, bebe e conversa até tarde. Beijos!",
        "reviewed": true,
        "words": []
       }

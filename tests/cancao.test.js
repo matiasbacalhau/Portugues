@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { songLines, markLoop, loopBack, fmtTime } from '../js/core/cancao.js';
 import { checkExercise } from '../js/core/checks/index.js';
 import { itemInfo } from '../js/core/runner.js';
-import { topicStatus, buildGroup, scoreGroup } from '../js/core/progress.js';
+import { topicStatus, buildGroup, scoreGroup, suggestNext, stepPos } from '../js/core/progress.js';
 
 // Letra inventada para el test (la real nunca entra al repo).
 const LYRICS = 'Ela mora no Rio\nE come na praia\n\nEla mora no Rio\nNada aqui\nNós moramos nas casas, no centro';
@@ -52,7 +52,7 @@ test('check: un resultado por hueco, con el tag de su forma', async () => {
 
 // Unidad mínima con un tema de 6 etapas (la 6 es la canción).
 const step = (n) => ({n, name: `E${n}`, scene: {title: 's'}, exercises: [{id: `e${n}`, type: 'gap', tag: 'a1.contr.em', answers: ['no']}]});
-const unit = {topics: [{topic: 'a1.u1.t2', tags: ['a1.contr.em'], steps: [1, 2, 3, 4, 5, 6].map(step)}]};
+const unit = {topics: [{topic: 'a1.u1.t2', tags: ['a1.contr.em'], steps: [1, 2, 3, 4, 6, 5].map(step)}]};
 const curriculum = {topics: [{id: 'a1.u1.t2', unit: 'a1.u01'}]};
 const passed = (n) => ({attempts: [{at: n, passed: true, pct: 1}]});
 const mastery = {tags: {'a1.contr.em': {m: 0.9, n: 10}}, pairs: {}};
@@ -71,4 +71,12 @@ test('grupo de la etapa 6: solo la canción, sin repaso de otros temas', () => {
   const g = buildGroup(unit, 'a1.u1.t2', 6, {steps: {}}, noMastery, {now: 1, rng: () => 0.5, otherExercises: other});
   assert.deepEqual(g.exercises.map((e) => e.id), ['e6']);
   assert.equal(scoreGroup({...g, results: [{key: 'e6', ok: true}]}).passed, true);
+});
+
+test('la canción va antes de la escritura: se sugiere primero y se muestra como etapa 5', () => {
+  const four = {steps: Object.fromEntries([1, 2, 3, 4].map((n) => [`a1.u1.t2/${n}`, passed(n)]))};
+  assert.deepEqual(suggestNext([unit], four, 10, noMastery), {topic: 'a1.u1.t2', step: 6});
+  assert.equal(stepPos(unit.topics[0], 6), 5);
+  assert.equal(stepPos(unit.topics[0], 5), 6);
+  assert.equal(stepPos(undefined, 3), 3);
 });

@@ -9,7 +9,7 @@ import { render as renderExercise } from '../exercises/index.js';
 import { checkExercise } from '../core/checks/index.js';
 import { EVALUATED_OK } from '../core/checks/common.js';
 import { gradeWriting, scoreMarks, isAcceptedWord, buildAcceptedWordsSet, SPELLER_RULE } from '../core/checks/writing.js';
-import { buildGroup, commitNext, activeTagsFor } from '../core/progress.js';
+import { buildGroup, commitNext, activeTagsFor, stepPos } from '../core/progress.js';
 import { pickGlossary } from '../core/glossary.js';
 import { reviewCandidates, itemInfo, exampleFor, curiosityFor, correctSentence, needsFicha, applyCommit, closeSaved, recordAnswer, carryResolved, segments, stopwatch, skipExercise, applyRewrite } from '../core/runner.js';
 import { marked, markList, verdict, extras } from './escritura.js';
@@ -99,7 +99,7 @@ export default async function grupo(el, { store, content, params }) {
   const counter = h('span', { class: 'muted' });
   const bar = h('div', { class: 'group-bar' },
     h('a', { class: 'close', href: '#/', 'aria-label': 'Salir al inicio' }, '✕'),
-    h('div', { class: 'group-title' }, h('strong', {}, `Etapa ${n} · ${stepDef.name}`), counter),
+    h('div', { class: 'group-title' }, h('strong', {}, `Etapa ${stepPos(topic, n)} · ${stepDef.name}`), counter),
     glossaryBtn,
   );
   const screen = h('div', { class: 'screen' });

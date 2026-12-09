@@ -716,6 +716,47 @@ steps:
         dims: {person: voce, conj: ar}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Acorda amor" es una cadena de órdenes:
+  # *chame* dieciséis veces, más *clame* y *ponha* (el *acorda* del título queda afuera: está a la vista).
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Acorda amor, de Chico Buarque · álbum Sinal fechado (1974)"}
+    exercises:
+      - id: a2t6-6-cancao
+        type: cancao
+        tag: a2.imperativo
+        prompt: "Ouça a canção e complete as ordens no imperativo."
+        prompt_es: "Escuchá la canción y completá las órdenes en imperativo."
+        song: {id: acorda-amor, title: "Acorda amor", artist: "Chico Buarque", album: "Sinal fechado", year: 1974, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/136"}
+        targets:
+          - {form: "chame", tag: a2.imperativo}
+          - {form: "clame", tag: a2.imperativo}
+          - {form: "ponha", tag: a2.imperativo}
+        reviewed: true
+
+      - id: a2t6-6-ch-falar
+        type: choice
+        tag: a2.imperativo
+        prompt: "Na canção, a ordem com *você* é *chame* (de *chamar*). E com *falar*?"
+        prompt_es: "En la canción la orden con *você* es *chame* (de *chamar*). ¿Y con *falar*?"
+        options:
+          - {text: "Fale com ela.", correct: true}
+          - {text: "Fala com ela.", rule: "Esa es la forma informal (la de *tu*); con *você*, en la norma estándar, la vocal final se invierte."}
+          - {text: "Falar com ela.", rule: "El infinitivo no le da la orden a una persona concreta."}
+        reviewed: true
+
+      - id: a2t6-6-ch-negativo
+        type: choice
+        tag: a2.imperativo
+        prompt: "Uma ordem negativa com *você*, com o verbo *esquecer*:"
+        prompt_es: "Una orden negativa con *você*: «no te olvides»."
+        options:
+          - {text: "Não esqueça.", correct: true}
+          - {text: "Não esquece.", rule: "En la norma estándar con *você*, la orden negativa también lleva la vocal invertida."}
+          - {text: "Não esquecer.", rule: "El infinitivo no le da la orden a una persona concreta."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

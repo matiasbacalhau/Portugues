@@ -658,6 +658,46 @@ steps:
           - {answer: "quero", rule: "Esa es la forma de *eu*; el sujeto es *a Mia*."}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Samba e amor" repite la forma de *eu*
+  # de *fazer* y de *ter* (cuatro veces cada una), las dos irregulares.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Samba e amor, de Chico Buarque · álbum Chico Buarque de Hollanda vol. 4 (1970)"}
+    exercises:
+      - id: u2t1-6-cancao
+        type: cancao
+        tag: a1.presente.irregular
+        prompt: "Ouça a canção e complete os verbos na forma de *eu*."
+        prompt_es: "Escuchá la canción y completá los verbos en la forma de *eu*."
+        song: {id: samba-e-amor, title: "Samba e amor", artist: "Chico Buarque", album: "Chico Buarque de Hollanda vol. 4", year: 1970, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/80"}
+        targets:
+          - {form: "faço", tag: a1.presente.irregular}
+          - {form: "tenho", tag: a1.presente.irregular}
+        reviewed: true
+
+      - id: u2t1-6-ch-faz
+        type: choice
+        tag: a1.presente.irregular
+        prompt: "Na canção, ele conta a rotina da noite. Se ela fala dele: *Ele ___ samba*."
+        prompt_es: "En la canción él cuenta lo que hace de noche. Si ella habla de él: *Él hace samba*."
+        options:
+          - {text: "faz", correct: true}
+          - {text: "faço", rule: "Esa es la forma de *eu*: con *ele* el verbo cambia."}
+          - {text: "faze", rule: "No existe: con *ele* este verbo tiene una forma corta e irregular."}
+        reviewed: true
+
+      - id: u2t1-6-ch-tenho
+        type: choice
+        tag: a1.presente.irregular
+        prompt: "Qual frase está certa?"
+        prompt_es: "¿Qué frase está bien?"
+        options:
+          - {text: "Eu tenho uma casa no Rio.", correct: true}
+          - {text: "Eu teno uma casa no Rio.", rule: "La forma de *eu* de este verbo no se arma con la raíz del infinitivo: se aprende de memoria."}
+          - {text: "Eu tem uma casa no Rio.", rule: "Esa es la forma de *ele* y *você*: con *eu* es otra."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

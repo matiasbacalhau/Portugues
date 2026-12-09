@@ -703,6 +703,45 @@ steps:
         dims: {person: nos, kind: reflexivo}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Mulheres de Atenas" encadena verbos
+  # reflexivos: ocho *se* delante del verbo y otros detrás; en la letra *se* es siempre el reflexivo.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Mulheres de Atenas, de Chico Buarque · álbum Meus caros amigos (1976)"}
+    exercises:
+      - id: a2t8-6-cancao
+        type: cancao
+        tag: a2.reflexivos
+        prompt: "Ouça a canção e complete o pronome reflexivo."
+        prompt_es: "Escuchá la canción y completá el pronombre reflexivo."
+        song: {id: mulheres-de-atenas, title: "Mulheres de Atenas", artist: "Chico Buarque", album: "Meus caros amigos", year: 1976, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/155"}
+        targets:
+          - {form: "se", tag: a2.reflexivos}
+        reviewed: true
+
+      - id: a2t8-6-ch-eu
+        type: choice
+        tag: a2.reflexivos
+        prompt: "Na canção, elas se arrumam. E com *eu*, qual frase?"
+        prompt_es: "En la canción ellas se arreglan. ¿Y con *eu*, qué frase?"
+        options:
+          - {text: "Eu me arrumo.", correct: true}
+          - {text: "Eu se arrumo.", rule: "El pronombre reflexivo concuerda con el sujeto: esa forma es de tercera persona."}
+          - {text: "Eu arrumo-se.", rule: "Además de la persona equivocada, en Brasil el pronombre suele ir antes del verbo."}
+        reviewed: true
+
+      - id: a2t8-6-ch-acordar
+        type: choice
+        tag: a2.reflexivos
+        prompt: "Como se diz, em português, que você desperta às sete?"
+        prompt_es: "¿Cómo se dice «me despierto a las siete»?"
+        options:
+          - {text: "Eu acordo às sete.", correct: true}
+          - {text: "Eu me acordo às sete.", rule: "Con el sentido de despertarse, este verbo no lleva pronombre en portugués."}
+          - {text: "Eu se acordo às sete.", rule: "Además de la persona equivocada, este verbo no es reflexivo en portugués."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

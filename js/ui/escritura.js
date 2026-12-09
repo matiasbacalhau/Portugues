@@ -4,6 +4,7 @@
 import { h, rich } from './dom.js';
 import { listenButton } from './inputs.js';
 import { segments } from '../core/runner.js';
+import { stepPos } from '../core/progress.js';
 
 export function marked(text, marks) {
   return h('p', { class: 'written', lang: 'pt-BR' }, segments(text, marks).map(s => (s.mark === null
@@ -43,7 +44,7 @@ export default async function escritura(el, { store, content, params }) {
   const marks = notice.marks ?? [];
   el.append(
     h('h1', {}, 'Tu escritura'),
-    h('p', { class: 'muted' }, `${title} · Etapa ${notice.step}`),
+    h('p', { class: 'muted' }, `${title} · Etapa ${stepPos(Object.values(C.units).flatMap(u => u.topics).find(t => t.topic === notice.topic), notice.step)}`),
     notice.scene && h('p', {}, rich(notice.scene)),
     h('div', { class: 'card' }, verdict(notice.ok, marks), marked(notice.text, marks), markList(marks)),
     ...extras(ex).flat().filter(Boolean),

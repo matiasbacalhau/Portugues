@@ -706,6 +706,49 @@ steps:
         dims: {person: nos, conj: ar}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Quando o carnaval chegar" repite *tô* +
+  # gerundio en el estribillo (ocho veces) y suma otros gerundios sueltos.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Quando o carnaval chegar, de Chico Buarque · álbum Quando o carnaval chegar (1972)"}
+    exercises:
+      - id: u4t2-6-cancao
+        type: cancao
+        tag: a1.estar.gerundio
+        prompt: "Ouça a canção e complete os verbos no gerúndio."
+        prompt_es: "Escuchá la canción y completá los verbos en gerundio."
+        song: {id: quando-o-carnaval-chegar, title: "Quando o carnaval chegar", artist: "Chico Buarque", album: "Quando o carnaval chegar", year: 1972, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/109"}
+        targets:
+          - {form: "guardando", tag: a1.estar.gerundio}
+          - {form: "vendo", tag: a1.estar.gerundio}
+          - {form: "sabendo", tag: a1.estar.gerundio}
+          - {form: "sentindo", tag: a1.estar.gerundio}
+          - {form: "escutando", tag: a1.estar.gerundio}
+        reviewed: true
+
+      - id: u4t2-6-ch-to
+        type: choice
+        tag: a1.estar.gerundio
+        prompt: "Na canção, o auxiliar aparece na forma falada. Na escrita padrão, qual frase?"
+        prompt_es: "En la canción el auxiliar aparece en su forma hablada. En la escritura estándar, ¿qué frase?"
+        options:
+          - {text: "Eu estou esperando.", correct: true}
+          - {text: "Eu tô esperando.", rule: "Esa forma acortada es oral; en la escritura estándar el auxiliar va completo."}
+          - {text: "Eu estou esperendo.", rule: "El gerundio cambia la *-r* del infinitivo por *-ndo* sin tocar la vocal."}
+        reviewed: true
+
+      - id: u4t2-6-ch-dormir
+        type: choice
+        tag: a1.estar.gerundio
+        prompt: "Qual é o gerúndio de *dormir*?"
+        prompt_es: "¿Cuál es el gerundio de *dormir*?"
+        options:
+          - {text: "dormindo", correct: true}
+          - {text: "durmiendo", rule: "El portugués no cambia la vocal de la raíz ni agrega *-ie-*: el gerundio es siempre regular."}
+          - {text: "dormendo", rule: "La vocal antes de *-ndo* es la misma del infinitivo."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

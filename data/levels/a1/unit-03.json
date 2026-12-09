@@ -1934,6 +1934,106 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Essa pequena, de Chico Buarque · álbum Chico (2011)"
+     },
+     "exercises": [
+      {
+       "id": "u3t1-6-cancao",
+       "type": "cancao",
+       "tag": "a1.possessivos",
+       "prompt": "Ouça a canção e complete os possessivos.",
+       "prompt_es": "Escuchá la canción y completá los posesivos.",
+       "song": {
+        "id": "essa-pequena",
+        "title": "Essa pequena",
+        "artist": "Chico Buarque",
+        "album": "Chico",
+        "year": 2011,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/612"
+       },
+       "targets": [
+        {
+         "form": "meu",
+         "tag": "a1.possessivos"
+        },
+        {
+         "form": "meus",
+         "tag": "a1.possessivos"
+        },
+        {
+         "form": "dela",
+         "tag": "a1.possessivos"
+        },
+        {
+         "form": "nossa",
+         "tag": "a1.possessivos"
+        },
+        {
+         "form": "suas",
+         "tag": "a1.possessivos"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u3t1-6-ch-dela",
+       "type": "choice",
+       "tag": "a1.possessivos",
+       "prompt": "Na canção, ele fala do tempo de uma mulher. Como se diz isso sem ambiguidade?",
+       "prompt_es": "En la canción él habla del tiempo de una mujer. ¿Cómo se dice «el tiempo de ella» sin ambigüedad?",
+       "options": [
+        {
+         "text": "O tempo dela.",
+         "correct": true
+        },
+        {
+         "text": "O seu tempo.",
+         "rule": "Se entiende, pero en Brasil suena primero a 'de vos / de usted': para la tercera persona se prefiere la forma con *de*."
+        },
+        {
+         "text": "O tempo de ela.",
+         "rule": "La preposición y el pronombre se contraen en una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tempo"
+       ]
+      },
+      {
+       "id": "u3t1-6-ch-plural",
+       "type": "choice",
+       "tag": "a1.possessivos",
+       "prompt": "Qual frase está certa?",
+       "prompt_es": "¿Qué frase está bien?",
+       "options": [
+        {
+         "text": "Meus amigos e minhas amigas chegaram.",
+         "correct": true
+        },
+        {
+         "text": "Meu amigos e minha amigas chegaram.",
+         "rule": "El posesivo concuerda en número con lo que se posee: si son varios, va en plural."
+        },
+        {
+         "text": "Meus amigos e meus amigas chegaram.",
+         "rule": "El posesivo concuerda en género con lo poseído, no con quien posee."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "amigo",
+        "amiga"
+       ]
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {

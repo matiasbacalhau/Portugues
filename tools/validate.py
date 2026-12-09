@@ -221,10 +221,10 @@ def validar_unidades(units, tags, errs):
                     validar_ejercicio(ex, tags, ids, errs)
                 if not topic.get('draft'):
                     validar_escalon(tid, s, errs)
-            # 5 escalones, más la canción (6) si el tema tiene una.
+            # 5 escalones; si el tema tiene canción (id 6), va antes de la escritura (5), que siempre es la última.
             ns = [s.get('n') for s in topic.get('steps', [])]
-            if not topic.get('draft') and ns not in ([1, 2, 3, 4, 5], [1, 2, 3, 4, 5, 6]):
-                errs.append(f'{tid}: necesita los escalones 1 a 5 (y opcionalmente el 6, la canción)')
+            if not topic.get('draft') and ns not in ([1, 2, 3, 4, 5], [1, 2, 3, 4, 6, 5]):
+                errs.append(f'{tid}: necesita los escalones 1 a 5 (y la canción, 6, justo antes de la escritura)')
 
 
 def validate(data):

@@ -118,7 +118,8 @@ class ValidateTest(unittest.TestCase):
                    'song': {'id': 's', 'title': 'T', 'artist': 'A', 'album': 'B', 'year': 1971, 'lyrics_url': 'https://x'},
                    'targets': [{'form': 'no', 'tag': 'a1.nom.mask'}]}
         d = minimo()
-        d['units']['a1.u01']['topics'][0]['steps'].append({'n': 6, 'name': 'c', 'scene': {'title': 't'}, 'exercises': [cancion]})
+        steps = d['units']['a1.u01']['topics'][0]['steps']
+        steps.insert(len(steps) - 1, {'n': 6, 'name': 'c', 'scene': {'title': 't'}, 'exercises': [cancion]})
         self.assertEqual(validate(d), [])
         cancion['targets'][0]['tag'] = 'a1.otro'
         self.assertError(d, 'tag inexistente: a1.otro')
@@ -128,6 +129,9 @@ class ValidateTest(unittest.TestCase):
         del cancion['lyrics']
         del cancion['song']['lyrics_url']
         self.assertError(d, 'lyrics_url')
+        cancion['song']['lyrics_url'] = 'https://x'
+        steps.append(steps.pop(-2))  # la canción después de la escritura
+        self.assertError(d, 'justo antes de la escritura')
 
     def test_ltmap_tag_inexistente(self):
         d = minimo()

@@ -699,6 +699,47 @@ steps:
         dims: {kind: data}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Cotidiano" (la misma del tema de presente)
+  # marca la rutina con horas: *seis* tres veces, *horas* y *meia-noite*. El audio cargado sirve para los dos temas.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Cotidiano, de Chico Buarque · álbum Construção (1971)"}
+    exercises:
+      - id: u5t2-6-cancao
+        type: cancao
+        tag: a1.numeros
+        prompt: "Ouça a canção e complete os números e os momentos do dia."
+        prompt_es: "Escuchá la canción y completá los números y los momentos del día."
+        song: {id: cotidiano, title: "Cotidiano", artist: "Chico Buarque", album: "Construção", year: 1971, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/97"}
+        targets:
+          - {form: "seis", tag: a1.numeros}
+          - {form: "horas", tag: a1.numeros}
+          - {form: "meia-noite", tag: a1.numeros}
+        reviewed: true
+
+      - id: u5t2-6-ch-manha
+        type: choice
+        tag: a1.numeros
+        prompt: "Como se diz que algo acontece às 6 h, de manhã?"
+        prompt_es: "¿Cómo se dice «a las seis de la mañana»?"
+        options:
+          - {text: "Às seis da manhã.", correct: true}
+          - {text: "A las seis da manhã.", rule: "En portugués la preposición se junta con el artículo femenino plural en una sola palabra, con acento grave."}
+          - {text: "Às seis na manhã.", rule: "Para la parte del día se usa la contracción de *de*, no la de *em*."}
+        reviewed: true
+
+      - id: u5t2-6-ch-sao
+        type: choice
+        tag: a1.numeros
+        prompt: "Qual frase está certa para dizer a hora (2 h)?"
+        prompt_es: "¿Qué frase está bien para decir la hora (las 2)?"
+        options:
+          - {text: "São duas horas.", correct: true}
+          - {text: "É duas horas.", rule: "Con las horas el verbo concuerda con el número: a partir de dos va en plural."}
+          - {text: "São dois horas.", rule: "*hora* es femenina: el número concuerda en género."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

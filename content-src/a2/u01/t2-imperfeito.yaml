@@ -688,6 +688,49 @@ steps:
         dims: {person: ele, conj: irreg}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "João e Maria" recuerda juegos de infancia
+  # en imperfecto: *era* trece veces, *tinha* y varias formas en *-ava*.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "João e Maria, de Chico Buarque · álbum Chico Buarque ao vivo Paris Le Zenith (1990)"}
+    exercises:
+      - id: a2t2-6-cancao
+        type: cancao
+        tag: a2.imperfeito
+        prompt: "Ouça a canção e complete os verbos no imperfeito."
+        prompt_es: "Escuchá la canción y completá los verbos en imperfecto."
+        song: {id: joao-e-maria, title: "João e Maria", artist: "Chico Buarque", album: "Chico Buarque ao vivo Paris Le Zenith", year: 1990, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/387"}
+        targets:
+          - {form: "era", tag: a2.imperfeito}
+          - {form: "tinha", tag: a2.imperfeito}
+          - {form: "falava", tag: a2.imperfeito}
+          - {form: "guardava", tag: a2.imperfeito}
+          - {form: "andava", tag: a2.imperfeito}
+        reviewed: true
+
+      - id: a2t2-6-ch-por-que
+        type: choice
+        tag: a2.imperfeito
+        prompt: "Na canção, alguém lembra as brincadeiras de infância. Por que esse tempo verbal?"
+        prompt_es: "En la canción alguien recuerda los juegos de la infancia. ¿Por qué ese tiempo verbal?"
+        options:
+          - {text: "Porque descreve como as coisas costumavam ser, sem marcar um fim.", correct: true}
+          - {text: "Porque conta uma ação que aconteceu uma vez só.", rule: "Una acción única y terminada va en el otro pasado."}
+          - {text: "Porque fala do futuro.", rule: "Habla del pasado: es un recuerdo."}
+        reviewed: true
+
+      - id: a2t2-6-ch-brincar
+        type: choice
+        tag: a2.imperfeito
+        prompt: "Quando eu era criança, eu ___ na praia todo verão (brincar)."
+        prompt_es: "Cuando era chico, jugaba en la playa todos los veranos."
+        options:
+          - {text: "brincava", correct: true}
+          - {text: "brinquei", rule: "Esa forma cuenta una sola vez; *todo verão* marca una costumbre."}
+          - {text: "brincaba", rule: "Esa es la grafía del español: en portugués esta terminación se escribe con otra consonante."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

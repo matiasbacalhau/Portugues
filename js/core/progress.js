@@ -15,6 +15,10 @@ const MASTERED = 0.8;
 const WEAK = 0.5;
 
 export const stepKey = (topic, n) => `${topic}/${n}`;
+// `n` es el id fijo de la etapa (la escritura es la 5 y la canción la 6, así no se mueve el progreso guardado). El
+// orden es el de `steps` (la canción va antes de la escritura, que siempre es la última) y el número que ve el
+// usuario es la posición.
+export const stepPos = (topic, n) => (topic?.steps?.findIndex(s => s.n === n) ?? -1) + 1 || n;
 const items = exs => exs.reduce((a, e) => a + countItems(e), 0);
 const idOf = key => String(key).split('#')[0];
 const findTopic = (unit, id) => unit.topics.find(t => t.topic === id);

@@ -708,6 +708,48 @@ steps:
         dims: {person: eu, form: cortesia}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Se eu soubesse" es la hipótesis irreal
+  # entera: formas en *-sse* (*pudesse* tres veces, *fosse*) y la consecuencia en *-ria* (*diria*). El *soubesse*
+  # del título queda afuera: está a la vista.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Se eu soubesse, de Chico Buarque · álbum Chico (2011)"}
+    exercises:
+      - id: b1t3-6-cancao
+        type: cancao
+        tag: b1.subj.imperfeito
+        prompt: "Ouça a canção e complete os verbos da hipótese e da consequência."
+        prompt_es: "Escuchá la canción y completá los verbos de la hipótesis y de la consecuencia."
+        song: {id: se-eu-soubesse, title: "Se eu soubesse", artist: "Chico Buarque", album: "Chico", year: 2011, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/614"}
+        targets:
+          - {form: "pudesse", tag: b1.subj.imperfeito}
+          - {form: "fosse", tag: b1.subj.imperfeito}
+          - {form: "diria", tag: b1.subj.imperfeito}
+        reviewed: true
+
+      - id: b1t3-6-ch-ter
+        type: choice
+        tag: b1.subj.imperfeito
+        prompt: "Se eu ___ tempo, viajaria mais (ter)."
+        prompt_es: "Si tuviera tiempo, viajaría más."
+        options:
+          - {text: "tivesse", correct: true}
+          - {text: "tenho", rule: "Una hipótesis improbable con *se* no va en presente de indicativo."}
+          - {text: "tenha", rule: "Esa es la forma del presente de subjuntivo; con la consecuencia en *-ria* la hipótesis va en otro tiempo."}
+        reviewed: true
+
+      - id: b1t3-6-ch-dizer
+        type: choice
+        tag: b1.subj.imperfeito
+        prompt: "Se eu soubesse a resposta, eu ___ para você (dizer)."
+        prompt_es: "Si supiera la respuesta, te la diría."
+        options:
+          - {text: "diria", correct: true}
+          - {text: "direi", rule: "Esa forma es futuro; una consecuencia hipotética va en otro tiempo."}
+          - {text: "dizeria", rule: "Este verbo acorta la raíz en esta forma, como en español."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

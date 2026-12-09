@@ -1,6 +1,6 @@
 import { h, rich, isStandalone } from './dom.js';
 import { needsBackupReminder } from '../core/backup.js';
-import { suggestNext } from '../core/progress.js';
+import { suggestNext, stepPos } from '../core/progress.js';
 import { greeting, humorLine } from '../core/inicio.js';
 
 export default async function home(el, { store, content }) {
@@ -20,7 +20,7 @@ export default async function home(el, { store, content }) {
     return h('div', { class: 'card' },
       h('h2', {}, heading),
       h('p', {}, h('strong', {}, titleOf(g.topic))),
-      h('p', { class: 'muted' }, `Etapa ${g.step} · ${s.name}`),
+      h('p', { class: 'muted' }, `Etapa ${stepPos(defs.find(t => t.topic === g.topic), g.step)} · ${s.name}`),
       h('p', {}, rich(s.scene.title)),
       !primary && h('p', { class: 'muted' }, 'Empezarlo cierra el grupo a medias (lo que respondiste queda guardado).'),
       h('a', { class: primary ? 'button' : 'button secondary', href: `#/grupo/${encodeURIComponent(g.topic)}/${g.step}` }, open && primary ? 'Continuar' : 'Começar'),

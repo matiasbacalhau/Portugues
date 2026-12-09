@@ -779,6 +779,46 @@ steps:
           - {answer: "Vocês", rule: "*vocês* son las personas a las que les hablás; la Ana te habla a vos de ellas."}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # La canción del tema. Audio y letra los carga el usuario en su teléfono (derechos de autor): acá solo los datos para
+  # encontrarla y las formas del tema que se vuelven huecos. "Ela é dançarina" presenta a dos personas con *ser*
+  # (yo / ella) en un estribillo que vuelve cinco veces. El *é* del título queda afuera: está a la vista.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Ela é dançarina, de Chico Buarque · álbum Almanaque (1981)"}
+    exercises:
+      - id: t1-6-cancao
+        type: cancao
+        tag: a1.ser.presente
+        prompt: "Ouça a canção e complete a forma de *ser* com *eu*."
+        prompt_es: "Escuchá la canción y completá la forma de *ser* con *eu*."
+        song: {id: ela-e-dancarina, title: "Ela é dançarina", artist: "Chico Buarque", album: "Almanaque", year: 1981, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/235"}
+        targets:
+          - {form: "sou", tag: a1.ser.presente}
+        reviewed: true
+
+      - id: t1-6-ch-profissao
+        type: choice
+        tag: a1.ser.estar
+        prompt: "Na canção, ele diz a profissão dele e a dela. Por que com *ser* e não com *estar*?"
+        prompt_es: "En la canción él dice su profesión y la de ella. ¿Por qué con *ser* y no con *estar*?"
+        options:
+          - {text: "Porque a profissão é uma característica da pessoa.", correct: true}
+          - {text: "Porque é um estado passageiro.", rule: "Un estado pasajero (cansado, con hambre) va con el otro verbo; la profesión se presenta como parte de quién es la persona."}
+          - {text: "Porque os dois estão no trabalho.", rule: "Decir dónde está alguien no es decir qué es: la profesión no habla de un lugar."}
+        reviewed: true
+
+      - id: t1-6-ch-pessoas
+        type: choice
+        tag: a1.ser.presente
+        prompt: "Como na canção, uma pessoa fala de si e de outra. Qual frase está certa?"
+        prompt_es: "Como en la canción, alguien habla de sí y de otra persona. ¿Qué frase está bien?"
+        options:
+          - {text: "Eu sou professor e ela é médica.", correct: true}
+          - {text: "Eu é professor e ela sou médica.", rule: "Cada persona tiene su forma de *ser*: las dos están cambiadas de lugar."}
+          - {text: "Eu sou professor e ela sou médica.", rule: "La forma de *eu* no sirve para *ela*: *ela* conjuga como *você*."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"
@@ -836,45 +876,4 @@ steps:
           - "Usaste al menos dos personas distintas de *ser* o *estar* (por ejemplo *nós* y *ele*)."
           - "El texto se entiende de punta a punta."
         model: "No quarto 12 somos três: a Lea, o Tom e eu. A Lea é da Espanha e é muito simpática. O Tom é do Canadá. Ele é engraçado, mas de noite ele ronca muito. Hoje a gente está muito cansado. Alguém tem protetor de ouvido?"
-        reviewed: true
-
-  # ───────────────────────────── Etapa 6 ─────────────────────────────
-  # La canción del tema. Audio y letra los carga el usuario en su teléfono (derechos de autor): acá solo los datos para
-  # encontrarla y las formas del tema que se vuelven huecos. "Ela é dançarina" presenta a dos personas con *ser*
-  # (yo / ella) en un estribillo que vuelve cinco veces.
-  - n: 6
-    name: "Ouvir a canção"
-    scene: {title: "Canção", context: "Ela é dançarina, de Chico Buarque · álbum Almanaque (1981)"}
-    exercises:
-      - id: t1-6-cancao
-        type: cancao
-        tag: a1.ser.presente
-        prompt: "Ouça a canção e complete as formas de *ser*."
-        prompt_es: "Escuchá la canción y completá las formas de *ser*."
-        song: {id: ela-e-dancarina, title: "Ela é dançarina", artist: "Chico Buarque", album: "Almanaque", year: 1981, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/235"}
-        targets:
-          - {form: "sou", tag: a1.ser.presente}
-          - {form: "é", tag: a1.ser.presente}
-        reviewed: true
-
-      - id: t1-6-ch-profissao
-        type: choice
-        tag: a1.ser.estar
-        prompt: "Na canção, ele diz a profissão dele e a dela. Por que com *ser* e não com *estar*?"
-        prompt_es: "En la canción él dice su profesión y la de ella. ¿Por qué con *ser* y no con *estar*?"
-        options:
-          - {text: "Porque a profissão é uma característica da pessoa.", correct: true}
-          - {text: "Porque é um estado passageiro.", rule: "Un estado pasajero (cansado, con hambre) va con el otro verbo; la profesión se presenta como parte de quién es la persona."}
-          - {text: "Porque os dois estão no trabalho.", rule: "Decir dónde está alguien no es decir qué es: la profesión no habla de un lugar."}
-        reviewed: true
-
-      - id: t1-6-ch-pessoas
-        type: choice
-        tag: a1.ser.presente
-        prompt: "Como na canção, uma pessoa fala de si e de outra. Qual frase está certa?"
-        prompt_es: "Como en la canción, alguien habla de sí y de otra persona. ¿Qué frase está bien?"
-        options:
-          - {text: "Eu sou professor e ela é médica.", correct: true}
-          - {text: "Eu é professor e ela sou médica.", rule: "Cada persona tiene su forma de *ser*: las dos están cambiadas de lugar."}
-          - {text: "Eu sou professor e ela sou médica.", rule: "La forma de *eu* no sirve para *ela*: *ela* conjuga como *você*."}
         reviewed: true

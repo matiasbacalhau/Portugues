@@ -1872,6 +1872,105 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "A banda, de Chico Buarque · álbum Chico Buarque de Hollanda (1966)"
+     },
+     "exercises": [
+      {
+       "id": "a2t3-6-cancao",
+       "type": "cancao",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Ouça a canção e complete os verbos no passado.",
+       "prompt_es": "Escuchá la canción y completá los verbos en pasado.",
+       "song": {
+        "id": "a-banda",
+        "title": "A banda",
+        "artist": "Chico Buarque",
+        "album": "Chico Buarque de Hollanda",
+        "year": 1966,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/16"
+       },
+       "targets": [
+        {
+         "form": "passou",
+         "tag": "a2.perfeito.imperfeito"
+        },
+        {
+         "form": "parou",
+         "tag": "a2.perfeito.imperfeito"
+        },
+        {
+         "form": "estava",
+         "tag": "a2.perfeito.imperfeito"
+        },
+        {
+         "form": "vivia",
+         "tag": "a2.perfeito.imperfeito"
+        },
+        {
+         "form": "contava",
+         "tag": "a2.perfeito.imperfeito"
+        },
+        {
+         "form": "tocava",
+         "tag": "a2.perfeito.imperfeito"
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-6-ch-tristes",
+       "type": "choice",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "As pessoas ___ tristes quando a banda passou.",
+       "prompt_es": "La gente estaba triste cuando pasó la banda.",
+       "options": [
+        {
+         "text": "estavam",
+         "correct": true
+        },
+        {
+         "text": "estiveram",
+         "rule": "Esa forma cuenta un hecho cerrado; acá se describe cómo estaba todo cuando ocurrió otra cosa."
+        },
+        {
+         "text": "estão",
+         "rule": "Esa forma es presente y la escena es pasada."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t3-6-ch-fundo",
+       "type": "choice",
+       "tag": "a2.perfeito.imperfeito",
+       "prompt": "Qual frase combina bem o fundo e o acontecimento?",
+       "prompt_es": "¿Qué frase combina bien el fondo y lo que pasó?",
+       "options": [
+        {
+         "text": "Eu lia quando o telefone tocou.",
+         "correct": true
+        },
+        {
+         "text": "Eu li quando o telefone tocava.",
+         "rule": "Está al revés: lo de fondo va en imperfecto y lo que interrumpe, en perfecto."
+        },
+        {
+         "text": "Eu lia quando o telefone tocava.",
+         "rule": "Las dos acciones quedan como fondo: falta la acción puntual que irrumpe."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {

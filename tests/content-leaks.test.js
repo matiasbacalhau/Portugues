@@ -66,9 +66,12 @@ test('ninguna consigna ni contexto en portugués contiene una respuesta aceptada
   for (const u of units) for (const topic of u.topics) for (const step of topic.steps ?? []) for (const ex of step.exercises ?? []) {
     if (ex.type === 'writing-guided' || ex.type === 'writing-free' || ex.type === 'pares') continue;
     const shown = [ex.prompt, ex.context, ex.scene?.context, step.scene?.context].filter(Boolean);
-    // Canción: sus huecos son las formas de `targets`. El título de la canción (en la escena) se ve igual al escucharla.
+    // Canción: sus huecos son las formas de `targets`, que no pueden estar en la consigna ni en el título (se ve en la
+    // escena y en el archivo).
     if (ex.type === 'cancao') {
-      for (const t of ex.targets) if (leaks(ex.prompt, t.form, 'pt')) found.push(`${ex.id}: «${t.form}» en «${ex.prompt}»`);
+      for (const t of ex.targets) for (const text of [ex.prompt, ex.song.title]) {
+        if (words(text).has(lower(t.form))) found.push(`${ex.id}: «${t.form}» en «${text}»`);
+      }
       continue;
     }
     for (let n = 0; n < countItems(ex); n++) {
