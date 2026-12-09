@@ -18,6 +18,7 @@ topics:
   - {id: a1.u5.t2, level: A1, unit: a1.u05, title: "Números, horas e datas"}
   - {id: a1.u6.t1, level: A1, unit: a1.u06, title: "Pretérito perfeito regular (introdução)"}
   - {id: a1.u6.t2, level: A1, unit: a1.u06, title: "Gostar de, precisar de e querer"}
+  - {id: a1.u6.t3, level: A1, title: "Ter que + infinitivo (obrigação)"}
   - {id: a2.t1, level: A2, unit: a2.u01, title: "Pretérito perfeito irregular"}
   - {id: a2.t2, level: A2, unit: a2.u01, title: "Pretérito imperfeito"}
   - {id: a2.t3, level: A2, unit: a2.u02, title: "Perfeito ou imperfeito"}
@@ -26,6 +27,7 @@ topics:
   - {id: a2.t6, level: A2, unit: a2.u03, title: "Imperativo"}
   - {id: a2.t7, level: A2, unit: a2.u04, title: "Por e para"}
   - {id: a2.t8, level: A2, unit: a2.u04, title: "Verbos reflexivos"}
+  - {id: a2.t9, level: A2, title: "Futuro do presente (farei) e haver de"}
   - {id: b1.t1, level: B1, unit: b1.u01, title: "Presente do subjuntivo"}
   - {id: b1.t2, level: B1, unit: b1.u01, title: "Futuro do subjuntivo (quando, se + for)"}
   - {id: b1.t3, level: B1, unit: b1.u02, title: "Imperfeito do subjuntivo e condicional"}
@@ -692,3 +694,30 @@ tags:
       - {pt: "Isso não faz sentido nenhum.", es: "Eso no tiene ningún sentido.", dims: {"familia": "fazer"}}
     curiosities:
       - "*dar um jeito*, *ficar à vontade*, *valer a pena*, *pisar na bola*, *abrir mão de*, *dar certo*: dominar estas locuciones vuelve tu portugués verdaderamente natural."
+
+  # ─────────────── Contenidos nuevos (esqueleto, sin ejercicios todavía) ───────────────
+  # Salieron de cotejar las letras de Chico Buarque con el mapa: aparecen seguido y no estaban.
+  a1.sera.que:
+    title: "Será que…? (pergunta com dúvida)"
+    requires: [a1.interrog]
+    orthographic: false
+  a1.gerundio.solto:
+    title: "Gerúndio sem estar (chegou sorrindo)"
+    requires: [a1.estar.gerundio]
+    orthographic: false
+  a1.ter.que:
+    title: "Ter que + infinitivo"
+    requires: [a1.presente.irregular]
+    orthographic: false
+  a2.pron.lhe:
+    title: "Lhe (objeto indireto)"
+    requires: [a2.pron.objeto]
+    orthographic: false
+  a2.futuro.simples:
+    title: "Futuro do presente e haver de"
+    requires: [a1.ir.infinitivo]
+    orthographic: false
+  b2.tu.terceira:
+    title: "Tu com verbo na 3ª pessoa (reconhecer)"
+    requires: [a1.pron.sujeito]
+    orthographic: false

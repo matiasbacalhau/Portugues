@@ -86,6 +86,11 @@
    "title": "Gostar de, precisar de e querer"
   },
   {
+   "id": "a1.u6.t3",
+   "level": "A1",
+   "title": "Ter que + infinitivo (obrigação)"
+  },
+  {
    "id": "a2.t1",
    "level": "A2",
    "unit": "a2.u01",
@@ -132,6 +137,11 @@
    "level": "A2",
    "unit": "a2.u04",
    "title": "Verbos reflexivos"
+  },
+  {
+   "id": "a2.t9",
+   "level": "A2",
+   "title": "Futuro do presente (farei) e haver de"
   },
   {
    "id": "b1.t1",
@@ -2167,6 +2177,48 @@
    "curiosities": [
     "*dar um jeito*, *ficar à vontade*, *valer a pena*, *pisar na bola*, *abrir mão de*, *dar certo*: dominar estas locuciones vuelve tu portugués verdaderamente natural."
    ]
+  },
+  "a1.sera.que": {
+   "title": "Será que…? (pergunta com dúvida)",
+   "requires": [
+    "a1.interrog"
+   ],
+   "orthographic": false
+  },
+  "a1.gerundio.solto": {
+   "title": "Gerúndio sem estar (chegou sorrindo)",
+   "requires": [
+    "a1.estar.gerundio"
+   ],
+   "orthographic": false
+  },
+  "a1.ter.que": {
+   "title": "Ter que + infinitivo",
+   "requires": [
+    "a1.presente.irregular"
+   ],
+   "orthographic": false
+  },
+  "a2.pron.lhe": {
+   "title": "Lhe (objeto indireto)",
+   "requires": [
+    "a2.pron.objeto"
+   ],
+   "orthographic": false
+  },
+  "a2.futuro.simples": {
+   "title": "Futuro do presente e haver de",
+   "requires": [
+    "a1.ir.infinitivo"
+   ],
+   "orthographic": false
+  },
+  "b2.tu.terceira": {
+   "title": "Tu com verbo na 3ª pessoa (reconhecer)",
+   "requires": [
+    "a1.pron.sujeito"
+   ],
+   "orthographic": false
   }
  }
 }
