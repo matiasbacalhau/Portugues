@@ -709,6 +709,55 @@ steps:
         dims: {person: eu, form: neg}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Fragmento curado (sin letra completa ni carga manual): "Apesar de você" alterna futuro próximo con *ir + infinitivo*
+  # (*vai se esconder*, *vai proibir*, *vou cobrar*) sin preposición entre los dos verbos.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Apesar de você, de Chico Buarque · álbum Chico 50 Anos - O Político (1970)"}
+    exercises:
+      - id: u4t1-6-cancao
+        type: cancao
+        tag: a1.ir.infinitivo
+        prompt: "Ouça o trecho da canção e complete o auxiliar do futuro próximo."
+        prompt_es: "Escuchá el fragmento de la canción y completá el auxiliar del futuro próximo."
+        song: {id: apesar-de-voce, title: "Apesar de você", artist: "Chico Buarque", album: "Chico 50 Anos - O Político", year: 1970, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/94"}
+        loop: {start: 61, end: 96}
+        lines:
+          - "Eu pergunto a você: onde ___ se esconder da enorme euforia?"
+          - "Como ___ proibir quando o galo insistir em cantar?"
+          - "Água nova brotando e a gente se amando sem parar"
+          - "Quando chegar o momento, esse meu sofrimento"
+          - "___ cobrar com juros, juro"
+        gaps:
+          - {tag: a1.ir.infinitivo, answers: ["vai"], dims: {person: ele}}
+          - {tag: a1.ir.infinitivo, answers: ["vai"], dims: {person: ele}}
+          - {tag: a1.ir.infinitivo, answers: ["Vou"], dims: {person: eu}}
+        lt_ignore: "letra autêntica de Chico Buarque: *onde vai se esconder* (auxiliar *ir*, sentido de lugar estático)."
+        reviewed: true
+
+      - id: u4t1-6-ch-sem-a
+        type: choice
+        tag: a1.ir.infinitivo
+        prompt: "Na canção, *vou cobrar* e *vai proibir*. Como se liga o auxiliar ao infinitivo?"
+        prompt_es: "En la canción, *vou cobrar* y *vai proibir*. ¿Cómo se une el auxiliar al infinitivo?"
+        options:
+          - {text: "Direto ao infinitivo, sem preposição.", correct: true}
+          - {text: "Com a preposição *a* no meio.", rule: "Eso pasa en español (*voy a...*); en portugués los dos verbos van juntos sin nada en el medio."}
+          - {text: "Com a preposição *de* no meio.", rule: "El futuro próximo une el auxiliar directo con el infinitivo."}
+        reviewed: true
+
+      - id: u4t1-6-ch-nos
+        type: choice
+        tag: a1.ir.infinitivo
+        prompt: "E com *nós*, qual frase está certa no futuro próximo?"
+        prompt_es: "¿Y con *nós*, qué frase está bien en futuro próximo?"
+        options:
+          - {text: "Nós vamos cantar juntos.", correct: true}
+          - {text: "Nós vamos a cantar juntos.", rule: "En portugués no se agrega preposición entre el auxiliar y el infinitivo."}
+          - {text: "Nós vai cantar juntos.", rule: "Con *nós*, el auxiliar toma su propia forma de primera persona plural."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

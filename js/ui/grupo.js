@@ -239,7 +239,7 @@ export default async function grupo(el, { store, content, params }) {
       group.index === 0 && !group.glossary && inSpanish(stepDef.scene.context_es),
     ];
     // Una sola vez: con el iPhone en silencio el TTS no suena y no hay forma de detectarlo.
-    const hasAudio = !group.audioOff && (ex.type === 'dictation' || ex.type === 'pares' || (ex.type === 'card' && ex.mode === 'listen') || (ex.type === 'situation' && ex.listen));
+    const hasAudio = !group.audioOff && (ex.type === 'dictation' || ex.type === 'pares' || ex.type === 'cancao' || (ex.type === 'card' && ex.mode === 'listen') || (ex.type === 'situation' && ex.listen));
     if (hasAudio && tts.supported() && !audioHintSeen) {
       audioHintSeen = true;
       head.push(h('p', { class: 'muted' }, 'Si no suena, sacá el modo silencio del iPhone.'));

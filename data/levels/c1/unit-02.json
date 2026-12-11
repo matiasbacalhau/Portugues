@@ -3752,6 +3752,124 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Pelas tabelas, de Chico Buarque · álbum Chico Buarque (1984)"
+     },
+     "exercises": [
+      {
+       "id": "c1t5-6-cancao",
+       "type": "cancao",
+       "tag": "c1.expressoes",
+       "prompt": "Ouça o trecho da canção e complete as palavras das expressões idiomáticas.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá las palabras de las expresiones idiomáticas.",
+       "song": {
+        "id": "pelas-tabelas",
+        "title": "Pelas tabelas",
+        "artist": "Chico Buarque",
+        "album": "Chico Buarque",
+        "year": 1984,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/300"
+       },
+       "loop": {
+        "start": 16,
+        "end": 38
+       },
+       "lines": [
+        "___ com minha cabeça já pelas tabelas",
+        "Claro que ninguém se ___ com minha aflição",
+        "Quando vi todo mundo na rua de blusa amarela",
+        "Eu achei que era ela puxando um cordão",
+        "Oito horas e danço de blusa amarela",
+        "Minha cabeça talvez faça as ___ assim"
+       ],
+       "gaps": [
+        {
+         "tag": "c1.expressoes",
+         "answers": [
+          "Ando"
+         ],
+         "dims": {
+          "familia": "dar"
+         }
+        },
+        {
+         "tag": "c1.expressoes",
+         "answers": [
+          "toca"
+         ],
+         "dims": {
+          "familia": "dar"
+         }
+        },
+        {
+         "tag": "c1.expressoes",
+         "answers": [
+          "pazes"
+         ],
+         "dims": {
+          "familia": "fazer"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "c1t5-6-ch-tabelas",
+       "type": "choice",
+       "tag": "c1.expressoes",
+       "prompt": "Na canção, o que significa a expressão *andar pelas tabelas*?",
+       "prompt_es": "En la canción, ¿qué significa la expresión *andar pelas tabelas*?",
+       "options": [
+        {
+         "text": "Estar exausto, desorientado ou no limite.",
+         "correct": true
+        },
+        {
+         "text": "Consultar uma lista de preços.",
+         "rule": "Es una locución figurada del habla brasileña (de origen en el billar/sinuca), no literal."
+        },
+        {
+         "text": "Estar completamente tranquilo.",
+         "rule": "Indica desgaste o desborde, justo lo contrario de calma."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "preço",
+        "lista",
+        "estar"
+       ]
+      },
+      {
+       "id": "c1t5-6-ch-tocar",
+       "type": "choice",
+       "tag": "c1.expressoes",
+       "prompt": "Em *ninguém se toca*, qual é o sentido idiomático no português do Brasil?",
+       "prompt_es": "En *ninguém se toca*, ¿cuál es el sentido idiomático en portugués de Brasil?",
+       "options": [
+        {
+         "text": "Ninguém percebe ou se dá conta.",
+         "correct": true
+        },
+        {
+         "text": "Ninguém se aproxima fisicamente.",
+         "rule": "En registro idiomático coloquial no tiene sentido físico literal."
+        },
+        {
+         "text": "Ninguém toca um instrumento.",
+         "rule": "Acá es verbo pronominal con sentido figurado de darse cuenta."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {

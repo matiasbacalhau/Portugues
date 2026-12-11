@@ -407,4 +407,6 @@ span.pic-gl:empty { background: none; }
 /* Canción (etapa 6): reproductor arriba, fijo al hacer scroll por los versos */
 .song-player { position: sticky; top: 8px; z-index: 2; }
 .song-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
-.song-controls button { width: auto; min-width: 44px; margin: 0; }
+.song-controls button, .song-controls .button { width: auto; min-width: 44px; margin: 0; }
+.song-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; }
+.song-row button { width: auto; margin: 0; flex: none; }

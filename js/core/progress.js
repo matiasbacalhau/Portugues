@@ -54,7 +54,7 @@ export function buildGroup(unit, topicId, n, progress, mastery, {now, rng, templ
   const prev = progress.steps[stepKey(topicId, n)];
   const seen = prev?.seen ?? {};
   let main;
-  if (!prev?.attempts.length) {
+  if (!prev?.attempts.length || n === 6) {
     main = stepDef.exercises.filter(e => !e.reserve);
     if (stepDef.generated) main = [...main, ...generated(topic, templates, lexicon, rng, new Set(), preferLemmas).slice(0, stepDef.generated)];
   } else {

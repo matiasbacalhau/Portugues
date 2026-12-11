@@ -3878,6 +3878,120 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Olhos nos olhos, de Chico Buarque · álbum Meus caros amigos (1976)"
+     },
+     "exercises": [
+      {
+       "id": "b1t2-6-cancao",
+       "type": "cancao",
+       "tag": "b1.subj.futuro",
+       "prompt": "Ouça o trecho da canção e complete os verbos no passado e no futuro do subjuntivo.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá los verbos en pasado y en futuro de subjuntivo.",
+       "song": {
+        "id": "olhos-nos-olhos",
+        "title": "Olhos nos olhos",
+        "artist": "Chico Buarque",
+        "album": "Meus caros amigos",
+        "year": 1976,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/156"
+       },
+       "loop": {
+        "start": 13,
+        "end": 46
+       },
+       "lines": [
+        "Quando você me deixou, meu bem",
+        "Me ___ pra ser feliz e passar bem",
+        "___ morrer de ciúme, quase enlouqueci",
+        "Mas depois, como era de costume, obedeci",
+        "Quando você me ___ rever",
+        "Já vai me encontrar refeita, pode crer"
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfeito.irregular",
+         "answers": [
+          "disse"
+         ],
+         "dims": {
+          "verb": "fazer"
+         }
+        },
+        {
+         "tag": "a2.perfeito.irregular",
+         "answers": [
+          "Quis"
+         ],
+         "dims": {
+          "verb": "ter"
+         }
+        },
+        {
+         "tag": "b1.subj.futuro",
+         "answers": [
+          "quiser"
+         ],
+         "dims": {
+          "reg": "irreg"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t2-6-ch-quando",
+       "type": "choice",
+       "tag": "b1.subj.futuro",
+       "prompt": "Na canção, *Quando você me quiser rever*. Por que esse verbo vai no futuro do subjuntivo?",
+       "prompt_es": "En la canción, *Quando você me quiser rever*. ¿Por qué ese verbo va en futuro de subjuntivo?",
+       "options": [
+        {
+         "text": "Porque expressa uma eventualidade futura após *quando*.",
+         "correct": true
+        },
+        {
+         "text": "Porque relata um fato habitual do passado.",
+         "rule": "Un hecho pasado puntual o habitual usa indicativo (*quando você me deixou*)."
+        },
+        {
+         "text": "Porque toda frase com *você* usa subjuntivo.",
+         "rule": "Lo que exige el modo es la cláusula temporal proyectada hacia el futuro."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b1t2-6-ch-fazer",
+       "type": "choice",
+       "tag": "b1.subj.futuro",
+       "prompt": "Complete corretamente: *Se você ___ o trabalho hoje, saímos cedo* (fazer).",
+       "prompt_es": "Completá correctamente: «Si hacés el trabajo hoy, salimos temprano».",
+       "options": [
+        {
+         "text": "fizer",
+         "correct": true
+        },
+        {
+         "text": "faz",
+         "rule": "Para condiciones eventuales futuras con *se*, el portugués exige futuro del subjuntivo, no indicativo."
+        },
+        {
+         "text": "faça",
+         "rule": "El presente de subjuntivo no va después de *se*; se parte del pretérito plural sin *-am*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {

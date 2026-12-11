@@ -3720,18 +3720,67 @@
         "year": 1974,
         "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/136"
        },
-       "targets": [
+       "loop": {
+        "start": 96,
+        "end": 118
+       },
+       "lines": [
+        "Dia desses chega a sua hora",
+        "Não ___ à toa, não ___",
+        "___, chame lá",
+        "___ o ladrão",
+        "Não ___ a escova, o sabonete e o violão"
+       ],
+       "gaps": [
         {
-         "form": "chame",
-         "tag": "a2.imperativo"
+         "tag": "a2.imperativo",
+         "answers": [
+          "discuta"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         }
         },
         {
-         "form": "clame",
-         "tag": "a2.imperativo"
+         "tag": "a2.imperativo",
+         "answers": [
+          "reclame"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         }
         },
         {
-         "form": "ponha",
-         "tag": "a2.imperativo"
+         "tag": "a2.imperativo",
+         "answers": [
+          "Clame"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         }
+        },
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "Chame"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "ar"
+         }
+        },
+        {
+         "tag": "a2.imperativo",
+         "answers": [
+          "esqueça"
+         ],
+         "dims": {
+          "person": "voce",
+          "conj": "er"
+         }
         }
        ],
        "reviewed": true,

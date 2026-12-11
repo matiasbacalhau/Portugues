@@ -1838,6 +1838,132 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Construção, de Chico Buarque · álbum Construção (1971)"
+     },
+     "exercises": [
+      {
+       "id": "b2t1-6-cancao",
+       "type": "cancao",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Ouça o trecho da canção e complete o verbo nas comparações hipotéticas com *como se*.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá el verbo en las comparaciones hipotéticas con *como se*.",
+       "song": {
+        "id": "construcao",
+        "title": "Construção",
+        "artist": "Chico Buarque",
+        "album": "Construção",
+        "year": 1971,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/98"
+       },
+       "loop": {
+        "start": 5,
+        "end": 38
+       },
+       "lines": [
+        "Amou daquela vez como se ___ a última",
+        "Beijou sua mulher como se ___ a última",
+        "E cada filho seu como se ___ o único",
+        "E atravessou a rua com seu passo tímido",
+        "Subiu a construção como se ___ máquina"
+       ],
+       "gaps": [
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "fosse"
+         ],
+         "dims": {
+          "clause": "cond"
+         }
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "fosse"
+         ],
+         "dims": {
+          "clause": "cond"
+         }
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "fosse"
+         ],
+         "dims": {
+          "clause": "cond"
+         }
+        },
+        {
+         "tag": "b2.subj.adverbial",
+         "answers": [
+          "fosse"
+         ],
+         "dims": {
+          "clause": "cond"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "b2t1-6-ch-como-se",
+       "type": "choice",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Na canção, *como se* introduz comparações hipotéticas. Que tempo acompanha essa locução?",
+       "prompt_es": "En la canción, *como se* introduce comparaciones hipotéticas. ¿Qué tiempo verbal acompaña esa locución?",
+       "options": [
+        {
+         "text": "Imperfeito do subjuntivo.",
+         "correct": true
+        },
+        {
+         "text": "Presente do indicativo.",
+         "rule": "*como se* marca una irrealidad y exige subjuntivo."
+        },
+        {
+         "text": "Futuro do subjuntivo.",
+         "rule": "A diferencia de *se* eventual, *como se* lleva el verbo en *-sse*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "presente"
+       ]
+      },
+      {
+       "id": "b2t1-6-ch-caso",
+       "type": "choice",
+       "tag": "b2.subj.adverbial",
+       "prompt": "Complete a condição: *Caso ele ___ mais cedo, me avise* (chegar).",
+       "prompt_es": "Completá la condición: «En caso de que llegue más temprano, avisame».",
+       "options": [
+        {
+         "text": "chegue",
+         "correct": true
+        },
+        {
+         "text": "chegar",
+         "rule": "*caso* no admite futuro del subjuntivo; pide presente o imperfecto de subjuntivo."
+        },
+        {
+         "text": "chega",
+         "rule": "*caso* exige subjuntivo, nunca indicativo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "chegar"
+       ]
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {

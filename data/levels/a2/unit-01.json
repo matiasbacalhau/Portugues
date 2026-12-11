@@ -1934,6 +1934,120 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Teresinha, de Chico Buarque · álbum Chico Ao Vivo (1999)"
+     },
+     "exercises": [
+      {
+       "id": "a2t1-6-cancao",
+       "type": "cancao",
+       "tag": "a2.perfeito.irregular",
+       "prompt": "Ouça o trecho da canção e complete os verbos irregulares no pretérito perfeito.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá los verbos irregulares en pretérito perfecto.",
+       "song": {
+        "id": "teresinha",
+        "title": "Teresinha",
+        "artist": "Chico Buarque",
+        "album": "Chico Ao Vivo",
+        "year": 1999,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/200"
+       },
+       "loop": {
+        "start": 12,
+        "end": 49
+       },
+       "lines": [
+        "___ um bicho de pelúcia",
+        "___ um broche de ametista",
+        "Me contou suas viagens e as vantagens que ele tinha",
+        "Me encontrou tão desarmada que tocou meu coração",
+        "Mas não me negava nada",
+        "E, assustada, eu ___ não"
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfeito.irregular",
+         "answers": [
+          "Trouxe"
+         ],
+         "dims": {
+          "verb": "vir"
+         }
+        },
+        {
+         "tag": "a2.perfeito.irregular",
+         "answers": [
+          "Trouxe"
+         ],
+         "dims": {
+          "verb": "vir"
+         }
+        },
+        {
+         "tag": "a2.perfeito.irregular",
+         "answers": [
+          "disse"
+         ],
+         "dims": {
+          "verb": "fazer"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t1-6-ch-trazer",
+       "type": "choice",
+       "tag": "a2.perfeito.irregular",
+       "prompt": "Na canção, o verbo *trazer* aparece no passado. Como fica com *eu*: *Eu ___ um livro*?",
+       "prompt_es": "En la canción aparece el verbo *trazer* en pasado. ¿Cómo queda con *eu*: «Yo traje un libro»?",
+       "options": [
+        {
+         "text": "trouxe",
+         "correct": true
+        },
+        {
+         "text": "trazi",
+         "rule": "Este verbo cambia la raíz en pretérito perfecto; no conserva la raíz del infinitivo."
+        },
+        {
+         "text": "traje",
+         "rule": "Esa es la forma del español; en portugués cambia tanto la vocal como las consonantes de la raíz."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2t1-6-ch-dizer",
+       "type": "choice",
+       "tag": "a2.perfeito.irregular",
+       "prompt": "Qual é a forma de *eles* no pretérito perfeito do verbo da frase *eu ___ não*?",
+       "prompt_es": "¿Cuál es la forma de *eles* en pretérito perfecto para «ellos dijeron»?",
+       "options": [
+        {
+         "text": "disseram",
+         "correct": true
+        },
+        {
+         "text": "dizeram",
+         "rule": "Este verbo usa una raíz irregular compartida en todo el pretérito perfecto."
+        },
+        {
+         "text": "disseron",
+         "rule": "La tercera persona del plural termina siempre con diptongo nasal en *-am*, nunca en *-on*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {
@@ -3876,26 +3990,62 @@
         "year": 1990,
         "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/387"
        },
-       "targets": [
+       "loop": {
+        "start": 15,
+        "end": 41
+       },
+       "lines": [
+        "Agora eu ___ o herói",
+        "E o meu cavalo só ___ inglês",
+        "A noiva do cowboy ___ você, além das outras três",
+        "Eu ___ os batalhões, os alemães e seus canhões",
+        "___ o meu bodoque e ensaiava um rock para as matinês"
+       ],
+       "gaps": [
         {
-         "form": "era",
-         "tag": "a2.imperfeito"
+         "tag": "a2.imperfeito",
+         "answers": [
+          "era"
+         ],
+         "dims": {
+          "conj": "irreg"
+         }
         },
         {
-         "form": "tinha",
-         "tag": "a2.imperfeito"
+         "tag": "a2.imperfeito",
+         "answers": [
+          "falava"
+         ],
+         "dims": {
+          "conj": "ar"
+         }
         },
         {
-         "form": "falava",
-         "tag": "a2.imperfeito"
+         "tag": "a2.imperfeito",
+         "answers": [
+          "era"
+         ],
+         "dims": {
+          "conj": "irreg"
+         }
         },
         {
-         "form": "guardava",
-         "tag": "a2.imperfeito"
+         "tag": "a2.imperfeito",
+         "answers": [
+          "enfrentava"
+         ],
+         "dims": {
+          "conj": "ar"
+         }
         },
         {
-         "form": "andava",
-         "tag": "a2.imperfeito"
+         "tag": "a2.imperfeito",
+         "answers": [
+          "Guardava"
+         ],
+         "dims": {
+          "conj": "ar"
+         }
         }
        ],
        "reviewed": true,

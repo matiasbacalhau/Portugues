@@ -1902,18 +1902,53 @@
         "year": 2011,
         "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/614"
        },
-       "targets": [
+       "loop": {
+        "start": 30,
+        "end": 53
+       },
+       "lines": [
+        "Ah, se eu ___, te ___, na boa",
+        "Não sou mais uma das tais",
+        "Não vivo com a cabeça na lua",
+        "Nem cantarei 'eu te amo demais'",
+        "___ com outro, se ___ capaz"
+       ],
+       "gaps": [
         {
-         "form": "pudesse",
-         "tag": "b1.subj.imperfeito"
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "pudesse"
+         ],
+         "dims": {
+          "form": "subj"
+         }
         },
         {
-         "form": "fosse",
-         "tag": "b1.subj.imperfeito"
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "diria"
+         ],
+         "dims": {
+          "form": "cond"
+         }
         },
         {
-         "form": "diria",
-         "tag": "b1.subj.imperfeito"
+         "tag": "a2.imperfeito",
+         "answers": [
+          "Casava"
+         ],
+         "dims": {
+          "conj": "ar"
+         }
+        },
+        {
+         "tag": "b1.subj.imperfeito",
+         "answers": [
+          "fosse"
+         ],
+         "dims": {
+          "form": "subj"
+         }
         }
        ],
        "reviewed": true,

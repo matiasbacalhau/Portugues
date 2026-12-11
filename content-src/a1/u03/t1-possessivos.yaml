@@ -715,35 +715,40 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Essa pequena" contrapone lo de él y lo de
-  # ella: posesivos de primera persona y *dela* (tres veces cada uno), más plurales y *nossa*.
+  # Fragmento curado (sin letra completa ni carga manual): "Trocando em miúdos" contrapone posesivos (*seu*, *nossos*, *nossas*).
   - n: 6
     name: "Ouvir a canção"
-    scene: {title: "Canção", context: "Essa pequena, de Chico Buarque · álbum Chico (2011)"}
+    scene: {title: "Canção", context: "Trocando em miúdos, de Chico Buarque · álbum Chico Buarque (1978)"}
     exercises:
       - id: u3t1-6-cancao
         type: cancao
         tag: a1.possessivos
-        prompt: "Ouça a canção e complete os possessivos."
-        prompt_es: "Escuchá la canción y completá los posesivos."
-        song: {id: essa-pequena, title: "Essa pequena", artist: "Chico Buarque", album: "Chico", year: 2011, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/612"}
-        targets:
-          - {form: "meu", tag: a1.possessivos}
-          - {form: "meus", tag: a1.possessivos}
-          - {form: "dela", tag: a1.possessivos}
-          - {form: "nossa", tag: a1.possessivos}
-          - {form: "suas", tag: a1.possessivos}
+        prompt: "Ouça o trecho da canção e complete os possessivos."
+        prompt_es: "Escuchá el fragmento de la canción y completá los posesivos."
+        song: {id: trocando-em-miudos, title: "Trocando em miúdos", artist: "Chico Buarque", album: "Chico Buarque", year: 1978, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/210"}
+        loop: {start: 34, end: 61}
+        lines:
+          - "O resto é ___"
+          - "Trocando em miúdos, pode guardar"
+          - "As sobras de tudo que chamam lar"
+          - "As sombras de tudo que fomos nós"
+          - "As marcas de amor nos ___ lençóis"
+          - "As ___ melhores lembranças"
+        gaps:
+          - {tag: a1.possessivos, answers: ["seu"], dims: {owner: voce, gender: m}}
+          - {tag: a1.possessivos, answers: ["nossos"], dims: {owner: nos, gender: m}}
+          - {tag: a1.possessivos, answers: ["nossas"], dims: {owner: nos, gender: f}}
         reviewed: true
 
       - id: u3t1-6-ch-dela
         type: choice
         tag: a1.possessivos
-        prompt: "Na canção, ele fala do tempo de uma mulher. Como se diz isso sem ambiguidade?"
-        prompt_es: "En la canción él habla del tiempo de una mujer. ¿Cómo se dice «el tiempo de ella» sin ambigüedad?"
+        prompt: "Na canção, aparecem *nossos lençóis* e *nossas lembranças*. Por que o possessivo muda?"
+        prompt_es: "En la canción aparecen *nossos lençóis* y *nossas lembranças*. ¿Por qué cambia el posesivo?"
         options:
-          - {text: "O tempo dela.", correct: true}
-          - {text: "O seu tempo.", rule: "Se entiende, pero en Brasil suena primero a 'de vos / de usted': para la tercera persona se prefiere la forma con *de*."}
-          - {text: "O tempo de ela.", rule: "La preposición y el pronombre se contraen en una sola palabra."}
+          - {text: "Porque concorda em gênero e número com a coisa possuída.", correct: true}
+          - {text: "Porque muda conforme quem está falando.", rule: "El posesivo de primera persona plural sigue siendo el mismo dueño; lo que manda es el sustantivo."}
+          - {text: "Porque só *lembranças* tem plural.", rule: "Ambos sustantivos son plurales, pero tienen distinto género gramatical."}
         reviewed: true
 
       - id: u3t1-6-ch-plural

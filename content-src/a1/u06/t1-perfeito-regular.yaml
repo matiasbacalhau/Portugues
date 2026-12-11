@@ -702,8 +702,8 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Valsinha" cuenta una noche en pretérito
-  # perfecto regular: diez formas en *-ou*, *-eu* y *-aram*.
+  # Fragmento curado (sin letra completa ni carga manual): "Valsinha" encadena verbos regulares en pretérito perfeito
+  # (*começaram*, *dançaram*, *despertou*, *iluminou*).
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "Valsinha, de Chico Buarque · álbum Construção (1971)"}
@@ -714,17 +714,18 @@ steps:
         prompt: "Ouça a canção e complete os verbos no pretérito perfeito."
         prompt_es: "Escuchá la canción y completá los verbos en pretérito perfecto."
         song: {id: valsinha, title: "Valsinha", artist: "Chico Buarque", album: "Construção", year: 1971, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/102"}
-        targets:
-          - {form: "chegou", tag: a1.perfeito.regular}
-          - {form: "olhou", tag: a1.perfeito.regular}
-          - {form: "deixou", tag: a1.perfeito.regular}
-          - {form: "convidou", tag: a1.perfeito.regular}
-          - {form: "despertou", tag: a1.perfeito.regular}
-          - {form: "iluminou", tag: a1.perfeito.regular}
-          - {form: "amanheceu", tag: a1.perfeito.regular}
-          - {form: "compreendeu", tag: a1.perfeito.regular}
-          - {form: "dançaram", tag: a1.perfeito.regular}
-          - {form: "começaram", tag: a1.perfeito.regular}
+        loop: {start: 71, end: 92}
+        lines:
+          - "Foram para a praça e ___ a se abraçar"
+          - "E ali ___ tanta dança"
+          - "Que a vizinhança toda ___"
+          - "E foi tanta felicidade"
+          - "Que toda a cidade se ___"
+        gaps:
+          - {tag: a1.perfeito.regular, answers: ["começaram"], dims: {person: eles, conj: ar}}
+          - {tag: a1.perfeito.regular, answers: ["dançaram"], dims: {person: eles, conj: ar}}
+          - {tag: a1.perfeito.regular, answers: ["despertou"], dims: {person: ele, conj: ar}}
+          - {tag: a1.perfeito.regular, answers: ["iluminou"], dims: {person: ele, conj: ar}}
         reviewed: true
 
       - id: u6t1-6-ch-eu

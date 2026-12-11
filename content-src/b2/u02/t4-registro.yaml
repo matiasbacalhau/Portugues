@@ -719,8 +719,8 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Essa moça tá diferente" está en registro
-  # hablado: *pra* cinco veces (el *tá* del título queda afuera: está a la vista).
+  # Fragmento curado (sin letra completa ni carga manual): "Essa moça tá diferente" usa *pra* en registro oral (el *tá*
+  # del título queda afuera: está a la vista).
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "Essa moça tá diferente, de Chico Buarque · álbum Chico Buarque de Hollanda vol. 4 (1970)"}
@@ -731,8 +731,19 @@ steps:
         prompt: "Ouça a canção e complete as formas do registro falado."
         prompt_es: "Escuchá la canción y completá las formas del registro hablado."
         song: {id: essa-moca-ta-diferente, title: "Essa moça tá diferente", artist: "Chico Buarque", album: "Chico Buarque de Hollanda vol. 4", year: 1970, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/73"}
-        targets:
-          - {form: "pra", tag: b2.registro}
+        loop: {start: 17, end: 35}
+        lines:
+          - "Está ___ lá de ___ frente"
+          - "Está me passando ___ trás"
+          - "Essa moça tá decidida a se supermodernizar"
+          - "Ela só samba escondida"
+          - "Que é ___ ninguém reparar"
+        gaps:
+          - {tag: b2.registro, answers: ["pra"], dims: {reg: informal}}
+          - {tag: b2.registro, answers: ["pra"], dims: {reg: informal}}
+          - {tag: b2.registro, answers: ["pra"], dims: {reg: informal}}
+          - {tag: b2.registro, answers: ["pra"], dims: {reg: informal}}
+        lt_ignore: "letra autêntica de Chico Buarque sobre registro oral (*tá*, *pra lá de pra frente*)."
         reviewed: true
 
       - id: b2t4-6-ch-email

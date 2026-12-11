@@ -1839,12 +1839,56 @@
         "year": 1970,
         "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/73"
        },
-       "targets": [
+       "loop": {
+        "start": 17,
+        "end": 35
+       },
+       "lines": [
+        "Está ___ lá de ___ frente",
+        "Está me passando ___ trás",
+        "Essa moça tá decidida a se supermodernizar",
+        "Ela só samba escondida",
+        "Que é ___ ninguém reparar"
+       ],
+       "gaps": [
         {
-         "form": "pra",
-         "tag": "b2.registro"
+         "tag": "b2.registro",
+         "answers": [
+          "pra"
+         ],
+         "dims": {
+          "reg": "informal"
+         }
+        },
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "pra"
+         ],
+         "dims": {
+          "reg": "informal"
+         }
+        },
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "pra"
+         ],
+         "dims": {
+          "reg": "informal"
+         }
+        },
+        {
+         "tag": "b2.registro",
+         "answers": [
+          "pra"
+         ],
+         "dims": {
+          "reg": "informal"
+         }
         }
        ],
+       "lt_ignore": "letra autêntica de Chico Buarque sobre registro oral (*tá*, *pra lá de pra frente*).",
        "reviewed": true,
        "words": []
       },

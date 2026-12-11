@@ -689,42 +689,46 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # La canción del tema. Audio y letra los carga el usuario en su teléfono (derechos de autor): acá solo los datos para
-  # encontrarla y las formas del tema que se vuelven huecos. "Tem mais samba" encadena *em* + artículo en casi cada
-  # verso (no encontro, na espera, nas mãos, nos olhos). Las de *de* quedan afuera: ahí *do que* es comparativo.
+  # Fragmento curado (sin letra completa ni carga manual): "A volta do malandro" encadena contracciones de *em* y *de*
+  # (*na praça*, *na ponta dos pés*, *nos corações*, *dos cabarés*).
   - n: 6
     name: "Ouvir a canção"
-    scene: {title: "Canção", context: "Tem mais samba, de Chico Buarque · álbum Chico Buarque de Hollanda (1966)"}
+    scene: {title: "Canção", context: "A volta do malandro, de Chico Buarque · álbum Malandro (1985)"}
     exercises:
       - id: t2-6-cancao
         type: cancao
         tag: a1.contr.em
-        prompt: "Ouça a canção e complete as contrações de *em* com o artigo."
-        prompt_es: "Escuchá la canción y completá las contracciones de *em* con el artículo."
-        song: {id: tem-mais-samba, title: "Tem mais samba", artist: "Chico Buarque", album: "Chico Buarque de Hollanda", year: 1966, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/17"}
-        targets:
-          - {form: "no", tag: a1.contr.em}
-          - {form: "na", tag: a1.contr.em}
-          - {form: "nos", tag: a1.contr.em}
-          - {form: "nas", tag: a1.contr.em}
+        prompt: "Ouça o trecho da canção e complete as contrações de *em* com o artigo."
+        prompt_es: "Escuchá el fragmento de la canción y completá las contracciones de *em* con el artículo."
+        song: {id: a-volta-do-malandro, title: "A volta do malandro", artist: "Chico Buarque", album: "Malandro", year: 1985, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/310"}
+        loop: {start: 26, end: 46}
+        lines:
+          - "Eis o malandro ___ praça outra vez"
+          - "Caminhando ___ ponta dos pés"
+          - "Como quem pisa ___ corações"
+          - "Que rolaram dos cabarés"
+        gaps:
+          - {tag: a1.contr.em, answers: ["na"], dims: {gender: f}}
+          - {tag: a1.contr.em, answers: ["na"], dims: {gender: f}}
+          - {tag: a1.contr.em, answers: ["nos"], dims: {gender: m, number: pl}}
         reviewed: true
 
       - id: t2-6-ch-genero
         type: choice
         tag: a1.contr.em
-        prompt: "Na canção, *no encontro* e *na espera*. Por que uma contração é diferente da outra?"
-        prompt_es: "En la canción, *no encontro* y *na espera*. ¿Por qué una contracción es distinta de la otra?"
+        prompt: "Na canção, *na praça* e *nos corações*. Por que uma contração é diferente da outra?"
+        prompt_es: "En la canción, *na praça* y *nos corações*. ¿Por qué una contracción es distinta de la otra?"
         options:
-          - {text: "Porque encontro é masculino e espera é feminino.", correct: true}
-          - {text: "Porque uma palavra começa com vogal.", rule: "La contracción no depende del sonido que viene después: copia algo del sustantivo."}
+          - {text: "Porque praça é feminino singular e corações é masculino plural.", correct: true}
+          - {text: "Porque uma palavra começa com consoante.", rule: "La contracción no depende de la letra inicial: copia el género y el número del sustantivo."}
           - {text: "Porque as duas formas são livres.", rule: "No es indistinto: cada sustantivo pide una sola contracción."}
         reviewed: true
 
       - id: t2-6-ch-maos
         type: choice
         tag: a1.contr.em
-        prompt: "Como na canção: a Mia tem a chave ___ mãos."
-        prompt_es: "Como en la canción: Mia tiene la llave ___ manos (en las manos)."
+        prompt: "A Mia tem a chave ___ mãos."
+        prompt_es: "Mia tiene la llave ___ manos (en las manos)."
         options:
           - {text: "nas", correct: true}
           - {text: "nos", rule: "*mãos* es femenino en portugués, aunque termine en *-o*: la contracción copia el género."}

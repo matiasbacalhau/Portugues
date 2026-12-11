@@ -689,8 +689,8 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "João e Maria" recuerda juegos de infancia
-  # en imperfecto: *era* trece veces, *tinha* y varias formas en *-ava*.
+  # Fragmento curado (sin letra completa ni carga manual): "João e Maria" abre recordando la infancia en imperfecto
+  # (*era*, *falava*, *enfrentava*, *guardava*).
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "João e Maria, de Chico Buarque · álbum Chico Buarque ao vivo Paris Le Zenith (1990)"}
@@ -701,12 +701,19 @@ steps:
         prompt: "Ouça a canção e complete os verbos no imperfeito."
         prompt_es: "Escuchá la canción y completá los verbos en imperfecto."
         song: {id: joao-e-maria, title: "João e Maria", artist: "Chico Buarque", album: "Chico Buarque ao vivo Paris Le Zenith", year: 1990, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/387"}
-        targets:
-          - {form: "era", tag: a2.imperfeito}
-          - {form: "tinha", tag: a2.imperfeito}
-          - {form: "falava", tag: a2.imperfeito}
-          - {form: "guardava", tag: a2.imperfeito}
-          - {form: "andava", tag: a2.imperfeito}
+        loop: {start: 15, end: 41}
+        lines:
+          - "Agora eu ___ o herói"
+          - "E o meu cavalo só ___ inglês"
+          - "A noiva do cowboy ___ você, além das outras três"
+          - "Eu ___ os batalhões, os alemães e seus canhões"
+          - "___ o meu bodoque e ensaiava um rock para as matinês"
+        gaps:
+          - {tag: a2.imperfeito, answers: ["era"], dims: {conj: irreg}}
+          - {tag: a2.imperfeito, answers: ["falava"], dims: {conj: ar}}
+          - {tag: a2.imperfeito, answers: ["era"], dims: {conj: irreg}}
+          - {tag: a2.imperfeito, answers: ["enfrentava"], dims: {conj: ar}}
+          - {tag: a2.imperfeito, answers: ["Guardava"], dims: {conj: ar}}
         reviewed: true
 
       - id: a2t2-6-ch-por-que

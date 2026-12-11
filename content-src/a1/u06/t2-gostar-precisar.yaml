@@ -705,6 +705,55 @@ steps:
         dims: {verb: gostar, person: nos}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Fragmento curado (sin letra completa ni carga manual): "Cadê você" repasa *eu gosto de* ante infinitivo y sustantivo.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Cadê você, de Chico Buarque · álbum Francisco (1987)"}
+    exercises:
+      - id: u6t2-6-cancao
+        type: cancao
+        tag: a1.gostar.de
+        prompt: "Ouça o trecho da canção e complete o verbo de preferência e sua preposição."
+        prompt_es: "Escuchá el fragmento de la canción y completá el verbo de preferencia y su preposición."
+        song: {id: cade-voce, title: "Cadê você", artist: "Chico Buarque", album: "Francisco", year: 1987, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/527"}
+        loop: {start: 13, end: 53}
+        lines:
+          - "Me dê notícia de você"
+          - "Eu ___ um pouco ___ chorar"
+          - "A gente quase não se vê"
+          - "Me deu vontade de lembrar"
+          - "Me leve um pouco com você"
+          - "Eu ___ ___ qualquer lugar"
+        gaps:
+          - {tag: a1.gostar.de, answers: ["gosto"], dims: {verb: gostar}}
+          - {tag: a1.gostar.de, answers: ["de"], dims: {verb: gostar}}
+          - {tag: a1.gostar.de, answers: ["gosto"], dims: {verb: gostar}}
+          - {tag: a1.gostar.de, answers: ["de"], dims: {verb: gostar}}
+        reviewed: true
+
+      - id: u6t2-6-ch-sujeito
+        type: choice
+        tag: a1.gostar.de
+        prompt: "Qual frase expressa corretamente a preferência em português?"
+        prompt_es: "¿Qué frase expresa correctamente «me gusta el samba» en portugués?"
+        options:
+          - {text: "Eu gosto de samba.", correct: true}
+          - {text: "Me gosta o samba.", rule: "Trampa del español: el sujeto en portugués es quien siente la preferencia y la frase lleva preposición fija."}
+          - {text: "Eu gosto o samba.", rule: "Entre este verbo y su complemento hace falta una preposición fija."}
+        reviewed: true
+
+      - id: u6t2-6-ch-precisar
+        type: choice
+        tag: a1.gostar.de
+        prompt: "Com um substantivo, como se completa: *Nós precisamos ___ ajuda*?"
+        prompt_es: "Con un sustantivo, ¿cómo se completa «necesitamos ayuda»?"
+        options:
+          - {text: "de", correct: true}
+          - {text: "em", rule: "Antes de un sustantivo, este verbo exige otra preposición fija."}
+          - {text: "(sem preposição)", rule: "Ante un sustantivo, *precisar* exige preposición."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

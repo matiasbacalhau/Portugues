@@ -780,9 +780,8 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # La canción del tema. Audio y letra los carga el usuario en su teléfono (derechos de autor): acá solo los datos para
-  # encontrarla y las formas del tema que se vuelven huecos. "Ela é dançarina" presenta a dos personas con *ser*
-  # (yo / ella) en un estribillo que vuelve cinco veces. El *é* del título queda afuera: está a la vista.
+  # Fragmento curado (sin letra completa ni carga manual): "Ela é dançarina" presenta a dos personas con *ser*
+  # (eu / ela) en el primer estribillo. El *é* del título queda afuera: está a la vista.
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "Ela é dançarina, de Chico Buarque · álbum Almanaque (1981)"}
@@ -790,11 +789,18 @@ steps:
       - id: t1-6-cancao
         type: cancao
         tag: a1.ser.presente
-        prompt: "Ouça a canção e complete a forma de *ser* com *eu*."
-        prompt_es: "Escuchá la canción y completá la forma de *ser* con *eu*."
+        prompt: "Ouça o trecho da canção e complete o pronome e o verbo de apresentação."
+        prompt_es: "Escuchá el fragmento de la canción y completá el pronombre y el verbo de presentación."
         song: {id: ela-e-dancarina, title: "Ela é dançarina", artist: "Chico Buarque", album: "Almanaque", year: 1981, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/235"}
-        targets:
-          - {form: "sou", tag: a1.ser.presente}
+        loop: {start: 1, end: 17}
+        lines:
+          - "O nosso amor é tão bom"
+          - "O horário é que nunca combina"
+          - "___ ___ funcionário"
+          - "Ela é dançarina"
+        gaps:
+          - {tag: a1.pron.sujeito, answers: ["Eu"], dims: {person: eu}}
+          - {tag: a1.ser.presente, answers: ["sou"], dims: {person: eu}}
         reviewed: true
 
       - id: t1-6-ch-profissao

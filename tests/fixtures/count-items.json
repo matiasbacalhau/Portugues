@@ -2,6 +2,7 @@
   {"exercise": {"type": "choice"}, "items": 1},
   {"exercise": {"type": "gap"}, "items": 1},
   {"exercise": {"type": "situation", "gaps": [{}, {}]}, "items": 2},
+  {"exercise": {"type": "cancao", "gaps": [{}, {}, {}]}, "items": 3},
   {"exercise": {"type": "transform"}, "items": 1},
   {"exercise": {"type": "translate"}, "items": 1},
   {"exercise": {"type": "order"}, "items": 1},

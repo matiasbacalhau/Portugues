@@ -1922,6 +1922,120 @@
      ]
     },
     {
+     "n": 6,
+     "name": "Ouvir a canção",
+     "scene": {
+      "title": "Canção",
+      "context": "Apesar de você, de Chico Buarque · álbum Chico 50 Anos - O Político (1970)"
+     },
+     "exercises": [
+      {
+       "id": "u4t1-6-cancao",
+       "type": "cancao",
+       "tag": "a1.ir.infinitivo",
+       "prompt": "Ouça o trecho da canção e complete o auxiliar do futuro próximo.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá el auxiliar del futuro próximo.",
+       "song": {
+        "id": "apesar-de-voce",
+        "title": "Apesar de você",
+        "artist": "Chico Buarque",
+        "album": "Chico 50 Anos - O Político",
+        "year": 1970,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/94"
+       },
+       "loop": {
+        "start": 61,
+        "end": 96
+       },
+       "lines": [
+        "Eu pergunto a você: onde ___ se esconder da enorme euforia?",
+        "Como ___ proibir quando o galo insistir em cantar?",
+        "Água nova brotando e a gente se amando sem parar",
+        "Quando chegar o momento, esse meu sofrimento",
+        "___ cobrar com juros, juro"
+       ],
+       "gaps": [
+        {
+         "tag": "a1.ir.infinitivo",
+         "answers": [
+          "vai"
+         ],
+         "dims": {
+          "person": "ele"
+         }
+        },
+        {
+         "tag": "a1.ir.infinitivo",
+         "answers": [
+          "vai"
+         ],
+         "dims": {
+          "person": "ele"
+         }
+        },
+        {
+         "tag": "a1.ir.infinitivo",
+         "answers": [
+          "Vou"
+         ],
+         "dims": {
+          "person": "eu"
+         }
+        }
+       ],
+       "lt_ignore": "letra autêntica de Chico Buarque: *onde vai se esconder* (auxiliar *ir*, sentido de lugar estático).",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u4t1-6-ch-sem-a",
+       "type": "choice",
+       "tag": "a1.ir.infinitivo",
+       "prompt": "Na canção, *vou cobrar* e *vai proibir*. Como se liga o auxiliar ao infinitivo?",
+       "prompt_es": "En la canción, *vou cobrar* y *vai proibir*. ¿Cómo se une el auxiliar al infinitivo?",
+       "options": [
+        {
+         "text": "Direto ao infinitivo, sem preposição.",
+         "correct": true
+        },
+        {
+         "text": "Com a preposição *a* no meio.",
+         "rule": "Eso pasa en español (*voy a...*); en portugués los dos verbos van juntos sin nada en el medio."
+        },
+        {
+         "text": "Com a preposição *de* no meio.",
+         "rule": "El futuro próximo une el auxiliar directo con el infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u4t1-6-ch-nos",
+       "type": "choice",
+       "tag": "a1.ir.infinitivo",
+       "prompt": "E com *nós*, qual frase está certa no futuro próximo?",
+       "prompt_es": "¿Y con *nós*, qué frase está bien en futuro próximo?",
+       "options": [
+        {
+         "text": "Nós vamos cantar juntos.",
+         "correct": true
+        },
+        {
+         "text": "Nós vamos a cantar juntos.",
+         "rule": "En portugués no se agrega preposición entre el auxiliar y el infinitivo."
+        },
+        {
+         "text": "Nós vai cantar juntos.",
+         "rule": "Con *nós*, el auxiliar toma su propia forma de primera persona plural."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
      "n": 5,
      "name": "Escrever livremente",
      "scene": {
@@ -3831,43 +3945,85 @@
      "name": "Ouvir a canção",
      "scene": {
       "title": "Canção",
-      "context": "Quando o carnaval chegar, de Chico Buarque · álbum Quando o carnaval chegar (1972)"
+      "context": "Pedro pedreiro, de Chico Buarque · álbum Chico Buarque de Hollanda (1966)"
      },
      "exercises": [
       {
        "id": "u4t2-6-cancao",
        "type": "cancao",
        "tag": "a1.estar.gerundio",
-       "prompt": "Ouça a canção e complete os verbos no gerúndio.",
-       "prompt_es": "Escuchá la canción y completá los verbos en gerundio.",
+       "prompt": "Ouça o trecho da canção e complete os verbos no gerúndio.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá los verbos en gerundio.",
        "song": {
-        "id": "quando-o-carnaval-chegar",
-        "title": "Quando o carnaval chegar",
+        "id": "pedro-pedreiro",
+        "title": "Pedro pedreiro",
         "artist": "Chico Buarque",
-        "album": "Quando o carnaval chegar",
-        "year": 1972,
-        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/109"
+        "album": "Chico Buarque de Hollanda",
+        "year": 1966,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/21"
        },
-       "targets": [
+       "loop": {
+        "start": 17,
+        "end": 32
+       },
+       "lines": [
+        "Pedro pedreiro fica assim ___",
+        "Assim pensando o tempo passa",
+        "E a gente vai ___ pra trás",
+        "___, esperando, esperando",
+        "___ o sol",
+        "___ o trem"
+       ],
+       "gaps": [
         {
-         "form": "guardando",
-         "tag": "a1.estar.gerundio"
+         "tag": "a1.estar.gerundio",
+         "answers": [
+          "pensando"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ar"
+         }
         },
         {
-         "form": "vendo",
-         "tag": "a1.estar.gerundio"
+         "tag": "a1.estar.gerundio",
+         "answers": [
+          "ficando"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ar"
+         }
         },
         {
-         "form": "sabendo",
-         "tag": "a1.estar.gerundio"
+         "tag": "a1.estar.gerundio",
+         "answers": [
+          "Esperando"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ar"
+         }
         },
         {
-         "form": "sentindo",
-         "tag": "a1.estar.gerundio"
+         "tag": "a1.estar.gerundio",
+         "answers": [
+          "Esperando"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ar"
+         }
         },
         {
-         "form": "escutando",
-         "tag": "a1.estar.gerundio"
+         "tag": "a1.estar.gerundio",
+         "answers": [
+          "Esperando"
+         ],
+         "dims": {
+          "person": "ele",
+          "conj": "ar"
+         }
         }
        ],
        "reviewed": true,
@@ -3877,19 +4033,19 @@
        "id": "u4t2-6-ch-to",
        "type": "choice",
        "tag": "a1.estar.gerundio",
-       "prompt": "Na canção, o auxiliar aparece na forma falada. Na escrita padrão, qual frase?",
-       "prompt_es": "En la canción el auxiliar aparece en su forma hablada. En la escritura estándar, ¿qué frase?",
+       "prompt": "Como na canção, o Pedro espera o trem neste momento. Qual frase usa a forma padrão de *estar* + gerúndio?",
+       "prompt_es": "Como en la canción, Pedro espera el tren en este momento. ¿Qué frase usa la forma estándar de *estar* + gerundio?",
        "options": [
         {
-         "text": "Eu estou esperando.",
+         "text": "O Pedro está esperando o trem.",
          "correct": true
         },
         {
-         "text": "Eu tô esperando.",
+         "text": "O Pedro tá esperando o trem.",
          "rule": "Esa forma acortada es oral; en la escritura estándar el auxiliar va completo."
         },
         {
-         "text": "Eu estou esperendo.",
+         "text": "O Pedro está esperendo o trem.",
          "rule": "El gerundio cambia la *-r* del infinitivo por *-ndo* sin tocar la vocal."
         }
        ],

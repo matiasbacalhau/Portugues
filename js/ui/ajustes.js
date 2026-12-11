@@ -1,4 +1,6 @@
 import { h, applyTheme } from './dom.js';
+import { collectSongs, matchSongFile } from '../core/cancao.js';
+import { listAudioIds, saveAudio, deleteAudio } from '../core/media.js';
 
 // En iOS el menú Compartir es la forma fiable de guardar un archivo; en otros navegadores, descarga directa.
 async function saveFile(name, text) {
@@ -15,7 +17,7 @@ async function saveFile(name, text) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-export default async function ajustes(el, { store }) {
+export default async function ajustes(el, { store, content }) {
   const meta = await store.get('meta');
   const status = h('p', { class: 'status', role: 'status' });
   const last = meta?.lastBackupAt ? new Date(meta.lastBackupAt).toLocaleString('es-AR') : 'nunca';
@@ -108,6 +110,61 @@ export default async function ajustes(el, { store }) {
     }
   };
 
+  const songs = content ? collectSongs((await content()).units) : [];
+  let audioIds = new Set();
+  try { audioIds = await listAudioIds(); } catch { /* sin IndexedDB */ }
+  const songsCount = h('p', { class: 'muted' });
+  const songsStatus = h('p', { class: 'status', role: 'status' });
+  const songsList = h('div', {});
+  const renderSongs = () => {
+    songsCount.textContent = `${audioIds.size} / ${songs.length} canciones cargadas en este dispositivo (fuera del backup).`;
+    songsList.replaceChildren(...songs.map(s => {
+      const has = audioIds.has(s.id);
+      return h('div', { class: 'song-row' },
+        h('span', { lang: 'pt-BR' }, has ? `✓ ${s.title} (${s.album})` : `${s.title} (${s.album})`),
+        has && h('button', {
+          type: 'button',
+          class: 'secondary small',
+          onclick: async () => {
+            await deleteAudio(s.id);
+            audioIds.delete(s.id);
+            renderSongs();
+          },
+        }, 'Quitar'),
+      );
+    }));
+  };
+  renderSongs();
+  const bulkInput = h('input', {
+    id: 'bulk-songs',
+    type: 'file',
+    class: 'sr-only',
+    multiple: true,
+    accept: 'audio/*,.mp3,.m4a,.flac',
+    onchange: async e => {
+      const files = [...(e.target.files ?? [])];
+      if (!files.length) return;
+      let matched = 0;
+      const unmatched = [];
+      for (const file of files) {
+        const song = matchSongFile(file.name, songs);
+        if (song) {
+          await saveAudio(song.id, file);
+          audioIds.add(song.id);
+          matched++;
+        } else {
+          unmatched.push(file.name);
+        }
+      }
+      renderSongs();
+      songsStatus.className = unmatched.length ? 'status' : 'status ok';
+      songsStatus.textContent = unmatched.length
+        ? `${matched} cargada(s) · ${unmatched.length} sin coincidencia: ${unmatched.join(', ')}`
+        : `${matched} canción(es) cargada(s).`;
+      e.target.value = '';
+    },
+  });
+
   el.append(
     h('h1', {}, 'Ajustes'),
     h('div', { class: 'card' },
@@ -129,6 +186,16 @@ export default async function ajustes(el, { store }) {
       h('p', { class: 'muted' }, 'Clave personal para usar tu Worker con Claude/Gemini. Si queda vacía, la app corrige gratis solo con LanguageTool.'),
       h('label', { for: 'grammar-token' }, 'Clave del Worker (APP_TOKEN):'),
       grammarToken,
+    ),
+    h('div', { class: 'card' },
+      h('h2', {}, 'Canções (áudio local)'),
+      songsCount,
+      h('label', { class: 'button secondary', for: 'bulk-songs' }, 'Cargar varias canciones', bulkInput),
+      songsStatus,
+      h('details', { class: 'rule-accordion' },
+        h('summary', {}, 'Ver listado de canciones'),
+        songsList,
+      ),
     ),
     h('div', { class: 'card' },
       h('h2', {}, 'Backup'),

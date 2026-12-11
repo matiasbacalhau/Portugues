@@ -716,6 +716,58 @@ steps:
           - {answer: "Tem", rule: "En la respuesta el verbo cambia a primera persona (*eu*)."}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Fragmento curado (sin letra completa ni carga manual): "Lígia" encadena negaciones delante del verbo
+  # (*nunca*, *não*, *nem*).
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Lígia, de Tom Jobim e Chico Buarque · álbum Sinal fechado (1974)"}
+    exercises:
+      - id: u2t2-6-cancao
+        type: cancao
+        tag: a1.interrog
+        prompt: "Ouça o trecho da canção e complete as palavras de negação."
+        prompt_es: "Escuchá el fragmento de la canción y completá las palabras de negación."
+        song: {id: ligia, title: "Lígia", artist: "Chico Buarque (Tom Jobim)", album: "Sinal fechado", year: 1974, lyrics_url: "https://www.jobim.org/jobim/handle/2010/4683"}
+        loop: {start: 13, end: 35}
+        lines:
+          - "Eu ___ sonhei com você"
+          - "___ fui ao cinema"
+          - "___ gosto de samba"
+          - "___ vou a Ipanema"
+          - "___ gosto de chuva"
+          - "___ gosto de sol"
+        gaps:
+          - {tag: a1.interrog, answers: ["nunca"], dims: {kind: neg}}
+          - {tag: a1.interrog, answers: ["Nunca"], dims: {kind: neg}}
+          - {tag: a1.interrog, answers: ["Não"], dims: {kind: neg}}
+          - {tag: a1.interrog, answers: ["Não"], dims: {kind: neg}}
+          - {tag: a1.interrog, answers: ["Não"], dims: {kind: neg}}
+          - {tag: a1.interrog, answers: ["Nem"], dims: {kind: neg}}
+        reviewed: true
+
+      - id: u2t2-6-ch-neg
+        type: choice
+        tag: a1.interrog
+        prompt: "Na canção, onde fica a partícula negativa na frase?"
+        prompt_es: "En la canción, ¿dónde va la partícula negativa en la oración?"
+        options:
+          - {text: "Antes do verbo conjugado.", correct: true}
+          - {text: "Sempre no fim da frase.", rule: "En portugués la negación estándar va delante del verbo; el refuerzo final solo duplica una negación ya puesta."}
+          - {text: "Depois do substantivo.", rule: "La partícula negativa acompaña directamente al verbo, delante."}
+        reviewed: true
+
+      - id: u2t2-6-ch-resp
+        type: choice
+        tag: a1.interrog
+        prompt: "— Você gosta de samba? Qual é a resposta afirmativa mais natural no Brasil?"
+        prompt_es: "— ¿Te gusta el samba? ¿Cuál es la respuesta afirmativa más natural en Brasil?"
+        options:
+          - {text: "Gosto, sim.", correct: true}
+          - {text: "Sim.", rule: "Responder solo con el adverbio suena seco en Brasil; lo natural es repetir el verbo."}
+          - {text: "Eu sim.", rule: "Para responder preguntas cerradas en Brasil se repite el verbo principal."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

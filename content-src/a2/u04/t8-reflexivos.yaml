@@ -704,8 +704,7 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Mulheres de Atenas" encadena verbos
-  # reflexivos: ocho *se* delante del verbo y otros detrás; en la letra *se* es siempre el reflexivo.
+  # Fragmento curado (sin letra completa ni carga manual): "Mulheres de Atenas" encadena verbos reflexivos en próclisis.
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "Mulheres de Atenas, de Chico Buarque · álbum Meus caros amigos (1976)"}
@@ -716,8 +715,17 @@ steps:
         prompt: "Ouça a canção e complete o pronome reflexivo."
         prompt_es: "Escuchá la canción y completá el pronombre reflexivo."
         song: {id: mulheres-de-atenas, title: "Mulheres de Atenas", artist: "Chico Buarque", album: "Meus caros amigos", year: 1976, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/155"}
-        targets:
-          - {form: "se", tag: a2.reflexivos}
+        loop: {start: 30, end: 53}
+        lines:
+          - "Quando amadas, ___ perfumam"
+          - "___ banham com leite, ___ arrumam suas melenas"
+          - "Quando fustigadas não choram"
+          - "___ ajoelham, pedem, imploram mais duras penas"
+        gaps:
+          - {tag: a2.reflexivos, answers: ["se"], dims: {person: eles}}
+          - {tag: a2.reflexivos, answers: ["Se"], dims: {person: eles}}
+          - {tag: a2.reflexivos, answers: ["se"], dims: {person: eles}}
+          - {tag: a2.reflexivos, answers: ["Se"], dims: {person: eles}}
         reviewed: true
 
       - id: a2t8-6-ch-eu

@@ -707,35 +707,43 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Quando o carnaval chegar" repite *tô* +
-  # gerundio en el estribillo (ocho veces) y suma otros gerundios sueltos.
+  # Fragmento curado (sin letra completa ni carga manual): "Pedro pedreiro" encadena gerundios (*pensando*, *ficando*,
+  # *esperando*).
   - n: 6
     name: "Ouvir a canção"
-    scene: {title: "Canção", context: "Quando o carnaval chegar, de Chico Buarque · álbum Quando o carnaval chegar (1972)"}
+    scene: {title: "Canção", context: "Pedro pedreiro, de Chico Buarque · álbum Chico Buarque de Hollanda (1966)"}
     exercises:
       - id: u4t2-6-cancao
         type: cancao
         tag: a1.estar.gerundio
-        prompt: "Ouça a canção e complete os verbos no gerúndio."
-        prompt_es: "Escuchá la canción y completá los verbos en gerundio."
-        song: {id: quando-o-carnaval-chegar, title: "Quando o carnaval chegar", artist: "Chico Buarque", album: "Quando o carnaval chegar", year: 1972, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/109"}
-        targets:
-          - {form: "guardando", tag: a1.estar.gerundio}
-          - {form: "vendo", tag: a1.estar.gerundio}
-          - {form: "sabendo", tag: a1.estar.gerundio}
-          - {form: "sentindo", tag: a1.estar.gerundio}
-          - {form: "escutando", tag: a1.estar.gerundio}
+        prompt: "Ouça o trecho da canção e complete os verbos no gerúndio."
+        prompt_es: "Escuchá el fragmento de la canción y completá los verbos en gerundio."
+        song: {id: pedro-pedreiro, title: "Pedro pedreiro", artist: "Chico Buarque", album: "Chico Buarque de Hollanda", year: 1966, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/21"}
+        loop: {start: 17, end: 32}
+        lines:
+          - "Pedro pedreiro fica assim ___"
+          - "Assim pensando o tempo passa"
+          - "E a gente vai ___ pra trás"
+          - "___, esperando, esperando"
+          - "___ o sol"
+          - "___ o trem"
+        gaps:
+          - {tag: a1.estar.gerundio, answers: ["pensando"], dims: {person: ele, conj: ar}}
+          - {tag: a1.estar.gerundio, answers: ["ficando"], dims: {person: ele, conj: ar}}
+          - {tag: a1.estar.gerundio, answers: ["Esperando"], dims: {person: ele, conj: ar}}
+          - {tag: a1.estar.gerundio, answers: ["Esperando"], dims: {person: ele, conj: ar}}
+          - {tag: a1.estar.gerundio, answers: ["Esperando"], dims: {person: ele, conj: ar}}
         reviewed: true
 
       - id: u4t2-6-ch-to
         type: choice
         tag: a1.estar.gerundio
-        prompt: "Na canção, o auxiliar aparece na forma falada. Na escrita padrão, qual frase?"
-        prompt_es: "En la canción el auxiliar aparece en su forma hablada. En la escritura estándar, ¿qué frase?"
+        prompt: "Como na canção, o Pedro espera o trem neste momento. Qual frase usa a forma padrão de *estar* + gerúndio?"
+        prompt_es: "Como en la canción, Pedro espera el tren en este momento. ¿Qué frase usa la forma estándar de *estar* + gerundio?"
         options:
-          - {text: "Eu estou esperando.", correct: true}
-          - {text: "Eu tô esperando.", rule: "Esa forma acortada es oral; en la escritura estándar el auxiliar va completo."}
-          - {text: "Eu estou esperendo.", rule: "El gerundio cambia la *-r* del infinitivo por *-ndo* sin tocar la vocal."}
+          - {text: "O Pedro está esperando o trem.", correct: true}
+          - {text: "O Pedro tá esperando o trem.", rule: "Esa forma acortada es oral; en la escritura estándar el auxiliar va completo."}
+          - {text: "O Pedro está esperendo o trem.", rule: "El gerundio cambia la *-r* del infinitivo por *-ndo* sin tocar la vocal."}
         reviewed: true
 
       - id: u4t2-6-ch-dormir

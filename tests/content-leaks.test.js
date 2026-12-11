@@ -28,7 +28,7 @@ const leaks = (rule, answer, lang) => {
 
 // Las reglas que puede ver el usuario al fallar el ítem n del ejercicio.
 function rulesOf(ex, n) {
-  const sub = ex.type === 'situation' ? ex.gaps[n] : ex.type === 'reading' ? ex.questions[n]
+  const sub = ex.type === 'situation' || ex.type === 'cancao' ? ex.gaps[n] : ex.type === 'reading' ? ex.questions[n]
     : ex.type === 'detective' && n > 0 ? ex.apply[n - 1] : ex;
   const tag = sub.tag ?? ex.tag;
   const t = curriculum.tags[tag] ?? {};
@@ -42,12 +42,6 @@ test('ninguna regla del contenido contiene una respuesta aceptada de su ítem', 
   const found = [];
   for (const u of units) for (const topic of u.topics) for (const step of topic.steps ?? []) for (const ex of step.exercises ?? []) {
     if (ex.type === 'writing-guided' || ex.type === 'writing-free' || ex.type === 'pares') continue;
-    if (ex.type === 'cancao') {
-      for (const t of ex.targets) for (const [rule, lang] of rulesOf({...ex, type: 'gap', tag: t.tag}, 0)) {
-        if (leaks(rule, t.form, lang)) found.push(`${ex.id}: «${t.form}» en «${rule}»`);
-      }
-      continue;
-    }
     for (let n = 0; n < countItems(ex); n++) {
       // La regla del detective (ítem 0) es elegir una explicación: su "respuesta" es texto en español, no una forma.
       if (ex.type === 'detective' && n === 0) continue;
@@ -65,20 +59,14 @@ test('ninguna consigna ni contexto en portugués contiene una respuesta aceptada
   const found = [];
   for (const u of units) for (const topic of u.topics) for (const step of topic.steps ?? []) for (const ex of step.exercises ?? []) {
     if (ex.type === 'writing-guided' || ex.type === 'writing-free' || ex.type === 'pares') continue;
-    const shown = [ex.prompt, ex.context, ex.scene?.context, step.scene?.context].filter(Boolean);
-    // Canción: sus huecos son las formas de `targets`, que no pueden estar en la consigna ni en el título (se ve en la
-    // escena y en el archivo).
-    if (ex.type === 'cancao') {
-      for (const t of ex.targets) for (const text of [ex.prompt, ex.song.title]) {
-        if (words(text).has(lower(t.form))) found.push(`${ex.id}: «${t.form}» en «${text}»`);
-      }
-      continue;
-    }
+    const shown = [ex.prompt, ex.context, ex.scene?.context, step.scene?.context, ...(ex.type === 'cancao' ? [ex.song?.title] : [])].filter(Boolean);
     for (let n = 0; n < countItems(ex); n++) {
       if (ex.type === 'detective' && n === 0) continue;
       const {answers} = itemInfo(ex, `${ex.id}#${n}`);
       for (const text of shown) for (const a of answers ?? []) {
-        if (typeof a === 'string' && leaks(text, a, 'pt')) found.push(`${ex.id}#${n}: «${a}» en «${text}»`);
+        if (typeof a === 'string' && (leaks(text, a, 'pt') || (ex.type === 'cancao' && text === ex.song?.title && words(text).has(lower(a))))) {
+          found.push(`${ex.id}#${n}: «${a}» en «${text}»`);
+        }
       }
     }
   }

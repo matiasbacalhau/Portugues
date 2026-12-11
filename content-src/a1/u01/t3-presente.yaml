@@ -639,10 +639,8 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # La canción del tema. Audio y letra los carga el usuario en su teléfono (derechos de autor): acá solo los datos para
-  # encontrarla y las formas del tema que se vuelven huecos. "Cotidiano" cuenta la rutina en presente (el estribillo
-  # vuelve con *beija*) y rima en vocales nasales (manhã, hortelã, feijão, paixão, portão). Otras formas del presente
-  # de la canción son irregulares (*faz*, *diz*, *sorri*) y no se ahuecan acá.
+  # Fragmento curado (sin letra completa ni carga manual): "Cotidiano" cuenta la rutina en presente regular
+  # (*sacode*, *beija*) y rima en vocales nasales (*manhã*, *hortelã*).
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "Cotidiano, de Chico Buarque · álbum Construção (1971)"}
@@ -650,16 +648,20 @@ steps:
       - id: t3-6-cancao
         type: cancao
         tag: a1.presente.regular
-        prompt: "Ouça a canção e complete o verbo da rotina e as palavras com som nasal."
-        prompt_es: "Escuchá la canción y completá el verbo de la rutina y las palabras con sonido nasal."
+        prompt: "Ouça o trecho da canção e complete os verbos da rotina e as palavras com som nasal."
+        prompt_es: "Escuchá el fragmento de la canción y completá los verbos de la rutina y las palabras con sonido nasal."
         song: {id: cotidiano, title: "Cotidiano", artist: "Chico Buarque", album: "Construção", year: 1971, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/97"}
-        targets:
-          - {form: "beija", tag: a1.presente.regular}
-          - {form: "manhã", tag: a1.som.nasal}
-          - {form: "hortelã", tag: a1.som.nasal}
-          - {form: "feijão", tag: a1.som.nasal}
-          - {form: "paixão", tag: a1.som.nasal}
-          - {form: "portão", tag: a1.som.nasal}
+        loop: {start: 14, end: 28}
+        lines:
+          - "Todo dia ela faz tudo sempre igual"
+          - "Me ___ às seis horas da ___"
+          - "Me sorri um sorriso pontual"
+          - "E me ___ com a boca de ___"
+        gaps:
+          - {tag: a1.presente.regular, answers: ["sacode"], dims: {person: ele}}
+          - {tag: a1.som.nasal, answers: ["manhã"], dims: {sound: nasal}}
+          - {tag: a1.presente.regular, answers: ["beija"], dims: {person: ele}}
+          - {tag: a1.som.nasal, answers: ["hortelã"], dims: {sound: nasal}}
         reviewed: true
 
       - id: t3-6-ch-beijar

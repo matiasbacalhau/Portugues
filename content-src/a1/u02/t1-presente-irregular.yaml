@@ -659,8 +659,7 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "Samba e amor" repite la forma de *eu*
-  # de *fazer* y de *ter* (cuatro veces cada una), las dos irregulares.
+  # Fragmento curado (sin letra completa ni carga manual): "Samba e amor" abre con *faço*, *tenho* y *escuto*.
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "Samba e amor, de Chico Buarque · álbum Chico Buarque de Hollanda vol. 4 (1970)"}
@@ -671,9 +670,16 @@ steps:
         prompt: "Ouça a canção e complete os verbos na forma de *eu*."
         prompt_es: "Escuchá la canción y completá los verbos en la forma de *eu*."
         song: {id: samba-e-amor, title: "Samba e amor", artist: "Chico Buarque", album: "Chico Buarque de Hollanda vol. 4", year: 1970, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/80"}
-        targets:
-          - {form: "faço", tag: a1.presente.irregular}
-          - {form: "tenho", tag: a1.presente.irregular}
+        loop: {start: 16, end: 49}
+        lines:
+          - "Eu ___ samba e amor até mais tarde"
+          - "E ___ muito sono de manhã"
+          - "___ a correria da cidade, que arde"
+          - "E apressa o dia de amanhã"
+        gaps:
+          - {tag: a1.presente.irregular, answers: ["faço"], dims: {person: eu}}
+          - {tag: a1.presente.irregular, answers: ["tenho"], dims: {person: eu}}
+          - {tag: a1.presente.regular, answers: ["Escuto"], dims: {person: eu}}
         reviewed: true
 
       - id: u2t1-6-ch-faz

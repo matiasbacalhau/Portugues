@@ -114,19 +114,36 @@ class ValidateTest(unittest.TestCase):
         self.assertError(d, 'escalón 5')
 
     def test_escalon_6_cancion(self):
-        cancion = {'id': 'c', 'type': 'cancao', 'tag': 'a1.nom.mask', 'reviewed': True,
-                   'song': {'id': 's', 'title': 'T', 'artist': 'A', 'album': 'B', 'year': 1971, 'lyrics_url': 'https://x'},
-                   'targets': [{'form': 'no', 'tag': 'a1.nom.mask'}]}
+        cancion = {
+            'id': 'c', 'type': 'cancao', 'tag': 'a1.nom.mask', 'reviewed': True,
+            'song': {'id': 's', 'title': 'T', 'artist': 'A', 'album': 'B', 'year': 1971, 'lyrics_url': 'https://x'},
+            'loop': {'start': 13, 'end': 32},
+            'lines': ['Das ist ___ Tisch'],
+            'gaps': [{'tag': 'a1.nom.mask', 'answers': ['der']}],
+        }
         d = minimo()
         steps = d['units']['a1.u01']['topics'][0]['steps']
         steps.insert(len(steps) - 1, {'n': 6, 'name': 'c', 'scene': {'title': 't'}, 'exercises': [cancion]})
         self.assertEqual(validate(d), [])
-        cancion['targets'][0]['tag'] = 'a1.otro'
+        cancion['gaps'][0]['tag'] = 'a1.otro'
         self.assertError(d, 'tag inexistente: a1.otro')
-        cancion['targets'][0]['tag'] = 'a1.nom.mask'
+        # Un tag que existe en el currículo pero pertenece a un tema futuro no puede evaluarse aquí
+        d['curriculum']['topics'].append({'id': 'a1.u1.t2', 'level': 'A1', 'unit': 'a1.u01', 'title': 'T2'})
+        d['units']['a1.u01']['topics'].append({'topic': 'a1.u1.t2', 'tags': ['a1.akk.mask'], 'draft': True, 'steps': []})
+        cancion['gaps'][0]['tag'] = 'a1.akk.mask'
+        self.assertError(d, 'tag futuro en cancao: a1.akk.mask')
+        cancion['gaps'][0]['tag'] = 'a1.nom.mask'
         cancion['lyrics'] = 'la letra entera'
         self.assertError(d, 'derechos de autor')
         del cancion['lyrics']
+        cancion['lines'] = ['a ___'] * 7
+        self.assertError(d, 'demasiados versos')
+        cancion['lines'] = ['Das ist ___ ___']
+        self.assertError(d, '2 huecos y 1 gaps')
+        cancion['lines'] = ['Das ist ___ Tisch']
+        cancion['loop'] = {'start': 30, 'end': 10}
+        self.assertError(d, '0 <= start < end')
+        cancion['loop'] = {'start': 13, 'end': 32}
         del cancion['song']['lyrics_url']
         self.assertError(d, 'lyrics_url')
         cancion['song']['lyrics_url'] = 'https://x'
@@ -245,6 +262,7 @@ class CountItemsTest(unittest.TestCase):
     def test_conteos(self):
         self.assertEqual(count_items({'type': 'gap'}), 1)
         self.assertEqual(count_items({'type': 'situation', 'gaps': [{}, {}]}), 2)
+        self.assertEqual(count_items({'type': 'cancao', 'gaps': [{}, {}, {}]}), 3)
         self.assertEqual(count_items({'type': 'reading', 'questions': [{}, {}, {}]}), 3)
         self.assertEqual(count_items({'type': 'detective', 'apply': [{}, {}]}), 3)
         self.assertEqual(count_items({'type': 'writing-free'}), 1)

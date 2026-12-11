@@ -707,6 +707,58 @@ steps:
         dims: {prep: para, uso: prazo}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Fragmento curado (sin letra completa ni carga manual): "Deus lhe pague" alterna *por* / *pelo* / *pela* (causa) y *pra*
+  # (finalidad) en todo el tramo inicial.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Deus lhe pague, de Chico Buarque · álbum Construção (1971)"}
+    exercises:
+      - id: a2t7-6-cancao
+        type: cancao
+        tag: a2.por.para
+        prompt: "Ouça o trecho da canção e complete a preposição de causa e suas contrações."
+        prompt_es: "Escuchá el fragmento de la canción y completá la preposición de causa y sus contracciones."
+        song: {id: deus-lhe-pague, title: "Deus lhe pague", artist: "Chico Buarque", album: "Construção", year: 1971, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/96"}
+        loop: {start: 6, end: 46}
+        lines:
+          - "___ esse pão pra comer, ___ esse chão pra dormir"
+          - "A certidão pra nascer, e a concessão pra sorrir"
+          - "___ me deixar respirar, ___ me deixar existir"
+          - "Deus lhe pague"
+          - "___ prazer de chorar e pelo \"estamos aí\""
+          - "___ piada no bar e o futebol pra aplaudir"
+        gaps:
+          - {tag: a2.por.para, answers: ["Por"], dims: {uso: causa}}
+          - {tag: a2.por.para, answers: ["por"], dims: {uso: causa}}
+          - {tag: a2.por.para, answers: ["Por"], dims: {uso: causa}}
+          - {tag: a2.por.para, answers: ["por"], dims: {uso: causa}}
+          - {tag: a2.por.para, answers: ["Pelo"], dims: {uso: causa}}
+          - {tag: a2.por.para, answers: ["Pela"], dims: {uso: causa}}
+        reviewed: true
+
+      - id: a2t7-6-ch-contr
+        type: choice
+        tag: a2.por.para
+        prompt: "Na canção aparecem *pelo prazer* e *pela piada*. Como se formam essas duas palavras?"
+        prompt_es: "En la canción aparecen *pelo prazer* y *pela piada*. ¿Cómo se forman esas dos palabras?"
+        options:
+          - {text: "Contração da preposição de causa com o artigo.", correct: true}
+          - {text: "Contração da preposição de destino com o artigo.", rule: "La preposición de destino no se fusiona nunca con el artículo."}
+          - {text: "São palavras sem relação com preposição.", rule: "Ambas fusionan una preposición obligatoria con *o* / *a*."}
+        reviewed: true
+
+      - id: a2t7-6-ch-destino
+        type: choice
+        tag: a2.por.para
+        prompt: "Qual frase indica destino em português?"
+        prompt_es: "¿Qué frase indica destino en portugués?"
+        options:
+          - {text: "Vou para a praia amanhã.", correct: true}
+          - {text: "Vou pela praia amanhã.", rule: "Esa contracción indica recorrido ('por la playa'), no el destino final."}
+          - {text: "Vou na praia amanhã.", rule: "Con verbos de movimiento hacia un destino no es la preposición estándar en la norma escrita."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

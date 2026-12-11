@@ -699,6 +699,56 @@ steps:
         dims: {kind: tempo, form: intervalo}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Fragmento curado (sin letra completa ni carga manual): "Atrás da porta" usa preposiciones y contracciones de lugar
+  # (*sobre*, *ao pé da*, *sem*).
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Atrás da porta, de Chico Buarque · álbum Chico 50 Anos - O Amante (1972)"}
+    exercises:
+      - id: u5t1-6-cancao
+        type: cancao
+        tag: a1.preposicoes
+        prompt: "Ouça o trecho da canção e complete as preposições."
+        prompt_es: "Escuchá el fragmento de la canción y completá las preposiciones."
+        song: {id: atras-da-porta, title: "Atrás da porta", artist: "Chico Buarque", album: "Chico 50 Anos - O Amante", year: 1972, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/189"}
+        loop: {start: 43, end: 92}
+        lines:
+          - "Eu te estranhei, me debrucei ___ teu corpo"
+          - "E duvidei, e me arrastei, e te arranhei"
+          - "E me agarrei nos teus cabelos, nos teus pelos"
+          - "Teu pijama, nos teus pés, ___ pé da cama"
+          - "___ carinho, ___ coberta"
+          - "No tapete atrás da porta"
+        gaps:
+          - {tag: a1.preposicoes, answers: ["sobre"], dims: {kind: lugar}}
+          - {tag: a1.preposicoes, answers: ["ao"], dims: {kind: lugar}}
+          - {tag: a1.preposicoes, answers: ["Sem"], dims: {kind: lugar}}
+          - {tag: a1.preposicoes, answers: ["sem"], dims: {kind: lugar}}
+        reviewed: true
+
+      - id: u5t1-6-ch-contr
+        type: choice
+        tag: a1.preposicoes
+        prompt: "Complete com a contração certa: *A padaria fica ao lado ___ hotel*."
+        prompt_es: "Completá con la contracción correcta: «La panadería queda al lado del hotel»."
+        options:
+          - {text: "do", correct: true}
+          - {text: "de o", rule: "La preposición de enlace se funde con el artículo masculino singular en una sola palabra."}
+          - {text: "no", rule: "Las locuciones de ubicación enlazan con la preposición de origen/posesión, no con *em*."}
+        reviewed: true
+
+      - id: u5t1-6-ch-tempo
+        type: choice
+        tag: a1.preposicoes
+        prompt: "Qual frase situa corretamente um evento no dia da semana?"
+        prompt_es: "¿Qué frase sitúa correctamente un evento en un día de la semana?"
+        options:
+          - {text: "O museu abre no domingo.", correct: true}
+          - {text: "O museu abre o domingo.", rule: "Para situar un evento en un día de la semana hace falta contracción con preposición, no solo artículo."}
+          - {text: "O museu abre em domingo.", rule: "Delante de los días de la semana determinados va la contracción con el artículo."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

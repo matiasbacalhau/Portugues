@@ -90,6 +90,27 @@ function exerciseTexts(ex) {
     case 'writing-free':
       add('model', ex.model, true);
       break;
+    case 'cancao': {
+      let i = 0;
+      (ex.lines ?? []).forEach((line, n) => {
+        const start = i;
+        const text = line.replace(/___/g, () => ex.gaps[i++]?.answers[0] ?? '___');
+        add(`lines[${n}]`, text);
+        for (let k = start; k < i; k++) {
+          const alts = ex.gaps[k]?.answers ?? [];
+          for (let m = 1; m < alts.length; m++) {
+            let j = start;
+            const altText = line.replace(/___/g, () => {
+              const v = j === k ? alts[m] : ex.gaps[j]?.answers[0];
+              j++;
+              return v ?? '___';
+            });
+            add(`lines[${n}][${k - start}:${m}]`, altText);
+          }
+        }
+      });
+      break;
+    }
   }
   if (ex.lt_ignore) out.forEach(o => { o.ignore = ex.lt_ignore; });
   return out;

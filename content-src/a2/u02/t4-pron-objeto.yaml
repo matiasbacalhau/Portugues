@@ -694,6 +694,53 @@ steps:
         dims: {pron: o_lo, pos: enclise}
         reviewed: true
 
+  # ───────────────────────────── Canción (id 6) ─────────────────────────────
+  # Fragmento curado (sin letra completa ni carga manual): 2ª estrofa de "Teresinha" con próclisis de *me*.
+  - n: 6
+    name: "Ouvir a canção"
+    scene: {title: "Canção", context: "Teresinha, de Chico Buarque · álbum Chico Ao Vivo (1999)"}
+    exercises:
+      - id: a2t4-6-cancao
+        type: cancao
+        tag: a2.pron.objeto
+        prompt: "Ouça o trecho da canção e complete o pronome objeto."
+        prompt_es: "Escuchá el fragmento de la canción y completá el pronombre objeto."
+        song: {id: teresinha, title: "Teresinha", artist: "Chico Buarque", album: "Chico Ao Vivo", year: 1999, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/200"}
+        loop: {start: 76, end: 98}
+        lines:
+          - "Vasculhou minha gaveta"
+          - "___ chamava de perdida"
+          - "___ encontrou tão desarmada que arranhou meu coração"
+          - "Mas não ___ entregava nada"
+          - "E, assustada, eu disse não"
+        gaps:
+          - {tag: a2.pron.objeto, answers: ["Me"], dims: {pron: me}}
+          - {tag: a2.pron.objeto, answers: ["Me"], dims: {pron: me}}
+          - {tag: a2.pron.objeto, answers: ["me"], dims: {pron: me}}
+        reviewed: true
+
+      - id: a2t4-6-ch-proclise
+        type: choice
+        tag: a2.pron.objeto
+        prompt: "Na frase *Não ___ entregava nada*, por que o pronome vai antes do verbo?"
+        prompt_es: "En la frase *Não me entregava nada*, ¿por qué el pronombre va delante del verbo?"
+        options:
+          - {text: "Porque *não* é uma palavra atrativa que puxa o pronome.", correct: true}
+          - {text: "Porque o verbo está no passado.", rule: "Lo que decide la posición delante del verbo en la norma culta es la palabra atractiva previa."}
+          - {text: "Porque na fala nunca existe ênclise.", rule: "Acá hay una regla obligatoria por la partícula negativa, no apenas preferencia oral."}
+        reviewed: true
+
+      - id: a2t4-6-ch-voce
+        type: choice
+        tag: a2.pron.objeto
+        prompt: "No Brasil falado, como é comum falar com *você*: *Eu ___ aviso amanhã*?"
+        prompt_es: "En el Brasil hablado, ¿cómo es común decir «te aviso mañana» tratando de *você*?"
+        options:
+          - {text: "te", correct: true}
+          - {text: "lhe", rule: "Para objeto directo cotidiano tratando de *você*, en Brasil predomina otra forma coloquial."}
+          - {text: "me", rule: "La persona a la que le avisás es el interlocutor, no vos mismo."}
+        reviewed: true
+
   # ───────────────────────────── Etapa 5 ─────────────────────────────
   - n: 5
     name: "Escrever livremente"

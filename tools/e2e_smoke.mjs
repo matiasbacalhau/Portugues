@@ -153,7 +153,9 @@ async function main() {
         throw new Error('No apareció "' + expected + '" en ' + hash + ': ' + (document.getElementById('view')?.innerText ?? ''));
       };
       await visit('#/mapa', 'Mapa de temas');
+      await visit('#/ajustes', 'Canções');
       await visit('#/ajustes', 'OpenMoji');
+      await visit('#/grupo/a1.u1.t2/6', 'Carregar áudio');
       await visit('#/grupo/a1.u1.t1/1', 'Etapa 1');
       return true;
     })()`);

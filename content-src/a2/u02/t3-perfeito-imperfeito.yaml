@@ -705,8 +705,8 @@ steps:
         reviewed: true
 
   # ───────────────────────────── Canción (id 6) ─────────────────────────────
-  # Audio y letra los carga el usuario en su teléfono (derechos de autor). "A banda" es el contraste del tema en una
-  # canción: el fondo (*estava*, *vivia*, *contava*) y lo que irrumpe (*passou*, *parou*).
+  # Fragmento curado (sin letra completa ni carga manual): "A banda" contrasta el fondo (*contava*, *vivia*) y el
+  # acontecimiento puntual (*parou*, *sorriu*, *abriu*).
   - n: 6
     name: "Ouvir a canção"
     scene: {title: "Canção", context: "A banda, de Chico Buarque · álbum Chico Buarque de Hollanda (1966)"}
@@ -717,13 +717,20 @@ steps:
         prompt: "Ouça a canção e complete os verbos no passado."
         prompt_es: "Escuchá la canción y completá los verbos en pasado."
         song: {id: a-banda, title: "A banda", artist: "Chico Buarque", album: "Chico Buarque de Hollanda", year: 1966, lyrics_url: "https://www.chicobuarque.com.br/obra/cancao/16"}
-        targets:
-          - {form: "passou", tag: a2.perfeito.imperfeito}
-          - {form: "parou", tag: a2.perfeito.imperfeito}
-          - {form: "estava", tag: a2.perfeito.imperfeito}
-          - {form: "vivia", tag: a2.perfeito.imperfeito}
-          - {form: "contava", tag: a2.perfeito.imperfeito}
-          - {form: "tocava", tag: a2.perfeito.imperfeito}
+        loop: {start: 22, end: 46}
+        lines:
+          - "O homem sério que ___ dinheiro ___"
+          - "O faroleiro que contava vantagem parou"
+          - "A namorada que contava as estrelas parou"
+          - "Para ver, ouvir e dar passagem"
+          - "A moça triste que ___ calada ___"
+          - "A rosa triste que vivia fechada se ___"
+        gaps:
+          - {tag: a2.perfeito.imperfeito, answers: ["contava"], dims: {role: cenario}}
+          - {tag: a2.perfeito.imperfeito, answers: ["parou"], dims: {role: evento}}
+          - {tag: a2.perfeito.imperfeito, answers: ["vivia"], dims: {role: cenario}}
+          - {tag: a2.perfeito.imperfeito, answers: ["sorriu"], dims: {role: evento}}
+          - {tag: a2.perfeito.imperfeito, answers: ["abriu"], dims: {role: evento}}
         reviewed: true
 
       - id: a2t3-6-ch-tristes

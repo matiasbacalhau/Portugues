@@ -6,9 +6,10 @@ import {pickExample, pickCuriosity} from './feedback.js';
 import {answerEntry, groupEntry, ltEntry, vocabEntry, skipEntry, countWords} from './log.js';
 import {reviewWord, reviewDue} from './srs.js';
 import {stepKey, recordAttempt, scoreGroup, commitNext} from './progress.js';
+import {lineForGap} from './cancao.js';
 
 const WRITING = new Set(['writing-guided', 'writing-free']);
-const AUDIO_ONLY = new Set(['dictation', 'pares']);
+const AUDIO_ONLY = new Set(['dictation', 'pares', 'cancao']);
 const idOf = key => String(key).split('#')[0];
 const nOf = key => Number(String(key).split('#')[1] ?? 0);
 const correctTexts = options => (options ?? []).filter(o => o.correct).map(o => o.text);
@@ -66,10 +67,10 @@ export function itemInfo(ex, key) {
     case 'choice': return {tag: ex.tag, dims: ex.dims, answers: correctTexts(ex.options), label: null};
     case 'order': return {tag: ex.tag, dims: ex.dims, answers: ex.answers.map(a => a.join(' ')), label: null};
     case 'spot-error': return {tag: ex.tag, dims: ex.dims, answers: ex.corrections, label: null};
-    // Los huecos de la canción salen de la letra guardada en el teléfono (checks/cancao.js); el verso es la etiqueta.
+    // Los huecos de la canción vienen curados en `ex.gaps` sobre los versos de `ex.lines`.
     case 'cancao': {
       const g = ex.gaps[n];
-      return {tag: g.tag, dims: undefined, answers: g.answers, label: g.line};
+      return {tag: g.tag ?? ex.tag, dims: g.dims, answers: g.answers, label: lineForGap(ex.lines, n)};
     }
     case 'pares': return {tag: ex.tag, dims: ex.dims, answers: ex.pair.map(p => p.pt), label: null};
     case 'writing-guided':

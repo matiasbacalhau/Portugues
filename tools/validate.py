@@ -17,6 +17,8 @@ def count_items(ex):
     t = ex.get('type')
     if t == 'situation':
         return len(ex.get('gaps', []))
+    if t == 'cancao':
+        return len(ex.get('gaps', []))
     if t == 'reading':
         return len(ex.get('questions', []))
     if t == 'detective':
@@ -27,7 +29,7 @@ def count_items(ex):
 def tags_de(ex):
     """Todos los tags que usa un ejercicio, incluidos los de gaps, preguntas y apply internos."""
     out = [ex['tag']] if ex.get('tag') else []
-    for sub in ex.get('gaps', []) + ex.get('questions', []) + ex.get('apply', []) + ex.get('targets', []):
+    for sub in ex.get('gaps', []) + ex.get('questions', []) + ex.get('apply', []):
         if sub.get('tag'):
             out.append(sub['tag'])
     return out
@@ -176,7 +178,11 @@ def validar_templates(templates, lexicon, errs):
         errs.append(f'templates: campos de sustantivos sin plantilla: {", ".join(faltan)}')
 
 
-def validar_escalon(tid, s, errs):
+def _es_num(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def validar_escalon(tid, s, errs, allowed_tags=None, all_tags=None):
     n = s.get('n')
     if n in STEP_NAMES and s.get('name') != STEP_NAMES[n]:
         errs.append(f'{tid}: escalón {n} debe llamarse "{STEP_NAMES[n]}" (dice "{s.get("name")}")')
@@ -192,27 +198,60 @@ def validar_escalon(tid, s, errs):
         if tipos.count('writing-guided') != 2 or tipos.count('writing-free') != 1:
             errs.append(f'{tid}: escalón 5 necesita 2 writing-guided y 1 writing-free')
     elif n == 6:
-        # La canción: el audio y la letra los pone el usuario; el contenido trae los datos para encontrarla y las formas
-        # del tema que se vuelven huecos. Nunca la letra (derechos de autor).
+        # La canción: fragmento breve curado (máx. 6 versos con huecos) + tramo [start, end]; nunca letra completa.
         canciones = [e for e in exs if e.get('type') == 'cancao']
         if len(canciones) != 1:
             errs.append(f'{tid}: escalón 6 necesita exactamente una cancao')
         for e in canciones:
+            eid = e.get('id')
             song = e.get('song', {})
             faltan = [k for k in SONG_CAMPOS if not song.get(k)]
             if faltan:
-                errs.append(f'{e.get("id")}: a song le falta {", ".join(faltan)}')
-            if not e.get('targets') or any(not t.get('form') or not t.get('tag') for t in e['targets']):
-                errs.append(f'{e.get("id")}: targets necesita al menos una forma, cada una con form y tag')
-            if 'lyrics' in e or 'lines' in e:
-                errs.append(f'{e.get("id")}: la letra no va en el contenido (derechos de autor)')
+                errs.append(f'{eid}: a song le falta {", ".join(faltan)}')
+            if 'lyrics' in e:
+                errs.append(f'{eid}: la letra completa no va en el contenido (derechos de autor)')
+            if 'targets' in e:
+                errs.append(f'{eid}: cancao ya no usa targets; usar lines, gaps y loop')
+            lines = e.get('lines')
+            if not isinstance(lines, list) or not lines or any(not isinstance(l, str) or not l for l in lines):
+                errs.append(f'{eid}: lines necesita una lista no vacía de versos')
+                lines = []
+            elif len(lines) > 6:
+                errs.append(f'{eid}: fragmento con demasiados versos ({len(lines)}, máx. 6 por derechos de autor)')
+            gaps = e.get('gaps')
+            holes = sum(l.count('___') for l in lines)
+            if not isinstance(gaps, list) or not gaps:
+                errs.append(f'{eid}: gaps necesita al menos un hueco')
+                gaps = []
+            elif holes != len(gaps):
+                errs.append(f'{eid}: cancao tiene {holes} huecos y {len(gaps)} gaps')
+            for i, g in enumerate(gaps):
+                ans = g.get('answers')
+                if not isinstance(ans, list) or not ans or any(not isinstance(a, str) or not a for a in ans):
+                    errs.append(f'{eid}: gaps[{i}] necesita answers no vacío')
+                gt = g.get('tag') or e.get('tag')
+                if not gt:
+                    errs.append(f'{eid}: gaps[{i}] sin tag')
+                elif allowed_tags is not None and (all_tags is None or gt in all_tags) and gt not in allowed_tags:
+                    errs.append(f'{eid}: tag futuro en cancao: {gt}')
+            loop = e.get('loop')
+            if not isinstance(loop, dict) or not _es_num(loop.get('start')) or not _es_num(loop.get('end')) or loop['start'] < 0 or loop['start'] >= loop['end']:
+                errs.append(f'{eid}: loop necesita start y end numéricos con 0 <= start < end')
 
 
-def validar_unidades(units, tags, errs):
+def validar_unidades(units, tags, errs, curriculum_topics=None):
     ids = set()
+    tags_por_tema = {t.get('topic'): set(t.get('tags', [])) for u in units.values() for t in u.get('topics', []) if t.get('topic')}
+    orden_cur = [t.get('id') for t in (curriculum_topics or []) if t.get('id')]
+    acumulados = {}
+    vistos = set()
+    for tid_cur in orden_cur:
+        vistos = vistos | tags_por_tema.get(tid_cur, set())
+        acumulados[tid_cur] = vistos
     for uid, unit in units.items():
         for topic in unit.get('topics', []):
             tid = topic.get('topic')
+            allowed_tags = acumulados.get(tid, set(topic.get('tags', [])))
             for t in topic.get('tags', []):
                 if t not in tags:
                     errs.append(f'{tid}: tag inexistente: {t}')
@@ -220,7 +259,7 @@ def validar_unidades(units, tags, errs):
                 for ex in s.get('exercises', []):
                     validar_ejercicio(ex, tags, ids, errs)
                 if not topic.get('draft'):
-                    validar_escalon(tid, s, errs)
+                    validar_escalon(tid, s, errs, allowed_tags=allowed_tags, all_tags=tags)
             # 5 escalones; si el tema tiene canción (id 6), va antes de la escritura (5), que siempre es la última.
             ns = [s.get('n') for s in topic.get('steps', [])]
             if not topic.get('draft') and ns not in ([1, 2, 3, 4, 5], [1, 2, 3, 4, 6, 5]):
@@ -238,7 +277,7 @@ def validate(data):
     validar_ltmap(data.get('ltMap', {}), tags, errs)
     if data.get('templates'):
         validar_templates(data['templates'], data.get('lexicon', []), errs)
-    validar_unidades(data.get('units', {}), tags, errs)
+    validar_unidades(data.get('units', {}), tags, errs, curriculum_topics=cur.get('topics', []))
     return errs
 
 

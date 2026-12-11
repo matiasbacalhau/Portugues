@@ -2071,8 +2071,8 @@
        "id": "t1-6-cancao",
        "type": "cancao",
        "tag": "a1.ser.presente",
-       "prompt": "Ouça a canção e complete a forma de *ser* com *eu*.",
-       "prompt_es": "Escuchá la canción y completá la forma de *ser* con *eu*.",
+       "prompt": "Ouça o trecho da canção e complete o pronome e o verbo de apresentação.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá el pronombre y el verbo de presentación.",
        "song": {
         "id": "ela-e-dancarina",
         "title": "Ela é dançarina",
@@ -2081,10 +2081,34 @@
         "year": 1981,
         "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/235"
        },
-       "targets": [
+       "loop": {
+        "start": 1,
+        "end": 17
+       },
+       "lines": [
+        "O nosso amor é tão bom",
+        "O horário é que nunca combina",
+        "___ ___ funcionário",
+        "Ela é dançarina"
+       ],
+       "gaps": [
         {
-         "form": "sou",
-         "tag": "a1.ser.presente"
+         "tag": "a1.pron.sujeito",
+         "answers": [
+          "Eu"
+         ],
+         "dims": {
+          "person": "eu"
+         }
+        },
+        {
+         "tag": "a1.ser.presente",
+         "answers": [
+          "sou"
+         ],
+         "dims": {
+          "person": "eu"
+         }
         }
        ],
        "reviewed": true,
@@ -4038,39 +4062,61 @@
      "name": "Ouvir a canção",
      "scene": {
       "title": "Canção",
-      "context": "Tem mais samba, de Chico Buarque · álbum Chico Buarque de Hollanda (1966)"
+      "context": "A volta do malandro, de Chico Buarque · álbum Malandro (1985)"
      },
      "exercises": [
       {
        "id": "t2-6-cancao",
        "type": "cancao",
        "tag": "a1.contr.em",
-       "prompt": "Ouça a canção e complete as contrações de *em* com o artigo.",
-       "prompt_es": "Escuchá la canción y completá las contracciones de *em* con el artículo.",
+       "prompt": "Ouça o trecho da canção e complete as contrações de *em* com o artigo.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá las contracciones de *em* con el artículo.",
        "song": {
-        "id": "tem-mais-samba",
-        "title": "Tem mais samba",
+        "id": "a-volta-do-malandro",
+        "title": "A volta do malandro",
         "artist": "Chico Buarque",
-        "album": "Chico Buarque de Hollanda",
-        "year": 1966,
-        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/17"
+        "album": "Malandro",
+        "year": 1985,
+        "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/310"
        },
-       "targets": [
+       "loop": {
+        "start": 26,
+        "end": 46
+       },
+       "lines": [
+        "Eis o malandro ___ praça outra vez",
+        "Caminhando ___ ponta dos pés",
+        "Como quem pisa ___ corações",
+        "Que rolaram dos cabarés"
+       ],
+       "gaps": [
         {
-         "form": "no",
-         "tag": "a1.contr.em"
+         "tag": "a1.contr.em",
+         "answers": [
+          "na"
+         ],
+         "dims": {
+          "gender": "f"
+         }
         },
         {
-         "form": "na",
-         "tag": "a1.contr.em"
+         "tag": "a1.contr.em",
+         "answers": [
+          "na"
+         ],
+         "dims": {
+          "gender": "f"
+         }
         },
         {
-         "form": "nos",
-         "tag": "a1.contr.em"
-        },
-        {
-         "form": "nas",
-         "tag": "a1.contr.em"
+         "tag": "a1.contr.em",
+         "answers": [
+          "nos"
+         ],
+         "dims": {
+          "gender": "m",
+          "number": "pl"
+         }
         }
        ],
        "reviewed": true,
@@ -4080,16 +4126,16 @@
        "id": "t2-6-ch-genero",
        "type": "choice",
        "tag": "a1.contr.em",
-       "prompt": "Na canção, *no encontro* e *na espera*. Por que uma contração é diferente da outra?",
-       "prompt_es": "En la canción, *no encontro* y *na espera*. ¿Por qué una contracción es distinta de la otra?",
+       "prompt": "Na canção, *na praça* e *nos corações*. Por que uma contração é diferente da outra?",
+       "prompt_es": "En la canción, *na praça* y *nos corações*. ¿Por qué una contracción es distinta de la otra?",
        "options": [
         {
-         "text": "Porque encontro é masculino e espera é feminino.",
+         "text": "Porque praça é feminino singular e corações é masculino plural.",
          "correct": true
         },
         {
-         "text": "Porque uma palavra começa com vogal.",
-         "rule": "La contracción no depende del sonido que viene después: copia algo del sustantivo."
+         "text": "Porque uma palavra começa com consoante.",
+         "rule": "La contracción no depende de la letra inicial: copia el género y el número del sustantivo."
         },
         {
          "text": "Porque as duas formas são livres.",
@@ -4098,15 +4144,15 @@
        ],
        "reviewed": true,
        "words": [
-        "encontro"
+        "praça"
        ]
       },
       {
        "id": "t2-6-ch-maos",
        "type": "choice",
        "tag": "a1.contr.em",
-       "prompt": "Como na canção: a Mia tem a chave ___ mãos.",
-       "prompt_es": "Como en la canción: Mia tiene la llave ___ manos (en las manos).",
+       "prompt": "A Mia tem a chave ___ mãos.",
+       "prompt_es": "Mia tiene la llave ___ manos (en las manos).",
        "options": [
         {
          "text": "nas",
@@ -5862,8 +5908,8 @@
        "id": "t3-6-cancao",
        "type": "cancao",
        "tag": "a1.presente.regular",
-       "prompt": "Ouça a canção e complete o verbo da rotina e as palavras com som nasal.",
-       "prompt_es": "Escuchá la canción y completá el verbo de la rutina y las palabras con sonido nasal.",
+       "prompt": "Ouça o trecho da canção e complete os verbos da rotina e as palavras com som nasal.",
+       "prompt_es": "Escuchá el fragmento de la canción y completá los verbos de la rutina y las palabras con sonido nasal.",
        "song": {
         "id": "cotidiano",
         "title": "Cotidiano",
@@ -5872,34 +5918,58 @@
         "year": 1971,
         "lyrics_url": "https://www.chicobuarque.com.br/obra/cancao/97"
        },
-       "targets": [
+       "loop": {
+        "start": 14,
+        "end": 28
+       },
+       "lines": [
+        "Todo dia ela faz tudo sempre igual",
+        "Me ___ às seis horas da ___",
+        "Me sorri um sorriso pontual",
+        "E me ___ com a boca de ___"
+       ],
+       "gaps": [
         {
-         "form": "beija",
-         "tag": "a1.presente.regular"
+         "tag": "a1.presente.regular",
+         "answers": [
+          "sacode"
+         ],
+         "dims": {
+          "person": "ele"
+         }
         },
         {
-         "form": "manhã",
-         "tag": "a1.som.nasal"
+         "tag": "a1.som.nasal",
+         "answers": [
+          "manhã"
+         ],
+         "dims": {
+          "sound": "nasal"
+         }
         },
         {
-         "form": "hortelã",
-         "tag": "a1.som.nasal"
+         "tag": "a1.presente.regular",
+         "answers": [
+          "beija"
+         ],
+         "dims": {
+          "person": "ele"
+         }
         },
         {
-         "form": "feijão",
-         "tag": "a1.som.nasal"
-        },
-        {
-         "form": "paixão",
-         "tag": "a1.som.nasal"
-        },
-        {
-         "form": "portão",
-         "tag": "a1.som.nasal"
+         "tag": "a1.som.nasal",
+         "answers": [
+          "hortelã"
+         ],
+         "dims": {
+          "sound": "nasal"
+         }
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "manhã"
+       ]
       },
       {
        "id": "t3-6-ch-beijar",

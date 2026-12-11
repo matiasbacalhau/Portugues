@@ -25,6 +25,7 @@ export async function checkExercise(exercise, answer, ctx) {
 // Igual que count_items de tools/validate.py.
 export function countItems(ex) {
   if (ex.type === 'situation') return (ex.gaps ?? []).length;
+  if (ex.type === 'cancao') return (ex.gaps ?? []).length;
   if (ex.type === 'reading') return (ex.questions ?? []).length;
   if (ex.type === 'detective') return 1 + (ex.apply ?? []).length;
   return 1;
