@@ -6,8 +6,8 @@ import * as lt from '../services/languagetool.js';
 import { installCheck, persistCheck, dbCheck, offlineCheck, voicesCheck, speakCheck, ltCheck } from '../core/checks.js';
 
 function row(title, help) {
-  const status = h('span', { class: 'status' }, '…');
-  const card = h('div', { class: 'card' }, h('h2', {}, title, ': ', status), help && h('p', { class: 'muted' }, help));
+  const status = h('p', { class: 'status', role: 'status' }, '…');
+  const card = h('div', { class: 'card' }, h('h2', {}, title), status, help && h('p', { class: 'muted' }, help));
   const set = ({ ok, text }) => {
     status.className = `status ${ok ? 'ok' : 'bad'}`;
     status.textContent = text;

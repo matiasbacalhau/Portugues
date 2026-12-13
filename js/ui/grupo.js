@@ -99,7 +99,7 @@ export default async function grupo(el, { store, content, params }) {
   const counter = h('span', { class: 'muted' });
   const bar = h('div', { class: 'group-bar' },
     h('a', { class: 'close', href: '#/', 'aria-label': 'Salir al inicio' }, '✕'),
-    h('div', { class: 'group-title' }, h('strong', {}, `Etapa ${stepPos(topic, n)} · ${stepDef.name}`), counter),
+    h('div', { class: 'group-title' }, h('h1', {}, `Etapa ${stepPos(topic, n)} · ${stepDef.name}`), counter),
     glossaryBtn,
   );
   const screen = h('div', { class: 'screen' });

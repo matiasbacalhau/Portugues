@@ -66,3 +66,51 @@ test('pares UI: sin speechSynthesis no renderiza botones de audio rotos', async 
     restore();
   }
 });
+
+test('cancao UI: el estado nunca encadena dos o más puntos medios (Gate 63) y el input file queda en .button', async () => {
+  const { readFileSync } = await import('node:fs');
+  const css = readFileSync(new URL('../css/app.css', import.meta.url), 'utf8');
+  assert.ok(css.includes('.button:has(> input:focus-visible)'), 'app.css debe dar foco visible al label.button de archivos');
+  assert.ok(css.includes('.song-player:has(details[open])'), 'app.css debe soltar sticky cuando abre el acordeón A/B');
+
+  const listeners = {};
+  globalThis.Audio = class {
+    constructor() { this.paused = true; this.currentTime = 26; this.duration = 120; this.playbackRate = 1; }
+    addEventListener(ev, fn) { listeners[ev] = fn; }
+    removeAttribute() {}
+    pause() {}
+  };
+  const { mk, restore } = mockDom({ addEventListener() {}, removeEventListener() {} });
+  globalThis.document.createTextNode = (t) => ({ tag: '#text', textContent: t });
+  try {
+    const { render } = await import('../js/exercises/cancao.js');
+    const el = mk('div');
+    const ex = {
+      id: 'c1', type: 'cancao', tag: 'a1.contr.em',
+      prompt: 'Ouça.', prompt_es: 'Escuchá.',
+      lines: ['Eis ___ praça'], gaps: [{ tag: 'a1.contr.em', answers: ['na'] }],
+      loop: { start: 26, end: 46 },
+      song: { id: 's1', title: 'A volta do malandro', album: 'Malandro', year: 1985, lyrics_url: 'https://x' },
+    };
+    await render(ex, el, { submit() {} });
+    const player = el.children[0];
+    const status = player.children.find((c) => c?.attrs?.role === 'status');
+    assert.ok((status.textContent.match(/·/g) ?? []).length <= 1, `demasiados puntos medios: ${status.textContent}`);
+  } finally {
+    delete globalThis.Audio;
+    restore();
+  }
+});
+
+test('ficha UI: usa h2 embebida en el runner y h1 en la vista independiente #/ficha', async () => {
+  const { restore } = mockDom();
+  try {
+    const { renderFicha } = await import('../js/ui/ficha.js');
+    const inline = renderFicha({ ficha: { short: ['Regra'] } }, 'Artigos');
+    const page = renderFicha({ ficha: { short: ['Regra'] } }, 'Artigos', { heading: 'h1' });
+    assert.equal(inline.children[0].tag, 'h2');
+    assert.equal(page.children[0].tag, 'h1');
+  } finally {
+    restore();
+  }
+});

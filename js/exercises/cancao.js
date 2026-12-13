@@ -118,9 +118,10 @@ export async function render(ex, el, { submit }) {
         return;
       }
       const modeLabel = range.mode === 'clip'
-        ? 'bucle do recorte'
+        ? 'recorte completo'
         : `trecho ${fmtTime(range.start)}–${fmtTime(range.end)}`;
-      status.textContent = `${rec.name ?? song.title} · ${fmtTime(audio.currentTime)} · ${modeLabel}${loopOn ? '' : ' · repetição desligada'}`;
+      const tail = loopOn ? modeLabel : `${modeLabel}, sem repetição`;
+      status.textContent = `${fmtTime(audio.currentTime)} · ${tail} (${rec.name ?? song.title})`;
     }
 
     function attachAudio() {

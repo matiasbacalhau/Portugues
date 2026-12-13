@@ -1,10 +1,10 @@
 // Ficha de un tema: lo corto, la tabla y "más" desplegable. renderFicha la usa también el runner.
 import { h, rich } from './dom.js';
 
-export function renderFicha(def, title) {
+export function renderFicha(def, title, { heading = 'h2' } = {}) {
   const f = def.ficha ?? {};
   return h('section', { class: 'ficha' },
-    h('h2', {}, `Ficha · ${title}`),
+    h(heading, {}, `Ficha · ${title}`),
     f.short?.length && h('ul', {}, f.short.map(t => h('li', {}, rich(t)))),
     f.table && h('div', { class: 'table-wrap' }, h('table', {},
       h('thead', {}, h('tr', {}, f.table.head.map(c => h('th', { scope: 'col' }, rich(c))))),
@@ -24,5 +24,5 @@ export default async function ficha(el, { content, params }) {
     el.append(h('p', {}, 'Este tema todavía no tiene ficha.'), back);
     return;
   }
-  el.append(h('div', { class: 'card' }, renderFicha(def, title)), back);
+  el.append(h('div', { class: 'card' }, renderFicha(def, title, { heading: 'h1' })), back);
 }
